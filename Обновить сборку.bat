@@ -1,33 +1,34 @@
 @echo off
-chcp 65001 >nul
-title ╨Ю╨▒╨╜╨╛╨▓╨╗╨╡╨╜╨╕╨╡ ╤Б╨▒╨╛╤А╨║╨╕ ┬л╨Ы╨░╤В╤Г╨╜╤М ╨╕ ╨н╤Д╨╕╤А┬╗
+title Obnovlenie sborki Latun i Efir
 cd /d "%~dp0"
 
-rem ╨Ш╤Й╨╡╨╝ Java 21: ╤Б╨╜╨░╤З╨░╨╗╨░ ╨▓ PATH, ╨┐╨╛╤В╨╛╨╝ ╨▓ ╨╛╨▒╤Л╤З╨╜╤Л╤Е ╨╝╨╡╤Б╤В╨░╤Е ╤Г╤Б╤В╨░╨╜╨╛╨▓╨║╨╕.
+rem Ищем Java 21: PATH, обычные папки установки (JDK и JRE), Java лаунчера.
 set "JAVA="
 where java >nul 2>nul && set "JAVA=java"
-if not defined JAVA for /d %%D in ("%ProgramFiles%\Eclipse Adoptium\jdk-21*" "%ProgramFiles%\Java\jdk-21*" "%ProgramFiles%\Microsoft\jdk-21*" "%ProgramFiles%\Zulu\zulu-21*") do if exist "%%~D\bin\java.exe" set "JAVA=%%~D\bin\java.exe"
+if not defined JAVA for /d %%D in ("%ProgramFiles%\Eclipse Adoptium\*" "%ProgramFiles%\Java\*" "%ProgramFiles%\Microsoft\jdk-21*" "%ProgramFiles%\Zulu\*" "%APPDATA%\.minecraft\runtime\*" "%APPDATA%\.tlauncher\*") do if exist "%%~D\bin\java.exe" set "JAVA=%%~D\bin\java.exe"
+if not defined JAVA for /r "%APPDATA%\.minecraft\runtime" %%F in (java.exe) do if exist "%%F" set "JAVA=%%F"
 if not defined JAVA (
-  echo ╨Э╨╡ ╨╜╨░╨╣╨┤╨╡╨╜╨░ Java 21. ╨г╤Б╤В╨░╨╜╨╛╨▓╨╕╤В╨╡ Temurin 21: https://adoptium.net/temurin/releases/?version=21
+  echo Не найдена Java 21. Установите Temurin 21: https://adoptium.net/temurin/releases/?version=21
   pause
   exit /b 1
 )
 
 if not exist mods (
-  echo ╨Я╨╛╤Е╨╛╨╢╨╡, ╤Д╨░╨╣╨╗ ╨╗╨╡╨╢╨╕╤В ╨╜╨╡ ╨▓ ╨┐╨░╨┐╨║╨╡ ╨╕╨│╤А╤Л: ╤А╤П╨┤╨╛╨╝ ╨╜╨╡╤В ╨┐╨░╨┐╨║╨╕ mods.
-  echo ╨Я╨╛╨╗╨╛╨╢╨╕╤В╨╡ ┬л╨Ю╨▒╨╜╨╛╨▓╨╕╤В╤М ╤Б╨▒╨╛╤А╨║╤Г.bat┬╗ ╨╕ packwiz-installer-bootstrap.jar ╤В╤Г╨┤╨░, ╨│╨┤╨╡ ╨╗╨╡╨╢╨╕╤В ╨┐╨░╨┐╨║╨░ mods.
+  echo Файл лежит не в папке игры: рядом нет папки mods.
+  echo Положите этот файл и packwiz-installer-bootstrap.jar туда, где лежит папка mods.
   pause
   exit /b 1
 )
 
-echo ╨Я╤А╨╛╨▓╨╡╤А╤П╤О ╨╛╨▒╨╜╨╛╨▓╨╗╨╡╨╜╨╕╤П ╤Б╨▒╨╛╤А╨║╨╕...
+echo Проверяю обновления сборки...
+echo Java: %JAVA%
 "%JAVA%" -jar packwiz-installer-bootstrap.jar -s client https://raw.githubusercontent.com/zoo30455/latun-i-efir/main/pack.toml
 if errorlevel 1 (
   echo.
-  echo ╨Ю╨▒╨╜╨╛╨▓╨╗╨╡╨╜╨╕╨╡ ╨╜╨╡ ╤Г╨┤╨░╨╗╨╛╤Б╤М. ╨Я╤А╨╛╨▓╨╡╤А╤М╤В╨╡ ╨╕╨╜╤В╨╡╤А╨╜╨╡╤В ╨╕ ╨╖╨░╨┐╤Г╤Б╤В╨╕╤В╨╡ ╨╡╤Й╤С ╤А╨░╨╖.
+  echo Обновление не удалось. Сфотографируйте это окно и пришлите.
   pause
   exit /b 1
 )
 echo.
-echo ╨У╨╛╤В╨╛╨▓╨╛! ╨Ь╨╛╨╢╨╜╨╛ ╨╖╨░╨┐╤Г╤Б╨║╨░╤В╤М ╨╕╨│╤А╤Г.
-timeout /t 5 >nul
+echo Готово! Можно запускать игру.
+pause
