@@ -11,28 +11,28 @@
 			height: 0.7d
 			id: "1BE6B3944B1CCAD9"
 			image: "modpack:textures/quests/labels/food.png"
-			rotation: -35.326417062327494d
+			rotation: -31.3119329024083d
 			width: 6.688888888888888d
-			x: 19.457516090122866d
-			y: -13.79016232546946d
+			x: 20.259976858876275d
+			y: -12.324039108640047d
 		}
 		{
 			height: 0.7d
 			id: "1447B53820C6C931"
 			image: "modpack:textures/quests/labels/home.png"
-			rotation: 55.32399512874561d
+			rotation: 57.44650520805836d
 			width: 4.044444444444444d
-			x: 10.65418771025144d
-			y: 15.400377389284145d
+			x: 10.003931567028767d
+			y: 15.67072054058444d
 		}
 		{
 			height: 0.7d
 			id: "1462CE88FA224F18"
 			image: "modpack:textures/quests/labels/villagers.png"
-			rotation: 417.9081477051784d
+			rotation: 417.2286039688347d
 			width: 9.333333333333334d
-			x: -14.382222000565712d
-			y: -22.934470686680285d
+			x: -14.580208150454245d
+			y: -22.648878525228927d
 		}
 		{
 			height: 0.5d
@@ -40,8 +40,8 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: -17.097556062908616d
-			y: -21.52443646086505d
+			x: -19.107389260476747d
+			y: -21.319934146191247d
 		}
 		{
 			height: 0.5d
@@ -49,8 +49,8 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 17.097556062908616d
-			y: 21.52443646086505d
+			x: 19.107389260476747d
+			y: 21.319934146191247d
 		}
 	]
 	order_index: 0
@@ -118,8 +118,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.982746613271245e-16d
-			y: -6.504318822446094d
+			x: 3.900160857329722e-16d
+			y: -6.369446047701535d
 		}
 		{
 			dependencies: ["5903F075560CA21C"]
@@ -144,8 +144,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.5313098048067686d
-			y: -5.991546880073264d
+			x: 2.528394478953377d
+			y: -5.846115318173154d
 		}
 		{
 			dependencies: ["11A5417B96793A6B"]
@@ -170,8 +170,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.306685580578318d
-			y: -3.761017348126528d
+			x: 5.441740130031957d
+			y: -3.3101823683568385d
 		}
 		{
 			dependencies: ["660F60C9C50110A7"]
@@ -196,8 +196,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.16223433810973d
-			y: -5.784835841312321d
+			x: 8.43196727262386d
+			y: -5.129122069310849d
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
@@ -247,8 +247,8 @@
 					type: "item"
 				}
 			]
-			x: 9.712389377912496d
-			y: -6.88348016618461d
+			x: 10.055233435745178d
+			y: -6.11654647840017d
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
@@ -282,8 +282,8 @@
 					type: "item"
 				}
 			]
-			x: 10.579740160706407d
-			y: -5.659673555814005d
+			x: 10.834779021868325d
+			y: -4.835020560146497d
 		}
 		{
 			dep_line_visibility: {
@@ -320,8 +320,8 @@
 					type: "item"
 				}
 			]
-			x: 11.262544417715262d
-			y: -7.982124491056898d
+			x: 11.678499598866495d
+			y: -7.1039708874894885d
 		}
 		{
 			dependencies: ["337C21C2523D4AC3"]
@@ -335,7 +335,7 @@
 					type: "command"
 				}
 			]
-			shape: "diamond"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -347,8 +347,8 @@
 					type: "item"
 				}
 			]
-			x: 14.54740102310585d
-			y: -6.633155595187976d
+			x: 13.301765761987815d
+			y: -8.091395296578808d
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
@@ -384,8 +384,8 @@
 					type: "item"
 				}
 			]
-			x: 10.39519363492135d
-			y: -9.205931101427502d
+			x: 10.898954012743348d
+			y: -8.385496805743161d
 		}
 		{
 			dependencies: ["163DCFB81AE2516F"]
@@ -399,7 +399,7 @@
 					type: "command"
 				}
 			]
-			shape: "diamond"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -411,8 +411,108 @@
 					type: "item"
 				}
 			]
-			x: 16.097556062908616d
-			y: -7.731799920060265d
+			x: 14.925031925109133d
+			y: -9.07881970566813d
+		}
+		{
+			dependencies: ["6013FB04A89C2513", "2DDA09607F9DF746"]
+			id: "190FB67CBEC2F676"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "33F56DDE83542347"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "313190E2FD163AC6"
+					item: {
+						count: 1
+						id: "aethersdelight:zanite_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "4532A512314DCD0C"
+					item: {
+						count: 1
+						id: "aethersdelight:blue_berry_jam"
+					}
+					type: "item"
+				}
+			]
+			x: 16.548298088230453d
+			y: -10.06624411475745d
+		}
+		{
+			dependencies: ["6013FB04A89C2513", "16F6E4C38EF54708"]
+			id: "1C73E7AAC152E2FC"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "627970ADDE2EAE80"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "25B83BF5DB203EA4"
+					item: {
+						count: 1
+						id: "lendersdelight:black_steel_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "1777FB7D86DFD4E7"
+					item: {
+						count: 1
+						id: "lendersdelight:grilled_lionfish"
+					}
+					type: "item"
+				}
+			]
+			x: 18.107389260476747d
+			y: -7.503192278250106d
+		}
+		{
+			dependencies: ["1B0E5E3F2B754BD6"]
+			id: "1DCB18AA29BBBD27"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "7F918DACD12775A4"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "156DDA175E12D855"
+					item: {
+						count: 1
+						id: "choppersdelight:oak_cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 12.458045184989642d
+			y: -5.822444969235816d
 		}
 		{
 			dependencies: ["337C21C2523D4AC3", "1102387B34DA5072"]
@@ -426,7 +526,7 @@
 					type: "command"
 				}
 			]
-			shape: "circle"
+			shape: "diamond"
 			size: 1.1d
 			tasks: [
 				{
@@ -438,8 +538,8 @@
 					type: "item"
 				}
 			]
-			x: 12.812699457518027d
-			y: -9.080768815929185d
+			x: 14.081311348110962d
+			y: -6.809869378325136d
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
@@ -473,8 +573,8 @@
 					type: "item"
 				}
 			]
-			x: 15.230205280114706d
-			y: -8.955606530430869d
+			x: 16.48412309735543d
+			y: -6.5157678691607845d
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
@@ -488,7 +588,7 @@
 					type: "command"
 				}
 			]
-			shape: "circle"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -500,8 +600,8 @@
 					type: "item"
 				}
 			]
-			x: 14.362854497320795d
-			y: -10.179413140801474d
+			x: 15.70457751123228d
+			y: -7.797293787414457d
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
@@ -528,8 +628,8 @@
 					type: "item"
 				}
 			]
-			x: 13.495503714526883d
-			y: -11.40321975117208d
+			x: 14.145486338985986d
+			y: -10.360345623921802d
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
@@ -563,8 +663,8 @@
 					type: "item"
 				}
 			]
-			x: 12.129895200509173d
-			y: -6.758317880686294d
+			x: 13.237590771112789d
+			y: -4.5409190509821435d
 		}
 		{
 			dependencies: ["15A335F2876137B9"]
@@ -591,8 +691,8 @@
 					type: "item"
 				}
 			]
-			x: 13.680050240311939d
-			y: -7.85696220555858d
+			x: 14.860856934234109d
+			y: -5.528343460071463d
 		}
 		{
 			dep_line_visibility: {
@@ -615,7 +715,7 @@
 					type: "command"
 				}
 			]
-			shape: "circle"
+			shape: "diamond"
 			size: 1.1d
 			tasks: [
 				{
@@ -623,8 +723,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 15.913009537123559d
-			y: -11.278057465673761d
+			x: 17.327843674353602d
+			y: -8.784718196503778d
 		}
 		{
 			dependencies: ["660F60C9C50110A7"]
@@ -649,8 +749,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.491796261500427d
-			y: -0.4034162158312713d
+			x: 6.354022789390127d
+			y: 0.44298684686074064d
 		}
 		{
 			dependencies: ["59570E1F3747B5BA"]
@@ -684,8 +784,8 @@
 					type: "item"
 				}
 			]
-			x: 3.700535699377989d
-			y: 5.349037192023963d
+			x: 3.4273149378514227d
+			y: 5.368738703956564d
 		}
 		{
 			dependencies: ["19B7476C05882565"]
@@ -710,8 +810,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.691808775219023d
-			y: 8.227375521239379d
+			x: 5.310618790752208d
+			y: 8.318851684445455d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -737,8 +837,8 @@
 					type: "item"
 				}
 			]
-			x: 6.772785587818442d
-			y: 9.789902042813463d
+			x: 6.332983739469777d
+			y: 9.920341588139427d
 		}
 		{
 			dependencies: ["771D5B573D2C733B"]
@@ -772,8 +872,8 @@
 					type: "item"
 				}
 			]
-			x: 7.85376240041786d
-			y: 11.352428564387546d
+			x: 7.3553486881873456d
+			y: 11.521831491833396d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -799,8 +899,8 @@
 					type: "item"
 				}
 			]
-			x: 5.539212018154692d
-			y: 10.643304789602476d
+			x: 7.597317873965017d
+			y: 9.113211365467663d
 		}
 		{
 			dependencies: ["23340AD6DE10AD2A"]
@@ -836,8 +936,8 @@
 					type: "item"
 				}
 			]
-			x: 6.620188830754111d
-			y: 12.20583131117656d
+			x: 8.619682822682584d
+			y: 10.714701269161631d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -879,8 +979,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00635915748219d
-			y: 8.936499296024449d
+			x: 3.804315470479298d
+			y: 11.534602033482958d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -914,8 +1014,8 @@
 					type: "item"
 				}
 			]
-			x: 9.08733597008161d
-			y: 10.499025817598532d
+			x: 4.826680419196866d
+			y: 13.136091937176927d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -950,8 +1050,8 @@
 					type: "item"
 				}
 			]
-			x: 5.386615261090361d
-			y: 13.059234057965575d
+			x: 3.5623462847016265d
+			y: 13.943222159848691d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -978,8 +1078,8 @@
 					type: "item"
 				}
 			]
-			x: 10.32090953974536d
-			y: 9.645623070809517d
+			x: 9.884016957177824d
+			y: 9.907571046489865d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -1002,8 +1102,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.153041691426612d
-			y: 13.91263680475459d
+			x: 2.298012150206387d
+			y: 14.750352382520457d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -1045,8 +1145,8 @@
 					type: "item"
 				}
 			]
-			x: 1.8384913091634436d
-			y: 13.203513029969521d
+			x: 5.068649604974538d
+			y: 10.727471810811192d
 		}
 		{
 			dependencies: ["3F48D5ECC23803CE"]
@@ -1091,8 +1191,63 @@
 					type: "item"
 				}
 			]
-			x: 2.919468121762862d
-			y: 14.766039551543603d
+			x: 6.091014553692106d
+			y: 12.32896171450516d
+		}
+		{
+			dependencies: ["3D9AF85B558F2537"]
+			id: "2F297E2B5B79F889"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "5BD06BB92098ADA0"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "7AEDDE8C3850E2D4"
+					item: {
+						count: 1
+						id: "mcwpaths:andesite_flagstone_path"
+					}
+					type: "item"
+				}
+				{
+					id: "25058AEA55D6970B"
+					item: {
+						count: 1
+						id: "mcwdoors:oak_barn_door"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5C033663FAA84251"
+					item: {
+						count: 1
+						id: "mcwfences:oak_picket_fence"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "17769EB416068BDB"
+					item: {
+						count: 1
+						id: "mcwlights:chain_lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 7.113379502409675d
+			y: 13.93045161819913d
 		}
 		{
 			dep_line_visibility: {
@@ -1123,8 +1278,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.934739213017277d
-			y: 12.914955085961628d
+			x: 8.377713636904915d
+			y: 13.123321395527366d
 		}
 		{
 			dependencies: ["19B7476C05882565"]
@@ -1158,8 +1313,8 @@
 					type: "item"
 				}
 			]
-			x: -2.6666758506590513d
-			y: 5.932537673840628d
+			x: -2.2727367337825424d
+			y: 5.9501689634409685d
 		}
 		{
 			dependencies: ["54149DF58C0CF8B8"]
@@ -1184,8 +1339,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.7652344542829566d
-			y: 4.4270423467300555d
+			x: -4.447962221105288d
+			y: 4.5591090175823625d
 		}
 		{
 			dependencies: ["181D48587AFF37A3"]
@@ -1210,8 +1365,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -6.1124527273707026d
-			y: 2.2235298513141215d
+			x: -5.892274754097979d
+			y: 2.418871881022289d
 		}
 		{
 			dependencies: ["1A0B252EA19FB020"]
@@ -1246,8 +1401,8 @@
 					type: "item"
 				}
 			]
-			x: -6.495913121044643d
-			y: -0.3305693087184545d
+			x: -6.368337168461749d
+			y: -0.11884722701562823d
 		}
 		{
 			dependencies: ["60EAE74AD522424D"]
@@ -1272,8 +1427,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -5.8551549671688035d
-			y: -2.832547202513144d
+			x: -5.797920340739327d
+			y: -2.6370367227291087d
 		}
 		{
 			dependencies: ["30C4A9B6FD765EEB"]
@@ -1300,8 +1455,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.4556022094023815d
-			y: -5.510442515297653d
+			x: -3.447707921456652d
+			y: -5.35566550887056d
 		}
 		{
 			dependencies: ["7F96B4C378B115C7"]
@@ -1326,8 +1481,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -5.315075593636012d
-			y: -8.475633695192592d
+			x: -5.3422176849003264d
+			y: -8.298594790422632d
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
@@ -1349,8 +1504,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -6.3245040022199825d
-			y: -10.085308907135557d
+			x: -6.3706658421983215d
+			y: -9.896184971836615d
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
@@ -1377,8 +1532,8 @@
 					type: "item"
 				}
 			]
-			x: -5.053707782265009d
-			y: -10.882226071807112d
+			x: -5.109410435818862d
+			y: -10.70811772759819d
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
@@ -1405,8 +1560,8 @@
 					type: "item"
 				}
 			]
-			x: -7.595300222174956d
-			y: -9.288391742464002d
+			x: -7.631921248577781d
+			y: -9.08425221607504d
 		}
 		{
 			dep_line_visibility: {
@@ -1435,8 +1590,8 @@
 					type: "item"
 				}
 			]
-			x: -7.333932410803953d
-			y: -11.694984119078525d
+			x: -7.399113999496316d
+			y: -11.493775153250594d
 		}
 		{
 			dependencies: ["5C3DE18F8B98D33A"]
@@ -1470,8 +1625,8 @@
 					type: "item"
 				}
 			]
-			x: -8.343360819387923d
-			y: -13.304659331021488d
+			x: -8.42756215679431d
+			y: -13.091365334664577d
 		}
 		{
 			dependencies: ["7C9F2519A0582787"]
@@ -1505,8 +1660,8 @@
 					type: "item"
 				}
 			]
-			x: -6.06313619084898d
-			y: -12.49190128375008d
+			x: -6.1378585931168566d
+			y: -12.305707909012169d
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
@@ -1533,8 +1688,8 @@
 					type: "item"
 				}
 			]
-			x: -6.811196788061949d
-			y: -16.508168872307568d
+			x: -6.933499501333387d
+			y: -16.312821027601707d
 		}
 		{
 			dependencies: ["5472D0A918C123FC"]
@@ -1556,8 +1711,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.07256459943295d
-			y: -14.101576495693044d
+			x: -7.166306750414852d
+			y: -13.903298090426151d
 		}
 		{
 			dependencies: ["1727BBDC5D1410A1"]
@@ -1591,8 +1746,8 @@
 					type: "item"
 				}
 			]
-			x: -8.081993008016923d
-			y: -15.711251707636013d
+			x: -8.194754907712845d
+			y: -15.500888271840132d
 		}
 		{
 			dependencies: ["3F00CF41C287AE8A"]
@@ -1634,8 +1789,8 @@
 					type: "item"
 				}
 			]
-			x: -9.091421416600891d
-			y: -17.320926919578977d
+			x: -9.223203065010843d
+			y: -17.098478453254117d
 		}
 		{
 			dependencies: ["43CCD948BD484165"]
@@ -1662,8 +1817,8 @@
 					type: "item"
 				}
 			]
-			x: -10.10084982518486d
-			y: -18.93060213152194d
+			x: -10.251651222308837d
+			y: -18.696068634668098d
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
@@ -1689,8 +1844,8 @@
 					type: "item"
 				}
 			]
-			x: -9.352789227971895d
-			y: -14.914334542964458d
+			x: -9.456010314092305d
+			y: -14.688955516078558d
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
@@ -1712,8 +1867,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.820625196645917d
-			y: -18.11784408425053d
+			x: -7.961947658631383d
+			y: -17.91041120901569d
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
@@ -1735,8 +1890,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -10.362217636555863d
-			y: -16.52400975490742d
+			x: -10.484458471390301d
+			y: -16.286545697492542d
 		}
 		{
 			dependencies: ["4820333CA4233843", "2BE0AD5769C5F84E"]
@@ -1763,8 +1918,8 @@
 					type: "item"
 				}
 			]
-			x: -11.371646045139833d
-			y: -18.133684966850385d
+			x: -11.512906628688295d
+			y: -17.884135878906523d
 		}
 		{
 			dependencies: ["4820333CA4233843"]
@@ -1787,8 +1942,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.559257385274913d
-			y: -20.52443646086505d
+			x: -7.729140409549918d
+			y: -20.319934146191247d
 		}
 		{
 			dep_line_visibility: {
@@ -1819,8 +1974,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -8.830053605229887d
-			y: -19.727519296193496d
+			x: -8.990395815929377d
+			y: -19.508001390429673d
 		}
 	]
 }

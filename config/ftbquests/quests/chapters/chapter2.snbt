@@ -16681,6 +16681,33 @@
 			y: 4.8815691543251685d
 		}
 		{
+			dependencies: ["626F3B6B419C6A4B", "1102387B34DA5072"]
+			icon: {
+				id: "reliquified_irons_spells_and_spellbooks:sinner_crown"
+			}
+			id: "32FE955B9DBC0CBF"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "18C90C7212E4B291"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "16A0C1DA0AE75C8A"
+					type: "checkmark"
+				}
+			]
+			x: -30.798693164581938d
+			y: 5.101639368210873d
+		}
+		{
 			dependencies: ["626F3B6B419C6A4B"]
 			id: "4F991A2A17D52003"
 			optional: true
@@ -16705,8 +16732,8 @@
 					type: "item"
 				}
 			]
-			x: -30.798693164581938d
-			y: 5.101639368210873d
+			x: -31.319912092205975d
+			y: 0.6319267567014428d
 		}
 		{
 			dep_line_visibility: {

@@ -34,11 +34,11 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter1.snbt"
-hash = "46e07b85df06a973a76d87a2647434e9b7a21c79bb364392639e42d2bd56d3f3"
+hash = "1664b7d068f315e45f6b9a8f02fd6270c0521339b40cf82150f2b5d339c57ce3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "7884acf18136c888d1be1e26394d6f2f11d490403a20d421880498a5bef5f808"
+hash = "c4ac58d58bb74b2efd5051651dd662d8d74edc7b863fb2614cd882affebd8178"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter3.snbt"
@@ -46,7 +46,7 @@ hash = "58bdc39e8883a82e5e6e27db3fb124c33d5b1ae2f3da554b11afb78c19048851"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "cad4bf2bdf256e8f8382ee5445f140b68623b9f8d2e45f9bbb30efbf8611de66"
+hash = "1b655253c2fc87c70389cab39d91ae1fe6495f6e4270ba87f4341fdca70e268f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -54,11 +54,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ce8df7cdfb303063572a56ebe8ce29dcd479058a9b2d2c90002de38663a56963"
+hash = "d09fef0576dccd1d34cc597390dd4a1334fcc35aebb4ced5ef18f9b1e9d288ed"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "ce8df7cdfb303063572a56ebe8ce29dcd479058a9b2d2c90002de38663a56963"
+hash = "d09fef0576dccd1d34cc597390dd4a1334fcc35aebb4ced5ef18f9b1e9d288ed"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
