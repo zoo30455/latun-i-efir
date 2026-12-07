@@ -20,6 +20,7 @@ StartupEvents.registry('block', event => {
 })
 
 StartupEvents.registry('item', event => {
+  event.create('drevo_xp').texture('kubejs:item/drevo_xp').glow(true).maxStackSize(1)  // иконка награды «опыт Древа» в квестах
   event.create('rift_tear').texture('kubejs:item/rift_tear').maxStackSize(1).rarity('epic')
   event.create('rift_shard').texture('kubejs:item/rift_shard').glow(true).rarity('uncommon')
   const rar = ['uncommon', 'uncommon', 'rare', 'rare', 'epic']

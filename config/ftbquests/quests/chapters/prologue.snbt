@@ -79,8 +79,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "604CDE8EE6D9A0B7"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -105,8 +109,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "1E627C56FEF38F7B"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -131,8 +139,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "2BF73DD80BFEF898"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -157,8 +169,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "7E71D6524234DA66"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -183,8 +199,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "563B426943CBD418"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -206,8 +226,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "14EE0BF798A24E4B"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -257,8 +281,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "16476CC1B5CE2843"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -295,8 +323,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "4D6CB92771A912F3"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -330,8 +362,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "30CF498D4D97C1F0"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -358,8 +394,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "3FA45A011B36C81A"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -394,8 +434,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "5291ED53B5394603"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -422,8 +466,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "33F56DDE83542347"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -458,8 +506,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "627970ADDE2EAE80"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -494,8 +546,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "7F918DACD12775A4"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -521,8 +577,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "3FE0B4772DE6D1F5"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -548,8 +608,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "13AAAFAD34BF9EA3"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -583,8 +647,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "7FEFC091BDDA27E1"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -611,8 +679,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "7C3DBDA21B9895B0"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -638,8 +710,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "617D08C8991BA26F"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -674,8 +750,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "53C6854456CEF32A"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -710,8 +790,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "18AC7D41CA6505EC"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -736,8 +820,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "35F7672D4FB49A16"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -767,8 +855,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "124BF467686D1085"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -797,8 +889,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "4EFDBFEC028DCDD8"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -820,8 +916,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "1793D3896F4060B4"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -847,8 +947,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "22457FCC368E827E"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -882,8 +986,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "18DFE2A321A9C5BD"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -910,8 +1018,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "1DBBE936769877DF"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -946,8 +1058,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "47D1A57575D4B2E6"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -989,8 +1105,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "296747E3BDD38FC9"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1025,8 +1145,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "17D10362B031EFE5"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1061,8 +1185,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "486287DB8F86ECEF"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1089,8 +1217,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "1E6189A3DA39722B"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1112,8 +1244,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "39D0EE9B35DFACBD"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1155,8 +1291,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "4242791A039A328B"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1202,8 +1342,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "5BD06BB92098ADA0"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1265,8 +1409,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "2AAE29B5485E9714"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1296,8 +1444,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "20FE4A2BB7EFEFC1"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -1326,8 +1478,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "18A1C607C00A6B12"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -1352,8 +1508,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "191EAC9A53871CB4"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -1383,8 +1543,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "6EE54CFE5B060501"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -1414,8 +1578,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "18AC6FD2645A94EB"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -1442,8 +1610,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "6DCE6433995B40AD"
 					silent: true
+					title: "+300 к Древу"
 					type: "command"
 				}
 			]
@@ -1468,8 +1640,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "5AF6B9F0026CD6C4"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1491,8 +1667,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "174B504CE756379A"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1515,8 +1695,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "53EDDE55DF90AD74"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1542,8 +1726,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "10D70DD3545BAC61"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1573,8 +1761,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "674E69BB3D42D635"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1600,8 +1792,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "36B95C0580279A3D"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1635,8 +1831,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "49C1D0DF49360F1A"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1671,8 +1871,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "1FEAE804A008BCA6"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1698,8 +1902,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "7436BFF7DED4E21E"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1721,8 +1929,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "2C27DA3D7A8AB8E5"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1756,8 +1968,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "12F38680EA91C21B"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1800,8 +2016,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "7BEE4224D0671B5A"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1827,8 +2047,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "4B9FCB73FCCEF1DC"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1854,8 +2078,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "29E533C67FC777E2"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1877,8 +2105,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "7D42B8D58E3A0060"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1901,8 +2133,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "115E40F7675E0339"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1929,8 +2165,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "706A38BC3D9FF7B0"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -1961,8 +2201,12 @@
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
 					id: "4009E109C0571810"
 					silent: true
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]

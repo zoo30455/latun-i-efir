@@ -34,19 +34,19 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter1.snbt"
-hash = "1664b7d068f315e45f6b9a8f02fd6270c0521339b40cf82150f2b5d339c57ce3"
+hash = "508505778651f8879c207642e4594b84bc4360f8d77d759d1b0cefecbe7be678"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "c4ac58d58bb74b2efd5051651dd662d8d74edc7b863fb2614cd882affebd8178"
+hash = "a5be6d4db185a838ed4bfb44f37f77011dd414725e4e9fdbe8e3dfc6a575a30e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter3.snbt"
-hash = "58bdc39e8883a82e5e6e27db3fb124c33d5b1ae2f3da554b11afb78c19048851"
+hash = "f27da5cc01f964c4322f5f11b88ed8443ba58bf91150995b8e931627b0e5a9ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "1b655253c2fc87c70389cab39d91ae1fe6495f6e4270ba87f4341fdca70e268f"
+hash = "fc1275393d5e86987a58218b4b79ccd64fabe2104d8b89ad32d056f63374f798"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -74,15 +74,19 @@ hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "c34bc5146bc69f8b1a18e89e2f50d89d7e84d859823c570a17aa238265b37552"
+hash = "477e7e9d064f07a8eb82ab5d3ed8f484eafbbc77de3aa3f2c23ef86ebf95ace0"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ru_ru.json"
-hash = "9ece1876e5210534250c596c6ed36639d707a949f40832f77aeae5ce764987b8"
+hash = "fc351346aa2eea911fdae832cea9070c74f6699b18c0f81b7d5f173a3f2068a2"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/rift_core.png"
 hash = "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/drevo_xp.png"
+hash = "f10f0e11e7aa9f0a891992f9e4d8e0ebc321d0e3c24af132c4281318c5913a31"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/rift_compass.png"
@@ -518,7 +522,7 @@ hash = "ce91c49222ab9c27da1744af4722c23ec4ede0fe5247ee60872e5db615d5cc5e"
 
 [[files]]
 file = "kubejs/startup_scripts/rift_items.js"
-hash = "de1ad1df723ba077d11d9db7946ad2006f7376cd8fea30bf0b00f05ca40bc5db"
+hash = "1de1e28811c1b739e2db9600aa9b644eb56845319047197e70169bb1fef7680d"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
