@@ -1,0 +1,13 @@
+name = "Mowzie's Cataclysm"
+filename = "mowzies_cataclysm-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7UsJsd1y/versions/hEKmD0v9/mowzies_cataclysm-1.2.2.jar"
+hash-format = "sha1"
+hash = "0dff3e849155ca343d1a500f5b9ca2b54ffa692d"
+
+[update]
+[update.modrinth]
+mod-id = "7UsJsd1y"
+version = "hEKmD0v9"

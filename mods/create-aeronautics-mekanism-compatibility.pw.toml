@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Mekanism Compatibility"
+filename = "create_mekanism_compat-0.1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4TghD0jp/versions/fmumFNcF/create_mekanism_compat-0.1.21.jar"
+hash-format = "sha1"
+hash = "048742b32d94daeba286e85d57ce6aa961f36280"
+
+[update]
+[update.modrinth]
+mod-id = "4TghD0jp"
+version = "fmumFNcF"

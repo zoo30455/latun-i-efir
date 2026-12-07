@@ -1,0 +1,5 @@
+{
+ "modifier.cloth-config.alt": "Alt + %s",
+ "modifier.cloth-config.ctrl": "Контрол + %s",
+ "modifier.cloth-config.shift": "Шифт + %s"
+}

@@ -1,0 +1,16 @@
+{
+ "simplebackups.backup_errors": "Во время бэкапа ошибок: %s",
+ "simplebackups.backup_failed_delete": "Бэкап не удался (незаконченный файл удалён) — подробности в логе",
+ "simplebackups.backup_failed_continue": "Бэкап прервался в начале, часть файлов могла не сохраниться — подробности в логе",
+ "simplebackups.not_enough_space": "Не хватает места на диске для бэкапа. Отменено!",
+ "simplebackups.configuration.section.simplebackups.common.experimental.toml": "Экспериментальные настройки",
+ "simplebackups.configuration.backupChainsToKeep": "Сколько цепочек бэкапов хранить",
+ "simplebackups.configuration.noPlayerBackupCount": "Бэкапов без игроков",
+ "simplebackups.configuration.noPlayerBackupTimer": "Таймер бэкапа без игроков",
+ "simplebackups.configuration.saveAll": "Сохранять всё (save-all)",
+ "simplebackups.configuration.captureLatestLog": "Сохранять лог при бэкапе",
+ "simplebackups.configuration.error_handling": "Обработка ошибок",
+ "simplebackups.configuration.collectErrors": "Собирать ошибки ввода-вывода",
+ "simplebackups.configuration.deleteUnfinishedBackup": "Удалять незаконченные бэкапы",
+ "simplebackups.configuration.onlyFavorites": "Только избранные миры"
+}

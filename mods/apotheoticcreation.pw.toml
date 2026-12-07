@@ -1,0 +1,13 @@
+name = "Apotheotic Creation"
+filename = "apotheoticcreation-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RmI01fbW/versions/kPimGExn/apotheoticcreation-2.0.0.jar"
+hash-format = "sha1"
+hash = "6bbb91aea834941b47a6af3318b091f64e4375ab"
+
+[update]
+[update.modrinth]
+mod-id = "RmI01fbW"
+version = "kPimGExn"

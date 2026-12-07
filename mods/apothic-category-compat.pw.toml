@@ -1,0 +1,13 @@
+name = "Apothic Category Compat"
+filename = "apothic_category_compat-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Uonyc6M4/versions/sTeXh64S/apothic_category_compat-2.1.0.jar"
+hash-format = "sha1"
+hash = "da85ef9f6e9d7caf9da4b66eda4bc443e75ee3c7"
+
+[update]
+[update.modrinth]
+mod-id = "Uonyc6M4"
+version = "sTeXh64S"

@@ -1,0 +1,13 @@
+name = "Reliquified Artifacts"
+filename = "reliquified_artifacts-1.21.1-1.0.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GnU07giL/versions/UlTxdDJO/reliquified_artifacts-1.21.1-1.0.13.jar"
+hash-format = "sha1"
+hash = "6d274b92961be45fb389bd0379a654e50bb8754d"
+
+[update]
+[update.modrinth]
+mod-id = "GnU07giL"
+version = "UlTxdDJO"

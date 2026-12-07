@@ -1,0 +1,13 @@
+name = "Somake Spells - Iron's Spells Addon"
+filename = "somakespells-1.0.8-1.21.1-fix.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uoNbtac8/versions/65ZxAgl8/somakespells-1.0.8-1.21.1-fix.jar"
+hash-format = "sha1"
+hash = "b0ad94c1504709662bee2d08700375ccecbb5ec7"
+
+[update]
+[update.modrinth]
+mod-id = "uoNbtac8"
+version = "65ZxAgl8"

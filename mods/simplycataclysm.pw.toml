@@ -1,0 +1,13 @@
+name = "Simply Swords: Cataclysm"
+filename = "simplycataclysm-1.0.2+1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iAWmQpER/versions/JcufHZkm/simplycataclysm-1.0.2%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha1"
+hash = "a2aa0f82ae3a9be2f43a4d47b3cb2201dd4e1469"
+
+[update]
+[update.modrinth]
+mod-id = "iAWmQpER"
+version = "JcufHZkm"

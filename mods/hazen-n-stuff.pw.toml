@@ -1,0 +1,13 @@
+name = "Hazen 'n Stuff"
+filename = "hazennstuff-1.4.0.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/I94FeWYD/versions/lM9aiPSW/hazennstuff-1.4.0.14.jar"
+hash-format = "sha1"
+hash = "3be20bacb44c1923348ab6f61b685eec6aacfdcd"
+
+[update]
+[update.modrinth]
+mod-id = "I94FeWYD"
+version = "lM9aiPSW"

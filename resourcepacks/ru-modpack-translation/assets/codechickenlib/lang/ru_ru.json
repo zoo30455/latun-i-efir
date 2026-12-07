@@ -1,0 +1,20 @@
+{
+ "ccl.commands.count.fail": "Существа не найдены.",
+ "ccl.commands.count.total": "Найдено существ: %s.",
+ "ccl.commands.gc.after": "После:",
+ "ccl.commands.gc.before": "До:",
+ "ccl.commands.gc.performing": "Сборка мусора...",
+ "ccl.commands.killall.fail": "Существа не найдены.",
+ "ccl.commands.killall.fail.player": "Этой командой нельзя убивать игроков.",
+ "ccl.commands.killall.success": "Убито существ: %s.",
+ "ccl.commands.killall.success.line": "Убито: %s",
+ "ccl.energy_bar.capacity": "Ёмкость:",
+ "ccl.energy_bar.energy_storage": "Хранилище энергии",
+ "ccl.energy_bar.rf": "RF",
+ "ccl.energy_bar.stored": "Запасено:",
+ "ccl.fluid_tank.capacity": "Ёмкость:",
+ "ccl.fluid_tank.contains": "Содержит:",
+ "ccl.fluid_tank.fluid_storage": "Хранилище жидкостей",
+ "ccl.fluid_tank.mb": "мВ",
+ "ccl.fluid_tank.stored": "Запасено:"
+}

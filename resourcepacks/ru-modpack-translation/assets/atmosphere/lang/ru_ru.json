@@ -1,0 +1,11 @@
+{
+ "atmosphere.command.local_providers.created": "создан локальный поставщик погоды с ID %s",
+ "atmosphere.command.local_providers.duplicate": "не удалось создать локальный поставщик погоды: ID %s уже используется",
+ "atmosphere.command.local_providers.list.entry": "%s",
+ "atmosphere.command.local_providers.list.header": "локальных поставщиков погоды: %s",
+ "atmosphere.command.local_providers.removed": "удалён локальный поставщик погоды с ID %s",
+ "atmosphere.command.local_providers.unknown": "локального поставщика погоды с ID %s нет",
+ "atmosphere.command.weather_condition.unknown": "неизвестное погодное условие «%s»",
+ "atmosphere.debug.render.disabled": "отладочная отрисовка атмосферы отключена",
+ "atmosphere.debug.render.enabled": "отладочная отрисовка атмосферы включена"
+}

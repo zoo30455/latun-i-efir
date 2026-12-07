@@ -1,0 +1,8 @@
+{
+ "ftblibrary.select_entity.all_entities": "Все живые сущности",
+ "ftblibrary.read_only": "только для чтения",
+ "ftblibrary.gui.loading": "Загрузка...",
+ "ftblibrary.client_settings.tooltips.entity_modname": "Показывать название мода в меню выбора лица сущности",
+ "ftblibrary.server_settings": "Настройки сервера",
+ "itemGroup.ftbsuite.creative_tab": "FTB Suite"
+}

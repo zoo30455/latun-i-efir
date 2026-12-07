@@ -1,0 +1,7 @@
+{
+ "betteradvancedtooltips.configuration.remove_creative_tab_tooltip": "Убрать подсказку о вкладке творческого режима",
+ "betteradvancedtooltips.configuration.remove_component_count_tooltip": "Убрать подсказку о количестве компонентов",
+ "betteradvancedtooltips.configuration.fuel_tooltip": "Подсказка о топливе",
+ "betteradvancedtooltips.configuration.tag_tooltip": "Подсказка о тегах",
+ "betteradvancedtooltips.configuration.component_tooltip": "Подсказка о компонентах"
+}

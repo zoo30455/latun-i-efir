@@ -1,0 +1,15 @@
+{
+ "item.hazennstuff.dead_king_helmet": "Череп Мёртвого короля",
+ "item.hazennstuff.dead_king_chestplate": "Наплечники Мёртвого короля",
+ "item.hazennstuff.dead_king_leggings": "Поножи Мёртвого короля",
+ "item.hazennstuff.dead_king_boots": "Кандалы Мёртвого короля",
+ "spell.hazennstuff.soul_flame_bolt": "Стрела душевного пламени",
+ "spell.hazennstuff.soul_flaming_strike": "Удар душевного пламени",
+ "spell.hazennstuff.soul_flame_bolt.guide": "Выпускает небольшой снаряд душевного огня, поджигающий всё, во что попадёт.",
+ "spell.hazennstuff.soul_flaming_strike.guide": "Размашистый удар в ближнем бою венцом душевного пламени.",
+ "effect.hazennstuff.dead_king_soul_state": "Состояние души",
+ "effect.hazennstuff.awakened": "Пробуждение",
+ "effect.hazennstuff.dead_king_soul_state.description": "Усиливает способности при снаряжении Мёртвого короля…",
+ "death.attack.soul_flame_bolt": "%1$s сгорел дотла в душевном пламени",
+ "death.attack.soul_flaming_strike": "%1$s испепелён ударом душевного пламени"
+}

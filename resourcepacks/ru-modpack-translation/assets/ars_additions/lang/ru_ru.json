@@ -1,0 +1,10 @@
+{
+ "itemGroup.ars_additions": "Дополнения Ars",
+ "memory_handler.ars_additions.detail": "  %s",
+ "painting.ars_additions.snoozebuncle.author": "Гутастик",
+ "tooltip.ars_additions.advanced_dominion_wand.radial.toggle": "%s → %s",
+ "tooltip.ars_additions.reliquary.marked": "%s",
+ "tooltip.ars_additions.reliquary.marked.location": "X: %s, Y: %s, Z: %s",
+ "tooltip.ars_additions.reliquary.marked.name": "%s «%s»",
+ "tooltip.ars_additions.warp_index.keybind.outline": "[%s]"
+}

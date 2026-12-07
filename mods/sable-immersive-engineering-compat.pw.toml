@@ -1,0 +1,13 @@
+name = "Sable & Immersive Engineering Compat"
+filename = "sableiefix-1.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K0FLZQgq/versions/69djPCWm/sableiefix-1.0-SNAPSHOT.jar"
+hash-format = "sha1"
+hash = "3eb14ea9e95018e1049d39a05eef8330204d0a1f"
+
+[update]
+[update.modrinth]
+mod-id = "K0FLZQgq"
+version = "69djPCWm"

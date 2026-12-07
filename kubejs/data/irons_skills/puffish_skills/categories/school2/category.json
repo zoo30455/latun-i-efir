@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": false,
+ "title": "Вторая школа",
+ "exclusive_root": true,
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "irons_spellbooks:diamond_spell_book"
+  }
+ },
+ "background": "irons_spells_dynamic_skilltree:textures/gui/advancements/backgrounds/sourcestoneyellow.png"
+}

@@ -1,0 +1,18 @@
+{
+ "ars_sable.command.miniature.entry": "%s — автор %s; блоков: %s, размер: %s×%s×%s, измерение: %s",
+ "ars_sable.command.miniature.give": "Миниатюрный подуровень %s выдан игроку %s",
+ "ars_sable.command.miniature.list": "Сохранённые миниатюрные подуровни (%s):",
+ "ars_sable.command.miniature.none": "Миниатюрные подуровни не сохранены.",
+ "ars_sable.command.miniature.not_found": "Миниатюрный подуровень с таким идентификатором не сохранён.",
+ "ars_sable.command.miniature.unknown_owner": "Неизвестно",
+ "ars_sable.glyph_desc.glyph_miniaturize": "Превращает выбранный подуровень в предмет, который можно разместить в мире.",
+ "ars_sable.glyph_desc.glyph_sublevel": "Позволяет направлять глифы на симулируемый уровень вместо поражённого блока или сущности. Благодаря этому другие глифы, перемещающие блоки, например «Притяжение» или «Отбрасывание», могут перемещать весь симулируемый уровень.",
+ "ars_sable.glyph_name.glyph_miniaturize": "Миниатюризация",
+ "ars_sable.glyph_name.glyph_sublevel": "Выбрать симулируемый уровень",
+ "ars_sable.miniature_sublevel.blocks": "Блоков: %s",
+ "ars_sable.miniature_sublevel.size": "Размер: %s×%s×%s",
+ "ars_sable.miniaturize.failed": "Не удалось разместить.",
+ "ars_sable.miniaturize.missing": "Этот миниатюрный подуровень больше не существует.",
+ "ars_sable.miniaturize.no_space": "Недостаточно места для размещения.",
+ "item.ars_sable.miniature_sublevel": "Миниатюрный подуровень"
+}

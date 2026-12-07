@@ -1,0 +1,11 @@
+{
+ "l2core.configuration.addEnchantmentDescription": "Показывать описания зачарований с пользовательскими параметрическими описаниями",
+ "l2core.configuration.addEnchantmentDescription.tooltip": "Допустимые значения: DISABLE, SHIFT_ONLY, ALWAYS",
+ "l2core.configuration.overlayZVal": "Высота наложения символов предмета",
+ "l2core.configuration.overlayZVal.tooltip": "  По умолчанию: 250\n Диапазон: от -1000000 до 1000000",
+ "l2core.configuration.renderOverlayIcons": "Отображать значки поверх сущностей",
+ "l2core.configuration.section.l2configs.l2core.client.toml": "Настройки клиента L2Core",
+ "l2core.configuration.section.l2configs.l2core.client.toml.title": "Настройки клиента L2Core",
+ "l2core.configuration.title": "Настройки L2Core",
+ "l2core.title": "Основное ядро"
+}

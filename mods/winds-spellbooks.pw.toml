@@ -1,0 +1,13 @@
+name = "Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon"
+filename = "wind_spellbooks-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nTApwmMc/versions/hOrukM8m/wind_spellbooks-1.0.1.jar"
+hash-format = "sha1"
+hash = "84fec13f30dc9646625ecc7f009c6592fc65d21b"
+
+[update]
+[update.modrinth]
+mod-id = "nTApwmMc"
+version = "hOrukM8m"

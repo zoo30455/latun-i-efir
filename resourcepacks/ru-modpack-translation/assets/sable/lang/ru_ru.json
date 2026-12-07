@@ -1,0 +1,13 @@
+{
+ "commands.sable.info.name": "%s:",
+ "commands.sable.info.world_bounds": "    Границы мира: %.2f x %.2f x %.2f",
+ "commands.sable.forceload.add.count": "Добавлены билеты принудительной загрузки для подуровней: %s",
+ "commands.sable.forceload.remove.count": "Удалены билеты принудительной загрузки для подуровней: %s",
+ "commands.sable.forceload.query.none": "Для %s билетов принудительной загрузки не найдено",
+ "commands.sable.forceload.query.count": "Найдено билетов принудительной загрузки: %s для подуровней: %s в %s:",
+ "commands.sable.forceload.sub_level_name": "%s:",
+ "commands.sable.forceload.ticket": "    %s",
+ "argument.sable.invalid_selector": "Недопустимый селектор подуровня",
+ "argument.sable.invalid_uuid": "Недопустимый UUID",
+ "argument.sable.cannot_find_sub_level": "Не удалось найти подуровень"
+}

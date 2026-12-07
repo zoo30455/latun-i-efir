@@ -1,0 +1,200 @@
+{
+ "eldricht_spell_power+0.01": {
+  "title": "+0.01 к потусторонней магии",
+  "description": "Цена: 2 очка",
+  "cost": "2",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:tarnished_helmet"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ],
+  "metadata": {
+   "icon": "gcxkscikzpgxhz6y"
+  }
+ },
+ "eldricht_spell_power+0.02": {
+  "title": "+0.02 к потусторонней магии",
+  "description": "Цена: 3 очка",
+  "cost": "3",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ancient_knowledge_fragment"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ],
+  "metadata": {
+   "icon": "gcxkscikzpgxhz6y"
+  }
+ },
+ "eldricht_spell_power+0.03": {
+  "title": "+0.03 к потусторонней магии",
+  "description": "Цена: 4 очка",
+  "cost": "4",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:eldritch_manuscript"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "mana_regen+0.03": {
+  "title": "+0.03 к восстановлению маны",
+  "description": "Цена: 3 очка",
+  "cost": "3",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:amethyst_resonance_charm"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ],
+  "metadata": {
+   "icon": "d3a8men1icin7nsk"
+  }
+ },
+ "cooldown_reduction+0.03": {
+  "title": "+0.03 к сокращению перезарядки",
+  "description": "Цена: 3 очка",
+  "cost": "3",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:cooldown_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ],
+  "metadata": {
+   "icon": "7cvnpt6j478df3ip"
+  }
+ },
+ "max_mana+15": {
+  "title": "+15 к максимуму маны",
+  "description": "Цена: 3 очка",
+  "cost": "3",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:mana_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "metadata": {
+   "icon": "g2lxvixn378ntzla"
+  }
+ },
+ "spell_resist+0.03": {
+  "title": "+0.03 к сопротивлению магии",
+  "description": "Цена: 3 очка",
+  "cost": "3",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:protection_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_resist",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ }
+}

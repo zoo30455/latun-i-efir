@@ -1,0 +1,13 @@
+name = "Create: Wizardry"
+filename = "create_wizardry-1.21.1-0.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OeGdeWEj/versions/BRpxKyDt/create_wizardry-1.21.1-0.5.0.jar"
+hash-format = "sha1"
+hash = "b692265fb72866036f6e494bcdf477ac70c43088"
+
+[update]
+[update.modrinth]
+mod-id = "OeGdeWEj"
+version = "BRpxKyDt"

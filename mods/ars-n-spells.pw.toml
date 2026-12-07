@@ -1,0 +1,13 @@
+name = "Ars 'n Spells"
+filename = "ars_n_spells-3.3.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NlMT8pQt/versions/5OeZngO7/ars_n_spells-3.3.5.jar"
+hash-format = "sha1"
+hash = "2f7507857bed9f493b6b86d5289d15957de8a2e7"
+
+[update]
+[update.modrinth]
+mod-id = "NlMT8pQt"
+version = "5OeZngO7"

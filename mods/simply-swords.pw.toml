@@ -1,0 +1,13 @@
+name = "Simply Swords"
+filename = "simplyswords-neoforge-1.70.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar"
+hash-format = "sha1"
+hash = "05b074ff774467f1fe9fb5592151b7845c321cbc"
+
+[update]
+[update.modrinth]
+mod-id = "bK3Ubu9p"
+version = "nS0Yahr5"

@@ -1,0 +1,13 @@
+name = "Alex's Mobs Continued"
+filename = "alexsmobs-2.3.0-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kYIaHHfw/versions/W1GpuQLg/alexsmobs-2.3.0-neoforge%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "334e83466ebbe1f9261cbe0a313066142c283472"
+
+[update]
+[update.modrinth]
+mod-id = "kYIaHHfw"
+version = "W1GpuQLg"

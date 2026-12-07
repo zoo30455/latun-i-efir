@@ -1,0 +1,6 @@
+{
+ "misc.apothic_spawners.on": "%s: включено",
+ "misc.apothic_spawners.off": "%s: выключено",
+ "stat.apothic_spawners.youthful": "Юный",
+ "stat.apothic_spawners.youthful.desc": "Если возможно, генератор всегда создаёт детёныша."
+}

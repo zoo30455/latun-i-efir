@@ -1,0 +1,20 @@
+{
+ "item.alexsmobs.fancy_item": "Отображаемый предмет",
+ "item.alexsmobs.effect_item": "Отображаемый эффект",
+ "block.alexsmobs.platypus_egg": "Яйцо утконоса",
+ "painting.alexsmobs.nft.title": "NFT",
+ "painting.alexsmobs.nft.author": "Алекс666",
+ "painting.alexsmobs.dog_poker.title": "Собаки играют в покер",
+ "painting.alexsmobs.dog_poker.author": "Алекс666",
+ "alexsmobs.sound.subtitle.roadrunner_hurt": "Роудраннер пищит",
+ "alexsmobs.sound.subtitle.endergrade_idle": "Эндергрейд щебечет",
+ "alexsmobs.sound.subtitle.sunbird_hurt": "Солнечная птица кричит",
+ "alexsmobs.sound.subtitle.triops_hurt": "Триопс пищит",
+ "item.alexsmobs.music_disc_thime.desc": "LudoCrypt — Тайм",
+ "item.alexsmobs.music_disc_daze.desc": "LudoCrypt — Дейз",
+ "alexsmobs.sound.subtitle.la_cucaracha": "¡Ла кукарача!",
+ "alexsmobs.sound.subtitle.music_disc.thime": "Тайм",
+ "alexsmobs.sound.subtitle.music_disc.wormboss": "Червебосс",
+ "alexsmobs.sound.subtitle.music_disc.daze": "Дейз",
+ "advancements.alexsmobs.root.title": "Alex's Mobs"
+}

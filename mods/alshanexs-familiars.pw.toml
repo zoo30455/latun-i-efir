@@ -1,0 +1,13 @@
+name = "Alshanex's Familiars"
+filename = "alshanex_familiars-1.21.1_v4.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GmF3uubs/versions/cnBuaArR/alshanex_familiars-1.21.1_v4.0.3.jar"
+hash-format = "sha1"
+hash = "e5051c2385a426d05bf203ba8081a23d891f6686"
+
+[update]
+[update.modrinth]
+mod-id = "GmF3uubs"
+version = "cnBuaArR"

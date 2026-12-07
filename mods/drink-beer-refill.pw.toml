@@ -1,0 +1,13 @@
+name = "Drink Beer Refill"
+filename = "drinkbeer-refill-1.21.1-neoforge-1.4.2+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RZwVw5iA/versions/fM6I19ES/drinkbeer-refill-1.21.1-neoforge-1.4.2%2Bneoforge.jar"
+hash-format = "sha1"
+hash = "c776264c53692a055ee091ef026dfe3f76b71ba0"
+
+[update]
+[update.modrinth]
+mod-id = "RZwVw5iA"
+version = "fM6I19ES"

@@ -1,0 +1,13 @@
+name = "Iron's Sable compat"
+filename = "ironssablecompat-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r8EE9HjB/versions/P1rXi95l/ironssablecompat-1.0.5.jar"
+hash-format = "sha1"
+hash = "fad4bf8d58485567aef6bec6df8fbfc2dac83139"
+
+[update]
+[update.modrinth]
+mod-id = "r8EE9HjB"
+version = "P1rXi95l"

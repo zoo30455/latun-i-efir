@@ -1,0 +1,18 @@
+{
+ "block.irons_lib.player_statue.pose.scout_salute": "Приветствие разведчика",
+ "block.irons_lib.player_statue.pose.dinnerbone": "Диннербон",
+ "block.irons_lib.player_statue.pose.him": "Он",
+ "block.irons_lib.player_statue.pose.dafoe_i": "Дефо I",
+ "block.irons_lib.player_statue.pose.dafoe_ii": "Дефо II",
+ "block.irons_lib.player_statue.pose.mantis": "Богомол",
+ "block.irons_lib.player_statue.pose.perched": "На насесте",
+ "block.irons_lib.player_statue.pose.salute": "Приветствие",
+ "tooltip.irons_lib.shift_tooltip": "[%s] +",
+ "transmog.irons_lib.autumn_knight": "Осенний рыцарь",
+ "transmog.irons_lib.pumpkin_head": "Тыквенная голова",
+ "transmog.irons_lib.pumpkin_head_creeper": "Тыквенная голова — крипер",
+ "transmog.irons_lib.pumpkin_head_happy": "Тыквенная голова — радостная",
+ "transmog.irons_lib.pumpkin_head_sad": "Тыквенная голова — грустная",
+ "attribute.name.irons_lib.projectile_damage": "Урон снаряда",
+ "attribute.name.irons_lib.projectile_damage.desc": "Процентное увеличение урона всех снарядов"
+}

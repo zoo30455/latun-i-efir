@@ -1,0 +1,12 @@
+name = "Латунь и Эфир"
+version = "2026.12.07"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3014a226146ed5255a82bb5d279cfc10282f52e4bd8288d3646f2351882ef86a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

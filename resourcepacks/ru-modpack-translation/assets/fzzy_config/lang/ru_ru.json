@@ -1,0 +1,15 @@
+{
+ "fzzy_config.text.or_2": "%1$s или %2$s",
+ "fzzy_config.text.or_3": "%1$s, %2$s",
+ "fzzy_config.text.and_2": "%1$s и %2$s",
+ "fc.keybind.ctrl": "Контрол %s",
+ "fc.keybind.ctrl.shift": "Контрол Шифт %s",
+ "fc.keybind.ctrl.shift.alt": "Контрол Шифт Alt %s",
+ "fc.keybind.ctrl.alt": "Контрол Alt %s",
+ "fc.keybind.shift": "Шифт %s",
+ "fc.keybind.shift.alt": "Шифт Alt %s",
+ "fc.keybind.alt": "Alt %s",
+ "fc.search.modifier.SHIFT": "Шифт",
+ "fc.search.modifier.ALT": "Alt",
+ "fc.search.modifier.CTRL": "Контрол"
+}

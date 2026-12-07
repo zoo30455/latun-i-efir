@@ -1,0 +1,19 @@
+{
+ "ars_nouveau.book_offset": "Смещение книги заклинаний по Y: ",
+ "ars_nouveau.click_to_add": "Нажмите, чтобы добавить цвет в избранное",
+ "ars_nouveau.gradient_color_2": "Необязательно, ПКМ — удалить.",
+ "ars_nouveau.gradient_mode": "Режим градиента",
+ "ars_nouveau.particle.property.transparency": "Прозрачность",
+ "ars_nouveau.right_click_to_remove": "ПКМ — удалить",
+ "ars_nouveau.rotating_turret_aims": "Турель теперь целится в: %s",
+ "ars_nouveau.solid_mode": "Режим сплошного цвета",
+ "ars_nouveau.transparency": "Прозрачность",
+ "ars_nouveau.advancement.title.root": "Ars Nouveau",
+ "ars_nouveau.tome_name.ivy_tome": "Айви",
+ "ars_nouveau.tome_name.nikk_tome": "Сутока любит",
+ "item.ars_nouveau.ars_stencil.desc": "Нуво",
+ "itemGroup.ars_nouveau": "Ars Nouveau",
+ "key.category.ars_nouveau.general": "Ars Nouveau",
+ "painting.ars_nouveau.resting_drygmy.author": "Гутастик",
+ "painting.ars_nouveau.starbuncle.author": "Гутастик"
+}

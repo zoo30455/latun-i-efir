@@ -1,0 +1,5 @@
+{
+ "tooltip.everycomp.mod": "Мод: %s",
+ "tooltip.everycomp.wood_type": "Тип дерева: %s",
+ "tooltip.everycomp.leaf_type": "Тип листьев: %s"
+}

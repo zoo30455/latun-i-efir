@@ -1,0 +1,13 @@
+name = "Applied Create"
+filename = "appliedcreate-1.21.1-1.1.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XmZgyZzj/versions/rqrW3P8C/appliedcreate-1.21.1-1.1.8.jar"
+hash-format = "sha1"
+hash = "0c2ba09e5828c6389ce1634d8e48313891a45015"
+
+[update]
+[update.modrinth]
+mod-id = "XmZgyZzj"
+version = "rqrW3P8C"

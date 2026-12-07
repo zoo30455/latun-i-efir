@@ -1,0 +1,13 @@
+name = "Create: Occult Engineering"
+filename = "occultengineering-1.21.1-0.13.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FHMHF9Qr/versions/Xu7rA3D4/occultengineering-1.21.1-0.13.1.jar"
+hash-format = "sha1"
+hash = "9636297ec40518fc63387170f15dbc19303effdf"
+
+[update]
+[update.modrinth]
+mod-id = "FHMHF9Qr"
+version = "Xu7rA3D4"

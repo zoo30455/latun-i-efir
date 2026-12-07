@@ -1,0 +1,6 @@
+{
+ "waystones.groups.sable": "Саблевые подуровни",
+ "gui.waystonessable.waystone_group.sable": "Саблевые подуровни",
+ "commands.waystones.activateall.success.single": "Активировано путевых камней: %s для %s",
+ "commands.waystones.activateall.success.multiple": "Активировано путевых камней: %s для игроков: %s"
+}

@@ -1,0 +1,13 @@
+name = "Farmer's Spell 'n Spell Book"
+filename = "farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UWV8H4F4/versions/4F8DZu21/farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar"
+hash-format = "sha1"
+hash = "ce0ab69210e38da89aabc6f1a0993c6526b30517"
+
+[update]
+[update.modrinth]
+mod-id = "UWV8H4F4"
+version = "4F8DZu21"

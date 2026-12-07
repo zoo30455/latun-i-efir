@@ -1,0 +1,5 @@
+{
+ "patchouli.networking.open_book.failed": "Не удалось открыть книгу %s",
+ "patchouli.networking.reload_contents.failed": "Не удалось перезагрузить содержимое %S",
+ "item.patchouli:intro_book.name": "Пачули"
+}

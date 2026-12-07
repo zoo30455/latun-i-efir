@@ -1,0 +1,13 @@
+name = "Familiarslib"
+filename = "familiarslib-1.21.1-1.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dAPGqOME/versions/2gOPLUTN/familiarslib-1.21.1-1.7.1.jar"
+hash-format = "sha1"
+hash = "7fa3f3116e35c12456425ae195924ced33fcc2eb"
+
+[update]
+[update.modrinth]
+mod-id = "dAPGqOME"
+version = "2gOPLUTN"

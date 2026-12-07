@@ -1,0 +1,8 @@
+{
+ "curios.tooltip.inactive": "Неактивный слот",
+ "gui.curios.toggle.cosmetics": "Переключить косметические предметы",
+ "gui.curios.page": "Страница %d / %d",
+ "curios.networking.failed": "Сбой сетевого взаимодействия Curios",
+ "curios.name": "Curios",
+ "key.curios.category": "Curios"
+}

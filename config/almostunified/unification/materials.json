@@ -1,0 +1,59 @@
+{
+  "mod_priorities": [
+    "minecraft",
+    "kubejs",
+    "create",
+    "mekanism",
+    "occultism",
+    "iceandfire",
+    "immersiveengineering",
+    "createaddition",
+    "createdeco",
+    "createbigcannons",
+    "malum",
+    "irons_jewelry",
+    "hazennstuff"
+  ],
+  "priority_overrides": {},
+  "stone_variants": [
+    "stone",
+    "andesite",
+    "deepslate",
+    "diorite",
+    "granite",
+    "netherrack",
+    "end_stone"
+  ],
+  "tags": [
+    "c:dusts/{material}",
+    "c:gears/{material}",
+    "c:gems/{material}",
+    "c:ingots/{material}",
+    "c:nuggets/{material}",
+    "c:ores/{material}",
+    "c:plates/{material}",
+    "c:raw_materials/{material}",
+    "c:rods/{material}",
+    "c:storage_blocks/raw_{material}",
+    "c:storage_blocks/{material}",
+    "c:wires/{material}"
+  ],
+  "ignored_tags": [
+    "c:gems/certus_quartz",
+    "c:gems/quartz",
+    "c:ores/quartz",
+    "c:rods/all_metal",
+    "c:wires/all_metal",
+    "c:ores/draconium"
+  ],
+  "ignored_items": [],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [
+    "cataclysm_spellbooks:engineers_power_glove"
+  ],
+  "recipe_viewer_hiding": true,
+  "loot_unification": true,
+  "ignored_loot_tables": []
+}

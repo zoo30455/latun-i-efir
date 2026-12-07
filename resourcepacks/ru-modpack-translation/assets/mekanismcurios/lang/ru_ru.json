@@ -1,0 +1,12 @@
+{
+ "key.categories.mekanismcurios": "Механизм: безделушки",
+ "key.mekanismcurios.protableqio": "Открыть портативный QIO",
+ "key.mekanismcurios.portableteleporter": "Открыть портативный телепорт",
+ "key.mekanismcurios.quickteleport": "Быстрая телепортация",
+ "key.mekanismcurios.quickteleport.notconnected": "Портативный телепорт не связан.",
+ "key.mekanismcurios.quickteleport.empty": "У вас нет портативного телепорта в слотах Curios.",
+ "key.mekanismcurios.quickteleport.noenergy": "В портативном телепорте закончилась энергия.",
+ "key.mekanismcurios.quickteleport.notfound": "Телепорт с такой частотой не найден.",
+ "curios.identifier.qio": "QIO",
+ "curios.identifier.teleporter": "Телепорт"
+}

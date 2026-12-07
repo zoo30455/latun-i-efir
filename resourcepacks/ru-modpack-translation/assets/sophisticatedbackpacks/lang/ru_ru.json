@@ -1,0 +1,5 @@
+{
+ "commands.sophisticatedbackpacks.template.unsupported_host": "Для шаблонов нужна связанная группа хранилищ, где основным является рюкзак",
+ "itemGroup.sophisticatedbackpacks": "Sophisticated Backpacks",
+ "key.category.sophisticatedbackpacks.main": "Sophisticated Backpacks"
+}

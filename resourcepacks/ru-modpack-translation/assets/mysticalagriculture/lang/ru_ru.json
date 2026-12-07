@@ -1,0 +1,11 @@
+{
+ "block.mysticalagriculture.awakened_supremium_growth_accelerator": "Ускоритель роста пробуждённого супремиума",
+ "enchantment.mysticalagriculture.soul_siphoner": "Похититель душ",
+ "enchantment.mysticalagriculture.soul_siphoner.desc": "За каждый уровень увеличивает число душ, получаемых за убийство мобов, на 10 процентов.",
+ "tooltip.mysticalagriculture.chance": "Шанс %s",
+ "tooltip.mysticalagriculture.requires_effective_farmland": "Нужно посадить на %s",
+ "crop.mysticalagriculture.amethyst_bronze": "Аметистовая бронза",
+ "itemGroup.mysticalagriculture": "Мистическое сельское хозяйство",
+ "tooltip.mysticalagriculture.mst_id": "ID MST: %s",
+ "book.mysticalagriculture.name": "Мистическое сельское хозяйство"
+}

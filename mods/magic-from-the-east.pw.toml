@@ -1,0 +1,13 @@
+name = "Magic From The East"
+filename = "iss_magicfromtheeast-1.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NfYqagMx/versions/kMTvd9NT/iss_magicfromtheeast-1.1.5.jar"
+hash-format = "sha1"
+hash = "e3552ea6b7b32b843c48bf0d857237d4b7129ab0"
+
+[update]
+[update.modrinth]
+mod-id = "NfYqagMx"
+version = "kMTvd9NT"

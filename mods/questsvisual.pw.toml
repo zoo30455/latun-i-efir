@@ -1,0 +1,13 @@
+name = "Quests Visual"
+filename = "QuestsVisual-1.21.1-1.0.56.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a111df29dae52d2360d090ae8098a28662ff77a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9443492
+project-id = 1598080

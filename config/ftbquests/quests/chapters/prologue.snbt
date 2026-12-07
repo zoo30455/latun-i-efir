@@ -1,0 +1,1868 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "prologue"
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "196FFD5A84A1E07E"
+	images: [
+		{
+			height: 0.7d
+			id: "1BE6B3944B1CCAD9"
+			image: "modpack:textures/quests/labels/food.png"
+			rotation: -35.326417062327494d
+			width: 6.688888888888888d
+			x: 19.457516090122866d
+			y: -13.79016232546946d
+		}
+		{
+			height: 0.7d
+			id: "1447B53820C6C931"
+			image: "modpack:textures/quests/labels/home.png"
+			rotation: 55.32399512874561d
+			width: 4.044444444444444d
+			x: 10.65418771025144d
+			y: 15.400377389284145d
+		}
+		{
+			height: 0.7d
+			id: "1462CE88FA224F18"
+			image: "modpack:textures/quests/labels/villagers.png"
+			rotation: 417.9081477051784d
+			width: 9.333333333333334d
+			x: -14.382222000565712d
+			y: -22.934470686680285d
+		}
+		{
+			height: 0.5d
+			id: "250941A6D2EF8CDF"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -17.097556062908616d
+			y: -21.52443646086505d
+		}
+		{
+			height: 0.5d
+			id: "189479173C0AF1D6"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 17.097556062908616d
+			y: 21.52443646086505d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6ACAED6C7F5154F4"
+			rewards: [
+				{
+					id: "4DA858EAA66E486E"
+					item: {
+						count: 8
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "6962ECD99E0D568B"
+					item: {
+						count: 16
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "604CDE8EE6D9A0B7"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "3CF27AE257CEDFF1"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ACAED6C7F5154F4"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "5903F075560CA21C"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "1E627C56FEF38F7B"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "6BBBB383DF19AB5C"
+					type: "checkmark"
+				}
+			]
+			x: 3.982746613271245e-16d
+			y: -6.504318822446094d
+		}
+		{
+			dependencies: ["5903F075560CA21C"]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "11A5417B96793A6B"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "2BF73DD80BFEF898"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "1889D9CEA3659C04"
+					type: "checkmark"
+				}
+			]
+			x: 2.5313098048067686d
+			y: -5.991546880073264d
+		}
+		{
+			dependencies: ["11A5417B96793A6B"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "660F60C9C50110A7"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "7E71D6524234DA66"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "7BD6363DECE0709A"
+					type: "checkmark"
+				}
+			]
+			x: 5.306685580578318d
+			y: -3.761017348126528d
+		}
+		{
+			dependencies: ["660F60C9C50110A7"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "419A4169903F8EE9"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "563B426943CBD418"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "30C763F3BBF73F3B"
+					type: "checkmark"
+				}
+			]
+			x: 8.16223433810973d
+			y: -5.784835841312321d
+		}
+		{
+			dependencies: ["419A4169903F8EE9"]
+			hide_until_deps_complete: true
+			id: "1A8CA70950697686"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "14EE0BF798A24E4B"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B5DCAE87171A9DB"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+				{
+					id: "4975C802F689549C"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+				{
+					id: "4FDB82DF83317562"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+				}
+				{
+					id: "4C5BAAA5FF6B033C"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+			x: 9.712389377912496d
+			y: -6.88348016618461d
+		}
+		{
+			dependencies: ["419A4169903F8EE9"]
+			hide_until_deps_complete: true
+			id: "1B0E5E3F2B754BD6"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "16476CC1B5CE2843"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "17797E633D5AC2CC"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "55BF40D06B084488"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 10.579740160706407d
+			y: -5.659673555814005d
+		}
+		{
+			dep_line_visibility: {
+				1B0E5E3F2B754BD6: 0b
+			}
+			dependencies: ["1A8CA70950697686", "1B0E5E3F2B754BD6"]
+			hide_until_deps_complete: true
+			id: "337C21C2523D4AC3"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "4D6CB92771A912F3"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "77DB973BAE7B58BD"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "27FC44A69D496417"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 11.262544417715262d
+			y: -7.982124491056898d
+		}
+		{
+			dependencies: ["337C21C2523D4AC3"]
+			hide_until_deps_complete: true
+			id: "163DCFB81AE2516F"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "30CF498D4D97C1F0"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "38EFB444B9ADCC0F"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 14.54740102310585d
+			y: -6.633155595187976d
+		}
+		{
+			dependencies: ["1A8CA70950697686"]
+			hide_until_deps_complete: true
+			id: "31EE4175EC4FC636"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "3FA45A011B36C81A"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14AF6683970D1D5C"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3C563B24366FB8B5"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+			]
+			x: 10.39519363492135d
+			y: -9.205931101427502d
+		}
+		{
+			dependencies: ["163DCFB81AE2516F"]
+			hide_until_deps_complete: true
+			id: "6013FB04A89C2513"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "5291ED53B5394603"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6EAB9A8F04DBE70A"
+					item: {
+						count: 1
+						id: "arsdelight:enchanters_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 16.097556062908616d
+			y: -7.731799920060265d
+		}
+		{
+			dependencies: ["337C21C2523D4AC3", "1102387B34DA5072"]
+			hide_until_deps_complete: true
+			id: "4EF201F06C62EFAD"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "3FE0B4772DE6D1F5"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3408ECA09E090B59"
+					item: {
+						count: 1
+						id: "farmers_spell:alchemist_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.812699457518027d
+			y: -9.080768815929185d
+		}
+		{
+			dependencies: ["4EF201F06C62EFAD"]
+			hide_until_deps_complete: true
+			id: "10F8EF9547EAF689"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "13AAAFAD34BF9EA3"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "674DB127842BD54D"
+					item: {
+						count: 1
+						id: "farmers_spell:amethyst_beetroot_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "43D0DA1ABA439860"
+					item: {
+						count: 1
+						id: "farmers_spell:amethyst_sugar"
+					}
+					type: "item"
+				}
+			]
+			x: 15.230205280114706d
+			y: -8.955606530430869d
+		}
+		{
+			dependencies: ["4EF201F06C62EFAD"]
+			hide_until_deps_complete: true
+			id: "59081106F88C1A33"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "7FEFC091BDDA27E1"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "178D8663FDAAF5C1"
+					item: {
+						count: 1
+						id: "farmers_spell:butter_beer"
+					}
+					type: "item"
+				}
+			]
+			x: 14.362854497320795d
+			y: -10.179413140801474d
+		}
+		{
+			dependencies: ["4EF201F06C62EFAD"]
+			hide_until_deps_complete: true
+			id: "1FE516B9518F0561"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "7C3DBDA21B9895B0"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5226AFECF8FD0787"
+					item: {
+						count: 1
+						id: "farmers_spell:cinderous_stove"
+					}
+					type: "item"
+				}
+			]
+			x: 13.495503714526883d
+			y: -11.40321975117208d
+		}
+		{
+			dependencies: ["1A8CA70950697686"]
+			hide_until_deps_complete: true
+			id: "15A335F2876137B9"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "617D08C8991BA26F"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2D79F2FB31A336B0"
+					item: {
+						count: 1
+						id: "drinkbeer:beer_barrel"
+					}
+					type: "item"
+				}
+				{
+					id: "1BC938805443ADE0"
+					item: {
+						count: 1
+						id: "drinkbeer:beer_mug"
+					}
+					type: "item"
+				}
+			]
+			x: 12.129895200509173d
+			y: -6.758317880686294d
+		}
+		{
+			dependencies: ["15A335F2876137B9"]
+			hide_until_deps_complete: true
+			id: "4C3AA8030908A6AE"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "53C6854456CEF32A"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2D626A9E76DA410D"
+					item: {
+						count: 1
+						id: "drinkbeer:bartending_table_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 13.680050240311939d
+			y: -7.85696220555858d
+		}
+		{
+			dep_line_visibility: {
+				15A335F2876137B9: 0b
+				163DCFB81AE2516F: 0b
+			}
+			dependencies: ["163DCFB81AE2516F", "59081106F88C1A33", "15A335F2876137B9"]
+			hide_until_deps_complete: true
+			id: "5D7DBF01B05D7436"
+			rewards: [
+				{
+					id: "26700EFE9A6FD734"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "18AC7D41CA6505EC"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3E07C413747D64A6"
+					type: "checkmark"
+				}
+			]
+			x: 15.913009537123559d
+			y: -11.278057465673761d
+		}
+		{
+			dependencies: ["660F60C9C50110A7"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "59570E1F3747B5BA"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "35F7672D4FB49A16"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "7A8144AC726EE385"
+					type: "checkmark"
+				}
+			]
+			x: 6.491796261500427d
+			y: -0.4034162158312713d
+		}
+		{
+			dependencies: ["59570E1F3747B5BA"]
+			id: "19B7476C05882565"
+			rewards: [
+				{
+					id: "18FFBCF43F29C30C"
+					item: {
+						count: 4
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "124BF467686D1085"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "202CDFD9FD3022C3"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.700535699377989d
+			y: 5.349037192023963d
+		}
+		{
+			dependencies: ["19B7476C05882565"]
+			icon: {
+				id: "handcrafted:oak_chair"
+			}
+			id: "453E372BADF44C00"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "4EFDBFEC028DCDD8"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "46692CFC0F778AA1"
+					type: "checkmark"
+				}
+			]
+			x: 5.691808775219023d
+			y: 8.227375521239379d
+		}
+		{
+			dependencies: ["453E372BADF44C00"]
+			hide_until_deps_complete: true
+			id: "771D5B573D2C733B"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "1793D3896F4060B4"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3370DB8E39365C0A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.772785587818442d
+			y: 9.789902042813463d
+		}
+		{
+			dependencies: ["771D5B573D2C733B"]
+			hide_until_deps_complete: true
+			id: "509E51F9094A4C70"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "22457FCC368E827E"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "44EC7648E9BBC7F8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					id: "6A4BD0978D02CE92"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 7.85376240041786d
+			y: 11.352428564387546d
+		}
+		{
+			dependencies: ["453E372BADF44C00"]
+			hide_until_deps_complete: true
+			id: "23340AD6DE10AD2A"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "18DFE2A321A9C5BD"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "17E025CBD95B5917"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+			]
+			x: 5.539212018154692d
+			y: 10.643304789602476d
+		}
+		{
+			dependencies: ["23340AD6DE10AD2A"]
+			hide_until_deps_complete: true
+			id: "7C7700518BB40450"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "1DBBE936769877DF"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B55D7B92632B2EC"
+					item: {
+						count: 1
+						id: "waystones:orange_sharestone"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "36B5A73769EB36FD"
+					item: {
+						count: 1
+						id: "waystones:warp_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 6.620188830754111d
+			y: 12.20583131117656d
+		}
+		{
+			dependencies: ["453E372BADF44C00"]
+			hide_until_deps_complete: true
+			id: "38444122823E758B"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "47D1A57575D4B2E6"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "49B11930A4AF0EEE"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+				{
+					id: "3F33EE696DCC88A7"
+					item: {
+						count: 1
+						id: "supplementaries:sack"
+					}
+					type: "item"
+				}
+				{
+					id: "62BE2D1FDC921708"
+					item: {
+						count: 1
+						id: "supplementaries:faucet"
+					}
+					type: "item"
+				}
+			]
+			x: 8.00635915748219d
+			y: 8.936499296024449d
+		}
+		{
+			dependencies: ["38444122823E758B"]
+			hide_until_deps_complete: true
+			id: "37A997D37FCB44B7"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "296747E3BDD38FC9"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1AAA5F67A66FCBB4"
+					item: {
+						count: 1
+						id: "supplementaries:way_sign_oak"
+					}
+					type: "item"
+				}
+				{
+					id: "430A1E441921CED9"
+					item: {
+						count: 1
+						id: "supplementaries:quiver"
+					}
+					type: "item"
+				}
+			]
+			x: 9.08733597008161d
+			y: 10.499025817598532d
+		}
+		{
+			dependencies: ["38444122823E758B"]
+			hide_until_deps_complete: true
+			id: "108A77F26203C180"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "17D10362B031EFE5"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3BF92F692E1795F6"
+					item: {
+						count: 1
+						id: "supplementaries:slingshot"
+					}
+					type: "item"
+				}
+				{
+					id: "349704B68C41070A"
+					item: {
+						count: 1
+						id: "supplementaries:soap"
+					}
+					type: "item"
+				}
+			]
+			x: 5.386615261090361d
+			y: 13.059234057965575d
+		}
+		{
+			dependencies: ["38444122823E758B"]
+			hide_until_deps_complete: true
+			id: "54934331F60D2328"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "486287DB8F86ECEF"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4784B555950B8E7F"
+					item: {
+						count: 1
+						id: "supplementaries:safe"
+					}
+					type: "item"
+				}
+			]
+			x: 10.32090953974536d
+			y: 9.645623070809517d
+		}
+		{
+			dependencies: ["38444122823E758B"]
+			hide_until_deps_complete: true
+			id: "102BE7AFB67F0196"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "1E6189A3DA39722B"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3FBB0AA9493357EF"
+					type: "checkmark"
+				}
+			]
+			x: 4.153041691426612d
+			y: 13.91263680475459d
+		}
+		{
+			dependencies: ["453E372BADF44C00"]
+			hide_until_deps_complete: true
+			id: "3F48D5ECC23803CE"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "39D0EE9B35DFACBD"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4162F66FAF430E72"
+					item: {
+						count: 1
+						id: "handcrafted:oak_chair"
+					}
+					type: "item"
+				}
+				{
+					id: "491A601CC257EB9B"
+					item: {
+						count: 1
+						id: "another_furniture:oak_table"
+					}
+					type: "item"
+				}
+				{
+					id: "2F521FA67EE2AA71"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_desk"
+					}
+					type: "item"
+				}
+			]
+			x: 1.8384913091634436d
+			y: 13.203513029969521d
+		}
+		{
+			dependencies: ["3F48D5ECC23803CE"]
+			hide_until_deps_complete: true
+			id: "3D9AF85B558F2537"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "4242791A039A328B"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "44F6D15489227ADD"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_roof"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "12DDB808F25FDDCA"
+					item: {
+						count: 1
+						id: "mcwwindows:oak_window"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "105960FABA798FFC"
+					item: {
+						count: 1
+						id: "mcwbridges:rope_oak_bridge"
+					}
+					type: "item"
+				}
+			]
+			x: 2.919468121762862d
+			y: 14.766039551543603d
+		}
+		{
+			dep_line_visibility: {
+				37A997D37FCB44B7: 0b
+				3D9AF85B558F2537: 0b
+			}
+			dependencies: ["509E51F9094A4C70", "37A997D37FCB44B7", "3D9AF85B558F2537"]
+			hide_until_deps_complete: true
+			id: "6F0E0D0A70ADF920"
+			rewards: [
+				{
+					id: "183C9FBC68109396"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "2AAE29B5485E9714"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3F3A2725A553DA0C"
+					type: "checkmark"
+				}
+			]
+			x: 8.934739213017277d
+			y: 12.914955085961628d
+		}
+		{
+			dependencies: ["19B7476C05882565"]
+			id: "54149DF58C0CF8B8"
+			rewards: [
+				{
+					id: "1754AE0F8CF561FC"
+					item: {
+						count: 2
+						id: "waystones:return_scroll"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "20FE4A2BB7EFEFC1"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "582DA216F222AE1A"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			x: -2.6666758506590513d
+			y: 5.932537673840628d
+		}
+		{
+			dependencies: ["54149DF58C0CF8B8"]
+			icon: {
+				id: "minecraft:note_block"
+			}
+			id: "181D48587AFF37A3"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "18A1C607C00A6B12"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "20B68BEE62BDBAAB"
+					type: "checkmark"
+				}
+			]
+			x: -4.7652344542829566d
+			y: 4.4270423467300555d
+		}
+		{
+			dependencies: ["181D48587AFF37A3"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "1A0B252EA19FB020"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "191EAC9A53871CB4"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "479F0C5A1E7CEEFE"
+					type: "checkmark"
+				}
+			]
+			x: -6.1124527273707026d
+			y: 2.2235298513141215d
+		}
+		{
+			dependencies: ["1A0B252EA19FB020"]
+			id: "60EAE74AD522424D"
+			rewards: [
+				{
+					id: "53EF96253F527704"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "6EE54CFE5B060501"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					count: 4L
+					id: "40744220F43BC7B1"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			x: -6.495913121044643d
+			y: -0.3305693087184545d
+		}
+		{
+			dependencies: ["60EAE74AD522424D"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "30C4A9B6FD765EEB"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "18AC6FD2645A94EB"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "1650BC8140E94B33"
+					type: "checkmark"
+				}
+			]
+			x: -5.8551549671688035d
+			y: -2.832547202513144d
+		}
+		{
+			dependencies: ["30C4A9B6FD765EEB"]
+			id: "7F96B4C378B115C7"
+			rewards: [
+				{
+					id: "53545340E6A18E47"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					id: "6DCE6433995B40AD"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "18783C52BED2EB73"
+					type: "checkmark"
+				}
+			]
+			x: -3.4556022094023815d
+			y: -5.510442515297653d
+		}
+		{
+			dependencies: ["7F96B4C378B115C7"]
+			icon: {
+				id: "mca:family_tree"
+			}
+			id: "69192C32EB2E07A2"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "5AF6B9F0026CD6C4"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "404E6BE8124B0C87"
+					type: "checkmark"
+				}
+			]
+			x: -5.315075593636012d
+			y: -8.475633695192592d
+		}
+		{
+			dependencies: ["69192C32EB2E07A2"]
+			hide_until_deps_complete: true
+			id: "7C9F2519A0582787"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "174B504CE756379A"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "11DFB12DF5A9F807"
+					type: "checkmark"
+				}
+			]
+			x: -6.3245040022199825d
+			y: -10.085308907135557d
+		}
+		{
+			dependencies: ["69192C32EB2E07A2"]
+			hide_until_deps_complete: true
+			id: "1A2E438E939D5CB3"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "53EDDE55DF90AD74"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1CE22DF14A1D981C"
+					item: {
+						count: 1
+						id: "mca:book_romance"
+					}
+					type: "item"
+				}
+			]
+			x: -5.053707782265009d
+			y: -10.882226071807112d
+		}
+		{
+			dependencies: ["69192C32EB2E07A2"]
+			hide_until_deps_complete: true
+			id: "5890EE4D9EDAD848"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "10D70DD3545BAC61"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "344D82B6AEC6ADD5"
+					item: {
+						count: 1
+						id: "mca:rose_gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -7.595300222174956d
+			y: -9.288391742464002d
+		}
+		{
+			dep_line_visibility: {
+				5890EE4D9EDAD848: 0b
+			}
+			dependencies: ["7C9F2519A0582787", "5890EE4D9EDAD848"]
+			hide_until_deps_complete: true
+			id: "5C3DE18F8B98D33A"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "674E69BB3D42D635"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2688E4145FC64D2A"
+					item: {
+						count: 1
+						id: "mca:wedding_ring"
+					}
+					type: "item"
+				}
+			]
+			x: -7.333932410803953d
+			y: -11.694984119078525d
+		}
+		{
+			dependencies: ["5C3DE18F8B98D33A"]
+			hide_until_deps_complete: true
+			id: "7BB7FE323184C00D"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "36B95C0580279A3D"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4FB52BFD2E8D0B59"
+					item: {
+						count: 1
+						id: "mca:family_tree"
+					}
+					type: "item"
+				}
+				{
+					id: "364DF0C924EE4738"
+					item: {
+						count: 1
+						id: "mca:whistle"
+					}
+					type: "item"
+				}
+			]
+			x: -8.343360819387923d
+			y: -13.304659331021488d
+		}
+		{
+			dependencies: ["7C9F2519A0582787"]
+			hide_until_deps_complete: true
+			id: "5472D0A918C123FC"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "49C1D0DF49360F1A"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4277D80E115538BB"
+					item: {
+						count: 1
+						id: "mca:blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "15B8B0356C313A64"
+					item: {
+						count: 1
+						id: "mca:civil_registry"
+					}
+					type: "item"
+				}
+			]
+			x: -6.06313619084898d
+			y: -12.49190128375008d
+		}
+		{
+			dependencies: ["7BB7FE323184C00D"]
+			hide_until_deps_complete: true
+			id: "2DBC5E4BA43BD5F5"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "1FEAE804A008BCA6"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "259EEA96A86D266F"
+					item: {
+						count: 1
+						id: "mca:staff_of_life"
+					}
+					type: "item"
+				}
+			]
+			x: -6.811196788061949d
+			y: -16.508168872307568d
+		}
+		{
+			dependencies: ["5472D0A918C123FC"]
+			hide_until_deps_complete: true
+			id: "1727BBDC5D1410A1"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "7436BFF7DED4E21E"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2DCF52BEB1F8702F"
+					type: "checkmark"
+				}
+			]
+			x: -7.07256459943295d
+			y: -14.101576495693044d
+		}
+		{
+			dependencies: ["1727BBDC5D1410A1"]
+			hide_until_deps_complete: true
+			id: "3F00CF41C287AE8A"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "2C27DA3D7A8AB8E5"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "264A23CA1D7000D5"
+					item: {
+						count: 1
+						id: "mcacapitals:red_royal_seal"
+					}
+					type: "item"
+				}
+				{
+					id: "212F47CED3F66FAF"
+					item: {
+						count: 1
+						id: "mcacapitals:blue_royal_seal"
+					}
+					type: "item"
+				}
+			]
+			x: -8.081993008016923d
+			y: -15.711251707636013d
+		}
+		{
+			dependencies: ["3F00CF41C287AE8A"]
+			hide_until_deps_complete: true
+			id: "43CCD948BD484165"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "12F38680EA91C21B"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3DC460EFA069D9E0"
+					item: {
+						count: 1
+						id: "mcacapitals:capital_chronicle"
+					}
+					type: "item"
+				}
+				{
+					id: "1861E4A75F31B000"
+					item: {
+						count: 1
+						id: "mcacapitals:book_of_houses"
+					}
+					type: "item"
+				}
+				{
+					id: "4F5A3093F7149B4D"
+					item: {
+						count: 1
+						id: "mcacapitals:house_ledger"
+					}
+					type: "item"
+				}
+			]
+			x: -9.091421416600891d
+			y: -17.320926919578977d
+		}
+		{
+			dependencies: ["43CCD948BD484165"]
+			hide_until_deps_complete: true
+			id: "15D780C400662830"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "7BEE4224D0671B5A"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1DAA779B6700F90E"
+					item: {
+						count: 1
+						id: "mcacapitals:betrothal_decree"
+					}
+					type: "item"
+				}
+			]
+			x: -10.10084982518486d
+			y: -18.93060213152194d
+		}
+		{
+			dependencies: ["7BB7FE323184C00D"]
+			hide_until_deps_complete: true
+			id: "1DB13A8C7463C5FA"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "4B9FCB73FCCEF1DC"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "179C9DF0D2A901E6"
+					item: {
+						count: 1
+						id: "mcabloodline:bloodline_book"
+					}
+					type: "item"
+				}
+			]
+			x: -9.352789227971895d
+			y: -14.914334542964458d
+		}
+		{
+			dependencies: ["1DB13A8C7463C5FA"]
+			hide_until_deps_complete: true
+			id: "7F947526F841F379"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "29E533C67FC777E2"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "602F9E57F16F73EA"
+					type: "checkmark"
+				}
+			]
+			x: -7.820625196645917d
+			y: -18.11784408425053d
+		}
+		{
+			dependencies: ["1DB13A8C7463C5FA"]
+			hide_until_deps_complete: true
+			id: "4820333CA4233843"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "7D42B8D58E3A0060"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "265767934A9515E1"
+					type: "checkmark"
+				}
+			]
+			x: -10.362217636555863d
+			y: -16.52400975490742d
+		}
+		{
+			dependencies: ["4820333CA4233843", "2BE0AD5769C5F84E"]
+			hide_until_deps_complete: true
+			id: "27923B1048D591F0"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "115E40F7675E0339"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "74266F3C17548EC4"
+					item: {
+						count: 1
+						id: "mcabloodline:seal_of_redemption"
+					}
+					type: "item"
+				}
+			]
+			x: -11.371646045139833d
+			y: -18.133684966850385d
+		}
+		{
+			dependencies: ["4820333CA4233843"]
+			hide_until_deps_complete: true
+			id: "26A57220444A422F"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "706A38BC3D9FF7B0"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "168E86946F34677F"
+					type: "checkmark"
+				}
+			]
+			x: -7.559257385274913d
+			y: -20.52443646086505d
+		}
+		{
+			dep_line_visibility: {
+				7BB7FE323184C00D: 0b
+				7F947526F841F379: 0b
+			}
+			dependencies: ["7BB7FE323184C00D", "43CCD948BD484165", "7F947526F841F379"]
+			hide_until_deps_complete: true
+			id: "6B8AD86187A3F4A4"
+			rewards: [
+				{
+					id: "656B1F5DB5892E63"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					id: "4009E109C0571810"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1ECF6A6E493357B9"
+					type: "checkmark"
+				}
+			]
+			x: -8.830053605229887d
+			y: -19.727519296193496d
+		}
+	]
+}

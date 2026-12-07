@@ -1,0 +1,6 @@
+{
+ "create_connected.ponder.six_way_gearbox.header": "Передача вращательного усилия с помощью шестисторонних редукторов",
+ "create_connected.ponder.six_way_gearbox.text_2": "Шестисторонний редуктор объединяет механизм в один блок",
+ "create_connected.ponder.six_way_gearbox.text_4": "Валы сверху и снизу вращаются вдвое медленнее",
+ "itemGroup.create_connected.main": "Create: Connected"
+}

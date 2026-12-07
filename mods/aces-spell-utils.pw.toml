@@ -1,0 +1,13 @@
+name = "Ace's Spell Utils"
+filename = "aces_spell_utils-1.2.7.5-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7Jy4rK9m/versions/TqHb6wO4/aces_spell_utils-1.2.7.5-1.21.1.jar"
+hash-format = "sha1"
+hash = "1890b948a0e4456b8d4df6c501170be03130759a"
+
+[update]
+[update.modrinth]
+mod-id = "7Jy4rK9m"
+version = "TqHb6wO4"

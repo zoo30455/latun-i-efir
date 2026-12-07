@@ -1,0 +1,13 @@
+name = "KubeJS Iron's Spells"
+filename = "irons_spells_js-7.2-3.16-r2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLsvc8Ld/versions/coQkTR2I/irons_spells_js-7.2-3.16-r2.jar"
+hash-format = "sha1"
+hash = "5d1c4dacf9bf0d3736060626f6bb8e1bc6b96753"
+
+[update]
+[update.modrinth]
+mod-id = "XLsvc8Ld"
+version = "coQkTR2I"

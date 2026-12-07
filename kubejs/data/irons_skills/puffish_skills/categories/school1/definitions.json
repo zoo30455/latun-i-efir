@@ -1,0 +1,596 @@
+{
+ "school_reset": {
+  "title": "Сменить основную школу",
+  "description": "Позволяет выбрать другую школу, не теряя опыта!",
+  "cost": "0",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:wayward_compass"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "puffish_skills skills reset @p irons_skills:school1"
+    }
+   }
+  ]
+ },
+ "secondary_school_unlock": {
+  "title": "Открыть вторую школу",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:diamond_spell_book"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "puffish_skills category unlock @p irons_skills:school2"
+    }
+   }
+  ]
+ },
+ "blood_spell_power+0.01": {
+  "title": "+0.01 к магии крови",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:blood_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "blood_spell_power+0.02": {
+  "title": "+0.02 к магии крови",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:blood_vial"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "blood_spell_power+0.03": {
+  "title": "+0.03 к магии крови",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:blood_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ender_spell_power+0.01": {
+  "title": "+0.01 к магии Края",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ender_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ender_spell_power+0.02": {
+  "title": "+0.02 к магии Края",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_pearl"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ender_spell_power+0.03": {
+  "title": "+0.03 к магии Края",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ender_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "evocation_spell_power+0.01": {
+  "title": "+0.01 к магии призыва",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:evocation_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "evocation_spell_power+0.02": {
+  "title": "+0.02 к магии призыва",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "evocation_spell_power+0.03": {
+  "title": "+0.03 к магии призыва",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:evocation_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fire_spell_power+0.01": {
+  "title": "+0.01 к магии огня",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:fire_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fire_spell_power+0.02": {
+  "title": "+0.02 к магии огня",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_rod"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fire_spell_power+0.03": {
+  "title": "+0.03 к магии огня",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:fire_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "holy_spell_power+0.01": {
+  "title": "+0.01 к святой магии",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:holy_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "holy_spell_power+0.02": {
+  "title": "+0.02 к святой магии",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:divine_pearl"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "holy_spell_power+0.03": {
+  "title": "+0.03 к святой магии",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:holy_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ice_spell_power+0.01": {
+  "title": "+0.01 к магии льда",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ice_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ice_spell_power+0.02": {
+  "title": "+0.02 к магии льда",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:frozen_bone"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ice_spell_power+0.03": {
+  "title": "+0.03 к магии льда",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ice_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "lightning_spell_power+0.01": {
+  "title": "+0.01 к магии молний",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:lightning_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "lightning_spell_power+0.02": {
+  "title": "+0.02 к магии молний",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:lightning_bottle"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "lightning_spell_power+0.03": {
+  "title": "+0.03 к магии молний",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:lightning_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "nature_spell_power+0.01": {
+  "title": "+0.01 к магии природы",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:nature_rune"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.01,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "nature_spell_power+0.02": {
+  "title": "+0.02 к магии природы",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:poisonous_potato"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "nature_spell_power+0.03": {
+  "title": "+0.03 к магии природы",
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:nature_upgrade_orb"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ }
+}

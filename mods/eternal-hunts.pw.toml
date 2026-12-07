@@ -1,0 +1,13 @@
+name = "Eternal Hunts [Cataclysm & Mowzie's Mobs & Born in Chaos]"
+filename = "eternal_hunts-0.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Nm28WokL/versions/9GfUyRGd/eternal_hunts-0.3.2.jar"
+hash-format = "sha1"
+hash = "68bbce0059ede9f5f067b6d808627a216688a47e"
+
+[update]
+[update.modrinth]
+mod-id = "Nm28WokL"
+version = "9GfUyRGd"

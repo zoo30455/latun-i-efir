@@ -1,0 +1,13 @@
+name = "Theurgy"
+filename = "theurgy-1.21.1-neoforge-1.80.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uOVMgoil/versions/mb96yKO6/theurgy-1.21.1-neoforge-1.80.1.jar"
+hash-format = "sha1"
+hash = "87a2a29b152ddc75917eb691b6551a6b3a6af58e"
+
+[update]
+[update.modrinth]
+mod-id = "uOVMgoil"
+version = "mb96yKO6"

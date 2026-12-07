@@ -1,0 +1,13 @@
+name = "Ice And Fire x Create Integration"
+filename = "iceandfire_create-1.21.1-Neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HuZZUARA/versions/hLfHYYgY/iceandfire_create-1.21.1-Neoforge.jar"
+hash-format = "sha1"
+hash = "8df672049df01c45aaabcf2b1b06c4c526e0b49e"
+
+[update]
+[update.modrinth]
+mod-id = "HuZZUARA"
+version = "hLfHYYgY"

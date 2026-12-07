@@ -1,0 +1,13 @@
+name = "Alex's Mobs Continued Delight"
+filename = "amcdelight-1.0.1-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iY124w4e/versions/1wR7GVQk/amcdelight-1.0.1-neoforge%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "9cbac8c99e4a7748ae81d7e0c8dbe7ffa83900fd"
+
+[update]
+[update.modrinth]
+mod-id = "iY124w4e"
+version = "1wR7GVQk"

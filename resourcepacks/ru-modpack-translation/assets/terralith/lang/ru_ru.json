@@ -1,0 +1,21 @@
+{
+ "config.terralith.title": "Настройки Terralith",
+ "config.terralith.default": "По умолчанию: ",
+ "config.terralith.text.warning": "Эта настройка общая и применяется при входе в любой мир; параметры генерации вступают в силу в новых чанках.",
+ "config.terralith.category.modules": "Модули",
+ "config.terralith.option.custom_structures": "Пользовательские структуры",
+ "config.terralith.option.custom_structures.tooltip": "Создаёт пользовательские структуры, например укреплённые деревни и башни магов.",
+ "config.terralith.option.fog_tweaks": "Настройки тумана",
+ "config.terralith.option.fog_tweaks.tooltip": "Меняет дальность и цвет тумана в некоторых биомах, например болотах и пещерах.",
+ "config.terralith.option.intro_message": "Вступительное сообщение",
+ "config.terralith.option.intro_message.tooltip": "Показывает уведомление при создании мира со ссылкой на Discord и предупреждением о сложностях удаления мода.",
+ "config.terralith.option.skylands": "Небесные острова",
+ "config.terralith.option.skylands.tooltip": "Набор из четырёх сезонных биомов, которые появляются парящими островами над глубоким океаном.",
+ "config.terralith.option.terrain_slabs": "Каменные плиты в рельефе",
+ "config.terralith.option.terrain_slabs.tooltip": "В биомах с каменной поверхностью генерирует каменные плиты, сглаживающие рельеф.",
+ "config.terralith.option.vanilla_stone_gen": "Генерация ванильного камня",
+ "config.terralith.option.vanilla_stone_gen.tooltip": "Использует ванильную генерацию небольших залежей гранита, андезита и диорита под землёй.",
+ "config.terralith.option.recipe_changes": "Изменения рецептов",
+ "config.terralith.option.recipe_changes.tooltip": "Позволяет создавать некоторые предметы из булыжника с заменой на другие виды камня и добавляет рецепт превращения каменной плиты в булыжник.",
+ "biome.terralith.deep_warm_ocean": "Глубокий тёплый океан"
+}

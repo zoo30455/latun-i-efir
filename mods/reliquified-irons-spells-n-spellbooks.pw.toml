@@ -1,0 +1,13 @@
+name = "Reliquified Iron's Spells 'n Spellbooks"
+filename = "reliquified_irons_spells_and_spellbooks-1.21.1-0.2.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NFDUFVtK/versions/B2CG5Jxx/reliquified_irons_spells_and_spellbooks-1.21.1-0.2.8.jar"
+hash-format = "sha1"
+hash = "3681e6c817b6710950a3bbacc81dfd7b3c0b8169"
+
+[update]
+[update.modrinth]
+mod-id = "NFDUFVtK"
+version = "B2CG5Jxx"

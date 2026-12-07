@@ -1,0 +1,9 @@
+{
+ "interaction.relationship.fail.marriedtogiver/3": "Красиво, но я ведь уже за тобой замужем, глупенький.",
+ "spouse.interaction.procreate.fail.infertile/1": "Я не могу иметь детей...",
+ "spouse.interaction.procreate.fail.infertile/2": "Милый, я бесплодна. У нас не будет детей.",
+ "spouse.interaction.procreate.fail.infertile/3": "Ты же знаешь, у меня не может быть детей.",
+ "interaction.procreate.fail.infertile/1": "Я не могу иметь детей.",
+ "interaction.procreate.fail.infertile/2": "Я бесплодна.",
+ "interaction.procreate.fail.infertile/3": "У меня не может быть детей."
+}

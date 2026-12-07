@@ -1,0 +1,85 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:village_plains",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_savanna",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_snowy",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_desert",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_badlands",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_birch_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_flower_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_forest",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_grove",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_jungle",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_meadow",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_mushroom_fields",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_old_growth_taiga",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_savanna_plateau",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_snowy_slopes",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_snowy_taiga",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_sparse_jungle",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_sunflower_plains",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_wooded_badlands",
+   "required": false
+  }
+ ]
+}

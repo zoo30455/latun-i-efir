@@ -1,0 +1,10 @@
+{
+ "config.jade.plugin_jadeaddons.computercraft.computer_id": "ID компьютера",
+ "jadeaddons.computercraft.computer_id": "ID компьютера: %s",
+ "jade.modName.jadeaddons.create": "Create",
+ "jade.modName.jadeaddons.computercraft": "CC: Tweaked",
+ "jade.modName.jadeaddons.tconstruct": "Tinkers' Construct",
+ "jade.modName.jadeaddons.mcjtylib": "Библиотека McJtyLib",
+ "jade.modName.jadeaddons.deepresonance": "Deep Resonance",
+ "jade.modName.jadeaddons.lootr": "Lootr"
+}

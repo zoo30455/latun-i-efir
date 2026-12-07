@@ -1,0 +1,13 @@
+name = "Discerning The Eldritch"
+filename = "discerning_the_eldritch-1.4.6-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bA1tmmcv/versions/p2gz62pY/discerning_the_eldritch-1.4.6-1.21.jar"
+hash-format = "sha1"
+hash = "b4b611922a735fea2c1aeef0cab5273e0577bcdf"
+
+[update]
+[update.modrinth]
+mod-id = "bA1tmmcv"
+version = "p2gz62pY"

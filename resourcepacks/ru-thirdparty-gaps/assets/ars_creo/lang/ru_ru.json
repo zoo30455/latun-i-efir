@@ -1,0 +1,18 @@
+{
+ "block.ars_creo.starbuncle_wheel": "Колесо старбанкла",
+ "ars_creo.page1.starbuncle_wheel": "Генерирует силу вращения для мода Create. Установка блока золота перед колесом увеличит количество оборотов в минуту.",
+ "ars_creo.page.behaviors": "Ars Creo добавляет особые механизмы взаимодействия для блоков Ars Nouveau, включая заклинательные турели и сосуды с источником. Базовая заклинательная турель — применяет заклинание при взаимодействии с механизмом. Таймерная турель — применяет заклинание через определенные промежутки времени. Зачарованная заклинательная турель — применяет заклинание при посещении каждого нового блока. Сосуд с источником — может использоваться турелями, установленными на механизме.",
+ "ars_creo.display_source.turret.not_enough_space": "Недостаточно места ",
+ "ars_creo.display_source.turret.for_turret_status": "для статуса турели",
+ "ars_creo.display_source.turret.no_spell": "Заклинание не задано.",
+ "ars_creo.display_source.turret.spell_name": "Заклинание: %s",
+ "ars_creo.display_source.turret_target": "Заклинательная турель",
+ "ars_creo.display_source.source_count": "Источник: %s",
+ "ars_creo.display_source.for_source_status": "для статуса источника",
+ "ars_creo.display_source.source_jar": "Количество источника",
+ "ars_creo.display_source.turret": "Заклинание",
+ "ars_creo.page1.ars_creo.display_link": "Дисплейный адаптер можно прикрепить к сосуду с источником, чтобы отображать количество источника в нем, или к заклинательной турели, чтобы отображать текущее заклинание на доске объявлений.",
+ "ars_creo.page1.ars_creo.fluid_tank": "Зелья можно хранить и передавать между жидкостными резервуарами Create, используя трубы и резервуары.",
+ "ars_creo.display_link": "Ars Creo: Дисплейный адаптер",
+ "ars_creo.fluid_tank": "Ars Creo: Жидкостный резервуар"
+}

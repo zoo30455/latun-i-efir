@@ -1,0 +1,13 @@
+name = "Subtle Effects"
+filename = "SubtleEffects-neoforge-1.21.1-1.15.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar"
+hash-format = "sha1"
+hash = "886b352836f2453ed73e6b7b3142fdf34a6cdd72"
+
+[update]
+[update.modrinth]
+mod-id = "4q8UOK1d"
+version = "1Cj3QYAu"

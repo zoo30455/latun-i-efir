@@ -1,0 +1,11 @@
+{
+ "unlocked_by_default": true,
+ "title": "Древо «Латунь и Эфир»",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "create:brass_ingot"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_tiles.png"
+}

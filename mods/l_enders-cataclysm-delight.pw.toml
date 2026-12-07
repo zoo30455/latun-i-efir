@@ -1,0 +1,13 @@
+name = "L_Ender 's Cataclysm Delight"
+filename = "lendersdelight-1.21.1-1.0.10d.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/a48R8AGk/versions/57Kh7lwK/lendersdelight-1.21.1-1.0.10d.jar"
+hash-format = "sha1"
+hash = "594b0d94dad95f9f7d5e199024fab64c8b083166"
+
+[update]
+[update.modrinth]
+mod-id = "a48R8AGk"
+version = "57Kh7lwK"
