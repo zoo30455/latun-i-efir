@@ -941,6 +941,11 @@ hash = "b16208889a39aba6cbfc6e27e9c44d9867b563e5f65cec356f687eb80086573c"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "6a649f38bea9ed33945199d082dd51c62e87fbb5eac70b3fc6860c08ad557290"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "4dd23a2b7c11b87d7119905eaf9f199237af17ae53870f47d8f3fbfbfab4cc38"
 metafile = true
