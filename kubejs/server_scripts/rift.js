@@ -1,0 +1,467 @@
+// ═══ Разломы: раны мира, которые открываются рядом с игроками, растут и портят землю ═══
+// Предметы и блок — startup_scripts/rift_items.js. Сюжет — СЮЖЕТ.md («Разломы»), квесты — глава «Разломы».
+//
+// • Время от времени в 48–96 блоках от игрока (в обычном мире, не у деревни) открывается разлом:
+//   светящееся Ядро разлома на плачущем обсидиане. Сервер сообщает, в какой стороне.
+// • Уровень разлома (I–V) — по числу разных побеждённых боссов (тот же счёт, что у Ночей Разлома):
+//   0 / 2 / 5 / 9 / 14. Чем сильнее игроки, тем сильнее раны.
+// • Разлом медленно растёт (1 блок радиуса в минуту, пока рядом кто-то есть) до предела уровня
+//   и превращает округу в мёртвую землю: трава → скалк, камень → чернокамень, песок → песок душ,
+//   деревья → мёртвые стволы, листва и цветы исчезают. Из него лезут твари.
+// • Закрыть: ПКМ по ядру Печатью разлома не ниже его уровня. Земля отступает к жизни,
+//   всем рядом — Осколки разлома и опыт. Брошенный разлом так и остаётся мёртвой землёй.
+// • Стрелка разлома (ПКМ) показывает сторону, расстояние и уровень ближайшего разлома.
+//
+// Оператор: /rift list | open [уровень] | close | closeall
+
+let RF = {
+  SPAWN_EVERY: 2400,          // попытка открыть новый разлом (2 мин)
+  GROW_EVERY: 1200,           // рост на 1 блок радиуса (1 мин)
+  MOB_EVERY: 200,
+  SLAIN_STEPS: [0, 2, 5, 9, 14],
+  MAX_ACTIVE: [1, 2, 2, 3, 3],
+  MAX_RADIUS: [10, 14, 18, 24, 30],
+  ROMAN: ['I', 'II', 'III', 'IV', 'V'],
+  MOBS: [
+    ['minecraft:zombie', 'minecraft:skeleton', 'minecraft:spider', 'born_in_chaos_v1:decaying_zombie', 'born_in_chaos_v1:bone_imp'],
+    ['born_in_chaos_v1:barrel_zombie', 'born_in_chaos_v1:dread_hound', 'born_in_chaos_v1:skeleton_thrasher',
+     'block_factorys_bosses:frozen_skeleton', 'block_factorys_bosses:soul_skeleton'],
+    ['born_in_chaos_v1:zombie_bruiser', 'born_in_chaos_v1:nightmare_stalker', 'cataclysm:draugr', 'cataclysm:royal_draugr',
+     'block_factorys_bosses:flaming_skeleton_guard_sword'],
+    ['cataclysm:elite_draugr', 'block_factorys_bosses:soul_knight_wither_skeleton', 'panascraftrpgmod:gargoyle',
+     'panascraftrpgmod:speeder_mutant_zombie'],
+    ['block_factorys_bosses:dragon_guard_sword', 'panascraftrpgmod:stronger_mutant_zombie', 'cataclysm:elite_draugr',
+     'block_factorys_bosses:soul_knight_wither_skeleton'],
+  ],
+  // порча и исцеление земли
+  ROT: {
+    'minecraft:grass_block': 'minecraft:sculk', 'minecraft:dirt': 'minecraft:sculk', 'minecraft:podzol': 'minecraft:sculk',
+    'minecraft:coarse_dirt': 'minecraft:sculk', 'minecraft:mycelium': 'minecraft:sculk', 'minecraft:moss_block': 'minecraft:sculk',
+    'minecraft:rooted_dirt': 'minecraft:sculk', 'minecraft:mud': 'minecraft:sculk', 'minecraft:dirt_path': 'minecraft:sculk',
+    'minecraft:stone': 'minecraft:blackstone', 'minecraft:andesite': 'minecraft:blackstone', 'minecraft:diorite': 'minecraft:blackstone',
+    'minecraft:granite': 'minecraft:blackstone', 'minecraft:tuff': 'minecraft:blackstone', 'minecraft:gravel': 'minecraft:blackstone',
+    'minecraft:sand': 'minecraft:soul_sand', 'minecraft:red_sand': 'minecraft:soul_sand',
+    'minecraft:sandstone': 'minecraft:blackstone', 'minecraft:red_sandstone': 'minecraft:blackstone',
+    'minecraft:snow_block': 'minecraft:soul_sand', 'minecraft:clay': 'minecraft:soul_sand', 'minecraft:terracotta': 'minecraft:blackstone',
+  },
+  HEAL: { 'minecraft:sculk': 'minecraft:grass_block', 'minecraft:blackstone': 'minecraft:stone',
+          'minecraft:soul_sand': 'minecraft:sand', 'minecraft:stripped_dark_oak_log': 'minecraft:oak_log' },
+  DIRS: ['востоке', 'юго-востоке', 'юге', 'юго-западе', 'западе', 'северо-западе', 'севере', 'северо-востоке'],
+}
+
+let RF_BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+let RF_HM = null, RF_HM_TOP = null
+try {
+  let H = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
+  RF_HM = H.MOTION_BLOCKING_NO_LEAVES
+  RF_HM_TOP = H.MOTION_BLOCKING
+} catch (e) { }
+
+let rfSq = v => v * v
+let rfPick = arr => arr[Math.floor(Math.random() * arr.length)]
+let RF_CACHE = null
+
+// ── хранилище ────────────────────────────────────────────────────────
+function rfLoad(server) {
+  if (RF_CACHE) return RF_CACHE
+  let raw = String(server.persistentData.getString('rifts') || '')
+  try { RF_CACHE = raw ? JSON.parse(raw) : [] } catch (e) { RF_CACHE = [] }
+  return RF_CACHE
+}
+function rfSave(server) { server.persistentData.putString('rifts', JSON.stringify(RF_CACHE || [])) }
+
+function rfLevelNow(server) {
+  let raw = String(server.persistentData.getString('bn_slain') || '')
+  let slain = raw ? raw.split(',').length : 0, lvl = 1
+  RF.SLAIN_STEPS.forEach((s, i) => { if (slain >= s) lvl = i + 1 })
+  return lvl
+}
+
+// ── утилиты мира ─────────────────────────────────────────────────────
+function rfLoaded(level, x, z) { try { return level.hasChunk(Math.floor(x) >> 4, Math.floor(z) >> 4) } catch (e) { return false } }
+function rfSurface(level, x, z, top) {
+  let hm = top ? RF_HM_TOP : RF_HM
+  if (!hm) return 64
+  return level.getHeight(hm, Math.floor(x), Math.floor(z))
+}
+function rfDir(fromX, fromZ, toX, toZ) {
+  let a = Math.atan2(toZ - fromZ, toX - fromX)
+  let i = Math.round(a / (Math.PI / 4))
+  return RF.DIRS[((i % 8) + 8) % 8]
+}
+function rfCmd(server, cmd) { server.runCommandSilent('execute in minecraft:overworld run ' + cmd) }
+function rfIsPlant(blk) {
+  let id = String(blk.id)
+  if (id.endsWith('_leaves') || id.indexOf('sapling') >= 0 || id.indexOf('mushroom') >= 0 && id.indexOf('block') < 0 ||
+      id.endsWith('bush') || id.indexOf('grass') >= 0 && id != 'minecraft:grass_block' || id.indexOf('fern') >= 0 ||
+      id == 'minecraft:snow' || id.indexOf('vine') >= 0 || id == 'minecraft:sugar_cane' || id == 'minecraft:pumpkin' ||
+      id == 'minecraft:melon' || id.indexOf('azalea') >= 0 || id == 'minecraft:moss_carpet') return true
+  try { if (blk.hasTag('minecraft:flowers')) return true } catch (e) { }
+  return false
+}
+function rfIsLog(id) { return (id.endsWith('_log') || id.endsWith('_wood')) && id.indexOf('stripped_dark_oak') < 0 }
+
+// Одна колонка: сверху вниз до земли (листва, растения, стволы — по пути), землю и слой под ней — в порчу.
+function rfRotColumn(level, x, z) {
+  if (!rfLoaded(level, x, z)) return
+  let top = rfSurface(level, x, z, true) - 1
+  let ground = 0
+  for (let y = top; y > top - 16; y--) {
+    let blk = level.getBlock(x, y, z)
+    let id = String(blk.id)
+    if (id == 'minecraft:air' || id == 'kubejs:rift_core' || id == 'minecraft:crying_obsidian') { if (ground) return; continue }
+    if (id == 'minecraft:water' || id == 'minecraft:lava') return
+    if (rfIsPlant(blk)) { blk.set('minecraft:air'); continue }
+    if (rfIsLog(id)) { blk.set('minecraft:stripped_dark_oak_log'); continue }
+    let to = RF.ROT[id]
+    if (to) { blk.set(to); ground++; if (ground >= 2) return; continue }
+    if (id == 'minecraft:sculk' || id == 'minecraft:blackstone' || id == 'minecraft:soul_sand') { ground++; if (ground >= 2) return; continue }
+    return  // что-то построенное или необычное — не трогаем
+  }
+}
+function rfHealColumn(level, x, z) {
+  if (!rfLoaded(level, x, z)) return
+  let top = rfSurface(level, x, z, true) - 1
+  for (let y = top; y > top - 16; y--) {
+    let blk = level.getBlock(x, y, z)
+    let id = String(blk.id)
+    let to = RF.HEAL[id]
+    if (to) {
+      // под травой — земля, а не трава
+      if (to == 'minecraft:grass_block' && y < top && String(level.getBlock(x, y + 1, z).id) != 'minecraft:air') to = 'minecraft:dirt'
+      blk.set(to)
+    } else if (id != 'minecraft:air' && id != 'minecraft:stripped_dark_oak_log') {
+      if (y < top - 3) return
+    }
+  }
+}
+// Кольцо (r-1, r] вокруг центра.
+function rfRing(level, rift, r, fn) {
+  for (let dx = -r; dx <= r; dx++) for (let dz = -r; dz <= r; dz++) {
+    let d = Math.sqrt(dx * dx + dz * dz)
+    if (d <= r && d > r - 1) fn(level, rift.x + dx, rift.z + dz)
+  }
+}
+
+// ── сам разрыв: плоская трещина-картинка, всегда повёрнутая к смотрящему, дышит и ширится ──
+function rfVisScale(rift) {
+  let grow = 0.55 + 0.45 * Math.min(1, rift.r / rift.max)
+  let w = (2.2 + 0.3 * rift.lvl) * grow, h = (3.0 + 0.35 * rift.lvl) * (0.75 + 0.25 * grow)
+  w *= 0.85 + Math.random() * 0.3; h *= 0.94 + Math.random() * 0.12
+  return [w, h]
+}
+function rfTransform(w, h) {
+  return `transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[${w.toFixed(2)}f,${h.toFixed(2)}f,0.05f]}`
+}
+function rfVisSpawn(server, rift) {
+  rfCmd(server, `kill @e[type=minecraft:item_display,tag=rift_vis_${rift.id}]`)
+  let s = rfVisScale(rift)
+  rfCmd(server, `summon minecraft:item_display ${rift.x + 0.5} ${rift.y + 0.6} ${rift.z + 0.5} {item:{id:"kubejs:rift_tear",count:1},item_display:"fixed",billboard:"vertical",brightness:{sky:15,block:15},view_range:4f,Tags:["rift_vis","rift_vis_${rift.id}"],${rfTransform(s[0], s[1])}}`)
+  rift.vis = true
+}
+function rfVisPulse(server, rift) {
+  let s = rfVisScale(rift)
+  rfCmd(server, `data merge entity @e[type=minecraft:item_display,tag=rift_vis_${rift.id},limit=1] {start_interpolation:0,interpolation_duration:20,${rfTransform(s[0], s[1])}}`)
+}
+
+// ── открыть разлом ───────────────────────────────────────────────────
+function rfOpen(server, x, z, lvl, announce) {
+  let level = server.overworld()
+  let y = rfSurface(level, x, z, false)
+  let list = rfLoad(server)
+  let seq = server.persistentData.getInt('rift_seq') + 1
+  server.persistentData.putInt('rift_seq', seq)
+  // ядро — невидимая точка внутри разрыва, на высоте груди (y+1); сам разрыв рисует item_display
+  let rift = { id: seq, x: Math.floor(x), y: y + 1, z: Math.floor(z), lvl: lvl, r: 2, max: RF.MAX_RADIUS[lvl - 1], closing: false }
+  level.getBlock(rift.x, y, rift.z).set('minecraft:air')
+  level.getBlock(rift.x, rift.y, rift.z).set('kubejs:rift_core')
+  rfVisSpawn(server, rift)
+  for (let r = 1; r <= 2; r++) rfRing(level, rift, r, rfRotColumn)
+  list.push(rift)
+  rfSave(server)
+  rfCmd(server, `playsound minecraft:entity.warden.emerge hostile @a[x=${rift.x},y=${y},z=${rift.z},distance=..128] ${rift.x} ${y} ${rift.z} 3 0.6`)
+  rfCmd(server, `particle minecraft:sonic_boom ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
+  rfCmd(server, `particle minecraft:flash ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
+  if (announce) {
+    level.getPlayers().forEach(p => {
+      let dist = Math.round(Math.sqrt(rfSq(p.x - rift.x) + rfSq(p.z - rift.z)))
+      if (dist > 400) return
+      p.tell(Text.of(`§5§l✦ Земля стонет.§r§d Где-то на ${rfDir(p.x, p.z, rift.x, rift.z)}, ≈${dist} бл., открылся §5разлом ${RF.ROMAN[lvl - 1]}§d.`))
+      p.tell(Text.of('§7  Пока он открыт — растёт и губит землю. Закрыть его можно Печатью разлома.'))
+    })
+  }
+  return rift
+}
+
+// Подходящее место рядом с игроком.
+function rfFindSpot(server, player) {
+  let level = server.overworld()
+  let list = rfLoad(server)
+  let villagers = []
+  level.getEntities().forEach(e => {
+    let t = String(e.type)
+    if (t.indexOf('villager') >= 0) villagers.push(e)
+  })
+  for (let attempt = 0; attempt < 12; attempt++) {
+    let a = Math.random() * Math.PI * 2, d = 48 + Math.random() * 48
+    let x = Math.floor(player.x + Math.cos(a) * d), z = Math.floor(player.z + Math.sin(a) * d)
+    if (!rfLoaded(level, x, z)) continue
+    let y = rfSurface(level, x, z, false)
+    if (y < level.getSeaLevel() - 2 || y > 200) continue
+    let below = String(level.getBlock(x, y - 1, z).id)
+    if (below.indexOf('water') >= 0 || below.indexOf('lava') >= 0 || below.indexOf('ice') >= 0) continue
+    if (list.some(r => rfSq(r.x - x) + rfSq(r.z - z) < 64 * 64)) continue
+    if (villagers.filter(v => rfSq(v.x - x) + rfSq(v.z - z) < 40 * 40).length >= 3) continue
+    if (level.getPlayers().some(p => rfSq(p.x - x) + rfSq(p.z - z) < 32 * 32)) continue
+    return [x, z]
+  }
+  return null
+}
+
+function rfTrySpawn(server) {
+  let pd = server.persistentData
+  if (pd.getBoolean('rift_off')) return
+  let level = server.overworld()
+  let players = level.getPlayers().filter(p => !p.isSpectator() && !p.isCreative())
+  if (!players.length) return
+  let lvl = rfLevelNow(server)
+  let open = rfLoad(server).filter(r => !r.closing).length
+  if (open >= RF.MAX_ACTIVE[lvl - 1]) return
+  let first = !pd.getBoolean('rift_first')
+  if (first) { if (level.getDayTime() < 24000) return }
+  else if (Math.random() > 0.15 + 0.05 * lvl) return
+  let spot = rfFindSpot(server, rfPick(players))
+  if (!spot) return
+  rfOpen(server, spot[0], spot[1], lvl, true)
+  if (first) {
+    pd.putBoolean('rift_first', true)
+    server.tell(Text.of('§8§o  Ивар в тетради: «Это то, о чём я писал. Рана. Не подходите без Печати — а лучше вовсе без нужды.»'))
+  }
+}
+
+// ── закрыть ──────────────────────────────────────────────────────────
+function rfClose(server, rift, closer) {
+  let level = server.overworld()
+  rift.closing = true
+  if (String(level.getBlock(rift.x, rift.y, rift.z).id) == 'kubejs:rift_core') level.getBlock(rift.x, rift.y, rift.z).set('minecraft:air')
+  // разрыв схлопывается: сжать в нитку за полсекунды, потом убрать
+  rfCmd(server, `data merge entity @e[type=minecraft:item_display,tag=rift_vis_${rift.id},limit=1] {start_interpolation:0,interpolation_duration:10,${rfTransform(0.02, 4.5)}}`)
+  server.scheduleInTicks(12, () => {
+    rfCmd(server, `kill @e[type=minecraft:item_display,tag=rift_vis_${rift.id}]`)
+    rfCmd(server, `particle minecraft:flash ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
+  })
+  rfCmd(server, `kill @e[tag=rift_${rift.id}]`)
+  rfCmd(server, `playsound minecraft:block.beacon.deactivate block @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..64] ${rift.x} ${rift.y} ${rift.z} 2 0.7`)
+  rfCmd(server, `playsound minecraft:block.amethyst_block.resonate block @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..64] ${rift.x} ${rift.y} ${rift.z} 2 1.2`)
+  rfCmd(server, `particle minecraft:end_rod ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0.2 1.5 0.2 0.25 200 force`)
+  if (closer) {
+    level.getPlayers().forEach(p => {
+      if (rfSq(p.x - rift.x) + rfSq(p.z - rift.z) > 48 * 48) return
+      let n = rift.lvl * 2 + Math.floor(Math.random() * (rift.lvl + 1))
+      p.give(Item.of('kubejs:rift_shard', n))
+      p.giveExperiencePoints(150 * rift.lvl)
+      p.tell(Text.of(`§b  Осколки разлома ×${n} и опыт.`))
+    })
+    server.tell(Text.of(`§b§l✦ ${closer.username} закрывает разлом ${RF.ROMAN[rift.lvl - 1]}.§r§b Мёртвая земля отступает.`))
+    server.persistentData.putInt('rift_closed', server.persistentData.getInt('rift_closed') + 1)
+  }
+  rfSave(server)
+}
+
+// event.cancel() в KubeJS сразу выходит из обработчика — поэтому он только в самом конце.
+BlockEvents.rightClicked('kubejs:rift_core', event => {
+  if (String(event.hand).toUpperCase() == 'MAIN_HAND') rfCoreClick(event)
+  event.cancel()
+})
+function rfCoreClick(event) {
+  let player = event.player, server = event.server
+  let b = event.block
+  let rift = rfLoad(server).find(r => !r.closing && r.x == b.x && r.y == b.y && r.z == b.z)
+  if (!rift) {  // ядро без записи (поставлено руками) — заводим запись
+    rift = { id: server.persistentData.getInt('rift_seq') + 1, x: b.x, y: b.y, z: b.z, lvl: rfLevelNow(server), r: 2, closing: false }
+    rift.max = RF.MAX_RADIUS[rift.lvl - 1]
+    server.persistentData.putInt('rift_seq', rift.id)
+    rfVisSpawn(server, rift)
+    rfLoad(server).push(rift); rfSave(server)
+  }
+  let item = player.mainHandItem
+  let id = String(item.id)
+  let need = RF.ROMAN[rift.lvl - 1]
+  if (id.indexOf('kubejs:rift_seal_') != 0) {
+    player.tell(Text.of(`§5Разлом ${need}.§7 Рана мира: дотронуться — как сунуть руку в мороз. Закрыть её можно §dПечатью разлома ${need}§7 или сильнее (ПКМ по сердцу разрыва).`))
+    return
+  }
+  let n = parseInt(id.substring('kubejs:rift_seal_'.length))
+  if (n < rift.lvl) {
+    player.tell(Text.of(`§cПечать ${RF.ROMAN[n - 1]} трескается и не держит — этот разлом уровня ${need}. Нужна Печать ${need} или сильнее.`))
+    server.runCommandSilent(`execute at ${player.username} run playsound minecraft:block.glass.break player ${player.username}`)
+    return
+  }
+  if (!player.isCreative()) item.shrink(1)
+  rfClose(server, rift, player)
+}
+
+// ── Стрелка разлома ──────────────────────────────────────────────────
+ItemEvents.rightClicked('kubejs:rift_compass', event => {
+  let p = event.player, server = event.server
+  if (String(p.level.dimension) != 'minecraft:overworld') { p.setStatusMessage(Text.of('§7Стрелка вертится без толку: разломы — раны нашего мира.')); return }
+  let best = null, bd = 1e18
+  rfLoad(server).forEach(r => {
+    if (r.closing) return
+    let d = rfSq(p.x - r.x) + rfSq(p.z - r.z)
+    if (d < bd) { bd = d; best = r }
+  })
+  if (!best) { p.setStatusMessage(Text.of('§7Стрелка спокойна: открытых разломов нет.')); return }
+  let dist = Math.round(Math.sqrt(bd))
+  p.setStatusMessage(Text.of(`§dРазлом ${RF.ROMAN[best.lvl - 1]}§7 — на ${rfDir(p.x, p.z, best.x, best.z)}, ≈${dist} бл.` +
+    (best.r >= best.max ? ' §8(земля вокруг уже мертва)' : '')))
+  let dx = best.x - p.x, dz = best.z - p.z, len = Math.sqrt(dx * dx + dz * dz) || 1
+  for (let i = 2; i <= 8; i++) {
+    let px = p.x + dx / len * i, pz = p.z + dz / len * i
+    server.runCommandSilent(`execute in minecraft:overworld run particle minecraft:witch ${px.toFixed(2)} ${(p.y + 1.2).toFixed(2)} ${pz.toFixed(2)} 0 0 0 0 2 normal ${p.username}`)
+  }
+  try { p.addItemCooldown(event.item.item, 20) } catch (e) { }
+})
+
+// ── жизнь разломов ───────────────────────────────────────────────────
+ServerEvents.tick(event => {
+  let server = event.server
+  let t = server.tickCount
+  if (t % 20 != 0) return
+  let level = server.overworld()
+  if (t % RF.SPAWN_EVERY == 0) rfTrySpawn(server)
+  let list = rfLoad(server)
+  if (!list.length) return
+  let changed = false
+  let players = level.getPlayers()
+  let mobCount = null
+  list.forEach(rift => {
+    if (!rfLoaded(level, rift.x, rift.z)) return
+    let near = players.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < 96 * 96)
+    if (rift.closing) {  // земля оживает: кольцо за кольцом от края к центру
+      if (t % 40 == 0) {
+        if (rift.r >= 0) { rfRing(level, rift, rift.r, rfHealColumn); rfRing(level, rift, rift.r + 1, rfHealColumn) }
+        rift.r -= 1
+        if (rift.r < 0) rift.done = true
+        changed = true
+      }
+      return
+    }
+    // ядро сломано командой или чем-то ещё — разлом исчез
+    if (String(level.getBlock(rift.x, rift.y, rift.z).id) != 'kubejs:rift_core') { rift.closing = true; changed = true; return }
+    if (!near.length) return
+    // частицы и звук
+    if (!rift.vis) { rfVisSpawn(server, rift); changed = true }
+    rfVisPulse(server, rift)
+    let cx = rift.x + 0.5, cy = rift.y + 0.6, cz = rift.z + 0.5
+    rfCmd(server, `particle minecraft:portal ${cx} ${cy} ${cz} 0.9 1.6 0.9 1.2 60 force`)          // пыль, которую тянет внутрь
+    rfCmd(server, `particle minecraft:reverse_portal ${cx} ${cy} ${cz} 0.15 1.3 0.15 0.02 12 force`)
+    rfCmd(server, `particle minecraft:dragon_breath ${cx} ${cy} ${cz} 0.25 1.4 0.25 0.01 6 force`)
+    if (Math.random() < 0.35) rfCmd(server, `particle minecraft:electric_spark ${cx} ${cy} ${cz} 0.3 1.4 0.3 0.4 10 force`)
+    if (t % 80 == 0) rfCmd(server, `playsound minecraft:block.portal.ambient ambient @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..24] ${cx} ${cy} ${cz} 0.6 0.5`)
+    // кто суётся в разрыв — получает холод пустоты
+    near.forEach(p => {
+      if (rfSq(p.x - cx) + rfSq(p.z - cz) < 2.2 && Math.abs(p.y + 1 - cy) < 2.5 && !p.isCreative())
+      { server.runCommandSilent(`effect give ${p.username} minecraft:darkness 4 0 true`)
+        server.runCommandSilent(`effect give ${p.username} minecraft:slowness 3 2 true`) }
+    })
+    let ra = Math.random() * Math.PI * 2, rr = Math.random() * rift.r
+    let sx = rift.x + Math.cos(ra) * rr, sz = rift.z + Math.sin(ra) * rr
+    rfCmd(server, `particle minecraft:sculk_soul ${sx.toFixed(1)} ${rfSurface(level, sx, sz, false) + 0.3} ${sz.toFixed(1)} 0.3 0.2 0.3 0.02 3`)
+    if (t % 100 == 0) rfCmd(server, `playsound minecraft:entity.warden.heartbeat hostile @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..${rift.r + 12}] ${rift.x} ${rift.y} ${rift.z} 1 0.7`)
+    // рост
+    if (t % RF.GROW_EVERY == 0 && rift.r < rift.max) {
+      rift.r += 1
+      rfRing(level, rift, rift.r, rfRotColumn)
+      changed = true
+      if (rift.r == rift.max) near.forEach(p => p.tell(Text.of('§8Земля вокруг разлома умерла до самого края. Дальше он не пойдёт — но и сам не уйдёт.')))
+    }
+    // твари
+    if (t % RF.MOB_EVERY == 0) {
+      if (!mobCount) {
+        mobCount = {}
+        level.getEntities().forEach(e => {
+          let tags = e.tags
+          if (!tags.contains('rift_mob')) return
+          tags.forEach(tg => { tg = String(tg); if (tg.indexOf('rift_') == 0 && tg != 'rift_mob') mobCount[tg] = (mobCount[tg] || 0) + 1 })
+        })
+      }
+      let tag = 'rift_' + rift.id
+      let close = near.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < 64 * 64)
+      if (close.length && (mobCount[tag] || 0) < 2 + rift.lvl) {
+        let lv = Math.min(5, rift.lvl), pool = RF.MOBS[lv - 1].concat(lv > 1 ? RF.MOBS[lv - 2] : [])
+        let a = Math.random() * Math.PI * 2, d = 2 + Math.random() * Math.max(2, rift.r - 2)
+        let mx = rift.x + 0.5 + Math.cos(a) * d, mz = rift.z + 0.5 + Math.sin(a) * d
+        let my = rfSurface(level, mx, mz, false)
+        rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {PersistenceRequired:1b,Tags:["rift_mob","${tag}"]}`)
+        rfCmd(server, `particle minecraft:reverse_portal ${mx.toFixed(1)} ${my + 1} ${mz.toFixed(1)} 0.3 1 0.3 0.1 30`)
+        mobCount[tag] = (mobCount[tag] || 0) + 1
+      }
+    }
+  })
+  if (list.some(r => r.done)) { RF_CACHE = list.filter(r => !r.done); changed = true }
+  if (changed) rfSave(server)
+})
+
+// ── команды оператора ────────────────────────────────────────────────
+ServerEvents.commandRegistry(event => {
+  let C = event.commands
+  let IntArg = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
+  let list = ctx => {
+    let src = ctx.source, server = src.server
+    let open = rfLoad(server).filter(r => !r.closing)
+    src.sendSystemMessage(Text.of(`§5Разломы: §f${open.length}§7 открыто, уровень новых — §d${RF.ROMAN[rfLevelNow(server) - 1]}§7, закрыто всего: ${server.persistentData.getInt('rift_closed')}` +
+      (server.persistentData.getBoolean('rift_off') ? ' §c(появление выключено)' : '')))
+    open.forEach(r => src.sendSystemMessage(Text.of(`§7  #${r.id} ${RF.ROMAN[r.lvl - 1]} — ${r.x} ${r.y} ${r.z}, радиус ${r.r}/${r.max}`)))
+    return 1
+  }
+  let openAt = (ctx, lvl) => {
+    let src = ctx.source, pos = src.position
+    let r = rfOpen(src.server, Math.floor(pos.x()) + 6, Math.floor(pos.z()), lvl || rfLevelNow(src.server), false)
+    src.sendSystemMessage(Text.of(`§5Разлом ${RF.ROMAN[r.lvl - 1]} открыт: ${r.x} ${r.y} ${r.z}`))
+    return 1
+  }
+  event.register(C.literal('rift').requires(s => s.hasPermission(2))
+    .executes(list)
+    .then(C.literal('list').executes(list))
+    .then(C.literal('on').executes(ctx => { ctx.source.server.persistentData.putBoolean('rift_off', false); return list(ctx) }))
+    .then(C.literal('off').executes(ctx => { ctx.source.server.persistentData.putBoolean('rift_off', true); return list(ctx) }))
+    .then(C.literal('spawn').executes(ctx => {
+      let server = ctx.source.server, p = ctx.source.player
+      let spot = p ? rfFindSpot(server, p) : null
+      if (!spot) { ctx.source.sendSystemMessage(Text.of('§cНе нашлось места (вода, деревня или чанки не загружены).')); return 0 }
+      rfOpen(server, spot[0], spot[1], rfLevelNow(server), true); return 1
+    }))
+    .then(C.literal('open').executes(ctx => openAt(ctx, 0))
+      .then(C.argument('level', IntArg.integer(1, 5)).executes(ctx => openAt(ctx, IntArg.getInteger(ctx, 'level')))))
+    .then(C.literal('grow').executes(ctx => {
+      let server = ctx.source.server, level = server.overworld()
+      rfLoad(server).filter(r => !r.closing).forEach(r => { while (r.r < r.max) { r.r++; rfRing(level, r, r.r, rfRotColumn) } })
+      rfSave(server); return list(ctx)
+    }))
+    .then(C.literal('closeall').executes(ctx => {
+      let server = ctx.source.server
+      rfLoad(server).filter(r => !r.closing).forEach(r => rfClose(server, r, null))
+      return list(ctx)
+    })))
+})
+
+// ── рецепты: каждая Печать — сплав нескольких ветвей (см. СЮЖЕТ.md) ──
+ServerEvents.recipes(event => {
+  const seal = (n, pattern, keys) => event.shaped(Item.of('kubejs:rift_seal_' + n, n == 1 ? 2 : 1), pattern, keys).id('kubejs:rift/seal_' + n)
+  // I: Create + первые заклинания + аметист
+  seal(1, ['ABA', 'CDC', 'ABA'], { A: 'create:andesite_alloy', B: 'irons_spellbooks:arcane_essence', C: 'minecraft:amethyst_shard', D: 'create:brass_ingot' })
+  // II: Mekanism + Ars Nouveau + Сумеречный лес
+  seal(2, ['ABA', 'CSC', 'ABA'], { A: 'mekanism:alloy_infused', B: 'ars_nouveau:source_gem', C: 'twilightforest:naga_scale', S: 'kubejs:rift_shard' })
+  // III: IE + Occultism + Malum + AE2 + рыцарский металл
+  seal(3, ['ABA', 'CSC', 'DED'], { A: 'immersiveengineering:ingot_steel', B: 'occultism:spirit_attuned_gem', C: 'malum:soul_stained_steel_ingot',
+                                   D: 'ae2:fluix_crystal', E: 'twilightforest:knightmetal_ingot', S: 'kubejs:rift_shard' })
+  // IV: Draconic (виверна) + Cataclysm + Aether
+  seal(4, ['ABA', 'CSC', 'ADA'], { A: 'aether:enchanted_gravitite', B: 'draconicevolution:wyvern_core', C: 'cataclysm:ignitium_ingot',
+                                   D: 'twilightforest:fiery_ingot', S: 'kubejs:rift_shard' })
+  // V: Draconic (хаос) + драконья сталь + высшая магия
+  seal(5, ['ABA', 'CSC', 'ADA'], { A: 'iceandfire:dragonsteel_fire_ingot', B: 'draconicevolution:chaotic_core', C: 'irons_spellbooks:legendary_ink',
+                                   D: 'minecraft:nether_star', S: 'kubejs:rift_shard' })
+  event.shaped('kubejs:rift_compass', [' A ', 'BCB', ' D '], { A: 'minecraft:amethyst_shard', B: 'create:brass_ingot', C: 'minecraft:compass',
+                                                                D: 'irons_spellbooks:arcane_essence' }).id('kubejs:rift/compass')
+})

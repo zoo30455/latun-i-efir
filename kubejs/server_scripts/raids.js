@@ -109,7 +109,6 @@ function weighted(table) {
 // ── печати призыва ───────────────────────────────────────────────────
 function useSeal(event, tier) {
   let player = event.player, server = event.server, level = event.level
-  event.cancel()
   let cfg = RAID[tier]
   let pd = server.persistentData
   let key = `tm_raid_cd_${tier}`
@@ -193,9 +192,9 @@ ServerEvents.commandRegistry(event => {
   event.register(root)
 })
 
-ItemEvents.rightClicked('kubejs:raid_seal_1', e => useSeal(e, 1))
-ItemEvents.rightClicked('kubejs:raid_seal_2', e => useSeal(e, 2))
-ItemEvents.rightClicked('kubejs:raid_seal_3', e => useSeal(e, 3))
+ItemEvents.rightClicked('kubejs:raid_seal_1', e => { useSeal(e, 1); e.cancel() })  // cancel() прерывает обработчик — только в конце
+ItemEvents.rightClicked('kubejs:raid_seal_2', e => { useSeal(e, 2); e.cancel() })  // cancel() прерывает обработчик — только в конце
+ItemEvents.rightClicked('kubejs:raid_seal_3', e => { useSeal(e, 3); e.cancel() })  // cancel() прерывает обработчик — только в конце
 
 // ── смерть рейдового босса: добыча каждому участнику ────────────────
 EntityEvents.death(event => {

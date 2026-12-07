@@ -3,5 +3,14 @@
  "item.kubejs.raid_seal_2": "Печать призыва II",
  "item.kubejs.raid_seal_3": "Печать призыва III",
  "item.kubejs.raid_trophy": "Рейдовый трофей",
- "item.kubejs.siege_badge": "Знак защитника"
+ "item.kubejs.siege_badge": "Знак защитника",
+ "block.kubejs.rift_core": "Heart of the Tear",
+ "item.kubejs.rift_shard": "Rift Shard",
+ "item.kubejs.rift_seal_1": "Rift Seal I",
+ "item.kubejs.rift_seal_2": "Rift Seal II",
+ "item.kubejs.rift_seal_3": "Rift Seal III",
+ "item.kubejs.rift_seal_4": "Rift Seal IV",
+ "item.kubejs.rift_seal_5": "Rift Seal V",
+ "item.kubejs.rift_compass": "Rift Needle",
+ "item.kubejs.rift_tear": "Tear in Space"
 }

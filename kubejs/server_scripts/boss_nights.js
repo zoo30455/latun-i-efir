@@ -160,7 +160,8 @@ EntityEvents.death(event => {
   let ent = event.entity
   let id = String(ent.getEncodeId ? ent.getEncodeId() : ent.type)
   if (!BN_ALL[id]) return
-  let src = event.source, killer = src ? src.getEntity() : null
+  let src = event.source, killer = null
+  try { killer = src.player || src.actual } catch (e) { }
   if (!killer || !killer.isPlayer()) return
   let slain = bnSlain(event.server)
   if (slain.indexOf(id) >= 0) return

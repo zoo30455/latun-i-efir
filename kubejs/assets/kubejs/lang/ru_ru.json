@@ -3,5 +3,14 @@
  "item.kubejs.raid_seal_2": "Печать призыва II",
  "item.kubejs.raid_seal_3": "Печать призыва III",
  "item.kubejs.raid_trophy": "Рейдовый трофей",
- "item.kubejs.siege_badge": "Знак защитника"
+ "item.kubejs.siege_badge": "Знак защитника",
+ "block.kubejs.rift_core": "Сердце разрыва",
+ "item.kubejs.rift_shard": "Осколок разлома",
+ "item.kubejs.rift_seal_1": "Печать разлома I",
+ "item.kubejs.rift_seal_2": "Печать разлома II",
+ "item.kubejs.rift_seal_3": "Печать разлома III",
+ "item.kubejs.rift_seal_4": "Печать разлома IV",
+ "item.kubejs.rift_seal_5": "Печать разлома V",
+ "item.kubejs.rift_compass": "Стрелка разлома",
+ "item.kubejs.rift_tear": "Разрыв пространства"
 }

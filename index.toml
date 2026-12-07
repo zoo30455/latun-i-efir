@@ -74,11 +74,47 @@ hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "1afb92c51d0d99ed82a5b562dfbb42517c97207b50d08c4d01faab9f1fb5d582"
+hash = "c34bc5146bc69f8b1a18e89e2f50d89d7e84d859823c570a17aa238265b37552"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ru_ru.json"
-hash = "1afb92c51d0d99ed82a5b562dfbb42517c97207b50d08c4d01faab9f1fb5d582"
+hash = "9ece1876e5210534250c596c6ed36639d707a949f40832f77aeae5ce764987b8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_core.png"
+hash = "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_compass.png"
+hash = "7f96752ac58877f4ba73043799e740779748c729758d0d938eec5fa3f41384cd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_seal_1.png"
+hash = "6f318f46448cc0d11ea19e88b7a8472aa2c8c745ba491c7cee65846d33eca613"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_seal_2.png"
+hash = "3572f39d8dba6de69f1c661c520533e40a313f677ea5189d0fe7787ef240d05c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_seal_3.png"
+hash = "23f9ed2bacfed156eb61659e66bc49632b780ed2ddab45fcfb5d0062a695ea5d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_seal_4.png"
+hash = "50a0b933f7275b9f1e32a72b4c3ab8fc023164bf48545192868840dc6ba6c7fc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_seal_5.png"
+hash = "c6942fe8428196916dda7e519c39651e49de4a0ee93bd6241de6f724134eecaf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_shard.png"
+hash = "924dfaa8b39a9e5bed6f12288d191ede19c613007f7a8079b2070d4234e9c6ef"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rift_tear.png"
+hash = "7dd01b5071651f591696e48202d618eec67c3f1717f299035625b6655bc0fb3c"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/aether_portal.png"
@@ -231,6 +267,10 @@ hash = "410b9cf431dbdbe6a450df578f74d9dae7e896bd59ee310582c90a0d7f08e1ff"
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/raids.png"
 hash = "78084ba4274b388deb53f8aac73a662c275012931f856eb60321997b33d85abb"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts.png"
+hash = "9c448072002908a46cfaa5a61b01a095979e120318b9b476d8169960120afd2d"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/rulers.png"
@@ -438,7 +478,7 @@ hash = "c16e25a0e2f82e4ab16fe0bbbf6276c85d05e37e2fff3112e0baccd81ae636f6"
 
 [[files]]
 file = "kubejs/server_scripts/boss_nights.js"
-hash = "1ef1be50aedf37c4c3aac423998be7e596bcc512a8e1daba3d8d18fafe235f03"
+hash = "09568fb594a96ebce68bf3aa5647bc092d583fd546f6489272e9abe80fe2c660"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -458,7 +498,11 @@ hash = "476fa3f1b6f5c5b260145b36e98a56f60cd02076ec71229d5a1f395817885f7a"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "25d28a0bca42760f16ca183d1e44620be35a75832b8e3057b295ec3122184fb2"
+hash = "fd7f27c9419d63619b14462caf774d72c3abcb3b9a9bdbc9b8f20b1ce394a31d"
+
+[[files]]
+file = "kubejs/server_scripts/rift.js"
+hash = "e5b6b091bb05c4fa697b345fcaadbefac0449684e713dfa4770d304aa4066afb"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
@@ -471,6 +515,10 @@ hash = "ec023ee699649a4c5201968cc6886a9a6fbbecc976393f96b58d774bb0bb1566"
 [[files]]
 file = "kubejs/startup_scripts/raid_items.js"
 hash = "ce91c49222ab9c27da1744af4722c23ec4ede0fe5247ee60872e5db615d5cc5e"
+
+[[files]]
+file = "kubejs/startup_scripts/rift_items.js"
+hash = "de1ad1df723ba077d11d9db7946ad2006f7376cd8fea30bf0b00f05ca40bc5db"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
