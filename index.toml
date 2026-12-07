@@ -429,6 +429,10 @@ file = "kubejs/data/minecraft/worldgen/structure_set/villages.json"
 hash = "c16e25a0e2f82e4ab16fe0bbbf6276c85d05e37e2fff3112e0baccd81ae636f6"
 
 [[files]]
+file = "kubejs/server_scripts/boss_nights.js"
+hash = "33e6ad7f8da6a35dee814659bdc9e21e1671ec3952e96e69595e12b1804fc8f6"
+
+[[files]]
 file = "kubejs/server_scripts/de_integration.js"
 hash = "528599331c42172a485cb8de1d5aef2fd70b2916ed7aefd0b7d5bf5e8fa84ec6"
 
