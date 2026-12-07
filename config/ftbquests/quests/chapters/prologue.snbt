@@ -201,7 +201,6 @@
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
-			hide_until_deps_complete: true
 			id: "1A8CA70950697686"
 			rewards: [
 				{
@@ -253,7 +252,6 @@
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
-			hide_until_deps_complete: true
 			id: "1B0E5E3F2B754BD6"
 			rewards: [
 				{
@@ -292,7 +290,6 @@
 				1B0E5E3F2B754BD6: 0b
 			}
 			dependencies: ["1A8CA70950697686", "1B0E5E3F2B754BD6"]
-			hide_until_deps_complete: true
 			id: "337C21C2523D4AC3"
 			rewards: [
 				{
@@ -328,7 +325,6 @@
 		}
 		{
 			dependencies: ["337C21C2523D4AC3"]
-			hide_until_deps_complete: true
 			id: "163DCFB81AE2516F"
 			rewards: [
 				{
@@ -356,7 +352,6 @@
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
-			hide_until_deps_complete: true
 			id: "31EE4175EC4FC636"
 			optional: true
 			rewards: [
@@ -394,7 +389,6 @@
 		}
 		{
 			dependencies: ["163DCFB81AE2516F"]
-			hide_until_deps_complete: true
 			id: "6013FB04A89C2513"
 			rewards: [
 				{
@@ -422,7 +416,6 @@
 		}
 		{
 			dependencies: ["337C21C2523D4AC3", "1102387B34DA5072"]
-			hide_until_deps_complete: true
 			id: "4EF201F06C62EFAD"
 			rewards: [
 				{
@@ -450,7 +443,6 @@
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
-			hide_until_deps_complete: true
 			id: "10F8EF9547EAF689"
 			rewards: [
 				{
@@ -486,7 +478,6 @@
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
-			hide_until_deps_complete: true
 			id: "59081106F88C1A33"
 			rewards: [
 				{
@@ -514,7 +505,6 @@
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
-			hide_until_deps_complete: true
 			id: "1FE516B9518F0561"
 			optional: true
 			rewards: [
@@ -543,7 +533,6 @@
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
-			hide_until_deps_complete: true
 			id: "15A335F2876137B9"
 			rewards: [
 				{
@@ -579,7 +568,6 @@
 		}
 		{
 			dependencies: ["15A335F2876137B9"]
-			hide_until_deps_complete: true
 			id: "4C3AA8030908A6AE"
 			optional: true
 			rewards: [
@@ -612,7 +600,6 @@
 				163DCFB81AE2516F: 0b
 			}
 			dependencies: ["163DCFB81AE2516F", "59081106F88C1A33", "15A335F2876137B9"]
-			hide_until_deps_complete: true
 			id: "5D7DBF01B05D7436"
 			rewards: [
 				{
@@ -728,7 +715,6 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
-			hide_until_deps_complete: true
 			id: "771D5B573D2C733B"
 			rewards: [
 				{
@@ -756,7 +742,6 @@
 		}
 		{
 			dependencies: ["771D5B573D2C733B"]
-			hide_until_deps_complete: true
 			id: "509E51F9094A4C70"
 			rewards: [
 				{
@@ -792,7 +777,6 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
-			hide_until_deps_complete: true
 			id: "23340AD6DE10AD2A"
 			rewards: [
 				{
@@ -820,7 +804,6 @@
 		}
 		{
 			dependencies: ["23340AD6DE10AD2A"]
-			hide_until_deps_complete: true
 			id: "7C7700518BB40450"
 			optional: true
 			rewards: [
@@ -858,7 +841,6 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
-			hide_until_deps_complete: true
 			id: "38444122823E758B"
 			rewards: [
 				{
@@ -902,7 +884,6 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
-			hide_until_deps_complete: true
 			id: "37A997D37FCB44B7"
 			rewards: [
 				{
@@ -938,7 +919,6 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
-			hide_until_deps_complete: true
 			id: "108A77F26203C180"
 			optional: true
 			rewards: [
@@ -975,7 +955,6 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
-			hide_until_deps_complete: true
 			id: "54934331F60D2328"
 			optional: true
 			rewards: [
@@ -1004,7 +983,6 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
-			hide_until_deps_complete: true
 			id: "102BE7AFB67F0196"
 			optional: true
 			rewards: [
@@ -1029,7 +1007,6 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
-			hide_until_deps_complete: true
 			id: "3F48D5ECC23803CE"
 			rewards: [
 				{
@@ -1073,7 +1050,6 @@
 		}
 		{
 			dependencies: ["3F48D5ECC23803CE"]
-			hide_until_deps_complete: true
 			id: "3D9AF85B558F2537"
 			rewards: [
 				{
@@ -1124,7 +1100,6 @@
 				3D9AF85B558F2537: 0b
 			}
 			dependencies: ["509E51F9094A4C70", "37A997D37FCB44B7", "3D9AF85B558F2537"]
-			hide_until_deps_complete: true
 			id: "6F0E0D0A70ADF920"
 			rewards: [
 				{
@@ -1356,7 +1331,6 @@
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
-			hide_until_deps_complete: true
 			id: "7C9F2519A0582787"
 			rewards: [
 				{
@@ -1380,7 +1354,6 @@
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
-			hide_until_deps_complete: true
 			id: "1A2E438E939D5CB3"
 			optional: true
 			rewards: [
@@ -1409,7 +1382,6 @@
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
-			hide_until_deps_complete: true
 			id: "5890EE4D9EDAD848"
 			rewards: [
 				{
@@ -1441,7 +1413,6 @@
 				5890EE4D9EDAD848: 0b
 			}
 			dependencies: ["7C9F2519A0582787", "5890EE4D9EDAD848"]
-			hide_until_deps_complete: true
 			id: "5C3DE18F8B98D33A"
 			rewards: [
 				{
@@ -1469,7 +1440,6 @@
 		}
 		{
 			dependencies: ["5C3DE18F8B98D33A"]
-			hide_until_deps_complete: true
 			id: "7BB7FE323184C00D"
 			rewards: [
 				{
@@ -1505,7 +1475,6 @@
 		}
 		{
 			dependencies: ["7C9F2519A0582787"]
-			hide_until_deps_complete: true
 			id: "5472D0A918C123FC"
 			rewards: [
 				{
@@ -1541,7 +1510,6 @@
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
-			hide_until_deps_complete: true
 			id: "2DBC5E4BA43BD5F5"
 			optional: true
 			rewards: [
@@ -1570,7 +1538,6 @@
 		}
 		{
 			dependencies: ["5472D0A918C123FC"]
-			hide_until_deps_complete: true
 			id: "1727BBDC5D1410A1"
 			rewards: [
 				{
@@ -1594,7 +1561,6 @@
 		}
 		{
 			dependencies: ["1727BBDC5D1410A1"]
-			hide_until_deps_complete: true
 			id: "3F00CF41C287AE8A"
 			rewards: [
 				{
@@ -1630,7 +1596,6 @@
 		}
 		{
 			dependencies: ["3F00CF41C287AE8A"]
-			hide_until_deps_complete: true
 			id: "43CCD948BD484165"
 			rewards: [
 				{
@@ -1674,7 +1639,6 @@
 		}
 		{
 			dependencies: ["43CCD948BD484165"]
-			hide_until_deps_complete: true
 			id: "15D780C400662830"
 			optional: true
 			rewards: [
@@ -1703,7 +1667,6 @@
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
-			hide_until_deps_complete: true
 			id: "1DB13A8C7463C5FA"
 			rewards: [
 				{
@@ -1731,7 +1694,6 @@
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
-			hide_until_deps_complete: true
 			id: "7F947526F841F379"
 			rewards: [
 				{
@@ -1755,7 +1717,6 @@
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
-			hide_until_deps_complete: true
 			id: "4820333CA4233843"
 			rewards: [
 				{
@@ -1779,7 +1740,6 @@
 		}
 		{
 			dependencies: ["4820333CA4233843", "2BE0AD5769C5F84E"]
-			hide_until_deps_complete: true
 			id: "27923B1048D591F0"
 			optional: true
 			rewards: [
@@ -1808,7 +1768,6 @@
 		}
 		{
 			dependencies: ["4820333CA4233843"]
-			hide_until_deps_complete: true
 			id: "26A57220444A422F"
 			optional: true
 			rewards: [
@@ -1837,7 +1796,6 @@
 				7F947526F841F379: 0b
 			}
 			dependencies: ["7BB7FE323184C00D", "43CCD948BD484165", "7F947526F841F379"]
-			hide_until_deps_complete: true
 			id: "6B8AD86187A3F4A4"
 			rewards: [
 				{

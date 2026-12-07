@@ -1,0 +1,21 @@
+{
+ "entity.oddities.queen_of_orchid": "Королева Орхидей",
+ "item.oddities.queen_of_orchid_spawn_egg": "Яйцо призыва: Королева Орхидей",
+ "item.oddities.blade_of_the_orchid": "Клинок орхидеи",
+ "item.oddities.orchid_mantis_goggle_helmet": "Очки богомола",
+ "item.oddities.orchid_mantis_eye": "Глаз богомола",
+ "item.oddities.orchid_heart": "Сердце орхидеи",
+ "item.oddities.orchid_mantis_boots_boots": "Сапоги богомола",
+ "item.oddities.orchid_queen_carapace": "Панцирь Королевы Орхидей",
+ "item.oddities.blade_of_the_orchid.description_0": "§aПКМ§f — режущая волна",
+ "item.oddities.blade_of_the_orchid.description_1": "§cПерезарядка: 1 секунда",
+ "item.oddities.blade_of_the_orchid.description_2": "§aShift + ПКМ§f — крестовый удар с двумя боковыми волнами",
+ "item.oddities.blade_of_the_orchid.description_3": "§cПерезарядка: 3 секунды",
+ "item.oddities.orchid_mantis_goggle_helmet.description_0": "§a+2,5 блока досягаемости",
+ "item.oddities.orchid_mantis_goggle_helmet.description_1": "§aСкорость атаки ×2",
+ "item.oddities.orchid_mantis_boots_boots.description_0": "§aЗажмите Shift§f на земле, чтобы зарядить прыжок",
+ "item.oddities.orchid_mantis_boots_boots.description_1": "§aОтпустите Shift§f, чтобы взлететь",
+ "item.oddities.orchid_mantis_boots_boots.description_2": "§eНикакого урона от падения",
+ "item.oddities.orchid_mantis_boots_boots.description_3": "§cЧем дольше заряд, тем выше прыжок",
+ "item.oddities.orchid_heart.description_0": "§7Похоже, нужно в §dсвятилище орхидей."
+}

@@ -1,5 +1,5 @@
 lang:ru_ru
-resourcePacks:["vanilla","mod_resources","file/FreshAnimations_v1.11.2_1.20+.zip","file/technomagic-ui","file/ru-modpack-translation","file/ru-thirdparty-gaps","file/ru-capitals"]
+resourcePacks:["vanilla","mod_resources","file/FreshAnimations_v1.11.2_1.20+.zip","file/Excalibur-BossesRise-1.6.zip","file/technomagic-ui","file/ru-modpack-translation","file/ru-thirdparty-gaps","file/ru-capitals"]
 onboardAccessibility:false
 tutorialStep:none
 skipMultiplayerWarning:true

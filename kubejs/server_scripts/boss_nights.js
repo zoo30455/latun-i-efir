@@ -1,8 +1,10 @@
-// ═══ Ночи боссов: каждую ночь к игрокам приходит босс, и с каждой ночью — сильнее ═══
+// ═══ Ночи Разлома: каждую ночь к игрокам приходит босс, и с каждой ночью — сильнее ═══
 //
 // На закате (12300 тиков) к каждому игроку в обычном мире (группе игроков рядом — один босс на всех)
 // выходит босс в 24–32 блоках. Счётчик ночей общий на сервер: ночь N сильнее ночи N-1 —
-// больше здоровья и урона, а с порогов меняется сам набор боссов и их число.
+// больше здоровья и урона, каждые 6 ночей на одного босса больше.
+// По сюжету «Разлом отвечает на вашу силу»: КОГО присылают, зависит от числа разных боссов,
+// которых игроки уже победили (любых, не только ночных). Ярус = min(ярус по ночам, ярус по победам).
 // На рассвете выжившие боссы уходят. За убийство — опыт, растущий с номером ночи.
 //
 // Управление (оператор): /bossnight — статус; on / off; set <ночь>; now — призвать прямо сейчас.
@@ -11,14 +13,30 @@ let BN = {
   START: 12300,           // закат: в кровать ещё не лечь (можно с 12542), так что ночь не проспать
   DAWN: 23000,
   GROUP: 64,              // игроки ближе этого — одна группа, один босс
-  // [с какой ночи, набор боссов]
+  // [с какой ночи, сколько разных боссов надо победить, набор боссов]
   TIERS: [
-    [1,  ['born_in_chaos_v1:dire_hound_leader', 'born_in_chaos_v1:fallen_chaos_knight', 'born_in_chaos_v1:sir_pumpkinhead']],
-    [4,  ['born_in_chaos_v1:lord_pumpkinhead', 'born_in_chaos_v1:supreme_bonescaller', 'born_in_chaos_v1:krampus',
-          'mowziesmobs:ferrous_wroughtnaut']],
-    [8,  ['irons_spellbooks:dead_king', 'mowziesmobs:frostmaw', 'cataclysm:ender_guardian', 'cataclysm:ancient_remnant']],
-    [13, ['cataclysm:ignis', 'cataclysm:netherite_monstrosity', 'cataclysm:maledictus', 'cataclysm:the_harbinger']],
+    [1,  0, ['born_in_chaos_v1:dire_hound_leader', 'born_in_chaos_v1:fallen_chaos_knight', 'born_in_chaos_v1:sir_pumpkinhead',
+             'panascraftrpgmod:ice_bear']],
+    [4,  1, ['born_in_chaos_v1:lord_pumpkinhead', 'born_in_chaos_v1:supreme_bonescaller', 'born_in_chaos_v1:krampus',
+             'mowziesmobs:ferrous_wroughtnaut', 'block_factorys_bosses:yeti', 'block_factorys_bosses:pirate_captain',
+             'panascraftrpgmod:golem_king', 'panascraftrpgmod:pumpking_lord', 'panascraftrpgmod:wendingo']],
+    [8,  3, ['irons_spellbooks:dead_king', 'mowziesmobs:frostmaw', 'cataclysm:ender_guardian', 'cataclysm:ancient_remnant',
+             'block_factorys_bosses:underworld_knight', 'panascraftrpgmod:demon_general', 'panascraftrpgmod:echo_king',
+             'panascraftrpgmod:t_rex', 'panascraftrpgmod:cursed_beast']],
+    [13, 6, ['cataclysm:ignis', 'cataclysm:netherite_monstrosity', 'cataclysm:maledictus', 'cataclysm:the_harbinger',
+             'block_factorys_bosses:infernal_dragon', 'panascraftrpgmod:demonic_king', 'panascraftrpgmod:lava_god',
+             'panascraftrpgmod:void_dragon']],
   ],
+  // кого считаем «настоящим боссом» для прогресса (первая победа над каждым видом)
+  BOSSES: ['twilightforest:naga', 'twilightforest:lich', 'twilightforest:minoshroom', 'twilightforest:hydra',
+           'twilightforest:knight_phantom', 'twilightforest:ur_ghast', 'twilightforest:alpha_yeti', 'twilightforest:snow_queen',
+           'aether:slider', 'aether:valkyrie_queen', 'aether:sun_spirit', 'minecraft:wither', 'minecraft:ender_dragon',
+           'minecraft:elder_guardian', 'minecraft:warden', 'iceandfire:fire_dragon', 'iceandfire:ice_dragon',
+           'iceandfire:lightning_dragon', 'iceandfire:dread_lich', 'mowziesmobs:umvuthi', 'mowziesmobs:sculptor',
+           'cataclysm:the_leviathan', 'cataclysm:scylla', 'block_factorys_bosses:kraken', 'block_factorys_bosses:sandworm',
+           'oddities:queen_of_orchid', 'panascraftrpgmod:ice_lord', 'panascraftrpgmod:furacas',
+           'panascraftrpgmod:the_silence_death', 'panascraftrpgmod:lava_lord', 'panascraftrpgmod:skeleton_god',
+           'panascraftrpgmod:abomination', 'panascraftrpgmod:the_queen_of_the_abyss', 'panascraftrpgmod:the_chaos'],
 }
 
 let bnPick = arr => arr[Math.floor(Math.random() * arr.length)]
@@ -29,11 +47,19 @@ function bnSurface(level, x, z, fallback) {
   if (!BN_HEIGHTMAP) return fallback
   try { return level.getHeight(BN_HEIGHTMAP, Math.floor(x), Math.floor(z)) } catch (e) { return fallback }
 }
-function bnPool(night) {
-  let pool = BN.TIERS[0][1]
-  BN.TIERS.forEach(t => { if (night >= t[0]) pool = t[1] })
-  return pool
+function bnSlain(server) {
+  let raw = String(server.persistentData.getString('bn_slain') || '')
+  return raw ? raw.split(',') : []
 }
+function bnTierIndex(server, night) {
+  let slain = bnSlain(server).length, idx = 0
+  BN.TIERS.forEach((t, i) => { if (night >= t[0] && slain >= t[1]) idx = i })
+  return idx
+}
+function bnPool(server, night) { return BN.TIERS[bnTierIndex(server, night)][2] }
+let BN_ALL = {}
+BN.TIERS.forEach(t => t[2].forEach(id => BN_ALL[id] = true))
+BN.BOSSES.forEach(id => BN_ALL[id] = true)
 // сила ночи: множители к базовым здоровью/урону босса, число боссов, эффекты
 function bnPower(night) {
   return {
@@ -46,13 +72,13 @@ function bnPower(night) {
 function bnName(id) { let s = id.split(':'); return `entity.${s[0]}.${s[1]}` }
 
 function bnSpawnBoss(server, level, night, cx, cy, cz) {
-  let id = bnPick(bnPool(night))
+  let id = bnPick(bnPool(server, night))
   let pw = bnPower(night)
   let ang = Math.random() * Math.PI * 2, r = 24 + Math.random() * 8
   let x = cx + Math.cos(ang) * r, z = cz + Math.sin(ang) * r
   let y = Math.max(bnSurface(level, x, z, cy), cy - 10)
   let dim = String(level.dimension)
-  let name = `[{"text":"Ночь ${night}: ","color":"dark_red","bold":true},{"translate":"${bnName(id)}","color":"gold","bold":false}]`
+  let name = `[{"text":"Ночь Разлома ${night}: ","color":"dark_red","bold":true},{"translate":"${bnName(id)}","color":"gold","bold":false}]`
   server.runCommandSilent(`execute in ${dim} run summon ${id} ${x.toFixed(1)} ${y.toFixed(1)} ${z.toFixed(1)} ` +
     `{PersistenceRequired:1b,Tags:["bn_boss","bn_fresh"],CustomName:'${name}',CustomNameVisible:1b}`)
   let sel = '@e[tag=bn_fresh]'
@@ -84,8 +110,8 @@ function bnStartNight(server, night) {
   let pw = bnPower(night)
   players.forEach(p => {
     server.runCommandSilent(`title ${p.username} times 10 60 20`)
-    server.runCommandSilent(`title ${p.username} subtitle {"text":"Босс уже идёт. С каждой ночью они сильнее.","color":"gray"}`)
-    server.runCommandSilent(`title ${p.username} title {"text":"Ночь ${night}","color":"dark_red","bold":true}`)
+    server.runCommandSilent(`title ${p.username} subtitle {"text":"Разлом отвечает на вашу силу. Кто-то уже идёт.","color":"gray"}`)
+    server.runCommandSilent(`title ${p.username} title {"text":"Ночь Разлома ${night}","color":"dark_red","bold":true}`)
   })
   // боссы уходят на ближайшем рассвете (23000), даже если ночь проспали и время перескочило
   let dt = level.getDayTime(), d = Math.floor(dt / 24000)
@@ -95,7 +121,7 @@ function bnStartNight(server, night) {
     anchors.forEach(a => {
       for (let i = 0; i < pw.count; i++) {
         let b = bnSpawnBoss(server, level, night, a.x, a.y, a.z)
-        server.tell(Text.of(`§4☠ Ночь ${night}.§c К ${a.username} идёт босс`).append(Text.translate(bnName(b.id)).gold())
+        server.tell(Text.of(`§4☠ Ночь Разлома ${night}.§c К ${a.username} идёт `).append(Text.translate(bnName(b.id)).gold())
           .append(Text.of(b.hp ? `§7 (${b.hp} ед. здоровья)` : '')))
       }
     })
@@ -125,8 +151,22 @@ ServerEvents.tick(event => {
     server.getAllLevels().forEach(lv => lv.getEntities().forEach(e => {
       if (e.tags.contains('bn_boss') && !e.tags.contains('bn_stay')) { e.discard(); gone++ }
     }))
-    if (gone) server.tell(Text.of(`§eРассвет. Боссы этой ночи отступили во тьму (${gone}).`))
+    if (gone) server.tell(Text.of(`§eРассвет. Гости Разлома отступили в трещины (${gone}).`))
   }
+})
+
+// прогресс «силы»: первая победа игроков над каждым видом босса
+EntityEvents.death(event => {
+  let ent = event.entity
+  let id = String(ent.getEncodeId ? ent.getEncodeId() : ent.type)
+  if (!BN_ALL[id]) return
+  let src = event.source, killer = src ? src.getEntity() : null
+  if (!killer || !killer.isPlayer()) return
+  let slain = bnSlain(event.server)
+  if (slain.indexOf(id) >= 0) return
+  slain.push(id)
+  event.server.persistentData.putString('bn_slain', slain.join(','))
+    event.server.tell(Text.of(`§5Разлом запомнил вашу победу.§7 Повержено разных боссов: §e${slain.length}`))
 })
 
 EntityEvents.death(event => {
@@ -146,8 +186,8 @@ ServerEvents.commandRegistry(event => {
   let status = ctx => {
     let pd = ctx.source.server.persistentData
     let n = pd.getInt('bn_night'), pw = bnPower(n + 1)
-    ctx.source.sendSystemMessage(Text.of(`§6Ночи боссов: ${pd.getBoolean('bn_off') ? '§cвыключены' : '§aвключены'}§6. ` +
-      `Прошло ночей: §e${n}§6. Следующая — ночь §e${n + 1}§6: здоровье +${Math.round(pw.hp * 100)}%, урон +${Math.round(pw.dmg * 100)}%, боссов: ${pw.count}.`))
+    ctx.source.sendSystemMessage(Text.of(`§6Ночи Разлома: ${pd.getBoolean('bn_off') ? '§cвыключены' : '§aвключены'}§6. ` +
+      `Прошло ночей: §e${n}§6, повержено разных боссов: §e${bnSlain(ctx.source.server).length}§6. Следующая — ночь §e${n + 1}§6: ярус ${bnTierIndex(ctx.source.server, n + 1) + 1}/4, здоровье +${Math.round(pw.hp * 100)}%, урон +${Math.round(pw.dmg * 100)}%, боссов: ${pw.count}.`))
     return 1
   }
   event.register(C.literal('bossnight').requires(s => s.hasPermission(2))

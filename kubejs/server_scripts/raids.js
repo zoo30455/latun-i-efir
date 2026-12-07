@@ -14,12 +14,15 @@ let RAID = {
   // день = 24000 тиков (20 минут игры)
   1: { cd: 3, hp: 1.0, guard: 3, affixes: 1, effects: [['minecraft:strength', 0]], trophies: [1, 1], rolls: 2, rare: 0.05,
        bosses: [['mowziesmobs:ferrous_wroughtnaut', 450], ['born_in_chaos_v1:lord_pumpkinhead', 420],
-                ['born_in_chaos_v1:supreme_bonescaller', 400], ['born_in_chaos_v1:krampus', 450]] },
+                ['born_in_chaos_v1:supreme_bonescaller', 400], ['born_in_chaos_v1:krampus', 450],
+                ['block_factorys_bosses:yeti', 500], ['panascraftrpgmod:golem_king', 450], ['panascraftrpgmod:pumpking_lord', 450]] },
   2: { cd: 5, hp: 1.0, guard: 4, affixes: 2, effects: [['minecraft:strength', 0], ['minecraft:resistance', 0]], trophies: [2, 3], rolls: 3, rare: 0.07,
        bosses: [['irons_spellbooks:dead_king', 900], ['mowziesmobs:umvuthi', 900],
-                ['mowziesmobs:frostmaw', 900], ['cataclysm:ender_guardian', 1000]] },
+                ['mowziesmobs:frostmaw', 900], ['cataclysm:ender_guardian', 1000],
+                ['block_factorys_bosses:underworld_knight', 1000], ['panascraftrpgmod:demon_general', 900], ['panascraftrpgmod:echo_king', 900]] },
   3: { cd: 7, hp: 1.0, guard: 5, affixes: 2, effects: [['minecraft:strength', 1], ['minecraft:resistance', 0]], trophies: [3, 5], rolls: 4, rare: 0.10,
-       bosses: [['cataclysm:ignis', 1600], ['cataclysm:netherite_monstrosity', 1800], ['cataclysm:maledictus', 1500]] },
+       bosses: [['cataclysm:ignis', 1600], ['cataclysm:netherite_monstrosity', 1800], ['cataclysm:maledictus', 1500],
+                ['block_factorys_bosses:infernal_dragon', 1800], ['panascraftrpgmod:demonic_king', 1700], ['panascraftrpgmod:lava_god', 1700]] },
 }
 
 // Черты рейдового босса.
@@ -55,9 +58,13 @@ let SIEGE_POOL = [
   ['minecraft:zombie', 'minecraft:husk', 'minecraft:skeleton', 'minecraft:spider',
    'born_in_chaos_v1:decaying_zombie', 'born_in_chaos_v1:bone_imp'],
   ['born_in_chaos_v1:barrel_zombie', 'born_in_chaos_v1:zombie_lumberjack', 'born_in_chaos_v1:skeleton_thrasher',
-   'born_in_chaos_v1:dread_hound', 'born_in_chaos_v1:zombie_clown', 'born_in_chaos_v1:decrepit_skeleton'],
+   'born_in_chaos_v1:dread_hound', 'born_in_chaos_v1:zombie_clown', 'born_in_chaos_v1:decrepit_skeleton',
+   'block_factorys_bosses:crossbow_pirate', 'block_factorys_bosses:pirate_rook', 'block_factorys_bosses:frozen_skeleton',
+   'panascraftrpgmod:skeleton_wolf'],
   ['born_in_chaos_v1:zombie_bruiser', 'born_in_chaos_v1:nightmare_stalker', 'cataclysm:draugr',
-   'cataclysm:royal_draugr', 'cataclysm:elite_draugr'],
+   'cataclysm:royal_draugr', 'cataclysm:elite_draugr',
+   'block_factorys_bosses:flaming_skeleton_guard_sword', 'block_factorys_bosses:flaming_skeleton_guard_fireball',
+   'block_factorys_bosses:soul_knight_wither_skeleton', 'panascraftrpgmod:gargoyle', 'panascraftrpgmod:speeder_mutant_zombie'],
 ]
 let SIEGE_LEADER = ['born_in_chaos_v1:barrel_zombie', 'born_in_chaos_v1:zombie_bruiser', 'born_in_chaos_v1:dire_hound_leader']
 

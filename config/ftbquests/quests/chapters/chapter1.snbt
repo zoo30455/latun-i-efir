@@ -166,6 +166,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:writable_book"
 			}
@@ -205,6 +206,7 @@
 		}
 		{
 			dependencies: ["1EABF1D3332E42B9"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:white_bed"
 			}
@@ -249,6 +251,7 @@
 		}
 		{
 			dependencies: ["1797064144D22C8B"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:rotten_flesh"
 			}
@@ -288,6 +291,7 @@
 		}
 		{
 			dependencies: ["64ECB80B9F1B45BA"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:clock"
 			}
@@ -319,7 +323,7 @@
 		}
 		{
 			dependencies: ["30F6934907F23D80"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:wheat"
 			}
@@ -354,7 +358,7 @@
 		}
 		{
 			dependencies: ["30F6934907F23D80"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:lapis_lazuli"
 			}
@@ -389,7 +393,7 @@
 				4BA064D4F9C03312: 0b
 			}
 			dependencies: ["75E43106A78B6E2B", "4BA064D4F9C03312"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:redstone"
 			}
@@ -429,6 +433,7 @@
 		}
 		{
 			dependencies: ["64ECB80B9F1B45BA"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:iron_pickaxe"
 			}
@@ -464,6 +469,7 @@
 		}
 		{
 			dependencies: ["11188964EAA5ECA4"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:map"
 			}
@@ -496,7 +502,7 @@
 		}
 		{
 			dependencies: ["4BBC275767663213"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:trial_key"
 			}
@@ -529,7 +535,7 @@
 		}
 		{
 			dependencies: ["1308CF73DD2C6D4F"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:glowstone"
 			}
@@ -562,7 +568,7 @@
 		}
 		{
 			dependencies: ["4146EB36ABA044E2"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:chest"
 			}
@@ -618,6 +624,7 @@
 		}
 		{
 			dependencies: ["11188964EAA5ECA4"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:bell"
 			}
@@ -650,6 +657,7 @@
 		}
 		{
 			dependencies: ["3A059F5072A81892"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:fishing_rod"
 			}
@@ -676,7 +684,7 @@
 		}
 		{
 			dependencies: ["131ADD9C90503DC9"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:rotten_flesh"
 			}
@@ -710,7 +718,7 @@
 		}
 		{
 			dependencies: ["42F15D1422E5A9CC"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:cod"
 			}
@@ -748,7 +756,7 @@
 		}
 		{
 			dependencies: ["23854F8EBF32DC30"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:fishing_rod"
 			}
@@ -796,6 +804,7 @@
 		}
 		{
 			dependencies: ["3A059F5072A81892"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:emerald"
 			}
@@ -837,6 +846,7 @@
 		}
 		{
 			dependencies: ["21EB77A81EA67796"]
+			hide_details_until_startable: true
 			icon: {
 				id: "farmersdelight:cabbage"
 			}
@@ -874,7 +884,7 @@
 		}
 		{
 			dependencies: ["34ECFF1D11820650"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "ars_nouveau:sourceberry_bush"
 			}
@@ -911,7 +921,7 @@
 		}
 		{
 			dependencies: ["2E810125655DD658"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:carved_pumpkin"
 			}
@@ -945,7 +955,7 @@
 		}
 		{
 			dependencies: ["47B56388192333B7"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "mysticalagriculture:inferium_essence"
 			}
@@ -990,6 +1000,7 @@
 		}
 		{
 			dependencies: ["21EB77A81EA67796"]
+			hide_details_until_startable: true
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1059,7 +1070,6 @@
 		}
 		{
 			dependencies: ["6BA070D0F8A69CE9"]
-			hide_until_deps_complete: true
 			id: "1DE4F41122B36A68"
 			rewards: [
 				{
@@ -1096,7 +1106,6 @@
 		}
 		{
 			dependencies: ["1DE4F41122B36A68"]
-			hide_until_deps_complete: true
 			id: "18D9EEB3C319DA73"
 			rewards: [
 				{
@@ -1143,7 +1152,6 @@
 		}
 		{
 			dependencies: ["1DE4F41122B36A68"]
-			hide_until_deps_complete: true
 			id: "78EE3BF47C019D94"
 			rewards: [
 				{
@@ -1171,7 +1179,6 @@
 		}
 		{
 			dependencies: ["18D9EEB3C319DA73"]
-			hide_until_deps_complete: true
 			id: "45CBDA695C9B0774"
 			rewards: [
 				{
@@ -1215,7 +1222,6 @@
 		}
 		{
 			dependencies: ["45CBDA695C9B0774"]
-			hide_until_deps_complete: true
 			id: "44BE951130151244"
 			rewards: [
 				{
@@ -1243,7 +1249,6 @@
 		}
 		{
 			dependencies: ["44BE951130151244"]
-			hide_until_deps_complete: true
 			id: "5340D4D4B89E6358"
 			optional: true
 			rewards: [
@@ -1281,7 +1286,6 @@
 		}
 		{
 			dependencies: ["44BE951130151244"]
-			hide_until_deps_complete: true
 			id: "3D5A75C2399DE8E1"
 			rewards: [
 				{
@@ -1334,7 +1338,6 @@
 		}
 		{
 			dependencies: ["3D5A75C2399DE8E1"]
-			hide_until_deps_complete: true
 			id: "726F021B5189332A"
 			rewards: [
 				{
@@ -1363,7 +1366,6 @@
 		}
 		{
 			dependencies: ["44BE951130151244"]
-			hide_until_deps_complete: true
 			id: "7DE52EDB91B1596E"
 			rewards: [
 				{
@@ -1394,7 +1396,6 @@
 				7DE52EDB91B1596E: 0b
 			}
 			dependencies: ["7DE52EDB91B1596E", "726F021B5189332A"]
-			hide_until_deps_complete: true
 			id: "662F8B6B179BB7C7"
 			rewards: [
 				{
@@ -1440,7 +1441,6 @@
 		}
 		{
 			dependencies: ["662F8B6B179BB7C7"]
-			hide_until_deps_complete: true
 			id: "1F42276BC59E8C05"
 			rewards: [
 				{
@@ -1468,7 +1468,6 @@
 		}
 		{
 			dependencies: ["662F8B6B179BB7C7"]
-			hide_until_deps_complete: true
 			id: "3ADE988731600014"
 			rewards: [
 				{
@@ -1497,7 +1496,6 @@
 		}
 		{
 			dependencies: ["18D9EEB3C319DA73"]
-			hide_until_deps_complete: true
 			id: "1DAB513CBB99526E"
 			rewards: [
 				{
@@ -1526,7 +1524,6 @@
 		}
 		{
 			dependencies: ["44BE951130151244"]
-			hide_until_deps_complete: true
 			id: "15066C1FCAE32A8E"
 			rewards: [
 				{
@@ -1565,7 +1562,6 @@
 				1DAB513CBB99526E: 0b
 			}
 			dependencies: ["3D5A75C2399DE8E1", "1DAB513CBB99526E"]
-			hide_until_deps_complete: true
 			id: "40E18D7D2509FCAA"
 			rewards: [
 				{
@@ -1605,7 +1601,6 @@
 				40E18D7D2509FCAA: 0b
 			}
 			dependencies: ["40E18D7D2509FCAA", "3ADE988731600014", "15066C1FCAE32A8E"]
-			hide_until_deps_complete: true
 			id: "7E8E9C80B8CE7901"
 			rewards: [
 				{
@@ -1647,7 +1642,6 @@
 		}
 		{
 			dependencies: ["7E8E9C80B8CE7901"]
-			hide_until_deps_complete: true
 			id: "179200577BAF0A11"
 			rewards: [
 				{
@@ -1679,7 +1673,6 @@
 				1DAB513CBB99526E: 0b
 			}
 			dependencies: ["726F021B5189332A", "1DAB513CBB99526E"]
-			hide_until_deps_complete: true
 			id: "1AD20BDED77E4697"
 			rewards: [
 				{
@@ -1726,7 +1719,6 @@
 		}
 		{
 			dependencies: ["179200577BAF0A11"]
-			hide_until_deps_complete: true
 			id: "231D010FB700E9B1"
 			rewards: [
 				{
@@ -1757,7 +1749,6 @@
 				1AD20BDED77E4697: 0b
 			}
 			dependencies: ["179200577BAF0A11", "1AD20BDED77E4697"]
-			hide_until_deps_complete: true
 			id: "1FEEA1845B19D3FA"
 			rewards: [
 				{
@@ -1797,7 +1788,6 @@
 				231D010FB700E9B1: 0b
 			}
 			dependencies: ["1FEEA1845B19D3FA", "231D010FB700E9B1", "1F42276BC59E8C05"]
-			hide_until_deps_complete: true
 			id: "7D522FF1E245A967"
 			rewards: [
 				{
@@ -1852,7 +1842,6 @@
 		}
 		{
 			dependencies: ["77353353E122995B"]
-			hide_until_deps_complete: true
 			id: "1102387B34DA5072"
 			rewards: [
 				{
@@ -1880,7 +1869,6 @@
 		}
 		{
 			dependencies: ["77353353E122995B"]
-			hide_until_deps_complete: true
 			id: "738BC850DF265764"
 			rewards: [
 				{
@@ -1911,7 +1899,6 @@
 				738BC850DF265764: 0b
 			}
 			dependencies: ["1102387B34DA5072", "738BC850DF265764"]
-			hide_until_deps_complete: true
 			id: "1AA2F8018F442A14"
 			rewards: [
 				{
@@ -1947,7 +1934,6 @@
 		}
 		{
 			dependencies: ["1AA2F8018F442A14"]
-			hide_until_deps_complete: true
 			id: "1D4FDDF63E84D8FD"
 			rewards: [
 				{
@@ -1971,7 +1957,6 @@
 		}
 		{
 			dependencies: ["77353353E122995B"]
-			hide_until_deps_complete: true
 			id: "6B1C17CC6F76555D"
 			rewards: [
 				{
@@ -2000,7 +1985,6 @@
 		}
 		{
 			dependencies: ["6B1C17CC6F76555D"]
-			hide_until_deps_complete: true
 			id: "17CF1C4B1B39A4D0"
 			rewards: [
 				{
@@ -2037,7 +2021,6 @@
 		}
 		{
 			dependencies: ["6B1C17CC6F76555D"]
-			hide_until_deps_complete: true
 			id: "735D36E49E8E0CAA"
 			rewards: [
 				{
@@ -2066,7 +2049,6 @@
 		}
 		{
 			dependencies: ["17CF1C4B1B39A4D0"]
-			hide_until_deps_complete: true
 			id: "1BF55C844110EF49"
 			rewards: [
 				{
@@ -2094,7 +2076,6 @@
 		}
 		{
 			dependencies: ["1BF55C844110EF49"]
-			hide_until_deps_complete: true
 			id: "34C03ED12C342702"
 			rewards: [
 				{
@@ -2130,7 +2111,6 @@
 		}
 		{
 			dependencies: ["34C03ED12C342702"]
-			hide_until_deps_complete: true
 			id: "1E3EA965F77CAEAE"
 			rewards: [
 				{
@@ -2166,7 +2146,6 @@
 		}
 		{
 			dependencies: ["1AA2F8018F442A14"]
-			hide_until_deps_complete: true
 			id: "40D68AE2ED7173F1"
 			rewards: [
 				{
@@ -2194,7 +2173,6 @@
 		}
 		{
 			dependencies: ["1E3EA965F77CAEAE"]
-			hide_until_deps_complete: true
 			id: "24A1DF76092DDEDE"
 			rewards: [
 				{
@@ -2225,7 +2203,6 @@
 				17CF1C4B1B39A4D0: 0b
 			}
 			dependencies: ["24A1DF76092DDEDE", "17CF1C4B1B39A4D0"]
-			hide_until_deps_complete: true
 			id: "611E2DBEE2EC84A7"
 			rewards: [
 				{
@@ -2254,7 +2231,6 @@
 		}
 		{
 			dependencies: ["1E3EA965F77CAEAE"]
-			hide_until_deps_complete: true
 			id: "695ADCC0BB0D868B"
 			rewards: [
 				{
@@ -2286,7 +2262,6 @@
 				735D36E49E8E0CAA: 0b
 			}
 			dependencies: ["695ADCC0BB0D868B", "24A1DF76092DDEDE", "735D36E49E8E0CAA"]
-			hide_until_deps_complete: true
 			id: "7E84FAA0F6E84DE0"
 			rewards: [
 				{
@@ -2314,7 +2289,6 @@
 		}
 		{
 			dependencies: ["1D4FDDF63E84D8FD"]
-			hide_until_deps_complete: true
 			id: "3ECF1BA088DA8689"
 			optional: true
 			rewards: [
@@ -2343,7 +2317,6 @@
 		}
 		{
 			dependencies: ["1102387B34DA5072"]
-			hide_until_deps_complete: true
 			id: "2A1686C9766026C8"
 			optional: true
 			rewards: [
@@ -2375,7 +2348,6 @@
 				2A1686C9766026C8: 0b
 			}
 			dependencies: ["2A1686C9766026C8", "611E2DBEE2EC84A7"]
-			hide_until_deps_complete: true
 			id: "543B11C0E766D30A"
 			optional: true
 			rewards: [
@@ -2410,7 +2382,6 @@
 				40D68AE2ED7173F1: 0b
 			}
 			dependencies: ["7E84FAA0F6E84DE0", "40D68AE2ED7173F1"]
-			hide_until_deps_complete: true
 			id: "1DD049ED85F2AC28"
 			rewards: [
 				{
@@ -2439,6 +2410,7 @@
 		}
 		{
 			dependencies: ["235B8E262CBB2F75"]
+			hide_details_until_startable: true
 			icon: {
 				id: "create:water_wheel"
 			}
@@ -2473,6 +2445,7 @@
 		}
 		{
 			dependencies: ["412851024D41D1A3"]
+			hide_details_until_startable: true
 			icon: {
 				id: "irons_spellbooks:inscription_table"
 			}
@@ -2516,6 +2489,7 @@
 		}
 		{
 			dependencies: ["2BE8CA49F14256C3"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:skeleton_skull"
 			}
@@ -2549,6 +2523,7 @@
 		}
 		{
 			dependencies: ["3366A471D1FC4527"]
+			hide_details_until_startable: true
 			icon: {
 				id: "occultism:chalk_white"
 			}
@@ -2582,7 +2557,7 @@
 		}
 		{
 			dependencies: ["11B5E85DACD99049"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:bone"
 			}
@@ -2620,7 +2595,7 @@
 		}
 		{
 			dependencies: ["4403A8F90C624A25"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "malum:sacred_spirit"
 			}
@@ -2668,7 +2643,7 @@
 		}
 		{
 			dependencies: ["4DE92FF4630A473D"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:totem_of_undying"
 			}
@@ -2708,6 +2683,7 @@
 		}
 		{
 			dependencies: ["3366A471D1FC4527"]
+			hide_details_until_startable: true
 			icon: {
 				id: "occultism:dictionary_of_spirits"
 			}
@@ -2778,7 +2754,6 @@
 		}
 		{
 			dependencies: ["2A3E1FEB832CCACA"]
-			hide_until_deps_complete: true
 			id: "484B70BE33FE2864"
 			rewards: [
 				{
@@ -2807,7 +2782,6 @@
 		}
 		{
 			dependencies: ["484B70BE33FE2864"]
-			hide_until_deps_complete: true
 			id: "11E062F8961D1BA0"
 			rewards: [
 				{
@@ -2844,7 +2818,6 @@
 		}
 		{
 			dependencies: ["11E062F8961D1BA0"]
-			hide_until_deps_complete: true
 			id: "7823D2C4F7C959FD"
 			rewards: [
 				{
@@ -2872,7 +2845,6 @@
 		}
 		{
 			dependencies: ["11E062F8961D1BA0"]
-			hide_until_deps_complete: true
 			id: "5D40DB2102590CFC"
 			rewards: [
 				{
@@ -2917,7 +2889,6 @@
 		}
 		{
 			dependencies: ["5D40DB2102590CFC"]
-			hide_until_deps_complete: true
 			id: "2BE0AD5769C5F84E"
 			rewards: [
 				{
@@ -2945,7 +2916,6 @@
 		}
 		{
 			dependencies: ["2BE0AD5769C5F84E"]
-			hide_until_deps_complete: true
 			id: "56C47DD03C965413"
 			rewards: [
 				{
@@ -2974,7 +2944,6 @@
 		}
 		{
 			dependencies: ["56C47DD03C965413"]
-			hide_until_deps_complete: true
 			id: "5F592056B84AC207"
 			rewards: [
 				{
@@ -3002,7 +2971,6 @@
 		}
 		{
 			dependencies: ["5F592056B84AC207"]
-			hide_until_deps_complete: true
 			id: "24D89338D2D66A58"
 			rewards: [
 				{
@@ -3039,7 +3007,6 @@
 		}
 		{
 			dependencies: ["5F592056B84AC207"]
-			hide_until_deps_complete: true
 			id: "526B23A72F514E19"
 			rewards: [
 				{
@@ -3076,7 +3043,6 @@
 		}
 		{
 			dependencies: ["5F592056B84AC207"]
-			hide_until_deps_complete: true
 			id: "145CAE387FCCD925"
 			optional: true
 			rewards: [
@@ -3105,7 +3071,6 @@
 		}
 		{
 			dependencies: ["56C47DD03C965413"]
-			hide_until_deps_complete: true
 			id: "22638AE412843309"
 			rewards: [
 				{
@@ -3133,7 +3098,6 @@
 		}
 		{
 			dependencies: ["22638AE412843309"]
-			hide_until_deps_complete: true
 			id: "34A53D77405D7291"
 			rewards: [
 				{
@@ -3161,7 +3125,6 @@
 		}
 		{
 			dependencies: ["22638AE412843309"]
-			hide_until_deps_complete: true
 			id: "7B4EE631F6E01D58"
 			rewards: [
 				{
@@ -3197,7 +3160,6 @@
 		}
 		{
 			dependencies: ["34A53D77405D7291"]
-			hide_until_deps_complete: true
 			id: "5E3F9B8D47711E0E"
 			optional: true
 			rewards: [
@@ -3237,7 +3199,6 @@
 				24D89338D2D66A58: 0b
 			}
 			dependencies: ["526B23A72F514E19", "24D89338D2D66A58"]
-			hide_until_deps_complete: true
 			id: "1D7DCA55FAE09172"
 			rewards: [
 				{
@@ -3266,7 +3227,6 @@
 		}
 		{
 			dependencies: ["5E3F9B8D47711E0E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultengineering:chalk_copper"
 			}
@@ -3302,7 +3262,6 @@
 		}
 		{
 			dependencies: ["3918CC73FB8C8019"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultengineering:mechanical_upgrade_djinni"
 			}
@@ -3338,7 +3297,6 @@
 		}
 		{
 			dependencies: ["6D08FD16BE83B3F4"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultengineering:otherworld_detector"
 			}
@@ -3374,7 +3332,6 @@
 		}
 		{
 			dependencies: ["43BB0EA988EE927F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultengineering:phlogiston"
 			}
@@ -3410,7 +3367,6 @@
 		}
 		{
 			dependencies: ["12811B4F92AB6238"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultengineering:silver_phlogistate"
 			}
@@ -3446,7 +3402,6 @@
 		}
 		{
 			dependencies: ["47E56E5D24107B51"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultengineering:spirit_solution_bucket"
 			}
@@ -3482,7 +3437,6 @@
 		}
 		{
 			dependencies: ["188D73068D8824FD"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultengineering:sterling_silver_ingot"
 			}
@@ -3518,7 +3472,6 @@
 		}
 		{
 			dependencies: ["424B0DB992582D27"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:book_of_binding_bound_foliot"
 			}
@@ -3554,7 +3507,6 @@
 		}
 		{
 			dependencies: ["31E4B2E322F733B0"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:crafter"
 			}
@@ -3590,7 +3542,6 @@
 		}
 		{
 			dependencies: ["57E37AB482FA35B6"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:book_of_calling_djinni_manage_machine"
 			}
@@ -3626,7 +3577,6 @@
 		}
 		{
 			dependencies: ["3FC6A86671F24EB8"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:chiseled_bookshelf"
 			}
@@ -3662,7 +3612,6 @@
 		}
 		{
 			dependencies: ["24E579C0559B6A5E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:brush"
 			}
@@ -3698,7 +3647,6 @@
 		}
 		{
 			dependencies: ["1862AB3B4BB6633F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:large_candle"
 			}
@@ -3734,7 +3682,6 @@
 		}
 		{
 			dependencies: ["1535D6CFA897B0EE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_gold"
 			}
@@ -3770,7 +3717,6 @@
 		}
 		{
 			dependencies: ["269AFEA99DC42554"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:demons_dream_essence"
 			}
@@ -3806,7 +3752,6 @@
 		}
 		{
 			dependencies: ["3DFF446FB5DBF757"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:otherworld_sapling_natural"
 			}
@@ -3842,7 +3787,6 @@
 		}
 		{
 			dependencies: ["36D02FC679621B6E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:pentacle_summon"
 			}
@@ -3878,7 +3822,6 @@
 		}
 		{
 			dependencies: ["197682CD0AFCEE73"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:gray_dye"
 			}
@@ -3914,7 +3857,6 @@
 		}
 		{
 			dependencies: ["259742E5CF4B57DB"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:datura"
 			}
@@ -3950,7 +3892,6 @@
 		}
 		{
 			dependencies: ["44601F0C299D7465"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:iesnium_ore"
 			}
@@ -3986,7 +3927,6 @@
 		}
 		{
 			dependencies: ["7C069E3975D8DCBC"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:iesnium_pickaxe"
 			}
@@ -4022,7 +3962,6 @@
 		}
 		{
 			dependencies: ["5055C23C5BD95235"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:infused_pickaxe"
 			}
@@ -4058,7 +3997,6 @@
 		}
 		{
 			dependencies: ["2A8CC36205EF4EC0"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:dictionary_of_spirits_icon"
 			}
@@ -4094,7 +4032,6 @@
 		}
 		{
 			dependencies: ["437A586C233A44C5"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:magic_lamp_empty"
 			}
@@ -4130,7 +4067,6 @@
 		}
 		{
 			dependencies: ["7356DE9E10647743"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:dimensional_mineshaft"
 			}
@@ -4166,7 +4102,6 @@
 		}
 		{
 			dependencies: ["30768EF1BA17153B"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:copper_sacrificial_bowl"
 			}
@@ -4202,7 +4137,6 @@
 		}
 		{
 			dependencies: ["1AAA42D6D454EA49"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:burnt_otherstone"
 			}
@@ -4238,7 +4172,6 @@
 		}
 		{
 			dependencies: ["4E279BAA04335274"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:ritual_satchel_t1"
 			}
@@ -4274,7 +4207,6 @@
 		}
 		{
 			dependencies: ["35619DB9D9539763"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spirit_fire"
 			}
@@ -4310,7 +4242,6 @@
 		}
 		{
 			dependencies: ["1B4FDDCE83D35A0A"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:miner_foliot_unspecialized"
 			}
@@ -4346,7 +4277,6 @@
 		}
 		{
 			dependencies: ["13CA18B881CD324F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "modonomicon:modonomicon"
 			}
@@ -4382,7 +4312,6 @@
 		}
 		{
 			dependencies: ["4345F8B810CF6266"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:pentacle_craft"
 			}
@@ -4418,7 +4347,6 @@
 		}
 		{
 			dependencies: ["5FD556212B78EFAA"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:book"
 			}
@@ -4454,7 +4382,6 @@
 		}
 		{
 			dependencies: ["44188C40EF10BD57"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_black"
 			}
@@ -4490,7 +4417,6 @@
 		}
 		{
 			dependencies: ["1FA60303BEECF750"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_blue"
 			}
@@ -4526,7 +4452,6 @@
 		}
 		{
 			dependencies: ["13F10F0FD1127D70"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_brown"
 			}
@@ -4562,7 +4487,6 @@
 		}
 		{
 			dependencies: ["5B2878EEDE404E23"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:pentacle_misc"
 			}
@@ -4598,7 +4522,6 @@
 		}
 		{
 			dependencies: ["7E2E86714763CA49"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_cyan"
 			}
@@ -4634,7 +4557,6 @@
 		}
 		{
 			dependencies: ["3BE05E8B42A9A4A3"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_gray"
 			}
@@ -4670,7 +4592,6 @@
 		}
 		{
 			dependencies: ["2EE9E40A45EEDF49"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_green"
 			}
@@ -4706,7 +4627,6 @@
 		}
 		{
 			dependencies: ["354000B8808F128C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_light_blue"
 			}
@@ -4742,7 +4662,6 @@
 		}
 		{
 			dependencies: ["54EF0905819BC80F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_light_gray"
 			}
@@ -4778,7 +4697,6 @@
 		}
 		{
 			dependencies: ["2789255C01CE5E7E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_lime"
 			}
@@ -4814,7 +4732,6 @@
 		}
 		{
 			dependencies: ["6865A2C5CE6E3264"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_magenta"
 			}
@@ -4850,7 +4767,6 @@
 		}
 		{
 			dependencies: ["1A019F63B7D91C12"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_orange"
 			}
@@ -4886,7 +4802,6 @@
 		}
 		{
 			dependencies: ["5518C2A3A7069E96"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spirit_attuned_crystal"
 			}
@@ -4922,7 +4837,6 @@
 		}
 		{
 			dependencies: ["171F162127F09130"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_pink"
 			}
@@ -4958,7 +4872,6 @@
 		}
 		{
 			dependencies: ["288F758635C1EDAA"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:pentacle_possess"
 			}
@@ -4994,7 +4907,6 @@
 		}
 		{
 			dependencies: ["3E1F6F6614B9CE69"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_purple"
 			}
@@ -5030,7 +4942,6 @@
 		}
 		{
 			dependencies: ["176A82026D46C20A"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_red"
 			}
@@ -5066,7 +4977,6 @@
 		}
 		{
 			dependencies: ["2BDB3BC7418E27EE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_white_impure"
 			}
@@ -5102,7 +5012,6 @@
 		}
 		{
 			dependencies: ["266F65666045DD7A"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_yellow_impure"
 			}
@@ -5138,7 +5047,6 @@
 		}
 		{
 			dependencies: ["71F864FBEFCA2D36"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:afrit_essence"
 			}
@@ -5174,7 +5082,6 @@
 		}
 		{
 			dependencies: ["1A06A0AE7C463B2E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:marid_essence"
 			}
@@ -5210,7 +5117,6 @@
 		}
 		{
 			dependencies: ["25E999C70286E23E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:book_of_calling_foliot_cleaner"
 			}
@@ -5246,7 +5152,6 @@
 		}
 		{
 			dependencies: ["58F6B14C189BE944"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/foliot"
 			}
@@ -5282,7 +5187,6 @@
 		}
 		{
 			dependencies: ["48AA4D5243CF8C0E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:iesnium_dust"
 			}
@@ -5318,7 +5222,6 @@
 		}
 		{
 			dependencies: ["69DFBA67D048C92E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:lapis_lazuli"
 			}
@@ -5354,7 +5257,6 @@
 		}
 		{
 			dependencies: ["304CCB52C941E27B"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/djinni"
 			}
@@ -5390,7 +5292,6 @@
 		}
 		{
 			dependencies: ["588F6B509E24E24D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:quartz"
 			}
@@ -5426,7 +5327,6 @@
 		}
 		{
 			dependencies: ["626A3DF0BA4C4343"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/marid"
 			}
@@ -5462,7 +5362,6 @@
 		}
 		{
 			dependencies: ["765264139F5E0F62"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:book_of_calling_foliot_farmer"
 			}
@@ -5498,7 +5397,6 @@
 		}
 		{
 			dependencies: ["60FD1BEE0134504C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:book_of_calling_foliot_lumberjack"
 			}
@@ -5534,7 +5432,6 @@
 		}
 		{
 			dependencies: ["1430C7B07BECC565"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:otherrock"
 			}
@@ -5570,7 +5467,6 @@
 		}
 		{
 			dependencies: ["71A0D001891B7F32"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:otherworld_sapling"
 			}
@@ -5606,7 +5502,6 @@
 		}
 		{
 			dependencies: ["3DB1C63ACCE212D2"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:copper_ingot"
 			}
@@ -5642,7 +5537,6 @@
 		}
 		{
 			dependencies: ["1E87ECD746A90904"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:iron_ingot"
 			}
@@ -5678,7 +5572,6 @@
 		}
 		{
 			dependencies: ["158B38632A24997A"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:iesnium_ingot"
 			}
@@ -5714,7 +5607,6 @@
 		}
 		{
 			dependencies: ["46FD1B0F5D85967E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:book_of_calling_foliot_transport_items"
 			}
@@ -5750,7 +5642,6 @@
 		}
 		{
 			dependencies: ["5B12CEE931373682"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wondering_trader"
 			}
@@ -5786,7 +5677,6 @@
 		}
 		{
 			dependencies: ["6E7CF1D80E7A4AAD"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/afrit"
 			}
@@ -5822,7 +5712,6 @@
 		}
 		{
 			dependencies: ["5F6457FEB4624480"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:ritual_satchel_t2"
 			}
@@ -5858,7 +5747,6 @@
 		}
 		{
 			dependencies: ["1A6283C8FF2D44A8"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:bee_nest"
 			}
@@ -5894,7 +5782,6 @@
 		}
 		{
 			dependencies: ["3EB8DE0C33D98D9F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:bell"
 			}
@@ -5930,7 +5817,6 @@
 		}
 		{
 			dependencies: ["14060FBFF1DD7191"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:miner_afrit_deeps"
 			}
@@ -5966,7 +5852,6 @@
 		}
 		{
 			dependencies: ["144DC2D4B6E1EA4B"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:miner_ancient_eldritch"
 			}
@@ -6002,7 +5887,6 @@
 		}
 		{
 			dependencies: ["7F48B54F9DECED38"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:budding_amethyst"
 			}
@@ -6038,7 +5922,6 @@
 		}
 		{
 			dependencies: ["15CC26633063AFEE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:miner_djinni_ores"
 			}
@@ -6074,7 +5957,6 @@
 		}
 		{
 			dependencies: ["2EBB2127732995AC"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:eldritch_chalice"
 			}
@@ -6110,7 +5992,6 @@
 		}
 		{
 			dependencies: ["2D72BEDDEB998595"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:iesnium_anvil"
 			}
@@ -6146,7 +6027,6 @@
 		}
 		{
 			dependencies: ["15CB6B332C5BD114"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:iesnium_sacrificial_bowl"
 			}
@@ -6182,7 +6062,6 @@
 		}
 		{
 			dependencies: ["630AE5DF3E26EE45"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:miner_marid_master"
 			}
@@ -6218,7 +6097,6 @@
 		}
 		{
 			dependencies: ["516826AE6F9B42EA"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:chalk_rainbow"
 			}
@@ -6254,7 +6132,6 @@
 		}
 		{
 			dependencies: ["22FF0D564D13D696"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:lenses"
 			}
@@ -6290,7 +6167,6 @@
 		}
 		{
 			dependencies: ["263DBABCF568D689"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:reinforced_deepslate"
 			}
@@ -6326,7 +6202,6 @@
 		}
 		{
 			dependencies: ["2D7177C7B1CBF239"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:satchel"
 			}
@@ -6362,7 +6237,6 @@
 		}
 		{
 			dependencies: ["652E62822352EF24"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:soul_gem"
 			}
@@ -6398,7 +6272,6 @@
 		}
 		{
 			dependencies: ["1FC152CD27A7F8BA"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_controller_stabilized_dark"
 			}
@@ -6434,7 +6307,6 @@
 		}
 		{
 			dependencies: ["6E5159AAEE90E47D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier2_dark"
 			}
@@ -6470,7 +6342,6 @@
 		}
 		{
 			dependencies: ["46E5344651668FD5"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier3_dark"
 			}
@@ -6506,7 +6377,6 @@
 		}
 		{
 			dependencies: ["6FF70A7131513FAB"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier4_dark"
 			}
@@ -6542,7 +6412,6 @@
 		}
 		{
 			dependencies: ["32E01C358E8CDA7B"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:stable_wormhole_dark"
 			}
@@ -6578,7 +6447,6 @@
 		}
 		{
 			dependencies: ["4EEBBF2D253CE37D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_controller_base"
 			}
@@ -6614,7 +6482,6 @@
 		}
 		{
 			dependencies: ["41CC2FBAA92FDDA1"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:wild_armor_trim_smithing_template"
 			}
@@ -6650,7 +6517,6 @@
 		}
 		{
 			dependencies: ["5DCB1E930C673710"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:dimensional_battlefield"
 			}
@@ -6686,7 +6552,6 @@
 		}
 		{
 			dependencies: ["77B273D1397672A2"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:dimensional_extractor"
 			}
@@ -6722,7 +6587,6 @@
 		}
 		{
 			dependencies: ["4C8E082297BB7390"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:ender_satchel"
 			}
@@ -6758,7 +6622,6 @@
 		}
 		{
 			dependencies: ["16A9A009E5DEA66F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:entity_wormhole"
 			}
@@ -6794,7 +6657,6 @@
 		}
 		{
 			dependencies: ["20947C387E7C1E49"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:fragile_soul_gem"
 			}
@@ -6830,7 +6692,6 @@
 		}
 		{
 			dependencies: ["75A8927ABEC2465F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:diamond_horse_armor"
 			}
@@ -6866,7 +6727,6 @@
 		}
 		{
 			dependencies: ["7B29346311075632"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:iesnium_butcher_knife"
 			}
@@ -6902,7 +6762,6 @@
 		}
 		{
 			dependencies: ["31F0CE44B397F574"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:knowledge_tablet"
 			}
@@ -6938,7 +6797,6 @@
 		}
 		{
 			dependencies: ["4CD76CBB5978A3D7"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:repair_icon"
 			}
@@ -6974,7 +6832,6 @@
 		}
 		{
 			dependencies: ["305D748AE334E09C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spirit_grindstone"
 			}
@@ -7010,7 +6867,6 @@
 		}
 		{
 			dependencies: ["1E409BE48C29FD3E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier5_dark"
 			}
@@ -7046,7 +6902,6 @@
 		}
 		{
 			dependencies: ["22E7B046EF4732D5"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:trinity_gem"
 			}
@@ -7082,7 +6937,6 @@
 		}
 		{
 			dependencies: ["610C37BB3A6FB63A"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:true_sight_staff"
 			}
@@ -7118,7 +6972,6 @@
 		}
 		{
 			dependencies: ["229AAC30DAA5E03D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:vitality_compass"
 			}
@@ -7154,7 +7007,6 @@
 		}
 		{
 			dependencies: ["26F98CC41EF74712"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_controller_stabilized"
 			}
@@ -7190,7 +7042,6 @@
 		}
 		{
 			dependencies: ["6421CC3A2FC15EC7"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier1_dark"
 			}
@@ -7226,7 +7077,6 @@
 		}
 		{
 			dependencies: ["4E93DD158B5CFA8C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier2"
 			}
@@ -7262,7 +7112,6 @@
 		}
 		{
 			dependencies: ["6E70812411723E0D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier3"
 			}
@@ -7298,7 +7147,6 @@
 		}
 		{
 			dependencies: ["16E76C76A97FC06F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier4"
 			}
@@ -7334,7 +7182,6 @@
 		}
 		{
 			dependencies: ["33E9B5A208C841E5"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:stable_wormhole"
 			}
@@ -7370,7 +7217,6 @@
 		}
 		{
 			dependencies: ["71FAE05513E26BB3"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_remote"
 			}
@@ -7406,7 +7252,6 @@
 		}
 		{
 			dependencies: ["62FDCE848AFE2D8C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:chest"
 			}
@@ -7442,7 +7287,6 @@
 		}
 		{
 			dependencies: ["1516428007438284"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier5"
 			}
@@ -7478,7 +7322,6 @@
 		}
 		{
 			dependencies: ["7CED6E9F9975A380"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:dimensional_matrix"
 			}
@@ -7514,7 +7357,6 @@
 		}
 		{
 			dependencies: ["1411ACDC05123793"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:storage_stabilizer_tier0"
 			}
@@ -7550,7 +7392,6 @@
 		}
 		{
 			dependencies: ["7AD12EB79818D009"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:hopper"
 			}
@@ -7586,7 +7427,6 @@
 		}
 		{
 			dependencies: ["5BBCC74EA83DCF4F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "theurgy:list_filter"
 			}
@@ -7622,7 +7462,6 @@
 		}
 		{
 			dependencies: ["50DEF7497260A057"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:lever"
 			}
@@ -7658,7 +7497,6 @@
 		}
 		{
 			dependencies: ["6264EF56C7FB5E6B"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:sweet_honey_heart"
 			}
@@ -7694,7 +7532,6 @@
 		}
 		{
 			dependencies: ["42D82238D18A11EB"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_bat"
 			}
@@ -7730,7 +7567,6 @@
 		}
 		{
 			dependencies: ["16256C58CB655100"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_beaver"
 			}
@@ -7766,7 +7602,6 @@
 		}
 		{
 			dependencies: ["55D6CAFAE0323E8C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_beholder"
 			}
@@ -7802,7 +7637,6 @@
 		}
 		{
 			dependencies: ["3A987D286E3BE190"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_blacksmith"
 			}
@@ -7838,7 +7672,6 @@
 		}
 		{
 			dependencies: ["13B48DEF2752A63B"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_chimera"
 			}
@@ -7874,7 +7707,6 @@
 		}
 		{
 			dependencies: ["79158CE0A0F7709D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_cthulhu"
 			}
@@ -7910,7 +7742,6 @@
 		}
 		{
 			dependencies: ["4C8AE9C516413435"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_deer"
 			}
@@ -7946,7 +7777,6 @@
 		}
 		{
 			dependencies: ["7AAB992986675815"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_devil"
 			}
@@ -7982,7 +7812,6 @@
 		}
 		{
 			dependencies: ["4B1FEEEBB2049B8E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_dragon"
 			}
@@ -8018,7 +7847,6 @@
 		}
 		{
 			dependencies: ["25F892F021438C4C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_fairy"
 			}
@@ -8054,7 +7882,6 @@
 		}
 		{
 			dependencies: ["1AAD77A5D3E32B11"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_greedy"
 			}
@@ -8090,7 +7917,6 @@
 		}
 		{
 			dependencies: ["44BC7B3D67ABFBE3"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_guardian"
 			}
@@ -8126,7 +7952,6 @@
 		}
 		{
 			dependencies: ["7F0861CCCA83AC8C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_headless"
 			}
@@ -8162,7 +7987,6 @@
 		}
 		{
 			dependencies: ["5923A3E3F9C865AF"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/familiar_mummy"
 			}
@@ -8198,7 +8022,6 @@
 		}
 		{
 			dependencies: ["782001E65ABE53F4"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/otherworld_bird"
 			}
@@ -8234,7 +8057,6 @@
 		}
 		{
 			dependencies: ["103D981D0711471E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:parrot_spawn_egg"
 			}
@@ -8270,7 +8092,6 @@
 		}
 		{
 			dependencies: ["1F6E73310B59DA64"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:soul_shattered"
 			}
@@ -8306,7 +8127,6 @@
 		}
 		{
 			dependencies: ["558004EA420B1DB6"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/iesnium_golem"
 			}
@@ -8342,7 +8162,6 @@
 		}
 		{
 			dependencies: ["39B1920000B1454D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:allay_spawn_egg"
 			}
@@ -8378,7 +8197,6 @@
 		}
 		{
 			dependencies: ["38BE44940ABC8A0E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:soul_shard"
 			}
@@ -8414,7 +8232,6 @@
 		}
 		{
 			dependencies: ["1973DBBC4A7367DD"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_horde_creeper"
 			}
@@ -8450,7 +8267,6 @@
 		}
 		{
 			dependencies: ["7F84CB7121283EA9"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_horde_drowned"
 			}
@@ -8486,7 +8302,6 @@
 		}
 		{
 			dependencies: ["1AA5D2BD8CAC2AF1"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_horde_husk"
 			}
@@ -8522,7 +8337,6 @@
 		}
 		{
 			dependencies: ["1AF57FC4B9F8A04C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_evoker"
 			}
@@ -8558,7 +8372,6 @@
 		}
 		{
 			dependencies: ["6580B75F2AF55D40"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_horde_silverfish"
 			}
@@ -8594,7 +8407,6 @@
 		}
 		{
 			dependencies: ["421F3E8CA78F0C75"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:cursed_honey"
 			}
@@ -8630,7 +8442,6 @@
 		}
 		{
 			dependencies: ["3301415E56B2D3F9"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_blaze"
 			}
@@ -8666,7 +8477,6 @@
 		}
 		{
 			dependencies: ["521C73ADFDD4884D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_breeze"
 			}
@@ -8702,7 +8512,6 @@
 		}
 		{
 			dependencies: ["60C5AD5879BDBCD2"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_elder_guardian"
 			}
@@ -8738,7 +8547,6 @@
 		}
 		{
 			dependencies: ["41A8F7DF6F0EFEC7"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_enderman"
 			}
@@ -8774,7 +8582,6 @@
 		}
 		{
 			dependencies: ["6401DA81720DB19F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_endermite"
 			}
@@ -8810,7 +8617,6 @@
 		}
 		{
 			dependencies: ["2E070BFAA0703F60"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_ghast"
 			}
@@ -8846,7 +8652,6 @@
 		}
 		{
 			dependencies: ["1FF47613F86C388E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:cruelty_essence"
 			}
@@ -8882,7 +8687,6 @@
 		}
 		{
 			dependencies: ["12CBF1EDD705DEF8"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_guardian"
 			}
@@ -8918,7 +8722,6 @@
 		}
 		{
 			dependencies: ["32677A1A5D122836"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_hoglin"
 			}
@@ -8954,7 +8757,6 @@
 		}
 		{
 			dependencies: ["1FF1A36DB6BD82AD"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_phantom"
 			}
@@ -8990,7 +8792,6 @@
 		}
 		{
 			dependencies: ["52982A180764F435"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:mysterious_egg_icon"
 			}
@@ -9026,7 +8827,6 @@
 		}
 		{
 			dependencies: ["1215883704D8604F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_shulker"
 			}
@@ -9062,7 +8862,6 @@
 		}
 		{
 			dependencies: ["3D5E63C027E6A5A2"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_skeleton"
 			}
@@ -9098,7 +8897,6 @@
 		}
 		{
 			dependencies: ["44F97115287F89FF"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_strong_breeze"
 			}
@@ -9134,7 +8932,6 @@
 		}
 		{
 			dependencies: ["75E3F9B8438F90CC"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_warden"
 			}
@@ -9170,7 +8967,6 @@
 		}
 		{
 			dependencies: ["61201090251C078E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_weak_breeze"
 			}
@@ -9206,7 +9002,6 @@
 		}
 		{
 			dependencies: ["534B04D83A21A417"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_weak_shulker"
 			}
@@ -9242,7 +9037,6 @@
 		}
 		{
 			dependencies: ["1EB2064517EEED40"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/possessed_witch"
 			}
@@ -9278,7 +9072,6 @@
 		}
 		{
 			dependencies: ["1C4B3773E6C45C0F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:demonic_meat"
 			}
@@ -9314,7 +9107,6 @@
 		}
 		{
 			dependencies: ["4AE0158FEC856AC0"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "occultism:spawn_egg/wild_hunt_wither_skeleton"
 			}
@@ -9350,7 +9142,6 @@
 		}
 		{
 			dependencies: ["1BF61AD7BEB26AD6"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:flint_and_steel"
 			}
@@ -9386,7 +9177,6 @@
 		}
 		{
 			dependencies: ["23980C6319CA3AEF"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:iron_sword"
 			}
@@ -9422,7 +9212,6 @@
 		}
 		{
 			dependencies: ["10E94E320180CD5B"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:rotten_flesh"
 			}
@@ -9458,6 +9247,7 @@
 		}
 		{
 			dependencies: ["66E76C2C2926F8BF"]
+			hide_details_until_startable: true
 			icon: {
 				id: "occultism:otherworld_goggles"
 			}
@@ -9501,6 +9291,7 @@
 		}
 		{
 			dependencies: ["252D70BD48E0D47D"]
+			hide_details_until_startable: true
 			icon: {
 				id: "malum:spirit_altar"
 			}
@@ -9571,7 +9362,6 @@
 		}
 		{
 			dependencies: ["3F297BDE4D32F4A3"]
-			hide_until_deps_complete: true
 			id: "61F768CC20126B4C"
 			rewards: [
 				{
@@ -9599,7 +9389,6 @@
 		}
 		{
 			dependencies: ["61F768CC20126B4C"]
-			hide_until_deps_complete: true
 			id: "50F64B61EF46DCDC"
 			rewards: [
 				{
@@ -9646,7 +9435,6 @@
 		}
 		{
 			dependencies: ["3F297BDE4D32F4A3"]
-			hide_until_deps_complete: true
 			id: "4A657D4C208E284E"
 			rewards: [
 				{
@@ -9687,7 +9475,6 @@
 				4A657D4C208E284E: 0b
 			}
 			dependencies: ["50F64B61EF46DCDC", "4A657D4C208E284E"]
-			hide_until_deps_complete: true
 			id: "2FB85D1B934FD6D2"
 			rewards: [
 				{
@@ -9715,7 +9502,6 @@
 		}
 		{
 			dependencies: ["2FB85D1B934FD6D2"]
-			hide_until_deps_complete: true
 			id: "139CA9A9A9C0CEBA"
 			rewards: [
 				{
@@ -9753,7 +9539,6 @@
 		}
 		{
 			dependencies: ["139CA9A9A9C0CEBA"]
-			hide_until_deps_complete: true
 			id: "71B5BB9241B6553D"
 			rewards: [
 				{
@@ -9781,7 +9566,6 @@
 		}
 		{
 			dependencies: ["2FB85D1B934FD6D2"]
-			hide_until_deps_complete: true
 			id: "620317D86AADB7E7"
 			rewards: [
 				{
@@ -9817,7 +9601,6 @@
 		}
 		{
 			dependencies: ["139CA9A9A9C0CEBA"]
-			hide_until_deps_complete: true
 			id: "1284F2E37F07A689"
 			rewards: [
 				{
@@ -9863,7 +9646,6 @@
 		}
 		{
 			dependencies: ["1284F2E37F07A689"]
-			hide_until_deps_complete: true
 			id: "2C30C1242203AFE6"
 			rewards: [
 				{
@@ -9900,7 +9682,6 @@
 		}
 		{
 			dependencies: ["1284F2E37F07A689"]
-			hide_until_deps_complete: true
 			id: "4A6DA19C6228A224"
 			optional: true
 			rewards: [
@@ -9929,7 +9710,6 @@
 		}
 		{
 			dependencies: ["2C30C1242203AFE6"]
-			hide_until_deps_complete: true
 			id: "55014C2F259AB9DA"
 			rewards: [
 				{
@@ -9967,7 +9747,6 @@
 		}
 		{
 			dependencies: ["55014C2F259AB9DA"]
-			hide_until_deps_complete: true
 			id: "3A63233EC95F6C44"
 			rewards: [
 				{
@@ -9998,7 +9777,6 @@
 				620317D86AADB7E7: 0b
 			}
 			dependencies: ["3A63233EC95F6C44", "620317D86AADB7E7"]
-			hide_until_deps_complete: true
 			id: "459F498E4A3A94BA"
 			rewards: [
 				{
@@ -10027,6 +9805,7 @@
 		}
 		{
 			dependencies: ["5B9FDD89BC32F714"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:iron_door"
 			}
@@ -10059,6 +9838,7 @@
 		}
 		{
 			dependencies: ["3A571704BFE3A948"]
+			hide_details_until_startable: true
 			icon: {
 				id: "mowziesmobs:wrought_helmet"
 			}
@@ -10100,6 +9880,7 @@
 		}
 		{
 			dependencies: ["1D887BCF8E5F7A07"]
+			hide_details_until_startable: true
 			icon: {
 				id: "create:brass_ingot"
 			}
@@ -10147,7 +9928,7 @@
 		}
 		{
 			dependencies: ["5825DCF5B8347119"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "create:precision_mechanism"
 			}
@@ -10185,7 +9966,7 @@
 		}
 		{
 			dependencies: ["7D8E3F646DC67531"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:anvil"
 			}
@@ -10233,6 +10014,7 @@
 		}
 		{
 			dependencies: ["1D887BCF8E5F7A07"]
+			hide_details_until_startable: true
 			icon: {
 				id: "mekanism:metallurgic_infuser"
 			}
@@ -10304,7 +10086,6 @@
 		}
 		{
 			dependencies: ["601F534A2F04AFDE"]
-			hide_until_deps_complete: true
 			id: "2C12D3790E7ABF6A"
 			rewards: [
 				{
@@ -10332,7 +10113,6 @@
 		}
 		{
 			dependencies: ["2C12D3790E7ABF6A"]
-			hide_until_deps_complete: true
 			id: "38AD15C6056C2C06"
 			rewards: [
 				{
@@ -10369,7 +10149,6 @@
 		}
 		{
 			dependencies: ["2C12D3790E7ABF6A"]
-			hide_until_deps_complete: true
 			id: "684D6A34384F07B6"
 			rewards: [
 				{
@@ -10407,7 +10186,6 @@
 		}
 		{
 			dependencies: ["684D6A34384F07B6"]
-			hide_until_deps_complete: true
 			id: "1ABFEFC7D345561A"
 			rewards: [
 				{
@@ -10447,7 +10225,6 @@
 				38AD15C6056C2C06: 0b
 			}
 			dependencies: ["1ABFEFC7D345561A", "38AD15C6056C2C06"]
-			hide_until_deps_complete: true
 			id: "26B1E7F77E6DBC84"
 			rewards: [
 				{
@@ -10492,7 +10269,6 @@
 		}
 		{
 			dependencies: ["26B1E7F77E6DBC84"]
-			hide_until_deps_complete: true
 			id: "13E8E170B21435DB"
 			rewards: [
 				{
@@ -10528,7 +10304,6 @@
 		}
 		{
 			dependencies: ["13E8E170B21435DB"]
-			hide_until_deps_complete: true
 			id: "189AA4B3BBA0C271"
 			rewards: [
 				{
@@ -10556,7 +10331,6 @@
 		}
 		{
 			dependencies: ["189AA4B3BBA0C271"]
-			hide_until_deps_complete: true
 			id: "375A2E31B58CBA48"
 			rewards: [
 				{
@@ -10594,7 +10368,6 @@
 		}
 		{
 			dependencies: ["375A2E31B58CBA48"]
-			hide_until_deps_complete: true
 			id: "39931635FA427A89"
 			rewards: [
 				{
@@ -10630,7 +10403,6 @@
 		}
 		{
 			dependencies: ["189AA4B3BBA0C271"]
-			hide_until_deps_complete: true
 			id: "3099A1C7D7031A12"
 			rewards: [
 				{
@@ -10667,7 +10439,6 @@
 		}
 		{
 			dependencies: ["3099A1C7D7031A12"]
-			hide_until_deps_complete: true
 			id: "1C2060C9CA42E894"
 			rewards: [
 				{
@@ -10703,7 +10474,6 @@
 		}
 		{
 			dependencies: ["1C2060C9CA42E894"]
-			hide_until_deps_complete: true
 			id: "7BD1788D2D73EB54"
 			rewards: [
 				{
@@ -10731,7 +10501,6 @@
 		}
 		{
 			dependencies: ["7BD1788D2D73EB54"]
-			hide_until_deps_complete: true
 			id: "3F2A6171D0249FBD"
 			optional: true
 			rewards: [
@@ -10760,7 +10529,6 @@
 		}
 		{
 			dependencies: ["39931635FA427A89"]
-			hide_until_deps_complete: true
 			id: "68B8273ED3C7B28C"
 			rewards: [
 				{
@@ -10796,7 +10564,6 @@
 		}
 		{
 			dependencies: ["38AD15C6056C2C06"]
-			hide_until_deps_complete: true
 			id: "12F5E4616B56CB78"
 			optional: true
 			rewards: [
@@ -10825,7 +10592,6 @@
 		}
 		{
 			dependencies: ["39931635FA427A89"]
-			hide_until_deps_complete: true
 			id: "517CD1E17A881BA0"
 			optional: true
 			rewards: [
@@ -10854,7 +10620,6 @@
 		}
 		{
 			dependencies: ["68B8273ED3C7B28C"]
-			hide_until_deps_complete: true
 			id: "13D92ABCA726BA0D"
 			optional: true
 			rewards: [
@@ -10894,7 +10659,6 @@
 				7BD1788D2D73EB54: 0b
 			}
 			dependencies: ["68B8273ED3C7B28C", "7BD1788D2D73EB54"]
-			hide_until_deps_complete: true
 			id: "19CE14BB01C2C61C"
 			rewards: [
 				{
@@ -10949,7 +10713,6 @@
 		}
 		{
 			dependencies: ["356EA444FAEB344F"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_assembler"
 			}
@@ -10993,7 +10756,6 @@
 		}
 		{
 			dependencies: ["168A674167EE9090"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:psidust"
 			}
@@ -11030,7 +10792,6 @@
 		}
 		{
 			dependencies: ["6080EEB55470E3A7"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:programmer"
 			}
@@ -11074,7 +10835,6 @@
 		}
 		{
 			dependencies: ["5DF414F2584A3B4D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_bullet"
 			}
@@ -11106,7 +10866,6 @@
 		}
 		{
 			dependencies: ["3F2B502DFA3D8AD6"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:psimetal"
 			}
@@ -11143,7 +10902,6 @@
 		}
 		{
 			dependencies: ["271B179C346820DE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_assembly_psimetal"
 			}
@@ -11195,7 +10953,6 @@
 		}
 		{
 			dependencies: ["1215FFFC67000BD5"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:psigem"
 			}
@@ -11232,7 +10989,6 @@
 		}
 		{
 			dependencies: ["271B179C346820DE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:psimetal_pickaxe"
 			}
@@ -11268,7 +11024,6 @@
 		}
 		{
 			dependencies: ["676C228E40C5F50E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:psimetal_exosuit_chestplate"
 			}
@@ -11315,7 +11070,6 @@
 				4BA9A4435A23F18C: 0b
 			}
 			dependencies: ["6837C43FA83B6EB3", "4BA9A4435A23F18C"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:ebony_psimetal"
 			}
@@ -11359,7 +11113,6 @@
 		}
 		{
 			dependencies: ["21B33C782A0BC98E"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_assembly_ebony_psimetal"
 			}
@@ -11395,7 +11148,6 @@
 		}
 		{
 			dependencies: ["642929D182D6CEFE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "minecraft:air"
 			}
@@ -11431,7 +11183,6 @@
 		}
 		{
 			dependencies: ["2E6D89F9F205E303"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_assembly_iron"
 			}
@@ -11467,7 +11218,6 @@
 		}
 		{
 			dependencies: ["1ECA3B604336CAD1"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_assembly_gold"
 			}
@@ -11503,7 +11253,6 @@
 		}
 		{
 			dependencies: ["4C7960048245A6E6"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_battery_basic"
 			}
@@ -11539,7 +11288,6 @@
 		}
 		{
 			dependencies: ["1B8FADF545D12B9D"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_colorizer_psi"
 			}
@@ -11575,7 +11323,6 @@
 		}
 		{
 			dependencies: ["76556D178ECA21FE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_core_basic"
 			}
@@ -11611,7 +11358,6 @@
 		}
 		{
 			dependencies: ["30D9945E76605B48"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:ivory_substance"
 			}
@@ -11647,7 +11393,6 @@
 		}
 		{
 			dependencies: ["66AD9C087E424821"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:cad_socket_basic"
 			}
@@ -11683,7 +11428,6 @@
 		}
 		{
 			dependencies: ["3E9218A3318CC7B3"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_bullet_charge"
 			}
@@ -11719,7 +11463,6 @@
 		}
 		{
 			dependencies: ["1D92A4E971FEC41A"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_bullet_circle"
 			}
@@ -11755,7 +11498,6 @@
 		}
 		{
 			dependencies: ["4B4B25C78A869695"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:detonator"
 			}
@@ -11791,7 +11533,6 @@
 		}
 		{
 			dependencies: ["729D738CC640571A"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:psimetal_exosuit_helmet"
 			}
@@ -11827,7 +11568,6 @@
 		}
 		{
 			dependencies: ["4913B4F0FE74B7B8"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:exosuit_sensor_light"
 			}
@@ -11863,7 +11603,6 @@
 		}
 		{
 			dependencies: ["63B26FFDB3B693D8"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_bullet_grenade"
 			}
@@ -11899,7 +11638,6 @@
 		}
 		{
 			dependencies: ["652BD9B9E68EB544"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_bullet_loop"
 			}
@@ -11935,7 +11673,6 @@
 		}
 		{
 			dependencies: ["2121FD938E1358DE"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_bullet_mine"
 			}
@@ -11971,7 +11708,6 @@
 		}
 		{
 			dependencies: ["7D033E85466DBDEC"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_bullet_projectile"
 			}
@@ -12007,7 +11743,6 @@
 		}
 		{
 			dependencies: ["22695AAF26F7EBEA"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:spell_drive"
 			}
@@ -12043,7 +11778,6 @@
 		}
 		{
 			dependencies: ["4A333C1B5E8A4554"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:psimetal_sword"
 			}
@@ -12079,7 +11813,6 @@
 		}
 		{
 			dependencies: ["2BC425BF0D401D64"]
-			hide_until_deps_complete: true
 			icon: {
 				id: "psi:vector_ruler"
 			}
@@ -12115,6 +11848,7 @@
 		}
 		{
 			dependencies: ["43CD6EB2E8CF5E28"]
+			hide_details_until_startable: true
 			icon: {
 				id: "mekanism:ingot_steel"
 			}
@@ -12151,6 +11885,7 @@
 		}
 		{
 			dependencies: ["6386C7D42A00652B"]
+			hide_details_until_startable: true
 			icon: {
 				id: "theurgy:sal_ammoniac_crystal"
 			}
@@ -12188,7 +11923,7 @@
 		}
 		{
 			dependencies: ["48BF21C7AFAB152E"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "theurgy:mercury_shard"
 			}
@@ -12226,7 +11961,7 @@
 		}
 		{
 			dependencies: ["4DDC57906CD83C89"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "theurgy:incubator"
 			}
@@ -12270,6 +12005,7 @@
 		}
 		{
 			dependencies: ["6386C7D42A00652B"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:sculk"
 			}
@@ -12311,6 +12047,7 @@
 		}
 		{
 			dependencies: ["2CB4B4ADE61279F7"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:recovery_compass"
 			}
@@ -12346,6 +12083,7 @@
 		}
 		{
 			dependencies: ["44B46B03BEC5705F"]
+			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:twilight_portal_miniature_structure"
 			}
@@ -12405,7 +12143,6 @@
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
-			hide_until_deps_complete: true
 			id: "6094D16A5C99AA51"
 			rewards: [
 				{
@@ -12429,7 +12166,6 @@
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
-			hide_until_deps_complete: true
 			id: "3F0AF89D5FF4173A"
 			optional: true
 			rewards: [
@@ -12458,7 +12194,6 @@
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
-			hide_until_deps_complete: true
 			id: "721EA3C25EBF5CEC"
 			rewards: [
 				{
@@ -12496,7 +12231,6 @@
 		}
 		{
 			dependencies: ["6094D16A5C99AA51"]
-			hide_until_deps_complete: true
 			id: "3002526E88C933DB"
 			rewards: [
 				{
@@ -12527,7 +12261,6 @@
 		}
 		{
 			dependencies: ["3002526E88C933DB"]
-			hide_until_deps_complete: true
 			id: "1864CAD7F92785B9"
 			optional: true
 			rewards: [
@@ -12557,7 +12290,6 @@
 		}
 		{
 			dependencies: ["3002526E88C933DB"]
-			hide_until_deps_complete: true
 			id: "528B3E77711E941F"
 			rewards: [
 				{
@@ -12588,7 +12320,6 @@
 		}
 		{
 			dependencies: ["528B3E77711E941F"]
-			hide_until_deps_complete: true
 			id: "1744B5BB2B4CB7DB"
 			optional: true
 			rewards: [
@@ -12625,7 +12356,6 @@
 		}
 		{
 			dependencies: ["528B3E77711E941F"]
-			hide_until_deps_complete: true
 			id: "5E07EC07F8EBD70B"
 			rewards: [
 				{
@@ -12664,7 +12394,6 @@
 		}
 		{
 			dependencies: ["5E07EC07F8EBD70B"]
-			hide_until_deps_complete: true
 			id: "40D228147AE39E3C"
 			optional: true
 			rewards: [
@@ -12693,7 +12422,6 @@
 		}
 		{
 			dependencies: ["5E07EC07F8EBD70B"]
-			hide_until_deps_complete: true
 			id: "2CC9432A1DACBAA8"
 			rewards: [
 				{
@@ -12724,7 +12452,6 @@
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
-			hide_until_deps_complete: true
 			id: "6D24FE3EA5B73247"
 			rewards: [
 				{
@@ -12753,7 +12480,6 @@
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
-			hide_until_deps_complete: true
 			id: "72CFD323BE735FDF"
 			rewards: [
 				{
@@ -12793,7 +12519,6 @@
 		}
 		{
 			dependencies: ["72CFD323BE735FDF"]
-			hide_until_deps_complete: true
 			id: "1CC6CB18CF6FF52A"
 			optional: true
 			rewards: [
@@ -12823,7 +12548,6 @@
 		}
 		{
 			dependencies: ["72CFD323BE735FDF"]
-			hide_until_deps_complete: true
 			id: "4C1D7942C52E0A32"
 			rewards: [
 				{
@@ -12862,7 +12586,6 @@
 		}
 		{
 			dependencies: ["4C1D7942C52E0A32"]
-			hide_until_deps_complete: true
 			id: "38AD3C812DC54AF2"
 			rewards: [
 				{
@@ -12902,7 +12625,6 @@
 		}
 		{
 			dependencies: ["38AD3C812DC54AF2"]
-			hide_until_deps_complete: true
 			id: "291F033D60454EA4"
 			rewards: [
 				{
@@ -12933,7 +12655,6 @@
 		}
 		{
 			dependencies: ["291F033D60454EA4"]
-			hide_until_deps_complete: true
 			id: "3761F987E519B948"
 			optional: true
 			rewards: [
@@ -12962,7 +12683,6 @@
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
-			hide_until_deps_complete: true
 			id: "49691CB683FF63D7"
 			optional: true
 			rewards: [
@@ -13007,7 +12727,6 @@
 		}
 		{
 			dependencies: ["6094D16A5C99AA51"]
-			hide_until_deps_complete: true
 			id: "5BF29C935FF9841E"
 			optional: true
 			rewards: [
@@ -13036,7 +12755,6 @@
 		}
 		{
 			dependencies: ["291F033D60454EA4"]
-			hide_until_deps_complete: true
 			id: "2B85F2BABD229BC8"
 			rewards: [
 				{
@@ -13065,6 +12783,7 @@
 		}
 		{
 			dependencies: ["60242D0989B914AA"]
+			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:naga_scale"
 			}
@@ -13111,6 +12830,7 @@
 		}
 		{
 			dependencies: ["734DC170CDFADC9E"]
+			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:lich_trophy"
 			}
@@ -13149,6 +12869,7 @@
 		}
 		{
 			dependencies: ["318191C3E434F9A9", "1727BBDC5D1410A1"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:paper"
 			}
@@ -13180,7 +12901,7 @@
 		}
 		{
 			dependencies: ["2224209FA169224F"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:clock"
 			}
@@ -13218,7 +12939,7 @@
 		}
 		{
 			dependencies: ["4C90E6E177C9C6EA"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "create:controls"
 			}
@@ -13266,7 +12987,7 @@
 		}
 		{
 			dependencies: ["1DBE699012EAD38D"]
-			hide_until_deps_complete: true
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:gold_block"
 			}
@@ -13314,6 +13035,7 @@
 		}
 		{
 			dependencies: ["318191C3E434F9A9"]
+			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:minoshroom_trophy"
 			}
@@ -13347,6 +13069,7 @@
 		}
 		{
 			dependencies: ["5A338648DA2EFF66"]
+			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:hydra_trophy"
 			}
@@ -13380,6 +13103,7 @@
 		}
 		{
 			dependencies: ["1000282B46FF6674"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:ender_eye"
 			}
@@ -13419,6 +13143,7 @@
 		}
 		{
 			dependencies: ["64ECB80B9F1B45BA"]
+			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:redstone"
 			}
@@ -13451,6 +13176,7 @@
 		}
 		{
 			dependencies: ["43CD6EB2E8CF5E28"]
+			hide_details_until_startable: true
 			icon: {
 				id: "psi:cad_assembly_iron"
 			}

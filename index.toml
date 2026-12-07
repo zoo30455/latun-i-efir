@@ -34,19 +34,19 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter1.snbt"
-hash = "51b5c34cecbb49bfc383307c414b8c10b260b52280950d5d4cf7ced8a545ed9c"
+hash = "46e07b85df06a973a76d87a2647434e9b7a21c79bb364392639e42d2bd56d3f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "95ca6272739bc2ae62e8bb274a448c13287573a8ea1a8cca64ada82a230daa21"
+hash = "7884acf18136c888d1be1e26394d6f2f11d490403a20d421880498a5bef5f808"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter3.snbt"
-hash = "766a7777e3b76ef9260d7b4032ebdafaaac00bca01b3e98096b5126f2bc6c353"
+hash = "58bdc39e8883a82e5e6e27db3fb124c33d5b1ae2f3da554b11afb78c19048851"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "415f84d0f1109a9f457afc8b1c586bb21bdd0cdd56855d0a9741507a0c84787d"
+hash = "cad4bf2bdf256e8f8382ee5445f140b68623b9f8d2e45f9bbb30efbf8611de66"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -54,11 +54,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5c1b5e9a98a3c7b6675cfb96568b1b804b5607ecf88e184912ed176b3b780c2a"
+hash = "ce8df7cdfb303063572a56ebe8ce29dcd479058a9b2d2c90002de38663a56963"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "5c1b5e9a98a3c7b6675cfb96568b1b804b5607ecf88e184912ed176b3b780c2a"
+hash = "ce8df7cdfb303063572a56ebe8ce29dcd479058a9b2d2c90002de38663a56963"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -70,7 +70,7 @@ hash = "8ab9ef01310c7b854c7de50c0d727029971499d7adbca400095537e63077ad4f"
 
 [[files]]
 file = "config/pult/default_options.txt"
-hash = "2a4a94a26f69b79e100016e05da910268704a8acb99834293ae158b6e02bacfa"
+hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
@@ -103,6 +103,10 @@ hash = "b767cb11816c8e347e89ef37dd9d7a280757bb023b915c2895140d4c0fd776b4"
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/aether.png"
 hash = "3c279ccb94276ab5424b1b7a4dd5837ecbd6b3672ae9c4c5f3cdc0db647354c6"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/apocalypse.png"
+hash = "5c02c703e27b4f83e325c1b27a5f96c4b4135a0ab5f1c8a7c2264d9448cd94b7"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/ars_addons.png"
@@ -227,6 +231,10 @@ hash = "410b9cf431dbdbe6a450df578f74d9dae7e896bd59ee310582c90a0d7f08e1ff"
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/raids.png"
 hash = "78084ba4274b388deb53f8aac73a662c275012931f856eb60321997b33d85abb"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rulers.png"
+hash = "934a8b87e0b76d38ed5cceff05d6507538f626bab8bea4bbc65c46802506df6a"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_alch.png"
@@ -430,7 +438,7 @@ hash = "c16e25a0e2f82e4ab16fe0bbbf6276c85d05e37e2fff3112e0baccd81ae636f6"
 
 [[files]]
 file = "kubejs/server_scripts/boss_nights.js"
-hash = "33e6ad7f8da6a35dee814659bdc9e21e1671ec3952e96e69595e12b1804fc8f6"
+hash = "1ef1be50aedf37c4c3aac423998be7e596bcc512a8e1daba3d8d18fafe235f03"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -450,7 +458,7 @@ hash = "476fa3f1b6f5c5b260145b36e98a56f60cd02076ec71229d5a1f395817885f7a"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "4bc2f5b9d0125507574a103960fc8b4d1080218ae36e1bb091479265a925ad16"
+hash = "25d28a0bca42760f16ca183d1e44620be35a75832b8e3057b295ec3122184fb2"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
@@ -537,6 +545,11 @@ metafile = true
 [[files]]
 file = "mods/another-furniture.pw.toml"
 hash = "393ae845337cb704fc60c31287757a76dded3f035a72b7d25fee1326199b4cd0"
+metafile = true
+
+[[files]]
+file = "mods/apocalypticbosses.pw.toml"
+hash = "1e4657306a2357cefadae04710f4b703f0aab70d998df2756ddc05ab378885a7"
 metafile = true
 
 [[files]]
@@ -667,6 +680,16 @@ metafile = true
 [[files]]
 file = "mods/borninchaos.pw.toml"
 hash = "8e8a2a1e0094edcea5ec2acbc060079c07873aa34758ee0a8b69cbe8aea055e2"
+metafile = true
+
+[[files]]
+file = "mods/bosses-oddities.pw.toml"
+hash = "89bf55452183877cffff26a940ffedb0ca2bd34c7873083ebd3fc6d087942474"
+metafile = true
+
+[[files]]
+file = "mods/bossesrise.pw.toml"
+hash = "ad7c36452d2cb72313d51d6aea3a3092abfdcc4957f4e129e3b5c914fdbf6f75"
 metafile = true
 
 [[files]]
@@ -1589,8 +1612,12 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "2a4a94a26f69b79e100016e05da910268704a8acb99834293ae158b6e02bacfa"
+hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
 preserve = true
+
+[[files]]
+file = "resourcepacks/Excalibur-BossesRise-1.6.zip"
+hash = "91f7fdcbb15212de091839367e2ca44e816fccff852cac28ee5292fae8ed6715"
 
 [[files]]
 file = "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip"
@@ -2381,8 +2408,16 @@ file = "resourcepacks/ru-modpack-translation/assets/occultism/lang/ru_ru.json"
 hash = "1b9158168b2c94cc2146777d4019239067a5220237fc26b7a8d4bddbe1c8f585"
 
 [[files]]
+file = "resourcepacks/ru-modpack-translation/assets/oddities/lang/ru_ru.json"
+hash = "225dd7aa94249de2fe17e6f98072b812740776d738870991936a462b03f22a33"
+
+[[files]]
 file = "resourcepacks/ru-modpack-translation/assets/owo/lang/ru_ru.json"
 hash = "10f232d91bd46c6f50ca62116eeba666f593e524650e0215386de44581cf735d"
+
+[[files]]
+file = "resourcepacks/ru-modpack-translation/assets/panascraftrpgmod/lang/ru_ru.json"
+hash = "6642f25288096f00455ff689ad2d1e1e54baec0c0bbca3c4e09199f38b64a6e4"
 
 [[files]]
 file = "resourcepacks/ru-modpack-translation/assets/patchouli/lang/ru_ru.json"
@@ -2631,6 +2666,14 @@ hash = "d51a72d8467ae3e7ae1015e682a3f9f89eca681e0b6e2f009c4bd5939a302a76"
 [[files]]
 file = "resourcepacks/technomagic-ui/assets/minecraft/texts/splashes.txt"
 hash = "37346e67e8581478f9f97f8afc5b868cce27c7b25b11654e8888af079eb5f952"
+
+[[files]]
+file = "resourcepacks/technomagic-ui/assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png"
+hash = "a9c1eeb69612c08425e8c2ddbbecaa5a42f423d903f3da63b100eff293fe5171"
+
+[[files]]
+file = "resourcepacks/technomagic-ui/assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png"
+hash = "79daabe9daab937ed32727678b77ab348ab983353019d5888bcff3fe9fd248de"
 
 [[files]]
 file = "resourcepacks/technomagic-ui/assets/minecraft/textures/gui/title/background/panorama_0.png"
