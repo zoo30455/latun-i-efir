@@ -133,7 +133,7 @@ ServerEvents.tick(event => {
   let server = event.server
   if (server.tickCount % 20 != 0) return
   let pd = server.persistentData
-  if (pd.getBoolean('bn_off')) return
+  if (!pd.getBoolean('bn_on')) return  // Ночи боссов выключены по умолчанию (09.12); включить: /bossnight on
   let level = server.overworld()
   let dt = level.getDayTime()
   let t = dt % 24000, day = Math.floor(dt / 24000)
@@ -193,8 +193,8 @@ ServerEvents.commandRegistry(event => {
   }
   event.register(C.literal('bossnight').requires(s => s.hasPermission(2))
     .executes(status)
-    .then(C.literal('on').executes(ctx => { ctx.source.server.persistentData.putBoolean('bn_off', false); return status(ctx) }))
-    .then(C.literal('off').executes(ctx => { ctx.source.server.persistentData.putBoolean('bn_off', true); return status(ctx) }))
+    .then(C.literal('on').executes(ctx => { ctx.source.server.persistentData.putBoolean('bn_on', true); return status(ctx) }))
+    .then(C.literal('off').executes(ctx => { ctx.source.server.persistentData.putBoolean('bn_on', false); return status(ctx) }))
     .then(C.literal('set').then(C.argument('night', IntArg.integer(1, 10000)).executes(ctx => {
       ctx.source.server.persistentData.putInt('bn_night', Math.max(0, IntArg.getInteger(ctx, 'night') - 1))
       return status(ctx)

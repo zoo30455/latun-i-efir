@@ -15,12 +15,13 @@
 // Оператор: /rift list | open [уровень] | close | closeall
 
 let RF = {
-  SPAWN_EVERY: 2400,          // попытка открыть новый разлом (2 мин)
+  SPAWN_EVERY: 1200,          // попытка открыть новый разлом (2 мин)
   GROW_EVERY: 1200,           // рост на 1 блок радиуса (1 мин)
-  MOB_EVERY: 200,
+  MOB_EVERY: 140,
   SLAIN_STEPS: [0, 2, 5, 9, 14],
-  MAX_ACTIVE: [1, 2, 2, 3, 3],
-  MAX_RADIUS: [10, 14, 18, 24, 30],
+  MAX_ACTIVE: [2, 3, 3, 4, 4],
+  MAX_RADIUS: [9999, 9999, 9999, 9999, 9999],  // без предела: брошенный разлом расползается бесконечно
+  ZONE: 16,                   // зона отчуждения — на столько блоков дальше края мёртвой земли
   ROMAN: ['I', 'II', 'III', 'IV', 'V'],
   MOBS: [
     ['minecraft:zombie', 'minecraft:skeleton', 'minecraft:spider', 'born_in_chaos_v1:decaying_zombie', 'born_in_chaos_v1:bone_imp'],
@@ -229,7 +230,7 @@ function rfTrySpawn(server) {
   if (open >= RF.MAX_ACTIVE[lvl - 1]) return
   let first = !pd.getBoolean('rift_first')
   if (first) { if (level.getDayTime() < 24000) return }
-  else if (Math.random() > 0.15 + 0.05 * lvl) return
+  else if (Math.random() > 0.3 + 0.05 * lvl) return
   let spot = rfFindSpot(server, rfPick(players))
   if (!spot) return
   rfOpen(server, spot[0], spot[1], lvl, true)
@@ -337,7 +338,7 @@ ServerEvents.tick(event => {
   let mobCount = null
   list.forEach(rift => {
     if (!rfLoaded(level, rift.x, rift.z)) return
-    let near = players.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < 96 * 96)
+    let near = players.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < rfSq(rift.r + 64))
     if (rift.closing) {  // земля оживает: кольцо за кольцом от края к центру
       if (t % 40 == 0) {
         if (rift.r >= 0) { rfRing(level, rift, rift.r, rfHealColumn); rfRing(level, rift, rift.r + 1, rfHealColumn) }
@@ -349,6 +350,21 @@ ServerEvents.tick(event => {
     }
     // ядро сломано командой или чем-то ещё — разлом исчез
     if (String(level.getBlock(rift.x, rift.y, rift.z).id) != 'kubejs:rift_core') { rift.closing = true; changed = true; return }
+    rift.max = 9999
+    // зона отчуждения: мёртвая земля + ZONE блоков вокруг
+    let zr = rift.r + RF.ZONE
+    players.forEach(p => {
+      if (p.isCreative() || p.isSpectator()) return
+      let inside = rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < zr * zr
+      let tag = 'rift_zone_' + rift.id, was = p.tags.contains(tag)
+      if (inside && !was) { p.addTag(tag); p.tell(Text.of(`§5⚠ Зона отчуждения разлома ${RF.ROMAN[rift.lvl - 1]}.§7 Здесь слабеешь и плохо видишь.`)) }
+      if (!inside && was) { p.removeTag(tag); p.tell(Text.of('§7Ты вышел из зоны отчуждения.')) }
+      if (inside && t % 100 == 0) {
+        server.runCommandSilent(`effect give ${p.username} minecraft:weakness 7 0 true`)
+        if (rift.lvl >= 3) server.runCommandSilent(`effect give ${p.username} minecraft:hunger 7 0 true`)
+        if (Math.random() < 0.25) server.runCommandSilent(`effect give ${p.username} minecraft:darkness 3 0 true`)
+      }
+    })
     if (!near.length) return
     // частицы и звук
     if (!rift.vis) { rfVisSpawn(server, rift); changed = true }
@@ -387,13 +403,13 @@ ServerEvents.tick(event => {
         })
       }
       let tag = 'rift_' + rift.id
-      let close = near.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < 64 * 64)
-      if (close.length && (mobCount[tag] || 0) < 2 + rift.lvl) {
+      let close = near.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < rfSq(Math.min(rift.r, 48) + 32))
+      if (close.length && (mobCount[tag] || 0) < 3 + rift.lvl + Math.min(4, Math.floor(rift.r / 25))) {
         let lv = Math.min(5, rift.lvl), pool = RF.MOBS[lv - 1].concat(lv > 1 ? RF.MOBS[lv - 2] : [])
-        let a = Math.random() * Math.PI * 2, d = 2 + Math.random() * Math.max(2, rift.r - 2)
+        let a = Math.random() * Math.PI * 2, d = 2 + Math.random() * Math.max(2, Math.min(rift.r, 48) - 2)
         let mx = rift.x + 0.5 + Math.cos(a) * d, mz = rift.z + 0.5 + Math.sin(a) * d
         let my = rfSurface(level, mx, mz, false)
-        rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {PersistenceRequired:1b,Tags:["rift_mob","${tag}"]}`)
+        rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {PersistenceRequired:1b,Tags:["rift_mob","${tag}"]${rift.lvl >= 3 ? ',active_effects:[{id:"minecraft:strength",amplifier:0b,duration:-1,show_particles:0b}]' : ''}}`)
         rfCmd(server, `particle minecraft:reverse_portal ${mx.toFixed(1)} ${my + 1} ${mz.toFixed(1)} 0.3 1 0.3 0.1 30`)
         mobCount[tag] = (mobCount[tag] || 0) + 1
       }

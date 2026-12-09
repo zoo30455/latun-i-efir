@@ -54,11 +54,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d09fef0576dccd1d34cc597390dd4a1334fcc35aebb4ced5ef18f9b1e9d288ed"
+hash = "a18da02de5b2939297ca9acf6fb47efbe3366ab44d01cfee0e6427403ee6a54b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "d09fef0576dccd1d34cc597390dd4a1334fcc35aebb4ced5ef18f9b1e9d288ed"
+hash = "a18da02de5b2939297ca9acf6fb47efbe3366ab44d01cfee0e6427403ee6a54b"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -486,7 +486,7 @@ hash = "c16e25a0e2f82e4ab16fe0bbbf6276c85d05e37e2fff3112e0baccd81ae636f6"
 
 [[files]]
 file = "kubejs/server_scripts/boss_nights.js"
-hash = "09568fb594a96ebce68bf3aa5647bc092d583fd546f6489272e9abe80fe2c660"
+hash = "92e7a655006e3c16d217f84a6da6875921502b74724f7affd8c3ea8e993db4d8"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -510,7 +510,7 @@ hash = "fd7f27c9419d63619b14462caf774d72c3abcb3b9a9bdbc9b8f20b1ce394a31d"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "e5b6b091bb05c4fa697b345fcaadbefac0449684e713dfa4770d304aa4066afb"
+hash = "f50276bc000bf764cb0c920d9555452c528cf511c750bd43c02ced7f3c8c2227"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
@@ -1141,6 +1141,11 @@ metafile = true
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "97374cac8a7f48347fafbcfbac9d9c60bd9f6596ad56daa5a28445da3d82f77a"
+metafile = true
+
+[[files]]
+file = "mods/just-hammers.pw.toml"
+hash = "ae9694d8ac0c7c220a5d29ce7843b451d83933c65c2775a132f80c7a4e2b0c60"
 metafile = true
 
 [[files]]
