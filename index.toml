@@ -69,6 +69,10 @@ file = "config/immersiveengineering-server.toml"
 hash = "8ab9ef01310c7b854c7de50c0d727029971499d7adbca400095537e63077ad4f"
 
 [[files]]
+file = "config/mca.json"
+hash = "9be7862144f27939beaf2a53898acd637426cb7c5a5b936d593bb31c53335954"
+
+[[files]]
 file = "config/pult/default_options.txt"
 hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
 
