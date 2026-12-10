@@ -85,6 +85,14 @@ file = "kubejs/assets/kubejs/lang/ru_ru.json"
 hash = "fc351346aa2eea911fdae832cea9070c74f6699b18c0f81b7d5f173a3f2068a2"
 
 [[files]]
+file = "kubejs/assets/kubejs/sounds.json"
+hash = "53e051b1b83f3d2ca15633c6f3381cc16e2e5b7fdfcb8791681ba0151ba72f45"
+
+[[files]]
+file = "kubejs/assets/kubejs/sounds/return_by_death.ogg"
+hash = "d8e4fbc4c310ea513d2138082a4a2106d1ab14b57e831cf80b7b11d0ae772fdc"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/rift_core.png"
 hash = "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320"
 
@@ -509,8 +517,12 @@ file = "kubejs/server_scripts/raids.js"
 hash = "fd7f27c9419d63619b14462caf774d72c3abcb3b9a9bdbc9b8f20b1ce394a31d"
 
 [[files]]
+file = "kubejs/server_scripts/return_by_death.js"
+hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
+
+[[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "f50276bc000bf764cb0c920d9555452c528cf511c750bd43c02ced7f3c8c2227"
+hash = "f098b7781cc4269e5a143764006070e1bcd13bc9ad166c7be1c6393bab44cbdb"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
