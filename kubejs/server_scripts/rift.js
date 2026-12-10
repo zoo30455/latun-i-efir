@@ -107,7 +107,7 @@ function rfRotColumn(level, x, z) {
   if (!rfLoaded(level, x, z)) return
   let top = rfSurface(level, x, z, true) - 1
   let ground = 0
-  for (let y = top; y > top - 16; y--) {
+  for (let y = top; y > top - 24; y--) {
     let blk = level.getBlock(x, y, z)
     let id = String(blk.id)
     if (id == 'minecraft:air' || id == 'kubejs:rift_core' || id == 'minecraft:crying_obsidian') { if (ground) return; continue }
@@ -117,7 +117,11 @@ function rfRotColumn(level, x, z) {
     let to = RF.ROT[id]
     if (to) { blk.set(to); ground++; if (ground >= 2) return; continue }
     if (id == 'minecraft:sculk' || id == 'minecraft:blackstone' || id == 'minecraft:soul_sand') { ground++; if (ground >= 2) return; continue }
-    return  // что-то построенное или необычное — не трогаем
+    // постройки тоже умирают: стекло бьётся, дерево чернеет, остальное — в скалк/чернокамень
+    if (id.indexOf('glass') >= 0 || id.indexOf('torch') >= 0 || id.indexOf('lantern') >= 0 || id.indexOf('bed') >= 0 || id.indexOf('carpet') >= 0) { blk.set('minecraft:air'); continue }
+    if (id.indexOf('plank') >= 0 || id.indexOf('door') >= 0 || id.indexOf('fence') >= 0 || id.indexOf('stairs') >= 0 || id.indexOf('slab') >= 0) { blk.set(Math.random() < 0.5 ? 'minecraft:stripped_dark_oak_log' : 'minecraft:air'); continue }
+    if (id.indexOf('chest') >= 0 || id.indexOf('barrel') >= 0 || id.indexOf('kubejs') >= 0 || id.indexOf('bedrock') >= 0 || id.indexOf('spawner') >= 0) return
+    blk.set(Math.random() < 0.6 ? 'minecraft:sculk' : (Math.random() < 0.5 ? 'minecraft:blackstone' : 'minecraft:cobbled_deepslate')); ground++; if (ground >= 3) return
   }
 }
 function rfHealColumn(level, x, z) {
@@ -153,6 +157,10 @@ function rfVisScale(rift) {
 }
 function rfTransform(w, h) {
   return `transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[${w.toFixed(2)}f,${h.toFixed(2)}f,0.05f]}`
+}
+function rfForce(server, rift, on) {
+  let r = Math.min(64, rift.r + 16)
+  rfCmd(server, `forceload ${on ? 'add' : 'remove'} ${rift.x - r} ${rift.z - r} ${rift.x + r} ${rift.z + r}`)
 }
 function rfVisSpawn(server, rift) {
   rfCmd(server, `kill @e[type=minecraft:item_display,tag=rift_vis_${rift.id}]`)
@@ -251,6 +259,7 @@ function rfClose(server, rift, closer) {
     rfCmd(server, `kill @e[type=minecraft:item_display,tag=rift_vis_${rift.id}]`)
     rfCmd(server, `particle minecraft:flash ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
   })
+  rfForce(server, rift, false)
   rfCmd(server, `kill @e[tag=rift_${rift.id}]`)
   rfCmd(server, `playsound minecraft:block.beacon.deactivate block @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..64] ${rift.x} ${rift.y} ${rift.z} 2 0.7`)
   rfCmd(server, `playsound minecraft:block.amethyst_block.resonate block @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..64] ${rift.x} ${rift.y} ${rift.z} 2 1.2`)
@@ -353,18 +362,38 @@ ServerEvents.tick(event => {
     rift.max = 9999
     // зона отчуждения: мёртвая земля + ZONE блоков вокруг
     let zr = rift.r + RF.ZONE
+    if (t % 100 == 0) level.getEntities().forEach(e => {
+      if (!e.isLiving() || e.isPlayer() || rfSq(e.x - rift.x) + rfSq(e.z - rift.z) > zr * zr) return
+      let undead = false; try { undead = e.isInvertedHealAndHarm() } catch (x) { }
+      let tags = e.tags
+      if (tags.contains('rift_mob')) {  // твари идут на жителей
+        try { if (!e.target) { let v = level.getEntities().find(o => o.isLiving() && String(o.type).indexOf('villager') >= 0 && rfSq(o.x - e.x) + rfSq(o.z - e.z) < 400); if (v) e.setTarget(v) } } catch (x) { }
+        return
+      }
+      let ty = String(e.type)
+      if ((ty.indexOf('golem') >= 0 || ty.indexOf('guard') >= 0 || ty.indexOf('villager') >= 0) && !e.target) {  // жители и стражи бьют тварей
+        try { let m = level.getEntities().find(o => o.tags.contains('rift_mob') && rfSq(o.x - e.x) + rfSq(o.z - e.z) < 576); if (m) e.setTarget(m) } catch (x) { }
+      }
+      if (!undead && Math.random() < 0.3) server.runCommandSilent(`effect give ${e.uuid} minecraft:wither 4 0 true`)
+    })
     players.forEach(p => {
       if (p.isCreative() || p.isSpectator()) return
       let inside = rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < zr * zr
       let tag = 'rift_zone_' + rift.id, was = p.tags.contains(tag)
       if (inside && !was) { p.addTag(tag); p.tell(Text.of(`§5⚠ Зона отчуждения разлома ${RF.ROMAN[rift.lvl - 1]}.§7 Здесь слабеешь и плохо видишь.`)) }
       if (!inside && was) { p.removeTag(tag); p.tell(Text.of('§7Ты вышел из зоны отчуждения.')) }
+      let pd = p.persistentData, dose = pd.getInt('rift_dose')
+      if (t % 100 == 0) pd.putInt('rift_dose', inside ? dose + 1 : Math.max(0, dose - 2))
       if (inside && t % 100 == 0) {
+        if (dose >= 6) server.runCommandSilent(`effect give ${p.username} minecraft:slowness 7 ${dose >= 18 ? 1 : 0} true`)
+        if (dose >= 12) server.runCommandSilent(`effect give ${p.username} minecraft:wither 6 ${dose >= 24 ? 1 : 0} true`)
+        if (dose == 6 || dose == 12 || dose == 24) p.tell(Text.of('§4Мёртвая зона въедается в тебя. Уходи или закрой разлом.'))
         server.runCommandSilent(`effect give ${p.username} minecraft:weakness 7 0 true`)
         if (rift.lvl >= 3) server.runCommandSilent(`effect give ${p.username} minecraft:hunger 7 0 true`)
         if (Math.random() < 0.25) server.runCommandSilent(`effect give ${p.username} minecraft:darkness 3 0 true`)
       }
     })
+    if (t % RF.GROW_EVERY == 0 && !near.length) { if (rift.r <= 48) rfForce(server, rift, true); rift.r += 1; rfRing(level, rift, rift.r, rfRotColumn); changed = true }
     if (!near.length) return
     // частицы и звук
     if (!rift.vis) { rfVisSpawn(server, rift); changed = true }
@@ -387,6 +416,7 @@ ServerEvents.tick(event => {
     if (t % 100 == 0) rfCmd(server, `playsound minecraft:entity.warden.heartbeat hostile @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..${rift.r + 12}] ${rift.x} ${rift.y} ${rift.z} 1 0.7`)
     // рост
     if (t % RF.GROW_EVERY == 0 && rift.r < rift.max) {
+      if (rift.r <= 48) rfForce(server, rift, true)
       rift.r += 1
       rfRing(level, rift, rift.r, rfRotColumn)
       changed = true
