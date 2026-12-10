@@ -16,8 +16,8 @@
 
 let RF = {
   SPAWN_EVERY: 1200,          // попытка открыть новый разлом (2 мин)
-  GROW_EVERY: 400,           // рост на 1 блок радиуса (1 мин)
-  MOB_EVERY: 140,
+  GROW_EVERY: 200,           // рост на 1 блок радиуса (1 мин)
+  MOB_EVERY: 60,
   SLAIN_STEPS: [0, 2, 5, 9, 14],
   MAX_ACTIVE: [2, 3, 3, 4, 4],
   MAX_RADIUS: [9999, 9999, 9999, 9999, 9999],  // без предела: брошенный разлом расползается бесконечно
@@ -111,17 +111,18 @@ function rfRotColumn(level, x, z) {
     let blk = level.getBlock(x, y, z)
     let id = String(blk.id)
     if (id == 'minecraft:air' || id == 'kubejs:rift_core' || id == 'minecraft:crying_obsidian') { if (ground) return; continue }
-    if (id == 'minecraft:water' || id == 'minecraft:lava') return
+    if (id == 'minecraft:lava') return
+    if (id == 'minecraft:water') { blk.set(Math.random() < 0.6 ? 'minecraft:magma_block' : 'minecraft:sculk'); return }  // гнилая вода жжёт
     if (rfIsPlant(blk)) { blk.set('minecraft:air'); continue }
     if (rfIsLog(id)) { blk.set('minecraft:stripped_dark_oak_log'); continue }
     let to = RF.ROT[id]
-    if (to) { blk.set(to); ground++; if (ground >= 2) return; continue }
-    if (id == 'minecraft:sculk' || id == 'minecraft:blackstone' || id == 'minecraft:soul_sand') { ground++; if (ground >= 2) return; continue }
+    if (to) { blk.set(to); ground++; if (ground >= 8) return; continue }
+    if (id == 'minecraft:sculk' || id == 'minecraft:blackstone' || id == 'minecraft:soul_sand' || id == 'minecraft:magma_block' || id == 'minecraft:cobbled_deepslate') { ground++; if (ground >= 8) return; continue }
     // постройки тоже умирают: стекло бьётся, дерево чернеет, остальное — в скалк/чернокамень
     if (id.indexOf('glass') >= 0 || id.indexOf('torch') >= 0 || id.indexOf('lantern') >= 0 || id.indexOf('bed') >= 0 || id.indexOf('carpet') >= 0) { blk.set('minecraft:air'); continue }
     if (id.indexOf('plank') >= 0 || id.indexOf('door') >= 0 || id.indexOf('fence') >= 0 || id.indexOf('stairs') >= 0 || id.indexOf('slab') >= 0) { blk.set(Math.random() < 0.5 ? 'minecraft:stripped_dark_oak_log' : 'minecraft:air'); continue }
     if (id.indexOf('chest') >= 0 || id.indexOf('barrel') >= 0 || id.indexOf('kubejs') >= 0 || id.indexOf('bedrock') >= 0 || id.indexOf('spawner') >= 0) return
-    blk.set(Math.random() < 0.6 ? 'minecraft:sculk' : (Math.random() < 0.5 ? 'minecraft:blackstone' : 'minecraft:cobbled_deepslate')); ground++; if (ground >= 3) return
+    blk.set(Math.random() < 0.6 ? 'minecraft:sculk' : (Math.random() < 0.5 ? 'minecraft:blackstone' : 'minecraft:cobbled_deepslate')); ground++; if (ground >= 8) return
   }
 }
 function rfHealColumn(level, x, z) {
@@ -442,14 +443,21 @@ ServerEvents.tick(event => {
         })
       }
       let tag = 'rift_' + rift.id
-      let close = near.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < rfSq(Math.min(rift.r, 48) + 32))
-      if (close.length && (mobCount[tag] || 0) < 3 + rift.lvl + Math.min(4, Math.floor(rift.r / 25))) {
+      let close = near.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < rfSq(rift.r + 32))
+      if (close.length && (mobCount[tag] || 0) < Math.min(24, 6 + 2 * rift.lvl + Math.floor(rift.r / 15))) {
         let lv = Math.min(5, rift.lvl), pool = RF.MOBS[lv - 1].concat(lv > 1 ? RF.MOBS[lv - 2] : [])
         let a = Math.random() * Math.PI * 2, d = 2 + Math.random() * Math.max(2, Math.min(rift.r, 48) - 2)
         let mx = rift.x + 0.5 + Math.cos(a) * d, mz = rift.z + 0.5 + Math.sin(a) * d
+        // большая зона: твари вылезают из земли прямо рядом с игроком внутри неё
+        let inZone = close.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < rift.r * rift.r)
+        if (rift.r > 30 && inZone.length && Math.random() < 0.6) {
+          let q = rfPick(inZone), b = Math.random() * Math.PI * 2, e2 = 6 + Math.random() * 12
+          mx = q.x + Math.cos(b) * e2; mz = q.z + Math.sin(b) * e2
+        }
         let my = rfSurface(level, mx, mz, false)
         rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {PersistenceRequired:1b,Tags:["rift_mob","${tag}"]${rift.lvl >= 3 ? ',active_effects:[{id:"minecraft:strength",amplifier:0b,duration:-1,show_particles:0b}]' : ''}}`)
-        rfCmd(server, `particle minecraft:reverse_portal ${mx.toFixed(1)} ${my + 1} ${mz.toFixed(1)} 0.3 1 0.3 0.1 30`)
+        rfCmd(server, `particle minecraft:sculk_soul ${mx.toFixed(1)} ${my + 0.2} ${mz.toFixed(1)} 0.4 0.1 0.4 0.05 25`)
+        rfCmd(server, `playsound minecraft:block.sculk_shrieker.shriek hostile @a[x=${Math.floor(mx)},y=${my},z=${Math.floor(mz)},distance=..24] ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} 0.6 0.6`)
         mobCount[tag] = (mobCount[tag] || 0) + 1
       }
     }
