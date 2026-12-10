@@ -394,6 +394,15 @@ ServerEvents.tick(event => {
       }
     })
     if (t % RF.GROW_EVERY == 0 && !near.length) { if (rift.r <= 48) rfForce(server, rift, true); rift.r += 1; rfRing(level, rift, rift.r, rfRotColumn); changed = true }
+    // догнивание без нагрузки: там, где игрок внутри мёртвой зоны, но земля ещё жива (чанк был выгружен), —
+    // по 150 случайных колонок вокруг него раз в 2 сек. Мир «умирает на глазах», сервер почти не напрягается.
+    if (t % 40 == 0) near.forEach(p => {
+      if (rfSq(p.x - rift.x) + rfSq(p.z - rift.z) > rfSq(rift.r + 8)) return
+      for (let i = 0; i < 150; i++) {
+        let cx = Math.floor(p.x + (Math.random() - 0.5) * 96), cz = Math.floor(p.z + (Math.random() - 0.5) * 96)
+        if (rfSq(cx - rift.x) + rfSq(cz - rift.z) <= rift.r * rift.r) rfRotColumn(level, cx, cz)
+      }
+    })
     if (!near.length) return
     // частицы и звук
     if (!rift.vis) { rfVisSpawn(server, rift); changed = true }
