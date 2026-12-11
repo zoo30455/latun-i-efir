@@ -924,6 +924,44 @@ function lcUse(p, s, key, fn) {   // вызвать умение и, если о
   if (lcSnap(s) != before || LC.zones.length != zl) { let v = LC_VFX[key]; if (v) lcCall(v, [p, s]) }
 }
 
+
+// ═══════════════════════════════ СТОЙКА УМЕНИЙ (мод «Пульт», клавиша J) ═══════════════════════════
+// В стойке хотбар заменяется полоской умений; цифра N → «/lclass cast N». Сервер шлёт состав полоски,
+// перезарядки и строку ресурса: sendData('latun_abil') → client_scripts/abilities.js → AbilityBar.update.
+const LC_ABN = {"steam_golem": ["Сброс пара", "Умение II"], "piston_fist": ["Поршневой рывок", "Умение II"], "clockmaker": ["Поставить циферблат", "Перевести стрелки"], "thunder_tech": ["Воткнуть громоотвод", "Умение II"], "turreteer": ["Поставить турель", "Умение II"], "aether_knight": ["Умение I", "Умение II"], "boarder": ["Крюк-кошка", "Притянуть врага"], "storm_pilot": ["Сменить погоду", "Заклинание погоды"], "boatswain": ["Свисток: команда", "Подлатать экипаж"], "demolisher": ["Бросить бомбу / подрыв", "Подорвать раньше"], "sniper": ["Задержать дыхание", "Умение II"], "bastion": ["Умение I", "Умение II"], "void_blade": ["Дёрнуть нитку", "Умение II"], "seal_warden": ["Запечатать цель", "Купол"], "distorted": ["Умение I", "Умение II"], "scyther": ["Умение I", "Умение II"], "dark_shepherd": ["Отдать душу", "Умение II"], "void_witch": ["Сварить заклинание", "Умение II"], "possessed": ["Одержимость", "Умение II"], "legion": ["Призвать духа", "Умение II"], "exorcist": ["Святой круг", "Умение II"], "vampire_duelist": ["Вызвать на дуэль", "Умение II"], "blood_priest": ["Кровная нить", "Переливание"], "necromancer": ["Проклясть", "Умение II"], "grenadier": ["Бросить бомбу", "Умение II"], "mutagen": ["Мутировать", "Умение II"], "apothecary": ["Лечебное облако", "Умение II"], "battle_coder": ["Цикл: запуск/стоп", "Умение II"], "firewall": ["Поставить стену", "Сменить правило"], "hacker": ["Взлом", "Умение II"], "grove_warden": ["Умение I", "Умение II"], "nature_healer": ["Посадить цветок", "Сменить цветок"], "nature_storm": ["Умение I", "Умение II"], "dragon_rider": ["Огненное дыхание", "Умение II"], "pack_leader": ["Вой", "Сменить команду"], "werebeast": ["Обернуться", "Умение II"], "pathfinder": ["Показать следы", "Умение II"], "sky_knight": ["Прыжок ввысь", "Умение II"], "shade": ["Тень и невидимость", "Поменяться с тенью"], "guard_captain": ["Вызов на себя", "Умение II"], "blessed": ["Молитва", "Умение II"], "warlord": ["Набат", "Умение II"], "slayer": ["Умение I", "Умение II"], "trapper": ["Поставить капкан", "Умение II"], "trophy_bearer": ["Приём маски", "Сменить маску"], "reactor_tank": ["Сбросить перегрев", "Умение II"], "irradiator": ["Луч облучения", "Умение II"], "plasma": ["Разряд", "Умение II"], "fire_smith": ["Огненная заточка", "Умение II"], "armorer": ["Починить броню", "Умение II"], "rune_smith": ["Вписать руну", "Умение II"], "field_chef": ["Подать блюдо", "Сменить блюдо"], "spice_master": ["Заклинание", "Сменить основу"], "knife_master": ["Бросить нож", "Сменить нож"]}
+const LC_HEARTN = { brass: 'Завести пружину', gunner: 'Пометить цель', alchemist: 'Сменить начало', coder: 'Откат во времени', smith: 'Подлатать вещь' }
+function lcSlots(p) {
+  let k = lcSubKey(p), c = lcCls(p), d = k ? LC.subs[k] : null, h = c ? LC.hearts[c] : null, out = []
+  if (d && d.a1) out.push({ id: 'a1', name: LC_ABN[k] ? LC_ABN[k][0] : 'Умение I', icon: `latun:textures/gui/drevo/${k}_1.png`, fn: d.a1, key: k + ':a1' })
+  if (d && d.a2) out.push({ id: 'a2', name: LC_ABN[k] ? LC_ABN[k][1] : 'Умение II', icon: `latun:textures/gui/drevo/${k}_2.png`, fn: d.a2, key: k + ':a2', locked: !lcHas(p, 1) })
+  if (h && h.a2) out.push({ id: 'h2', name: LC_HEARTN[c] || h.name, icon: `latun:textures/gui/drevo/${c}.png`, fn: h.a2, key: c + ':a2' })
+  return out
+}
+function lcHudText(p, s) {
+  let h = LC.hearts[lcCls(p)], d = lcDef(p), parts = []
+  if (h) parts.push(`§6${h.name}: ${Math.round(s.z)}`)
+  if (d) parts.push(d.hud ? lcCall(d.hud, [p, s]) : `§b${d.res}: ${Math.round(s.r)}`)
+  return parts.join('  §8|  ')
+}
+function lcSendBar(p) {
+  let s = lcS(p), sl = lcSlots(p); s.slotCd = s.slotCd || {}
+  let data = { title: lcSubKey(p) ? '' : (lcCls(p) ? 'Выбери подкласс в Древе' : ''), hud: lcHudText(p, s) || '', slots: sl.map(x => {
+    let ck = s.slotCd[x.id], left = ck ? Math.max(0, (s.cd[ck] || 0) - LC.tick) : 0, max = ck ? (s.cdMax || {})[ck] || left : 0
+    return { name: x.name, icon: x.icon, cd: left, max: max, locked: !!x.locked } }) }
+  try { p.sendData('latun_abil', { j: JSON.stringify(data) }) } catch (e) { console.error('[classes] sendData: ' + e) }
+}
+function lcCast(p, n) {
+  let s = lcS(p), sl = lcSlots(p), x = sl[n - 1]
+  if (!x) return lcMsg(p, '§7Пустая ячейка')
+  if (x.locked) return lcMsg(p, '§7Откроется в Древе (умение I подкласса)')
+  let before = {}; for (let k in s.cd) before[k] = s.cd[k]
+  lcUse(p, s, x.key, x.fn)
+  s.slotCd = s.slotCd || {}; s.cdMax = s.cdMax || {}
+  for (let k in s.cd) if (s.cd[k] != before[k] && s.cd[k] > LC.tick) { s.slotCd[x.id] = k; s.cdMax[k] = s.cd[k] - LC.tick }
+  lcSendBar(p)
+}
+PlayerEvents.tick(event => { let p = event.player; if (LC.tick % 10 != 3) return; let s = lcS(p); if (s.stance) lcSendBar(p) })
+
 // ═══════════════════════════════ СОБЫТИЯ ══════════════════════════════════════════════════════
 function lcDef(p) { let k = lcSubKey(p); return k ? LC.subs[k] : null }
 function lcCall(fn, args) { try { return fn.apply(null, args) } catch (e) { console.error('[classes] ' + e) } }
@@ -1017,12 +1055,7 @@ PlayerEvents.tick(event => {
   if (h && h.tick && t % 10 == 0) lcCall(h.tick, [p, s, t])
   if (d && d.tick) lcCall(d.tick, [p, s, t])
   if (d && d.oath && t % 20 == 0) lcCall(d.oath, [p, s])
-  if (t % 10 == 0 && lcIsFocus(p.mainHandItem.id) || (t % 10 == 0 && s.showHud)) {
-    let parts = []
-    if (h) parts.push(`§6${h.name}: ${Math.round(s.z)}`)
-    if (d) parts.push(d.hud ? lcCall(d.hud, [p, s]) : `§b${d.res}: ${Math.round(s.r)}`)
-    lcMsg(p, parts.join('  §8|  '))
-  }
+  if (t % 10 == 0 && !s.stance && (lcIsFocus(p.mainHandItem.id) || s.showHud)) lcMsg(p, lcHudText(p, s))
 })
 
 // Зоны: циферблаты, громоотводы, турели, купола, бомбы, облака, ловушки, цветы, блюда, стены.
@@ -1122,10 +1155,9 @@ PlayerEvents.tick(event => {
   let cls = lcCls(p); if (!cls) return; let mine = 'kubejs:focus_' + cls
   // общий или чужой Фокус превращается в Фокус своего класса
   let inv = p.inventory; for (let i = 0; i < inv.containerSize; i++) { let st = inv.getItem(i); if (!st.empty && lcIsFocus(st.id) && String(st.id) != mine) inv.setItem(i, Item.of(mine)) }
-  if (!p.persistentData.getBoolean('lc_focus_given')) { p.persistentData.putBoolean('lc_focus_given', true); if (!lcCount(p, [mine])) p.give(mine); p.tell(Text.of('§6Ты выбрал путь. Фокус пути — в сумке: §fПКМ§6 — первое умение, §fShift+ПКМ§6 — второе.')) }
+  if (!p.persistentData.getBoolean('lc_stance_told')) { p.persistentData.putBoolean('lc_stance_told', true); p.tell(Text.of('§6Ты выбрал путь. §fJ§6 — стойка умений: хотбар сменится полоской умений, цифры §f1–9§6 применяют их, оружие остаётся в руке.')) }
 })
 ServerEvents.recipes(event => {
-  event.shaped('kubejs:class_focus', [' G ', 'GAG', ' G '], { G: 'minecraft:gold_ingot', A: 'minecraft:amethyst_shard' }).id('latun:class_focus')
   event.shapeless('4x kubejs:spice_pepper', ['minecraft:blaze_powder', '#c:seeds']).id('latun:spice_pepper')
   event.shapeless('4x kubejs:spice_salt', ['minecraft:water_bucket', 'minecraft:bone_meal', 'minecraft:bone_meal']).id('latun:spice_salt')
 })
@@ -1133,6 +1165,11 @@ ServerEvents.recipes(event => {
 // /lclass — показать свой класс; /lclass reset — сбросить состояние (для отладки).
 ServerEvents.commandRegistry(event => {
   const { commands: C } = event
-  event.register(C.literal('lclass').executes(ctx => { let p = ctx.source.player; if (!p) return 0; let s = lcS(p)
+  const IntArg = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
+  event.register(C.literal('lclass')
+    .then(C.literal('stance').then(C.literal('on').executes(ctx => { let p = ctx.source.player; if (!p) return 0; lcS(p).stance = true; lcSendBar(p); return 1 }))
+                             .then(C.literal('off').executes(ctx => { let p = ctx.source.player; if (!p) return 0; lcS(p).stance = false; return 1 })))
+    .then(C.literal('cast').then(C.argument('n', IntArg.integer(1, 9)).executes(ctx => { let p = ctx.source.player; if (!p) return 0; lcCast(p, IntArg.getInteger(ctx, 'n')); return 1 })))
+    .executes(ctx => { let p = ctx.source.player; if (!p) return 0; let s = lcS(p)
     p.tell(Text.of(`Класс: ${lcCls(p) || '—'}, подкласс: ${lcSubKey(p) || '—'}, умения: ${['1', '2', 'k'].filter(n => lcHas(p, n)).join(',') || '—'}`)); s.showHud = !s.showHud; return 1 }))
 })

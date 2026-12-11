@@ -18,7 +18,8 @@ key_key.cataclysm.ability:key.keyboard.x
 key_key.simplyswords.mainhand_ability:key.keyboard.z
 key_key.hazentouvelib.ability_1:key.keyboard.h
 key_key.hazentouvelib.ability_2:key.keyboard.y
-key_key.hazentouvelib.ability_3:key.keyboard.j
+key_key.hazentouvelib.ability_3:key.keyboard.unknown
+key_key.pult.stance:key.keyboard.j
 key_key.curios.open.desc:key.keyboard.g
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.aether.open_accessories.desc:key.keyboard.i

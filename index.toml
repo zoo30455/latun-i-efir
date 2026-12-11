@@ -90,7 +90,7 @@ hash = "9be7862144f27939beaf2a53898acd637426cb7c5a5b936d593bb31c53335954"
 
 [[files]]
 file = "config/pult/default_options.txt"
-hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
+hash = "935c087f77526915c5397a38ce73a6edafa0b3259c2a2a96664e7a4cf5972f7b"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/rift_growth.json"
@@ -1593,6 +1593,10 @@ file = "kubejs/assets/modpack/textures/quests/twilight_portal.png"
 hash = "b19a7b2485b6a070051ddeb478da73362664373123a2b33707c400e7219b74c2"
 
 [[files]]
+file = "kubejs/client_scripts/abilities.js"
+hash = "5877011f22880db2c76a7f0273c37acfd32f9d432e7120f2b1c93fff6851d7ac"
+
+[[files]]
 file = "kubejs/data/apotheosis/gear_sets/cultist.json"
 hash = "f9ba757fc70de17a138caeeb86ace40d6aa55ebfa1c9243794b59c97e507e750"
 
@@ -1702,7 +1706,7 @@ hash = "31fcb1e15871911b1ba6d466132738f571b3706b86ff96d8297ef29f29641c21"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "ae6bd452d81713363e8eeb4480932fd06f0e68ec6eec846ee0ae7eff9dd5e303"
+hash = "6075350bb039214996dcad3031c13ccb06c2b4e626848a2920a1f9f4c562577f"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
@@ -1726,7 +1730,7 @@ hash = "92e7a655006e3c16d217f84a6da6875921502b74724f7affd8c3ea8e993db4d8"
 
 [[files]]
 file = "kubejs/server_scripts/classes.js"
-hash = "53d0c7bcbfa7e80b6ebcafb533c4c7879fac4c6fa7700e4501dc6ecde3e6655b"
+hash = "d4d521f53b06ae774212da3585874d2775475202784ab89d7274a152ced3ec34"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -2647,7 +2651,7 @@ metafile = true
 
 [[files]]
 file = "mods/pult-0.1.0.jar"
-hash = "338bd0bdc9f401bc8dfaebef811b2c1e0466d8c59b8e60a59de234c9d12b798e"
+hash = "622e0231f9006ba16860d0528b544348d10508e0d4e69758646821f540cc2299"
 
 [[files]]
 file = "mods/questsvisual.pw.toml"
@@ -2921,7 +2925,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
+hash = "935c087f77526915c5397a38ce73a6edafa0b3259c2a2a96664e7a4cf5972f7b"
 preserve = true
 
 [[files]]
