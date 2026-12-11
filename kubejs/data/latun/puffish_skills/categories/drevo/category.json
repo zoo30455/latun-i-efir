@@ -4,7 +4,7 @@
  "icon": {
   "type": "item",
   "data": {
-   "item": "create:brass_ingot"
+   "item": "kubejs:class_focus"
   }
  },
  "background": "minecraft:textures/block/deepslate_tiles.png"

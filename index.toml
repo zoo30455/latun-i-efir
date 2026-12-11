@@ -98,15 +98,99 @@ hash = "e808c97d432fe891df111b274bfde74dde25e40ba40bc8e90b98ef4f8661f462"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "d58e021b94b1454a42ccb8ed147fa56c29bae27731fcb5062cca33a9167121df"
+hash = "23ff1b93cb8893c68ade74d14b1db39d76b2a3e65d0319d9f6859966d98f02b6"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ru_ru.json"
-hash = "c2b03dd6c7e01dac01897f5bad63dd0acdc4ce38a7dee9a3ee3cea61ce85ce58"
+hash = "1bcc0c6d64c08b68c89bd71ec83877d33aec7307619da5d98e14a9c0100247ce"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/rift_growth_cross.json"
 hash = "9065a8443d21b1f4bd0568cf170af7e36b2c0d1c291a57595b17b5f7b72b42da"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/class_focus.json"
+hash = "73330260cbf4f5c9ef61522c0cf9a01c9b95992c5903cba9cdc1b13bfe0bf26a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_aether.json"
+hash = "56b1b1388b0447368074e5b7d6c6fc486490bdf85adcc78fcfd1aa2cef86c11a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_alchemist.json"
+hash = "ecc2e69ee554f3f533da627e5c78f75723bbcc205fdb154c6fc8514a88cdc55d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_atom.json"
+hash = "e91d228f874a5d87079d2a2630a188787283a0c22f4aef98303d0cc8125e9a27"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_blood.json"
+hash = "ffe58362a580e7589d44fb7da84c32f44093c9aca2e001908a200f3967d7ce6c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_brass.json"
+hash = "e6cff1c42fca1ebdb04f522fc8ed336666779163a89a7092cc61b596d3447e77"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_captain.json"
+hash = "e1159af86ff0c0627492a718d3d28a135e406da1320fe6ccd92fab576ce3b0ba"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_coder.json"
+hash = "4e0dd9be790f325d7dde30fa2750e6c3f1c49856de2a845d7876831c28b0d7a5"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_cook.json"
+hash = "dca5ca9d28c53ce5870009f9e04fa47e046c4c0834f2b2fcfe662634bd315169"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_druid.json"
+hash = "138c6fbad4d30bdd997f2a34f830a04dde7db7cd9c35e989153d7f86262d72ce"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_elder.json"
+hash = "83fd0f1dd8fdd67b769159a454cb125ce5ed63251c3fc0b2709000cef8f76abf"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_gunner.json"
+hash = "a2baac163b4346ab0944d6e3788f153165bc66dc8e2068b73c3198b1a7fd9000"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_hunter.json"
+hash = "898b471c68725561628c2b87de2968dfb4a5f63f8348f6b3c7d2f6bf13734290"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_reaper.json"
+hash = "87127ec0c6ea6220cd99474b21257114f99ba7d84bfb3852c0fa6530ea7d4500"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_seamer.json"
+hash = "2f31765d09a04cde2557a6321fc24f55a2706e6ecaf91a33853b5b1b16cb0afb"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_smith.json"
+hash = "8397faf8b13141d2bcf716cbcfeca45c31b36ff541207d3ae38f58c3fc4a681e"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_spirit.json"
+hash = "7a580dd56d63d4099540834bb1515b00b02b7f8cd148cee328768bbcd768f307"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_tamer.json"
+hash = "50545063737e8613f5cf735950a85b84e12041235be87e841b71344140565843"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/focus_wanderer.json"
+hash = "a6a2e63c2b24d9108b89f7a03f860498b4e3126c051478ae09abc9db9b43b69f"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/spice_pepper.json"
+hash = "1ef7779872d45f76e25e4b148551210effa771e1fc89e63d575b497be94e4559"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/spice_salt.json"
+hash = "723de3b01ae34765f7e91f0b5f7ede7314f14552454add02ee679320afd0d569"
 
 [[files]]
 file = "kubejs/assets/kubejs/sounds.json"
@@ -153,8 +237,84 @@ file = "kubejs/assets/kubejs/textures/block/rift_growth.png.mcmeta"
 hash = "0476a5c396e06e18f6268c70cad7b2dd46d1cafa946d33590da7b5562d0ffda7"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/class_focus.png"
+hash = "d3efc4b9de112a58906cd69d1b2db824e3e179d15ad22a1a5a1504020bcaa5c0"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/drevo_xp.png"
 hash = "f10f0e11e7aa9f0a891992f9e4d8e0ebc321d0e3c24af132c4281318c5913a31"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_aether.png"
+hash = "ae2adaf600ad33c5826fd5e7608b353d668a3da66bd2a4615585ecfd8f45ae37"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_alchemist.png"
+hash = "32b51d395060cc3fba4bfc83fe7ce691cc2d1ff7fa855f638672f8ae23b76022"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_atom.png"
+hash = "48033caab3630baa84ca21e6528129da45412832374a321973029f1dc291e950"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_blood.png"
+hash = "3656282b2e54e74984a8af262cb6204afa737c99d937d0aa435e7d3c0a0aa473"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_brass.png"
+hash = "938dce05b432bb41d5d68167ae4b7f5366cbd9d4439f352a171fcfb51805b14b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_captain.png"
+hash = "20fa9dd5cd193dd5ce6a9fd1c3a0d48c1d8581b31593156a3db4cf5849d15787"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_coder.png"
+hash = "4892c82f3f63efc8215f8ea5ac7f64c08798bc7f04b0c7666e908733159f1aa2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_cook.png"
+hash = "f5a4b0fae00dea4a8358d22499ccfe9cc8cb95e0f0e63ef2d9d63d5d738c1bc4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_druid.png"
+hash = "e9f73139ebb85f6b03e1b565f586461a0f6c756821c5a35199b54941cea4c056"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_elder.png"
+hash = "83b766820a5ef6126de6af0cccd86bfbffadf0feb126f5bb870730806a7b0a4e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_gunner.png"
+hash = "09910d32705685e1643bcdf644d8adf9e48093cf1147b87f1c4e1228edd73937"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_hunter.png"
+hash = "148567301b87fd47bf79001d454079fc38ceb83d5fd38364d4a6cc82661a644d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_reaper.png"
+hash = "a88a98423b4eb3fd02913225ce535ff45454bc57cce932024be2a293fbda0d62"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_seamer.png"
+hash = "e18916409eeb16123e15beae7f10fc768b29f3eaededc800590c356c12c346a2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_smith.png"
+hash = "eeff7398d13299cb892d962f9458b37ff99422dea8231a87bf7ff7aa44c06f88"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_spirit.png"
+hash = "2513084b6769765ec2c20177a61ee27ecdf2ef405fe01e9d0c6afa77a60e4556"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_tamer.png"
+hash = "512412c7f43745a2b1b72b25667f7e08a01696dd9b3c6fc87fc45b981a9cdf6b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/focus_wanderer.png"
+hash = "4157a94cc34f0df2064ac210a4e719d4a66c50eb38cead47f83d5e76f221258f"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/rift_compass.png"
@@ -187,6 +347,86 @@ hash = "924dfaa8b39a9e5bed6f12288d191ede19c613007f7a8079b2070d4234e9c6ef"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/rift_tear.png"
 hash = "7dd01b5071651f591696e48202d618eec67c3f1717f299035625b6655bc0fb3c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/spice_pepper.png"
+hash = "e851fcde6d097f946c74416f979f8830f1f2c441ff16cf0e47aad523ee0021c6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/spice_salt.png"
+hash = "170f9e73e3f71a91a6d6a32f4a35868f233d249e55d3b23b620a3e9c5a12d1b3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/aether.png"
+hash = "ae2adaf600ad33c5826fd5e7608b353d668a3da66bd2a4615585ecfd8f45ae37"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/alchemist.png"
+hash = "32b51d395060cc3fba4bfc83fe7ce691cc2d1ff7fa855f638672f8ae23b76022"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/atom.png"
+hash = "48033caab3630baa84ca21e6528129da45412832374a321973029f1dc291e950"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blood.png"
+hash = "3656282b2e54e74984a8af262cb6204afa737c99d937d0aa435e7d3c0a0aa473"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/brass.png"
+hash = "938dce05b432bb41d5d68167ae4b7f5366cbd9d4439f352a171fcfb51805b14b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/captain.png"
+hash = "20fa9dd5cd193dd5ce6a9fd1c3a0d48c1d8581b31593156a3db4cf5849d15787"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/coder.png"
+hash = "4892c82f3f63efc8215f8ea5ac7f64c08798bc7f04b0c7666e908733159f1aa2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/cook.png"
+hash = "f5a4b0fae00dea4a8358d22499ccfe9cc8cb95e0f0e63ef2d9d63d5d738c1bc4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/druid.png"
+hash = "e9f73139ebb85f6b03e1b565f586461a0f6c756821c5a35199b54941cea4c056"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/elder.png"
+hash = "83b766820a5ef6126de6af0cccd86bfbffadf0feb126f5bb870730806a7b0a4e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gunner.png"
+hash = "09910d32705685e1643bcdf644d8adf9e48093cf1147b87f1c4e1228edd73937"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/hunter.png"
+hash = "148567301b87fd47bf79001d454079fc38ceb83d5fd38364d4a6cc82661a644d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/reaper.png"
+hash = "a88a98423b4eb3fd02913225ce535ff45454bc57cce932024be2a293fbda0d62"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/seamer.png"
+hash = "e18916409eeb16123e15beae7f10fc768b29f3eaededc800590c356c12c346a2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/smith.png"
+hash = "eeff7398d13299cb892d962f9458b37ff99422dea8231a87bf7ff7aa44c06f88"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/spirit.png"
+hash = "2513084b6769765ec2c20177a61ee27ecdf2ef405fe01e9d0c6afa77a60e4556"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/tamer.png"
+hash = "512412c7f43745a2b1b72b25667f7e08a01696dd9b3c6fc87fc45b981a9cdf6b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/wanderer.png"
+hash = "4157a94cc34f0df2064ac210a4e719d4a66c50eb38cead47f83d5e76f221258f"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/aether_portal.png"
@@ -522,23 +762,23 @@ hash = "aa6598f98cebe0db01ca97ab91137510e2e9bc2ff64ce4042835779d658c4fe3"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/category.json"
-hash = "33f5d962800339cfe32c3678d54c9a051b74df033fa4719a8e6b35b0e166e367"
+hash = "ff0d9b7187ffa70f86c058f1369f030b0f0322bc4a82c9506d543684ca34615b"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/connections.json"
-hash = "edf4074d5236da11258af106547179798e97a8627787d3d457e54efcd50a402f"
+hash = "31fcb1e15871911b1ba6d466132738f571b3706b86ff96d8297ef29f29641c21"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "574e3338398008859c9cb479e8b444dcac445ef4bd654c559e0bcad5a0c72ad2"
+hash = "b2dcf07ba21ca248833388fc6ab316064924874189373afc9a02cffdd5fb038f"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
-hash = "2e5b2c1b6be73ab7d8944d744fd2d06d9df534a94d354606aef1ff6ae70ceac2"
+hash = "d48215da99ae343ee3dda142040b4293749aca834331efe5d0176e725ffb5c48"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/skills.json"
-hash = "d083f2fb05039c596c0bcd89387fbdcb3139365688600244cabbd6b6e9136542"
+hash = "c5fe1f2aaa037fc699d6b1a801f5e5ab8edd648a1262dc91e391cc27643c85e1"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/config.json"
@@ -551,6 +791,10 @@ hash = "c16e25a0e2f82e4ab16fe0bbbf6276c85d05e37e2fff3112e0baccd81ae636f6"
 [[files]]
 file = "kubejs/server_scripts/boss_nights.js"
 hash = "92e7a655006e3c16d217f84a6da6875921502b74724f7affd8c3ea8e993db4d8"
+
+[[files]]
+file = "kubejs/server_scripts/classes.js"
+hash = "a22fdcb73cdd99ac51d0bb01c3fcc038487e103c5948073e19a9be97bfbf3264"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -578,7 +822,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "bde685370ede58926b4e38b10297c36fd124ef28f954b129583d70cbd4131d57"
+hash = "e2c5ab1bff005a43b3bf93b7c56a6f9c2698d8cd19f7cec4a320a69dfea566dd"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
@@ -587,6 +831,10 @@ hash = "d674700636696279ea887be5fe5f2815c1177c2c5e4ae44fe48bfdcf4bf9d93a"
 [[files]]
 file = "kubejs/server_scripts/twilight_apotheosis.js"
 hash = "ec023ee699649a4c5201968cc6886a9a6fbbecc976393f96b58d774bb0bb1566"
+
+[[files]]
+file = "kubejs/startup_scripts/classes_items.js"
+hash = "57428f20b0a19c377c2bdd2cda05dfe132f26bf0fe83a6a625fada512a8aa05b"
 
 [[files]]
 file = "kubejs/startup_scripts/raid_items.js"

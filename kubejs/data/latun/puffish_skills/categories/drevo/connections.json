@@ -2,2020 +2,4044 @@
  "normal": {
   "bidirectional": [
    [
-    "warrior_gate",
-    "warrior_p0"
+    "gen_0",
+    "gen_1"
    ],
    [
-    "warrior_p0",
-    "warrior_p1"
+    "gen_1",
+    "gen_2"
    ],
    [
-    "warrior_p1",
-    "warrior_side1"
+    "gen_2",
+    "gen_3"
    ],
    [
-    "warrior_p1",
-    "warrior_p2"
+    "gen_3",
+    "gen_4"
    ],
    [
-    "warrior_p2",
-    "warrior_p3"
+    "gen_4",
+    "gen_5"
    ],
    [
-    "warrior_p3",
-    "warrior_side3"
+    "gen_5",
+    "gen_6"
    ],
    [
-    "warrior_p3",
-    "warrior_p4"
+    "gen_6",
+    "gen_7"
    ],
    [
-    "warrior_r0",
-    "warrior_r1"
+    "gen_7",
+    "gen_8"
    ],
    [
-    "warrior_r1",
-    "warrior_r2"
+    "gen_8",
+    "gen_9"
    ],
    [
-    "warrior_r2",
-    "warrior_r3"
+    "gen_9",
+    "gen_10"
    ],
    [
-    "warrior_r3",
-    "warrior_r4"
+    "gen_10",
+    "gen_11"
    ],
    [
-    "warrior_r4",
-    "warrior_r5"
+    "gen_11",
+    "gen_12"
    ],
    [
-    "warrior_r5",
-    "warrior_r6"
+    "gen_12",
+    "gen_13"
    ],
    [
-    "warrior_r6",
-    "warrior_r7"
+    "gen_13",
+    "gen_14"
    ],
    [
-    "warrior_r7",
-    "warrior_r8"
+    "gen_14",
+    "gen_15"
    ],
    [
-    "warrior_r8",
-    "warrior_r9"
+    "gen_15",
+    "gen_16"
    ],
    [
-    "warrior_r9",
-    "warrior_r10"
+    "gen_16",
+    "gen_17"
    ],
    [
-    "warrior_r10",
-    "warrior_r11"
+    "gen_17",
+    "gen_18"
    ],
    [
-    "warrior_r11",
-    "warrior_r0"
+    "gen_18",
+    "gen_19"
    ],
    [
-    "warrior_p4",
-    "warrior_r0"
+    "gen_19",
+    "gen_20"
    ],
    [
-    "warrior_r6",
-    "warrior_k0"
+    "gen_20",
+    "gen_21"
    ],
    [
-    "warrior_k0",
-    "warrior_k1"
+    "gen_21",
+    "gen_22"
    ],
    [
-    "warrior_k1",
-    "warrior_key"
+    "gen_22",
+    "gen_23"
    ],
    [
-    "guard_gate",
-    "guard_p0"
+    "gen_23",
+    "gen_0"
    ],
    [
-    "guard_p0",
-    "guard_p1"
+    "root",
+    "gen_0"
    ],
    [
-    "guard_p1",
-    "guard_side1"
+    "root",
+    "gen_6"
    ],
    [
-    "guard_p1",
-    "guard_p2"
+    "root",
+    "gen_12"
    ],
    [
-    "guard_p2",
-    "guard_p3"
+    "root",
+    "gen_18"
    ],
    [
-    "guard_p3",
-    "guard_side3"
+    "brass_gate",
+    "gen_0"
    ],
    [
-    "guard_p3",
-    "guard_p4"
+    "brass_gate",
+    "brass_c0"
    ],
    [
-    "guard_r0",
-    "guard_r1"
+    "brass_c0",
+    "brass_c1"
    ],
    [
-    "guard_r1",
-    "guard_r2"
+    "brass_c1",
+    "brass_c2"
    ],
    [
-    "guard_r2",
-    "guard_r3"
+    "brass_c2",
+    "steam_golem_sub"
    ],
    [
-    "guard_r3",
-    "guard_r4"
+    "steam_golem_sub",
+    "steam_golem_0"
    ],
    [
-    "guard_r4",
-    "guard_r5"
+    "steam_golem_0",
+    "steam_golem_1"
    ],
    [
-    "guard_r5",
-    "guard_r6"
+    "steam_golem_1",
+    "steam_golem_2"
    ],
    [
-    "guard_r6",
-    "guard_r7"
+    "steam_golem_2",
+    "steam_golem_3"
    ],
    [
-    "guard_r7",
-    "guard_r8"
+    "steam_golem_3",
+    "steam_golem_4"
    ],
    [
-    "guard_r8",
-    "guard_r9"
+    "steam_golem_4",
+    "steam_golem_5"
    ],
    [
-    "guard_r9",
-    "guard_r10"
+    "steam_golem_5",
+    "steam_golem_6"
    ],
    [
-    "guard_r10",
-    "guard_r11"
+    "steam_golem_6",
+    "steam_golem_7"
    ],
    [
-    "guard_r11",
-    "guard_r0"
+    "steam_golem_7",
+    "steam_golem_8"
    ],
    [
-    "guard_p4",
-    "guard_r0"
+    "steam_golem_8",
+    "steam_golem_9"
    ],
    [
-    "guard_r6",
-    "guard_k0"
+    "steam_golem_9",
+    "steam_golem_10"
    ],
    [
-    "guard_k0",
-    "guard_k1"
+    "steam_golem_10",
+    "steam_golem_11"
    ],
    [
-    "guard_k1",
-    "guard_key"
+    "brass_c2",
+    "piston_fist_sub"
    ],
    [
-    "tamer_gate",
-    "tamer_p0"
+    "piston_fist_sub",
+    "piston_fist_0"
    ],
    [
-    "tamer_p0",
-    "tamer_p1"
+    "piston_fist_0",
+    "piston_fist_1"
    ],
    [
-    "tamer_p1",
-    "tamer_side1"
+    "piston_fist_1",
+    "piston_fist_2"
    ],
    [
-    "tamer_p1",
-    "tamer_p2"
+    "piston_fist_2",
+    "piston_fist_3"
    ],
    [
-    "tamer_p2",
-    "tamer_p3"
+    "piston_fist_3",
+    "piston_fist_4"
    ],
    [
-    "tamer_p3",
-    "tamer_side3"
+    "piston_fist_4",
+    "piston_fist_5"
    ],
    [
-    "tamer_p3",
-    "tamer_p4"
+    "piston_fist_5",
+    "piston_fist_6"
    ],
    [
-    "tamer_r0",
-    "tamer_r1"
+    "piston_fist_6",
+    "piston_fist_7"
    ],
    [
-    "tamer_r1",
-    "tamer_r2"
+    "piston_fist_7",
+    "piston_fist_8"
    ],
    [
-    "tamer_r2",
-    "tamer_r3"
+    "piston_fist_8",
+    "piston_fist_9"
    ],
    [
-    "tamer_r3",
-    "tamer_r4"
+    "piston_fist_9",
+    "piston_fist_10"
    ],
    [
-    "tamer_r4",
-    "tamer_r5"
+    "piston_fist_10",
+    "piston_fist_11"
    ],
    [
-    "tamer_r5",
-    "tamer_r6"
+    "brass_c2",
+    "clockmaker_sub"
    ],
    [
-    "tamer_r6",
-    "tamer_r7"
+    "clockmaker_sub",
+    "clockmaker_0"
    ],
    [
-    "tamer_r7",
-    "tamer_r8"
+    "clockmaker_0",
+    "clockmaker_1"
    ],
    [
-    "tamer_r8",
-    "tamer_r9"
+    "clockmaker_1",
+    "clockmaker_2"
    ],
    [
-    "tamer_r9",
-    "tamer_r10"
+    "clockmaker_2",
+    "clockmaker_3"
    ],
    [
-    "tamer_r10",
-    "tamer_r11"
+    "clockmaker_3",
+    "clockmaker_4"
    ],
    [
-    "tamer_r11",
-    "tamer_r0"
+    "clockmaker_4",
+    "clockmaker_5"
    ],
    [
-    "tamer_p4",
-    "tamer_r0"
+    "clockmaker_5",
+    "clockmaker_6"
    ],
    [
-    "tamer_r6",
-    "tamer_k0"
+    "clockmaker_6",
+    "clockmaker_7"
    ],
    [
-    "tamer_k0",
-    "tamer_k1"
+    "clockmaker_7",
+    "clockmaker_8"
    ],
    [
-    "tamer_k1",
-    "tamer_key"
+    "clockmaker_8",
+    "clockmaker_9"
    ],
    [
-    "engineer_gate",
-    "engineer_p0"
+    "clockmaker_9",
+    "clockmaker_10"
    ],
    [
-    "engineer_p0",
-    "engineer_p1"
+    "clockmaker_10",
+    "clockmaker_11"
    ],
    [
-    "engineer_p1",
-    "engineer_side1"
+    "aether_gate",
+    "gen_1"
    ],
    [
-    "engineer_p1",
-    "engineer_p2"
+    "aether_gate",
+    "aether_c0"
    ],
    [
-    "engineer_p2",
-    "engineer_p3"
+    "aether_c0",
+    "aether_c1"
    ],
    [
-    "engineer_p3",
-    "engineer_side3"
+    "aether_c1",
+    "aether_c2"
    ],
    [
-    "engineer_p3",
-    "engineer_p4"
+    "aether_c2",
+    "thunder_tech_sub"
    ],
    [
-    "engineer_r0",
-    "engineer_r1"
+    "thunder_tech_sub",
+    "thunder_tech_0"
    ],
    [
-    "engineer_r1",
-    "engineer_r2"
+    "thunder_tech_0",
+    "thunder_tech_1"
    ],
    [
-    "engineer_r2",
-    "engineer_r3"
+    "thunder_tech_1",
+    "thunder_tech_2"
    ],
    [
-    "engineer_r3",
-    "engineer_r4"
+    "thunder_tech_2",
+    "thunder_tech_3"
    ],
    [
-    "engineer_r4",
-    "engineer_r5"
+    "thunder_tech_3",
+    "thunder_tech_4"
    ],
    [
-    "engineer_r5",
-    "engineer_r6"
+    "thunder_tech_4",
+    "thunder_tech_5"
    ],
    [
-    "engineer_r6",
-    "engineer_r7"
+    "thunder_tech_5",
+    "thunder_tech_6"
    ],
    [
-    "engineer_r7",
-    "engineer_r8"
+    "thunder_tech_6",
+    "thunder_tech_7"
    ],
    [
-    "engineer_r8",
-    "engineer_r9"
+    "thunder_tech_7",
+    "thunder_tech_8"
    ],
    [
-    "engineer_r9",
-    "engineer_r10"
+    "thunder_tech_8",
+    "thunder_tech_9"
    ],
    [
-    "engineer_r10",
-    "engineer_r11"
+    "thunder_tech_9",
+    "thunder_tech_10"
    ],
    [
-    "engineer_r11",
-    "engineer_r0"
+    "thunder_tech_10",
+    "thunder_tech_11"
    ],
    [
-    "engineer_p4",
-    "engineer_r0"
+    "aether_c2",
+    "turreteer_sub"
    ],
    [
-    "engineer_r6",
-    "engineer_k0"
+    "turreteer_sub",
+    "turreteer_0"
    ],
    [
-    "engineer_k0",
-    "engineer_k1"
+    "turreteer_0",
+    "turreteer_1"
    ],
    [
-    "engineer_k1",
-    "engineer_key"
+    "turreteer_1",
+    "turreteer_2"
    ],
    [
-    "crossbow_gate",
-    "crossbow_p0"
+    "turreteer_2",
+    "turreteer_3"
    ],
    [
-    "crossbow_p0",
-    "crossbow_p1"
+    "turreteer_3",
+    "turreteer_4"
    ],
    [
-    "crossbow_p1",
-    "crossbow_side1"
+    "turreteer_4",
+    "turreteer_5"
    ],
    [
-    "crossbow_p1",
-    "crossbow_p2"
+    "turreteer_5",
+    "turreteer_6"
    ],
    [
-    "crossbow_p2",
-    "crossbow_p3"
+    "turreteer_6",
+    "turreteer_7"
    ],
    [
-    "crossbow_p3",
-    "crossbow_side3"
+    "turreteer_7",
+    "turreteer_8"
    ],
    [
-    "crossbow_p3",
-    "crossbow_p4"
+    "turreteer_8",
+    "turreteer_9"
    ],
    [
-    "crossbow_r0",
-    "crossbow_r1"
+    "turreteer_9",
+    "turreteer_10"
    ],
    [
-    "crossbow_r1",
-    "crossbow_r2"
+    "turreteer_10",
+    "turreteer_11"
    ],
    [
-    "crossbow_r2",
-    "crossbow_r3"
+    "aether_c2",
+    "aether_knight_sub"
    ],
    [
-    "crossbow_r3",
-    "crossbow_r4"
+    "aether_knight_sub",
+    "aether_knight_0"
    ],
    [
-    "crossbow_r4",
-    "crossbow_r5"
+    "aether_knight_0",
+    "aether_knight_1"
    ],
    [
-    "crossbow_r5",
-    "crossbow_r6"
+    "aether_knight_1",
+    "aether_knight_2"
    ],
    [
-    "crossbow_r6",
-    "crossbow_r7"
+    "aether_knight_2",
+    "aether_knight_3"
    ],
    [
-    "crossbow_r7",
-    "crossbow_r8"
+    "aether_knight_3",
+    "aether_knight_4"
    ],
    [
-    "crossbow_r8",
-    "crossbow_r9"
+    "aether_knight_4",
+    "aether_knight_5"
    ],
    [
-    "crossbow_r9",
-    "crossbow_r10"
+    "aether_knight_5",
+    "aether_knight_6"
    ],
    [
-    "crossbow_r10",
-    "crossbow_r11"
+    "aether_knight_6",
+    "aether_knight_7"
    ],
    [
-    "crossbow_r11",
-    "crossbow_r0"
+    "aether_knight_7",
+    "aether_knight_8"
    ],
    [
-    "crossbow_p4",
-    "crossbow_r0"
+    "aether_knight_8",
+    "aether_knight_9"
    ],
    [
-    "crossbow_r6",
-    "crossbow_k0"
+    "aether_knight_9",
+    "aether_knight_10"
    ],
    [
-    "crossbow_k0",
-    "crossbow_k1"
+    "aether_knight_10",
+    "aether_knight_11"
    ],
    [
-    "crossbow_k1",
-    "crossbow_key"
+    "captain_gate",
+    "gen_3"
    ],
    [
-    "archer_gate",
-    "archer_p0"
+    "captain_gate",
+    "captain_c0"
    ],
    [
-    "archer_p0",
-    "archer_p1"
+    "captain_c0",
+    "captain_c1"
    ],
    [
-    "archer_p1",
-    "archer_side1"
+    "captain_c1",
+    "captain_c2"
    ],
    [
-    "archer_p1",
-    "archer_p2"
+    "captain_c2",
+    "boarder_sub"
    ],
    [
-    "archer_p2",
-    "archer_p3"
+    "boarder_sub",
+    "boarder_0"
    ],
    [
-    "archer_p3",
-    "archer_side3"
+    "boarder_0",
+    "boarder_1"
    ],
    [
-    "archer_p3",
-    "archer_p4"
+    "boarder_1",
+    "boarder_2"
    ],
    [
-    "archer_r0",
-    "archer_r1"
+    "boarder_2",
+    "boarder_3"
    ],
    [
-    "archer_r1",
-    "archer_r2"
+    "boarder_3",
+    "boarder_4"
    ],
    [
-    "archer_r2",
-    "archer_r3"
+    "boarder_4",
+    "boarder_5"
    ],
    [
-    "archer_r3",
-    "archer_r4"
+    "boarder_5",
+    "boarder_6"
    ],
    [
-    "archer_r4",
-    "archer_r5"
+    "boarder_6",
+    "boarder_7"
    ],
    [
-    "archer_r5",
-    "archer_r6"
+    "boarder_7",
+    "boarder_8"
    ],
    [
-    "archer_r6",
-    "archer_r7"
+    "boarder_8",
+    "boarder_9"
    ],
    [
-    "archer_r7",
-    "archer_r8"
+    "boarder_9",
+    "boarder_10"
    ],
    [
-    "archer_r8",
-    "archer_r9"
+    "boarder_10",
+    "boarder_11"
    ],
    [
-    "archer_r9",
-    "archer_r10"
+    "captain_c2",
+    "storm_pilot_sub"
    ],
    [
-    "archer_r10",
-    "archer_r11"
+    "storm_pilot_sub",
+    "storm_pilot_0"
    ],
    [
-    "archer_r11",
-    "archer_r0"
+    "storm_pilot_0",
+    "storm_pilot_1"
    ],
    [
-    "archer_p4",
-    "archer_r0"
+    "storm_pilot_1",
+    "storm_pilot_2"
    ],
    [
-    "archer_r6",
-    "archer_k0"
+    "storm_pilot_2",
+    "storm_pilot_3"
    ],
    [
-    "archer_k0",
-    "archer_k1"
+    "storm_pilot_3",
+    "storm_pilot_4"
    ],
    [
-    "archer_k1",
-    "archer_key"
+    "storm_pilot_4",
+    "storm_pilot_5"
    ],
    [
-    "rogue_gate",
-    "rogue_p0"
+    "storm_pilot_5",
+    "storm_pilot_6"
    ],
    [
-    "rogue_p0",
-    "rogue_p1"
+    "storm_pilot_6",
+    "storm_pilot_7"
    ],
    [
-    "rogue_p1",
-    "rogue_side1"
+    "storm_pilot_7",
+    "storm_pilot_8"
    ],
    [
-    "rogue_p1",
-    "rogue_p2"
+    "storm_pilot_8",
+    "storm_pilot_9"
    ],
    [
-    "rogue_p2",
-    "rogue_p3"
+    "storm_pilot_9",
+    "storm_pilot_10"
    ],
    [
-    "rogue_p3",
-    "rogue_side3"
+    "storm_pilot_10",
+    "storm_pilot_11"
    ],
    [
-    "rogue_p3",
-    "rogue_p4"
+    "captain_c2",
+    "boatswain_sub"
    ],
    [
-    "rogue_r0",
-    "rogue_r1"
+    "boatswain_sub",
+    "boatswain_0"
    ],
    [
-    "rogue_r1",
-    "rogue_r2"
+    "boatswain_0",
+    "boatswain_1"
    ],
    [
-    "rogue_r2",
-    "rogue_r3"
+    "boatswain_1",
+    "boatswain_2"
    ],
    [
-    "rogue_r3",
-    "rogue_r4"
+    "boatswain_2",
+    "boatswain_3"
    ],
    [
-    "rogue_r4",
-    "rogue_r5"
+    "boatswain_3",
+    "boatswain_4"
    ],
    [
-    "rogue_r5",
-    "rogue_r6"
+    "boatswain_4",
+    "boatswain_5"
    ],
    [
-    "rogue_r6",
-    "rogue_r7"
+    "boatswain_5",
+    "boatswain_6"
    ],
    [
-    "rogue_r7",
-    "rogue_r8"
+    "boatswain_6",
+    "boatswain_7"
    ],
    [
-    "rogue_r8",
-    "rogue_r9"
+    "boatswain_7",
+    "boatswain_8"
    ],
    [
-    "rogue_r9",
-    "rogue_r10"
+    "boatswain_8",
+    "boatswain_9"
    ],
    [
-    "rogue_r10",
-    "rogue_r11"
+    "boatswain_9",
+    "boatswain_10"
    ],
    [
-    "rogue_r11",
-    "rogue_r0"
+    "boatswain_10",
+    "boatswain_11"
    ],
    [
-    "rogue_p4",
-    "rogue_r0"
+    "gunner_gate",
+    "gen_4"
    ],
    [
-    "rogue_r6",
-    "rogue_k0"
+    "gunner_gate",
+    "gunner_c0"
    ],
    [
-    "rogue_k0",
-    "rogue_k1"
+    "gunner_c0",
+    "gunner_c1"
    ],
    [
-    "rogue_k1",
-    "rogue_key"
+    "gunner_c1",
+    "gunner_c2"
    ],
    [
-    "ranger_gate",
-    "ranger_p0"
+    "gunner_c2",
+    "demolisher_sub"
    ],
    [
-    "ranger_p0",
-    "ranger_p1"
+    "demolisher_sub",
+    "demolisher_0"
    ],
    [
-    "ranger_p1",
-    "ranger_side1"
+    "demolisher_0",
+    "demolisher_1"
    ],
    [
-    "ranger_p1",
-    "ranger_p2"
+    "demolisher_1",
+    "demolisher_2"
    ],
    [
-    "ranger_p2",
-    "ranger_p3"
+    "demolisher_2",
+    "demolisher_3"
    ],
    [
-    "ranger_p3",
-    "ranger_side3"
+    "demolisher_3",
+    "demolisher_4"
    ],
    [
-    "ranger_p3",
-    "ranger_p4"
+    "demolisher_4",
+    "demolisher_5"
    ],
    [
-    "ranger_r0",
-    "ranger_r1"
+    "demolisher_5",
+    "demolisher_6"
    ],
    [
-    "ranger_r1",
-    "ranger_r2"
+    "demolisher_6",
+    "demolisher_7"
    ],
    [
-    "ranger_r2",
-    "ranger_r3"
+    "demolisher_7",
+    "demolisher_8"
    ],
    [
-    "ranger_r3",
-    "ranger_r4"
+    "demolisher_8",
+    "demolisher_9"
    ],
    [
-    "ranger_r4",
-    "ranger_r5"
+    "demolisher_9",
+    "demolisher_10"
    ],
    [
-    "ranger_r5",
-    "ranger_r6"
+    "demolisher_10",
+    "demolisher_11"
    ],
    [
-    "ranger_r6",
-    "ranger_r7"
+    "gunner_c2",
+    "sniper_sub"
    ],
    [
-    "ranger_r7",
-    "ranger_r8"
+    "sniper_sub",
+    "sniper_0"
    ],
    [
-    "ranger_r8",
-    "ranger_r9"
+    "sniper_0",
+    "sniper_1"
    ],
    [
-    "ranger_r9",
-    "ranger_r10"
+    "sniper_1",
+    "sniper_2"
    ],
    [
-    "ranger_r10",
-    "ranger_r11"
+    "sniper_2",
+    "sniper_3"
    ],
    [
-    "ranger_r11",
-    "ranger_r0"
+    "sniper_3",
+    "sniper_4"
    ],
    [
-    "ranger_p4",
-    "ranger_r0"
+    "sniper_4",
+    "sniper_5"
    ],
    [
-    "ranger_r6",
-    "ranger_k0"
+    "sniper_5",
+    "sniper_6"
    ],
    [
-    "ranger_k0",
-    "ranger_k1"
+    "sniper_6",
+    "sniper_7"
    ],
    [
-    "ranger_k1",
-    "ranger_key"
+    "sniper_7",
+    "sniper_8"
    ],
    [
-    "nature_gate",
-    "nature_p0"
+    "sniper_8",
+    "sniper_9"
    ],
    [
-    "nature_p0",
-    "nature_p1"
+    "sniper_9",
+    "sniper_10"
    ],
    [
-    "nature_p1",
-    "nature_side1"
+    "sniper_10",
+    "sniper_11"
    ],
    [
-    "nature_p1",
-    "nature_p2"
+    "gunner_c2",
+    "bastion_sub"
    ],
    [
-    "nature_p2",
-    "nature_p3"
+    "bastion_sub",
+    "bastion_0"
    ],
    [
-    "nature_p3",
-    "nature_side3"
+    "bastion_0",
+    "bastion_1"
    ],
    [
-    "nature_p3",
-    "nature_p4"
+    "bastion_1",
+    "bastion_2"
    ],
    [
-    "nature_r0",
-    "nature_r1"
+    "bastion_2",
+    "bastion_3"
    ],
    [
-    "nature_r1",
-    "nature_r2"
+    "bastion_3",
+    "bastion_4"
    ],
    [
-    "nature_r2",
-    "nature_r3"
+    "bastion_4",
+    "bastion_5"
    ],
    [
-    "nature_r3",
-    "nature_r4"
+    "bastion_5",
+    "bastion_6"
    ],
    [
-    "nature_r4",
-    "nature_r5"
+    "bastion_6",
+    "bastion_7"
    ],
    [
-    "nature_r5",
-    "nature_r6"
+    "bastion_7",
+    "bastion_8"
    ],
    [
-    "nature_r6",
-    "nature_r7"
+    "bastion_8",
+    "bastion_9"
    ],
    [
-    "nature_r7",
-    "nature_r8"
+    "bastion_9",
+    "bastion_10"
    ],
    [
-    "nature_r8",
-    "nature_r9"
+    "bastion_10",
+    "bastion_11"
    ],
    [
-    "nature_r9",
-    "nature_r10"
+    "seamer_gate",
+    "gen_5"
    ],
    [
-    "nature_r10",
-    "nature_r11"
+    "seamer_gate",
+    "seamer_c0"
    ],
    [
-    "nature_r11",
-    "nature_r0"
+    "seamer_c0",
+    "seamer_c1"
    ],
    [
-    "nature_p4",
-    "nature_r0"
+    "seamer_c1",
+    "seamer_c2"
    ],
    [
-    "nature_r6",
-    "nature_k0"
+    "seamer_c2",
+    "void_blade_sub"
    ],
    [
-    "nature_k0",
-    "nature_k1"
+    "void_blade_sub",
+    "void_blade_0"
    ],
    [
-    "nature_k1",
-    "nature_key"
+    "void_blade_0",
+    "void_blade_1"
    ],
    [
-    "holy_gate",
-    "holy_p0"
+    "void_blade_1",
+    "void_blade_2"
    ],
    [
-    "holy_p0",
-    "holy_p1"
+    "void_blade_2",
+    "void_blade_3"
    ],
    [
-    "holy_p1",
-    "holy_side1"
+    "void_blade_3",
+    "void_blade_4"
    ],
    [
-    "holy_p1",
-    "holy_p2"
+    "void_blade_4",
+    "void_blade_5"
    ],
    [
-    "holy_p2",
-    "holy_p3"
+    "void_blade_5",
+    "void_blade_6"
    ],
    [
-    "holy_p3",
-    "holy_side3"
+    "void_blade_6",
+    "void_blade_7"
    ],
    [
-    "holy_p3",
-    "holy_p4"
+    "void_blade_7",
+    "void_blade_8"
    ],
    [
-    "holy_r0",
-    "holy_r1"
+    "void_blade_8",
+    "void_blade_9"
    ],
    [
-    "holy_r1",
-    "holy_r2"
+    "void_blade_9",
+    "void_blade_10"
    ],
    [
-    "holy_r2",
-    "holy_r3"
+    "void_blade_10",
+    "void_blade_11"
    ],
    [
-    "holy_r3",
-    "holy_r4"
+    "seamer_c2",
+    "seal_warden_sub"
    ],
    [
-    "holy_r4",
-    "holy_r5"
+    "seal_warden_sub",
+    "seal_warden_0"
    ],
    [
-    "holy_r5",
-    "holy_r6"
+    "seal_warden_0",
+    "seal_warden_1"
    ],
    [
-    "holy_r6",
-    "holy_r7"
+    "seal_warden_1",
+    "seal_warden_2"
    ],
    [
-    "holy_r7",
-    "holy_r8"
+    "seal_warden_2",
+    "seal_warden_3"
    ],
    [
-    "holy_r8",
-    "holy_r9"
+    "seal_warden_3",
+    "seal_warden_4"
    ],
    [
-    "holy_r9",
-    "holy_r10"
+    "seal_warden_4",
+    "seal_warden_5"
    ],
    [
-    "holy_r10",
-    "holy_r11"
+    "seal_warden_5",
+    "seal_warden_6"
    ],
    [
-    "holy_r11",
-    "holy_r0"
+    "seal_warden_6",
+    "seal_warden_7"
    ],
    [
-    "holy_p4",
-    "holy_r0"
+    "seal_warden_7",
+    "seal_warden_8"
    ],
    [
-    "holy_r6",
-    "holy_k0"
+    "seal_warden_8",
+    "seal_warden_9"
    ],
    [
-    "holy_k0",
-    "holy_k1"
+    "seal_warden_9",
+    "seal_warden_10"
    ],
    [
-    "holy_k1",
-    "holy_key"
+    "seal_warden_10",
+    "seal_warden_11"
    ],
    [
-    "fire_gate",
-    "fire_p0"
+    "seamer_c2",
+    "distorted_sub"
    ],
    [
-    "fire_p0",
-    "fire_p1"
+    "distorted_sub",
+    "distorted_0"
    ],
    [
-    "fire_p1",
-    "fire_side1"
+    "distorted_0",
+    "distorted_1"
    ],
    [
-    "fire_p1",
-    "fire_p2"
+    "distorted_1",
+    "distorted_2"
    ],
    [
-    "fire_p2",
-    "fire_p3"
+    "distorted_2",
+    "distorted_3"
    ],
    [
-    "fire_p3",
-    "fire_side3"
+    "distorted_3",
+    "distorted_4"
    ],
    [
-    "fire_p3",
-    "fire_p4"
+    "distorted_4",
+    "distorted_5"
    ],
    [
-    "fire_r0",
-    "fire_r1"
+    "distorted_5",
+    "distorted_6"
    ],
    [
-    "fire_r1",
-    "fire_r2"
+    "distorted_6",
+    "distorted_7"
    ],
    [
-    "fire_r2",
-    "fire_r3"
+    "distorted_7",
+    "distorted_8"
    ],
    [
-    "fire_r3",
-    "fire_r4"
+    "distorted_8",
+    "distorted_9"
    ],
    [
-    "fire_r4",
-    "fire_r5"
+    "distorted_9",
+    "distorted_10"
    ],
    [
-    "fire_r5",
-    "fire_r6"
+    "distorted_10",
+    "distorted_11"
    ],
    [
-    "fire_r6",
-    "fire_r7"
+    "reaper_gate",
+    "gen_7"
    ],
    [
-    "fire_r7",
-    "fire_r8"
+    "reaper_gate",
+    "reaper_c0"
    ],
    [
-    "fire_r8",
-    "fire_r9"
+    "reaper_c0",
+    "reaper_c1"
    ],
    [
-    "fire_r9",
-    "fire_r10"
+    "reaper_c1",
+    "reaper_c2"
    ],
    [
-    "fire_r10",
-    "fire_r11"
+    "reaper_c2",
+    "scyther_sub"
    ],
    [
-    "fire_r11",
-    "fire_r0"
+    "scyther_sub",
+    "scyther_0"
    ],
    [
-    "fire_p4",
-    "fire_r0"
+    "scyther_0",
+    "scyther_1"
    ],
    [
-    "fire_r6",
-    "fire_k0"
+    "scyther_1",
+    "scyther_2"
    ],
    [
-    "fire_k0",
-    "fire_k1"
+    "scyther_2",
+    "scyther_3"
    ],
    [
-    "fire_k1",
-    "fire_key"
+    "scyther_3",
+    "scyther_4"
    ],
    [
-    "lightning_gate",
-    "lightning_p0"
+    "scyther_4",
+    "scyther_5"
    ],
    [
-    "lightning_p0",
-    "lightning_p1"
+    "scyther_5",
+    "scyther_6"
    ],
    [
-    "lightning_p1",
-    "lightning_side1"
+    "scyther_6",
+    "scyther_7"
    ],
    [
-    "lightning_p1",
-    "lightning_p2"
+    "scyther_7",
+    "scyther_8"
    ],
    [
-    "lightning_p2",
-    "lightning_p3"
+    "scyther_8",
+    "scyther_9"
    ],
    [
-    "lightning_p3",
-    "lightning_side3"
+    "scyther_9",
+    "scyther_10"
    ],
    [
-    "lightning_p3",
-    "lightning_p4"
+    "scyther_10",
+    "scyther_11"
    ],
    [
-    "lightning_r0",
-    "lightning_r1"
+    "reaper_c2",
+    "dark_shepherd_sub"
    ],
    [
-    "lightning_r1",
-    "lightning_r2"
+    "dark_shepherd_sub",
+    "dark_shepherd_0"
    ],
    [
-    "lightning_r2",
-    "lightning_r3"
+    "dark_shepherd_0",
+    "dark_shepherd_1"
    ],
    [
-    "lightning_r3",
-    "lightning_r4"
+    "dark_shepherd_1",
+    "dark_shepherd_2"
    ],
    [
-    "lightning_r4",
-    "lightning_r5"
+    "dark_shepherd_2",
+    "dark_shepherd_3"
    ],
    [
-    "lightning_r5",
-    "lightning_r6"
+    "dark_shepherd_3",
+    "dark_shepherd_4"
    ],
    [
-    "lightning_r6",
-    "lightning_r7"
+    "dark_shepherd_4",
+    "dark_shepherd_5"
    ],
    [
-    "lightning_r7",
-    "lightning_r8"
+    "dark_shepherd_5",
+    "dark_shepherd_6"
    ],
    [
-    "lightning_r8",
-    "lightning_r9"
+    "dark_shepherd_6",
+    "dark_shepherd_7"
    ],
    [
-    "lightning_r9",
-    "lightning_r10"
+    "dark_shepherd_7",
+    "dark_shepherd_8"
    ],
    [
-    "lightning_r10",
-    "lightning_r11"
+    "dark_shepherd_8",
+    "dark_shepherd_9"
    ],
    [
-    "lightning_r11",
-    "lightning_r0"
+    "dark_shepherd_9",
+    "dark_shepherd_10"
    ],
    [
-    "lightning_p4",
-    "lightning_r0"
+    "dark_shepherd_10",
+    "dark_shepherd_11"
    ],
    [
-    "lightning_r6",
-    "lightning_k0"
+    "reaper_c2",
+    "void_witch_sub"
    ],
    [
-    "lightning_k0",
-    "lightning_k1"
+    "void_witch_sub",
+    "void_witch_0"
    ],
    [
-    "lightning_k1",
-    "lightning_key"
+    "void_witch_0",
+    "void_witch_1"
    ],
    [
-    "sorcerer_gate",
-    "sorcerer_p0"
+    "void_witch_1",
+    "void_witch_2"
    ],
    [
-    "sorcerer_p0",
-    "sorcerer_p1"
+    "void_witch_2",
+    "void_witch_3"
    ],
    [
-    "sorcerer_p1",
-    "sorcerer_side1"
+    "void_witch_3",
+    "void_witch_4"
    ],
    [
-    "sorcerer_p1",
-    "sorcerer_p2"
+    "void_witch_4",
+    "void_witch_5"
    ],
    [
-    "sorcerer_p2",
-    "sorcerer_p3"
+    "void_witch_5",
+    "void_witch_6"
    ],
    [
-    "sorcerer_p3",
-    "sorcerer_side3"
+    "void_witch_6",
+    "void_witch_7"
    ],
    [
-    "sorcerer_p3",
-    "sorcerer_p4"
+    "void_witch_7",
+    "void_witch_8"
    ],
    [
-    "sorcerer_r0",
-    "sorcerer_r1"
+    "void_witch_8",
+    "void_witch_9"
    ],
    [
-    "sorcerer_r1",
-    "sorcerer_r2"
+    "void_witch_9",
+    "void_witch_10"
    ],
    [
-    "sorcerer_r2",
-    "sorcerer_r3"
+    "void_witch_10",
+    "void_witch_11"
    ],
    [
-    "sorcerer_r3",
-    "sorcerer_r4"
+    "spirit_gate",
+    "gen_8"
    ],
    [
-    "sorcerer_r4",
-    "sorcerer_r5"
+    "spirit_gate",
+    "spirit_c0"
    ],
    [
-    "sorcerer_r5",
-    "sorcerer_r6"
+    "spirit_c0",
+    "spirit_c1"
    ],
    [
-    "sorcerer_r6",
-    "sorcerer_r7"
+    "spirit_c1",
+    "spirit_c2"
    ],
    [
-    "sorcerer_r7",
-    "sorcerer_r8"
+    "spirit_c2",
+    "possessed_sub"
    ],
    [
-    "sorcerer_r8",
-    "sorcerer_r9"
+    "possessed_sub",
+    "possessed_0"
    ],
    [
-    "sorcerer_r9",
-    "sorcerer_r10"
+    "possessed_0",
+    "possessed_1"
    ],
    [
-    "sorcerer_r10",
-    "sorcerer_r11"
+    "possessed_1",
+    "possessed_2"
    ],
    [
-    "sorcerer_r11",
-    "sorcerer_r0"
+    "possessed_2",
+    "possessed_3"
    ],
    [
-    "sorcerer_p4",
-    "sorcerer_r0"
+    "possessed_3",
+    "possessed_4"
    ],
    [
-    "sorcerer_r6",
-    "sorcerer_k0"
+    "possessed_4",
+    "possessed_5"
    ],
    [
-    "sorcerer_k0",
-    "sorcerer_k1"
+    "possessed_5",
+    "possessed_6"
    ],
    [
-    "sorcerer_k1",
-    "sorcerer_key"
+    "possessed_6",
+    "possessed_7"
    ],
    [
-    "ice_gate",
-    "ice_p0"
+    "possessed_7",
+    "possessed_8"
    ],
    [
-    "ice_p0",
-    "ice_p1"
+    "possessed_8",
+    "possessed_9"
    ],
    [
-    "ice_p1",
-    "ice_side1"
+    "possessed_9",
+    "possessed_10"
    ],
    [
-    "ice_p1",
-    "ice_p2"
+    "possessed_10",
+    "possessed_11"
    ],
    [
-    "ice_p2",
-    "ice_p3"
+    "spirit_c2",
+    "legion_sub"
    ],
    [
-    "ice_p3",
-    "ice_side3"
+    "legion_sub",
+    "legion_0"
    ],
    [
-    "ice_p3",
-    "ice_p4"
+    "legion_0",
+    "legion_1"
    ],
    [
-    "ice_r0",
-    "ice_r1"
+    "legion_1",
+    "legion_2"
    ],
    [
-    "ice_r1",
-    "ice_r2"
+    "legion_2",
+    "legion_3"
    ],
    [
-    "ice_r2",
-    "ice_r3"
+    "legion_3",
+    "legion_4"
    ],
    [
-    "ice_r3",
-    "ice_r4"
+    "legion_4",
+    "legion_5"
    ],
    [
-    "ice_r4",
-    "ice_r5"
+    "legion_5",
+    "legion_6"
    ],
    [
-    "ice_r5",
-    "ice_r6"
+    "legion_6",
+    "legion_7"
    ],
    [
-    "ice_r6",
-    "ice_r7"
+    "legion_7",
+    "legion_8"
    ],
    [
-    "ice_r7",
-    "ice_r8"
+    "legion_8",
+    "legion_9"
    ],
    [
-    "ice_r8",
-    "ice_r9"
+    "legion_9",
+    "legion_10"
    ],
    [
-    "ice_r9",
-    "ice_r10"
+    "legion_10",
+    "legion_11"
    ],
    [
-    "ice_r10",
-    "ice_r11"
+    "spirit_c2",
+    "exorcist_sub"
    ],
    [
-    "ice_r11",
-    "ice_r0"
+    "exorcist_sub",
+    "exorcist_0"
    ],
    [
-    "ice_p4",
-    "ice_r0"
+    "exorcist_0",
+    "exorcist_1"
    ],
    [
-    "ice_r6",
-    "ice_k0"
+    "exorcist_1",
+    "exorcist_2"
    ],
    [
-    "ice_k0",
-    "ice_k1"
+    "exorcist_2",
+    "exorcist_3"
    ],
    [
-    "ice_k1",
-    "ice_key"
+    "exorcist_3",
+    "exorcist_4"
    ],
    [
-    "ender_gate",
-    "ender_p0"
+    "exorcist_4",
+    "exorcist_5"
    ],
    [
-    "ender_p0",
-    "ender_p1"
+    "exorcist_5",
+    "exorcist_6"
    ],
    [
-    "ender_p1",
-    "ender_side1"
+    "exorcist_6",
+    "exorcist_7"
    ],
    [
-    "ender_p1",
-    "ender_p2"
+    "exorcist_7",
+    "exorcist_8"
    ],
    [
-    "ender_p2",
-    "ender_p3"
+    "exorcist_8",
+    "exorcist_9"
    ],
    [
-    "ender_p3",
-    "ender_side3"
+    "exorcist_9",
+    "exorcist_10"
    ],
    [
-    "ender_p3",
-    "ender_p4"
-   ],
-   [
-    "ender_r0",
-    "ender_r1"
-   ],
-   [
-    "ender_r1",
-    "ender_r2"
-   ],
-   [
-    "ender_r2",
-    "ender_r3"
-   ],
-   [
-    "ender_r3",
-    "ender_r4"
-   ],
-   [
-    "ender_r4",
-    "ender_r5"
-   ],
-   [
-    "ender_r5",
-    "ender_r6"
-   ],
-   [
-    "ender_r6",
-    "ender_r7"
-   ],
-   [
-    "ender_r7",
-    "ender_r8"
-   ],
-   [
-    "ender_r8",
-    "ender_r9"
-   ],
-   [
-    "ender_r9",
-    "ender_r10"
-   ],
-   [
-    "ender_r10",
-    "ender_r11"
-   ],
-   [
-    "ender_r11",
-    "ender_r0"
-   ],
-   [
-    "ender_p4",
-    "ender_r0"
-   ],
-   [
-    "ender_r6",
-    "ender_k0"
-   ],
-   [
-    "ender_k0",
-    "ender_k1"
-   ],
-   [
-    "ender_k1",
-    "ender_key"
-   ],
-   [
-    "evocation_gate",
-    "evocation_p0"
-   ],
-   [
-    "evocation_p0",
-    "evocation_p1"
-   ],
-   [
-    "evocation_p1",
-    "evocation_side1"
-   ],
-   [
-    "evocation_p1",
-    "evocation_p2"
-   ],
-   [
-    "evocation_p2",
-    "evocation_p3"
-   ],
-   [
-    "evocation_p3",
-    "evocation_side3"
-   ],
-   [
-    "evocation_p3",
-    "evocation_p4"
-   ],
-   [
-    "evocation_r0",
-    "evocation_r1"
-   ],
-   [
-    "evocation_r1",
-    "evocation_r2"
-   ],
-   [
-    "evocation_r2",
-    "evocation_r3"
-   ],
-   [
-    "evocation_r3",
-    "evocation_r4"
-   ],
-   [
-    "evocation_r4",
-    "evocation_r5"
-   ],
-   [
-    "evocation_r5",
-    "evocation_r6"
-   ],
-   [
-    "evocation_r6",
-    "evocation_r7"
-   ],
-   [
-    "evocation_r7",
-    "evocation_r8"
-   ],
-   [
-    "evocation_r8",
-    "evocation_r9"
-   ],
-   [
-    "evocation_r9",
-    "evocation_r10"
-   ],
-   [
-    "evocation_r10",
-    "evocation_r11"
-   ],
-   [
-    "evocation_r11",
-    "evocation_r0"
-   ],
-   [
-    "evocation_p4",
-    "evocation_r0"
-   ],
-   [
-    "evocation_r6",
-    "evocation_k0"
-   ],
-   [
-    "evocation_k0",
-    "evocation_k1"
-   ],
-   [
-    "evocation_k1",
-    "evocation_key"
-   ],
-   [
-    "eldritch_gate",
-    "eldritch_p0"
-   ],
-   [
-    "eldritch_p0",
-    "eldritch_p1"
-   ],
-   [
-    "eldritch_p1",
-    "eldritch_side1"
-   ],
-   [
-    "eldritch_p1",
-    "eldritch_p2"
-   ],
-   [
-    "eldritch_p2",
-    "eldritch_p3"
-   ],
-   [
-    "eldritch_p3",
-    "eldritch_side3"
-   ],
-   [
-    "eldritch_p3",
-    "eldritch_p4"
-   ],
-   [
-    "eldritch_r0",
-    "eldritch_r1"
-   ],
-   [
-    "eldritch_r1",
-    "eldritch_r2"
-   ],
-   [
-    "eldritch_r2",
-    "eldritch_r3"
-   ],
-   [
-    "eldritch_r3",
-    "eldritch_r4"
-   ],
-   [
-    "eldritch_r4",
-    "eldritch_r5"
-   ],
-   [
-    "eldritch_r5",
-    "eldritch_r6"
-   ],
-   [
-    "eldritch_r6",
-    "eldritch_r7"
-   ],
-   [
-    "eldritch_r7",
-    "eldritch_r8"
-   ],
-   [
-    "eldritch_r8",
-    "eldritch_r9"
-   ],
-   [
-    "eldritch_r9",
-    "eldritch_r10"
-   ],
-   [
-    "eldritch_r10",
-    "eldritch_r11"
-   ],
-   [
-    "eldritch_r11",
-    "eldritch_r0"
-   ],
-   [
-    "eldritch_p4",
-    "eldritch_r0"
-   ],
-   [
-    "eldritch_r6",
-    "eldritch_k0"
-   ],
-   [
-    "eldritch_k0",
-    "eldritch_k1"
-   ],
-   [
-    "eldritch_k1",
-    "eldritch_key"
+    "exorcist_10",
+    "exorcist_11"
    ],
    [
     "blood_gate",
-    "blood_p0"
+    "gen_9"
    ],
    [
-    "blood_p0",
-    "blood_p1"
+    "blood_gate",
+    "blood_c0"
    ],
    [
-    "blood_p1",
-    "blood_side1"
+    "blood_c0",
+    "blood_c1"
    ],
    [
-    "blood_p1",
-    "blood_p2"
+    "blood_c1",
+    "blood_c2"
    ],
    [
-    "blood_p2",
-    "blood_p3"
+    "blood_c2",
+    "vampire_duelist_sub"
    ],
    [
-    "blood_p3",
-    "blood_side3"
+    "vampire_duelist_sub",
+    "vampire_duelist_0"
    ],
    [
-    "blood_p3",
-    "blood_p4"
+    "vampire_duelist_0",
+    "vampire_duelist_1"
    ],
    [
-    "blood_r0",
-    "blood_r1"
+    "vampire_duelist_1",
+    "vampire_duelist_2"
    ],
    [
-    "blood_r1",
-    "blood_r2"
+    "vampire_duelist_2",
+    "vampire_duelist_3"
    ],
    [
-    "blood_r2",
-    "blood_r3"
+    "vampire_duelist_3",
+    "vampire_duelist_4"
    ],
    [
-    "blood_r3",
-    "blood_r4"
+    "vampire_duelist_4",
+    "vampire_duelist_5"
    ],
    [
-    "blood_r4",
-    "blood_r5"
+    "vampire_duelist_5",
+    "vampire_duelist_6"
    ],
    [
-    "blood_r5",
-    "blood_r6"
+    "vampire_duelist_6",
+    "vampire_duelist_7"
    ],
    [
-    "blood_r6",
-    "blood_r7"
+    "vampire_duelist_7",
+    "vampire_duelist_8"
    ],
    [
-    "blood_r7",
-    "blood_r8"
+    "vampire_duelist_8",
+    "vampire_duelist_9"
    ],
    [
-    "blood_r8",
-    "blood_r9"
+    "vampire_duelist_9",
+    "vampire_duelist_10"
    ],
    [
-    "blood_r9",
-    "blood_r10"
+    "vampire_duelist_10",
+    "vampire_duelist_11"
    ],
    [
-    "blood_r10",
-    "blood_r11"
+    "blood_c2",
+    "blood_priest_sub"
    ],
    [
-    "blood_r11",
-    "blood_r0"
+    "blood_priest_sub",
+    "blood_priest_0"
    ],
    [
-    "blood_p4",
-    "blood_r0"
+    "blood_priest_0",
+    "blood_priest_1"
    ],
    [
-    "blood_r6",
-    "blood_k0"
+    "blood_priest_1",
+    "blood_priest_2"
    ],
    [
-    "blood_k0",
-    "blood_k1"
+    "blood_priest_2",
+    "blood_priest_3"
    ],
    [
-    "blood_k1",
-    "blood_key"
+    "blood_priest_3",
+    "blood_priest_4"
    ],
    [
-    "battlemage_gate",
-    "battlemage_p0"
+    "blood_priest_4",
+    "blood_priest_5"
    ],
    [
-    "battlemage_p0",
-    "battlemage_p1"
+    "blood_priest_5",
+    "blood_priest_6"
    ],
    [
-    "battlemage_p1",
-    "battlemage_side1"
+    "blood_priest_6",
+    "blood_priest_7"
    ],
    [
-    "battlemage_p1",
-    "battlemage_p2"
+    "blood_priest_7",
+    "blood_priest_8"
    ],
    [
-    "battlemage_p2",
-    "battlemage_p3"
+    "blood_priest_8",
+    "blood_priest_9"
    ],
    [
-    "battlemage_p3",
-    "battlemage_side3"
+    "blood_priest_9",
+    "blood_priest_10"
    ],
    [
-    "battlemage_p3",
-    "battlemage_p4"
+    "blood_priest_10",
+    "blood_priest_11"
    ],
    [
-    "battlemage_r0",
-    "battlemage_r1"
+    "blood_c2",
+    "necromancer_sub"
    ],
    [
-    "battlemage_r1",
-    "battlemage_r2"
+    "necromancer_sub",
+    "necromancer_0"
    ],
    [
-    "battlemage_r2",
-    "battlemage_r3"
+    "necromancer_0",
+    "necromancer_1"
    ],
    [
-    "battlemage_r3",
-    "battlemage_r4"
+    "necromancer_1",
+    "necromancer_2"
    ],
    [
-    "battlemage_r4",
-    "battlemage_r5"
+    "necromancer_2",
+    "necromancer_3"
    ],
    [
-    "battlemage_r5",
-    "battlemage_r6"
+    "necromancer_3",
+    "necromancer_4"
    ],
    [
-    "battlemage_r6",
-    "battlemage_r7"
+    "necromancer_4",
+    "necromancer_5"
    ],
    [
-    "battlemage_r7",
-    "battlemage_r8"
+    "necromancer_5",
+    "necromancer_6"
    ],
    [
-    "battlemage_r8",
-    "battlemage_r9"
+    "necromancer_6",
+    "necromancer_7"
    ],
    [
-    "battlemage_r9",
-    "battlemage_r10"
+    "necromancer_7",
+    "necromancer_8"
    ],
    [
-    "battlemage_r10",
-    "battlemage_r11"
+    "necromancer_8",
+    "necromancer_9"
    ],
    [
-    "battlemage_r11",
-    "battlemage_r0"
+    "necromancer_9",
+    "necromancer_10"
    ],
    [
-    "battlemage_p4",
-    "battlemage_r0"
-   ],
-   [
-    "battlemage_r6",
-    "battlemage_k0"
-   ],
-   [
-    "battlemage_k0",
-    "battlemage_k1"
-   ],
-   [
-    "battlemage_k1",
-    "battlemage_key"
+    "necromancer_10",
+    "necromancer_11"
    ],
    [
     "alchemist_gate",
-    "alchemist_p0"
+    "gen_11"
    ],
    [
-    "alchemist_p0",
-    "alchemist_p1"
+    "alchemist_gate",
+    "alchemist_c0"
    ],
    [
-    "alchemist_p1",
-    "alchemist_side1"
+    "alchemist_c0",
+    "alchemist_c1"
    ],
    [
-    "alchemist_p1",
-    "alchemist_p2"
+    "alchemist_c1",
+    "alchemist_c2"
    ],
    [
-    "alchemist_p2",
-    "alchemist_p3"
+    "alchemist_c2",
+    "grenadier_sub"
    ],
    [
-    "alchemist_p3",
-    "alchemist_side3"
+    "grenadier_sub",
+    "grenadier_0"
    ],
    [
-    "alchemist_p3",
-    "alchemist_p4"
+    "grenadier_0",
+    "grenadier_1"
    ],
    [
-    "alchemist_r0",
-    "alchemist_r1"
+    "grenadier_1",
+    "grenadier_2"
    ],
    [
-    "alchemist_r1",
-    "alchemist_r2"
+    "grenadier_2",
+    "grenadier_3"
    ],
    [
-    "alchemist_r2",
-    "alchemist_r3"
+    "grenadier_3",
+    "grenadier_4"
    ],
    [
-    "alchemist_r3",
-    "alchemist_r4"
+    "grenadier_4",
+    "grenadier_5"
    ],
    [
-    "alchemist_r4",
-    "alchemist_r5"
+    "grenadier_5",
+    "grenadier_6"
    ],
    [
-    "alchemist_r5",
-    "alchemist_r6"
+    "grenadier_6",
+    "grenadier_7"
    ],
    [
-    "alchemist_r6",
-    "alchemist_r7"
+    "grenadier_7",
+    "grenadier_8"
    ],
    [
-    "alchemist_r7",
-    "alchemist_r8"
+    "grenadier_8",
+    "grenadier_9"
    ],
    [
-    "alchemist_r8",
-    "alchemist_r9"
+    "grenadier_9",
+    "grenadier_10"
    ],
    [
-    "alchemist_r9",
-    "alchemist_r10"
+    "grenadier_10",
+    "grenadier_11"
    ],
    [
-    "alchemist_r10",
-    "alchemist_r11"
+    "alchemist_c2",
+    "mutagen_sub"
    ],
    [
-    "alchemist_r11",
-    "alchemist_r0"
+    "mutagen_sub",
+    "mutagen_0"
    ],
    [
-    "alchemist_p4",
-    "alchemist_r0"
+    "mutagen_0",
+    "mutagen_1"
    ],
    [
-    "alchemist_r6",
-    "alchemist_k0"
+    "mutagen_1",
+    "mutagen_2"
    ],
    [
-    "alchemist_k0",
-    "alchemist_k1"
+    "mutagen_2",
+    "mutagen_3"
    ],
    [
-    "alchemist_k1",
-    "alchemist_key"
+    "mutagen_3",
+    "mutagen_4"
    ],
    [
-    "warrior_gate",
-    "guard_gate"
+    "mutagen_4",
+    "mutagen_5"
    ],
    [
-    "warrior_r9",
-    "guard_r3"
+    "mutagen_5",
+    "mutagen_6"
    ],
    [
-    "guard_gate",
-    "tamer_gate"
+    "mutagen_6",
+    "mutagen_7"
    ],
    [
-    "guard_r9",
-    "tamer_r3"
+    "mutagen_7",
+    "mutagen_8"
+   ],
+   [
+    "mutagen_8",
+    "mutagen_9"
+   ],
+   [
+    "mutagen_9",
+    "mutagen_10"
+   ],
+   [
+    "mutagen_10",
+    "mutagen_11"
+   ],
+   [
+    "alchemist_c2",
+    "apothecary_sub"
+   ],
+   [
+    "apothecary_sub",
+    "apothecary_0"
+   ],
+   [
+    "apothecary_0",
+    "apothecary_1"
+   ],
+   [
+    "apothecary_1",
+    "apothecary_2"
+   ],
+   [
+    "apothecary_2",
+    "apothecary_3"
+   ],
+   [
+    "apothecary_3",
+    "apothecary_4"
+   ],
+   [
+    "apothecary_4",
+    "apothecary_5"
+   ],
+   [
+    "apothecary_5",
+    "apothecary_6"
+   ],
+   [
+    "apothecary_6",
+    "apothecary_7"
+   ],
+   [
+    "apothecary_7",
+    "apothecary_8"
+   ],
+   [
+    "apothecary_8",
+    "apothecary_9"
+   ],
+   [
+    "apothecary_9",
+    "apothecary_10"
+   ],
+   [
+    "apothecary_10",
+    "apothecary_11"
+   ],
+   [
+    "coder_gate",
+    "gen_12"
+   ],
+   [
+    "coder_gate",
+    "coder_c0"
+   ],
+   [
+    "coder_c0",
+    "coder_c1"
+   ],
+   [
+    "coder_c1",
+    "coder_c2"
+   ],
+   [
+    "coder_c2",
+    "battle_coder_sub"
+   ],
+   [
+    "battle_coder_sub",
+    "battle_coder_0"
+   ],
+   [
+    "battle_coder_0",
+    "battle_coder_1"
+   ],
+   [
+    "battle_coder_1",
+    "battle_coder_2"
+   ],
+   [
+    "battle_coder_2",
+    "battle_coder_3"
+   ],
+   [
+    "battle_coder_3",
+    "battle_coder_4"
+   ],
+   [
+    "battle_coder_4",
+    "battle_coder_5"
+   ],
+   [
+    "battle_coder_5",
+    "battle_coder_6"
+   ],
+   [
+    "battle_coder_6",
+    "battle_coder_7"
+   ],
+   [
+    "battle_coder_7",
+    "battle_coder_8"
+   ],
+   [
+    "battle_coder_8",
+    "battle_coder_9"
+   ],
+   [
+    "battle_coder_9",
+    "battle_coder_10"
+   ],
+   [
+    "battle_coder_10",
+    "battle_coder_11"
+   ],
+   [
+    "coder_c2",
+    "firewall_sub"
+   ],
+   [
+    "firewall_sub",
+    "firewall_0"
+   ],
+   [
+    "firewall_0",
+    "firewall_1"
+   ],
+   [
+    "firewall_1",
+    "firewall_2"
+   ],
+   [
+    "firewall_2",
+    "firewall_3"
+   ],
+   [
+    "firewall_3",
+    "firewall_4"
+   ],
+   [
+    "firewall_4",
+    "firewall_5"
+   ],
+   [
+    "firewall_5",
+    "firewall_6"
+   ],
+   [
+    "firewall_6",
+    "firewall_7"
+   ],
+   [
+    "firewall_7",
+    "firewall_8"
+   ],
+   [
+    "firewall_8",
+    "firewall_9"
+   ],
+   [
+    "firewall_9",
+    "firewall_10"
+   ],
+   [
+    "firewall_10",
+    "firewall_11"
+   ],
+   [
+    "coder_c2",
+    "hacker_sub"
+   ],
+   [
+    "hacker_sub",
+    "hacker_0"
+   ],
+   [
+    "hacker_0",
+    "hacker_1"
+   ],
+   [
+    "hacker_1",
+    "hacker_2"
+   ],
+   [
+    "hacker_2",
+    "hacker_3"
+   ],
+   [
+    "hacker_3",
+    "hacker_4"
+   ],
+   [
+    "hacker_4",
+    "hacker_5"
+   ],
+   [
+    "hacker_5",
+    "hacker_6"
+   ],
+   [
+    "hacker_6",
+    "hacker_7"
+   ],
+   [
+    "hacker_7",
+    "hacker_8"
+   ],
+   [
+    "hacker_8",
+    "hacker_9"
+   ],
+   [
+    "hacker_9",
+    "hacker_10"
+   ],
+   [
+    "hacker_10",
+    "hacker_11"
+   ],
+   [
+    "druid_gate",
+    "gen_13"
+   ],
+   [
+    "druid_gate",
+    "druid_c0"
+   ],
+   [
+    "druid_c0",
+    "druid_c1"
+   ],
+   [
+    "druid_c1",
+    "druid_c2"
+   ],
+   [
+    "druid_c2",
+    "grove_warden_sub"
+   ],
+   [
+    "grove_warden_sub",
+    "grove_warden_0"
+   ],
+   [
+    "grove_warden_0",
+    "grove_warden_1"
+   ],
+   [
+    "grove_warden_1",
+    "grove_warden_2"
+   ],
+   [
+    "grove_warden_2",
+    "grove_warden_3"
+   ],
+   [
+    "grove_warden_3",
+    "grove_warden_4"
+   ],
+   [
+    "grove_warden_4",
+    "grove_warden_5"
+   ],
+   [
+    "grove_warden_5",
+    "grove_warden_6"
+   ],
+   [
+    "grove_warden_6",
+    "grove_warden_7"
+   ],
+   [
+    "grove_warden_7",
+    "grove_warden_8"
+   ],
+   [
+    "grove_warden_8",
+    "grove_warden_9"
+   ],
+   [
+    "grove_warden_9",
+    "grove_warden_10"
+   ],
+   [
+    "grove_warden_10",
+    "grove_warden_11"
+   ],
+   [
+    "druid_c2",
+    "nature_healer_sub"
+   ],
+   [
+    "nature_healer_sub",
+    "nature_healer_0"
+   ],
+   [
+    "nature_healer_0",
+    "nature_healer_1"
+   ],
+   [
+    "nature_healer_1",
+    "nature_healer_2"
+   ],
+   [
+    "nature_healer_2",
+    "nature_healer_3"
+   ],
+   [
+    "nature_healer_3",
+    "nature_healer_4"
+   ],
+   [
+    "nature_healer_4",
+    "nature_healer_5"
+   ],
+   [
+    "nature_healer_5",
+    "nature_healer_6"
+   ],
+   [
+    "nature_healer_6",
+    "nature_healer_7"
+   ],
+   [
+    "nature_healer_7",
+    "nature_healer_8"
+   ],
+   [
+    "nature_healer_8",
+    "nature_healer_9"
+   ],
+   [
+    "nature_healer_9",
+    "nature_healer_10"
+   ],
+   [
+    "nature_healer_10",
+    "nature_healer_11"
+   ],
+   [
+    "druid_c2",
+    "nature_storm_sub"
+   ],
+   [
+    "nature_storm_sub",
+    "nature_storm_0"
+   ],
+   [
+    "nature_storm_0",
+    "nature_storm_1"
+   ],
+   [
+    "nature_storm_1",
+    "nature_storm_2"
+   ],
+   [
+    "nature_storm_2",
+    "nature_storm_3"
+   ],
+   [
+    "nature_storm_3",
+    "nature_storm_4"
+   ],
+   [
+    "nature_storm_4",
+    "nature_storm_5"
+   ],
+   [
+    "nature_storm_5",
+    "nature_storm_6"
+   ],
+   [
+    "nature_storm_6",
+    "nature_storm_7"
+   ],
+   [
+    "nature_storm_7",
+    "nature_storm_8"
+   ],
+   [
+    "nature_storm_8",
+    "nature_storm_9"
+   ],
+   [
+    "nature_storm_9",
+    "nature_storm_10"
+   ],
+   [
+    "nature_storm_10",
+    "nature_storm_11"
    ],
    [
     "tamer_gate",
-    "engineer_gate"
+    "gen_15"
    ],
    [
-    "tamer_r9",
-    "engineer_r3"
+    "tamer_gate",
+    "tamer_c0"
    ],
    [
-    "engineer_gate",
-    "crossbow_gate"
+    "tamer_c0",
+    "tamer_c1"
    ],
    [
-    "engineer_r9",
-    "crossbow_r3"
+    "tamer_c1",
+    "tamer_c2"
    ],
    [
-    "crossbow_gate",
-    "archer_gate"
+    "tamer_c2",
+    "dragon_rider_sub"
    ],
    [
-    "crossbow_r9",
-    "archer_r3"
+    "dragon_rider_sub",
+    "dragon_rider_0"
    ],
    [
-    "archer_gate",
-    "rogue_gate"
+    "dragon_rider_0",
+    "dragon_rider_1"
    ],
    [
-    "archer_r9",
-    "rogue_r3"
+    "dragon_rider_1",
+    "dragon_rider_2"
    ],
    [
-    "rogue_gate",
-    "ranger_gate"
+    "dragon_rider_2",
+    "dragon_rider_3"
    ],
    [
-    "rogue_r9",
-    "ranger_r3"
+    "dragon_rider_3",
+    "dragon_rider_4"
    ],
    [
-    "ranger_gate",
-    "nature_gate"
+    "dragon_rider_4",
+    "dragon_rider_5"
    ],
    [
-    "ranger_r9",
-    "nature_r3"
+    "dragon_rider_5",
+    "dragon_rider_6"
    ],
    [
-    "nature_gate",
-    "holy_gate"
+    "dragon_rider_6",
+    "dragon_rider_7"
    ],
    [
-    "nature_r9",
-    "holy_r3"
+    "dragon_rider_7",
+    "dragon_rider_8"
    ],
    [
-    "holy_gate",
-    "fire_gate"
+    "dragon_rider_8",
+    "dragon_rider_9"
    ],
    [
-    "holy_r9",
-    "fire_r3"
+    "dragon_rider_9",
+    "dragon_rider_10"
    ],
    [
-    "fire_gate",
-    "lightning_gate"
+    "dragon_rider_10",
+    "dragon_rider_11"
    ],
    [
-    "fire_r9",
-    "lightning_r3"
+    "tamer_c2",
+    "pack_leader_sub"
    ],
    [
-    "lightning_gate",
-    "sorcerer_gate"
+    "pack_leader_sub",
+    "pack_leader_0"
    ],
    [
-    "lightning_r9",
-    "sorcerer_r3"
+    "pack_leader_0",
+    "pack_leader_1"
    ],
    [
-    "sorcerer_gate",
-    "ice_gate"
+    "pack_leader_1",
+    "pack_leader_2"
    ],
    [
-    "sorcerer_r9",
-    "ice_r3"
+    "pack_leader_2",
+    "pack_leader_3"
    ],
    [
-    "ice_gate",
-    "ender_gate"
+    "pack_leader_3",
+    "pack_leader_4"
    ],
    [
-    "ice_r9",
-    "ender_r3"
+    "pack_leader_4",
+    "pack_leader_5"
    ],
    [
-    "ender_gate",
-    "evocation_gate"
+    "pack_leader_5",
+    "pack_leader_6"
    ],
    [
-    "ender_r9",
-    "evocation_r3"
+    "pack_leader_6",
+    "pack_leader_7"
    ],
    [
-    "evocation_gate",
-    "eldritch_gate"
+    "pack_leader_7",
+    "pack_leader_8"
    ],
    [
-    "evocation_r9",
-    "eldritch_r3"
+    "pack_leader_8",
+    "pack_leader_9"
    ],
    [
-    "eldritch_gate",
+    "pack_leader_9",
+    "pack_leader_10"
+   ],
+   [
+    "pack_leader_10",
+    "pack_leader_11"
+   ],
+   [
+    "tamer_c2",
+    "werebeast_sub"
+   ],
+   [
+    "werebeast_sub",
+    "werebeast_0"
+   ],
+   [
+    "werebeast_0",
+    "werebeast_1"
+   ],
+   [
+    "werebeast_1",
+    "werebeast_2"
+   ],
+   [
+    "werebeast_2",
+    "werebeast_3"
+   ],
+   [
+    "werebeast_3",
+    "werebeast_4"
+   ],
+   [
+    "werebeast_4",
+    "werebeast_5"
+   ],
+   [
+    "werebeast_5",
+    "werebeast_6"
+   ],
+   [
+    "werebeast_6",
+    "werebeast_7"
+   ],
+   [
+    "werebeast_7",
+    "werebeast_8"
+   ],
+   [
+    "werebeast_8",
+    "werebeast_9"
+   ],
+   [
+    "werebeast_9",
+    "werebeast_10"
+   ],
+   [
+    "werebeast_10",
+    "werebeast_11"
+   ],
+   [
+    "wanderer_gate",
+    "gen_16"
+   ],
+   [
+    "wanderer_gate",
+    "wanderer_c0"
+   ],
+   [
+    "wanderer_c0",
+    "wanderer_c1"
+   ],
+   [
+    "wanderer_c1",
+    "wanderer_c2"
+   ],
+   [
+    "wanderer_c2",
+    "pathfinder_sub"
+   ],
+   [
+    "pathfinder_sub",
+    "pathfinder_0"
+   ],
+   [
+    "pathfinder_0",
+    "pathfinder_1"
+   ],
+   [
+    "pathfinder_1",
+    "pathfinder_2"
+   ],
+   [
+    "pathfinder_2",
+    "pathfinder_3"
+   ],
+   [
+    "pathfinder_3",
+    "pathfinder_4"
+   ],
+   [
+    "pathfinder_4",
+    "pathfinder_5"
+   ],
+   [
+    "pathfinder_5",
+    "pathfinder_6"
+   ],
+   [
+    "pathfinder_6",
+    "pathfinder_7"
+   ],
+   [
+    "pathfinder_7",
+    "pathfinder_8"
+   ],
+   [
+    "pathfinder_8",
+    "pathfinder_9"
+   ],
+   [
+    "pathfinder_9",
+    "pathfinder_10"
+   ],
+   [
+    "pathfinder_10",
+    "pathfinder_11"
+   ],
+   [
+    "wanderer_c2",
+    "sky_knight_sub"
+   ],
+   [
+    "sky_knight_sub",
+    "sky_knight_0"
+   ],
+   [
+    "sky_knight_0",
+    "sky_knight_1"
+   ],
+   [
+    "sky_knight_1",
+    "sky_knight_2"
+   ],
+   [
+    "sky_knight_2",
+    "sky_knight_3"
+   ],
+   [
+    "sky_knight_3",
+    "sky_knight_4"
+   ],
+   [
+    "sky_knight_4",
+    "sky_knight_5"
+   ],
+   [
+    "sky_knight_5",
+    "sky_knight_6"
+   ],
+   [
+    "sky_knight_6",
+    "sky_knight_7"
+   ],
+   [
+    "sky_knight_7",
+    "sky_knight_8"
+   ],
+   [
+    "sky_knight_8",
+    "sky_knight_9"
+   ],
+   [
+    "sky_knight_9",
+    "sky_knight_10"
+   ],
+   [
+    "sky_knight_10",
+    "sky_knight_11"
+   ],
+   [
+    "wanderer_c2",
+    "shade_sub"
+   ],
+   [
+    "shade_sub",
+    "shade_0"
+   ],
+   [
+    "shade_0",
+    "shade_1"
+   ],
+   [
+    "shade_1",
+    "shade_2"
+   ],
+   [
+    "shade_2",
+    "shade_3"
+   ],
+   [
+    "shade_3",
+    "shade_4"
+   ],
+   [
+    "shade_4",
+    "shade_5"
+   ],
+   [
+    "shade_5",
+    "shade_6"
+   ],
+   [
+    "shade_6",
+    "shade_7"
+   ],
+   [
+    "shade_7",
+    "shade_8"
+   ],
+   [
+    "shade_8",
+    "shade_9"
+   ],
+   [
+    "shade_9",
+    "shade_10"
+   ],
+   [
+    "shade_10",
+    "shade_11"
+   ],
+   [
+    "elder_gate",
+    "gen_17"
+   ],
+   [
+    "elder_gate",
+    "elder_c0"
+   ],
+   [
+    "elder_c0",
+    "elder_c1"
+   ],
+   [
+    "elder_c1",
+    "elder_c2"
+   ],
+   [
+    "elder_c2",
+    "guard_captain_sub"
+   ],
+   [
+    "guard_captain_sub",
+    "guard_captain_0"
+   ],
+   [
+    "guard_captain_0",
+    "guard_captain_1"
+   ],
+   [
+    "guard_captain_1",
+    "guard_captain_2"
+   ],
+   [
+    "guard_captain_2",
+    "guard_captain_3"
+   ],
+   [
+    "guard_captain_3",
+    "guard_captain_4"
+   ],
+   [
+    "guard_captain_4",
+    "guard_captain_5"
+   ],
+   [
+    "guard_captain_5",
+    "guard_captain_6"
+   ],
+   [
+    "guard_captain_6",
+    "guard_captain_7"
+   ],
+   [
+    "guard_captain_7",
+    "guard_captain_8"
+   ],
+   [
+    "guard_captain_8",
+    "guard_captain_9"
+   ],
+   [
+    "guard_captain_9",
+    "guard_captain_10"
+   ],
+   [
+    "guard_captain_10",
+    "guard_captain_11"
+   ],
+   [
+    "elder_c2",
+    "blessed_sub"
+   ],
+   [
+    "blessed_sub",
+    "blessed_0"
+   ],
+   [
+    "blessed_0",
+    "blessed_1"
+   ],
+   [
+    "blessed_1",
+    "blessed_2"
+   ],
+   [
+    "blessed_2",
+    "blessed_3"
+   ],
+   [
+    "blessed_3",
+    "blessed_4"
+   ],
+   [
+    "blessed_4",
+    "blessed_5"
+   ],
+   [
+    "blessed_5",
+    "blessed_6"
+   ],
+   [
+    "blessed_6",
+    "blessed_7"
+   ],
+   [
+    "blessed_7",
+    "blessed_8"
+   ],
+   [
+    "blessed_8",
+    "blessed_9"
+   ],
+   [
+    "blessed_9",
+    "blessed_10"
+   ],
+   [
+    "blessed_10",
+    "blessed_11"
+   ],
+   [
+    "elder_c2",
+    "warlord_sub"
+   ],
+   [
+    "warlord_sub",
+    "warlord_0"
+   ],
+   [
+    "warlord_0",
+    "warlord_1"
+   ],
+   [
+    "warlord_1",
+    "warlord_2"
+   ],
+   [
+    "warlord_2",
+    "warlord_3"
+   ],
+   [
+    "warlord_3",
+    "warlord_4"
+   ],
+   [
+    "warlord_4",
+    "warlord_5"
+   ],
+   [
+    "warlord_5",
+    "warlord_6"
+   ],
+   [
+    "warlord_6",
+    "warlord_7"
+   ],
+   [
+    "warlord_7",
+    "warlord_8"
+   ],
+   [
+    "warlord_8",
+    "warlord_9"
+   ],
+   [
+    "warlord_9",
+    "warlord_10"
+   ],
+   [
+    "warlord_10",
+    "warlord_11"
+   ],
+   [
+    "hunter_gate",
+    "gen_19"
+   ],
+   [
+    "hunter_gate",
+    "hunter_c0"
+   ],
+   [
+    "hunter_c0",
+    "hunter_c1"
+   ],
+   [
+    "hunter_c1",
+    "hunter_c2"
+   ],
+   [
+    "hunter_c2",
+    "slayer_sub"
+   ],
+   [
+    "slayer_sub",
+    "slayer_0"
+   ],
+   [
+    "slayer_0",
+    "slayer_1"
+   ],
+   [
+    "slayer_1",
+    "slayer_2"
+   ],
+   [
+    "slayer_2",
+    "slayer_3"
+   ],
+   [
+    "slayer_3",
+    "slayer_4"
+   ],
+   [
+    "slayer_4",
+    "slayer_5"
+   ],
+   [
+    "slayer_5",
+    "slayer_6"
+   ],
+   [
+    "slayer_6",
+    "slayer_7"
+   ],
+   [
+    "slayer_7",
+    "slayer_8"
+   ],
+   [
+    "slayer_8",
+    "slayer_9"
+   ],
+   [
+    "slayer_9",
+    "slayer_10"
+   ],
+   [
+    "slayer_10",
+    "slayer_11"
+   ],
+   [
+    "hunter_c2",
+    "trapper_sub"
+   ],
+   [
+    "trapper_sub",
+    "trapper_0"
+   ],
+   [
+    "trapper_0",
+    "trapper_1"
+   ],
+   [
+    "trapper_1",
+    "trapper_2"
+   ],
+   [
+    "trapper_2",
+    "trapper_3"
+   ],
+   [
+    "trapper_3",
+    "trapper_4"
+   ],
+   [
+    "trapper_4",
+    "trapper_5"
+   ],
+   [
+    "trapper_5",
+    "trapper_6"
+   ],
+   [
+    "trapper_6",
+    "trapper_7"
+   ],
+   [
+    "trapper_7",
+    "trapper_8"
+   ],
+   [
+    "trapper_8",
+    "trapper_9"
+   ],
+   [
+    "trapper_9",
+    "trapper_10"
+   ],
+   [
+    "trapper_10",
+    "trapper_11"
+   ],
+   [
+    "hunter_c2",
+    "trophy_bearer_sub"
+   ],
+   [
+    "trophy_bearer_sub",
+    "trophy_bearer_0"
+   ],
+   [
+    "trophy_bearer_0",
+    "trophy_bearer_1"
+   ],
+   [
+    "trophy_bearer_1",
+    "trophy_bearer_2"
+   ],
+   [
+    "trophy_bearer_2",
+    "trophy_bearer_3"
+   ],
+   [
+    "trophy_bearer_3",
+    "trophy_bearer_4"
+   ],
+   [
+    "trophy_bearer_4",
+    "trophy_bearer_5"
+   ],
+   [
+    "trophy_bearer_5",
+    "trophy_bearer_6"
+   ],
+   [
+    "trophy_bearer_6",
+    "trophy_bearer_7"
+   ],
+   [
+    "trophy_bearer_7",
+    "trophy_bearer_8"
+   ],
+   [
+    "trophy_bearer_8",
+    "trophy_bearer_9"
+   ],
+   [
+    "trophy_bearer_9",
+    "trophy_bearer_10"
+   ],
+   [
+    "trophy_bearer_10",
+    "trophy_bearer_11"
+   ],
+   [
+    "atom_gate",
+    "gen_20"
+   ],
+   [
+    "atom_gate",
+    "atom_c0"
+   ],
+   [
+    "atom_c0",
+    "atom_c1"
+   ],
+   [
+    "atom_c1",
+    "atom_c2"
+   ],
+   [
+    "atom_c2",
+    "reactor_tank_sub"
+   ],
+   [
+    "reactor_tank_sub",
+    "reactor_tank_0"
+   ],
+   [
+    "reactor_tank_0",
+    "reactor_tank_1"
+   ],
+   [
+    "reactor_tank_1",
+    "reactor_tank_2"
+   ],
+   [
+    "reactor_tank_2",
+    "reactor_tank_3"
+   ],
+   [
+    "reactor_tank_3",
+    "reactor_tank_4"
+   ],
+   [
+    "reactor_tank_4",
+    "reactor_tank_5"
+   ],
+   [
+    "reactor_tank_5",
+    "reactor_tank_6"
+   ],
+   [
+    "reactor_tank_6",
+    "reactor_tank_7"
+   ],
+   [
+    "reactor_tank_7",
+    "reactor_tank_8"
+   ],
+   [
+    "reactor_tank_8",
+    "reactor_tank_9"
+   ],
+   [
+    "reactor_tank_9",
+    "reactor_tank_10"
+   ],
+   [
+    "reactor_tank_10",
+    "reactor_tank_11"
+   ],
+   [
+    "atom_c2",
+    "irradiator_sub"
+   ],
+   [
+    "irradiator_sub",
+    "irradiator_0"
+   ],
+   [
+    "irradiator_0",
+    "irradiator_1"
+   ],
+   [
+    "irradiator_1",
+    "irradiator_2"
+   ],
+   [
+    "irradiator_2",
+    "irradiator_3"
+   ],
+   [
+    "irradiator_3",
+    "irradiator_4"
+   ],
+   [
+    "irradiator_4",
+    "irradiator_5"
+   ],
+   [
+    "irradiator_5",
+    "irradiator_6"
+   ],
+   [
+    "irradiator_6",
+    "irradiator_7"
+   ],
+   [
+    "irradiator_7",
+    "irradiator_8"
+   ],
+   [
+    "irradiator_8",
+    "irradiator_9"
+   ],
+   [
+    "irradiator_9",
+    "irradiator_10"
+   ],
+   [
+    "irradiator_10",
+    "irradiator_11"
+   ],
+   [
+    "atom_c2",
+    "plasma_sub"
+   ],
+   [
+    "plasma_sub",
+    "plasma_0"
+   ],
+   [
+    "plasma_0",
+    "plasma_1"
+   ],
+   [
+    "plasma_1",
+    "plasma_2"
+   ],
+   [
+    "plasma_2",
+    "plasma_3"
+   ],
+   [
+    "plasma_3",
+    "plasma_4"
+   ],
+   [
+    "plasma_4",
+    "plasma_5"
+   ],
+   [
+    "plasma_5",
+    "plasma_6"
+   ],
+   [
+    "plasma_6",
+    "plasma_7"
+   ],
+   [
+    "plasma_7",
+    "plasma_8"
+   ],
+   [
+    "plasma_8",
+    "plasma_9"
+   ],
+   [
+    "plasma_9",
+    "plasma_10"
+   ],
+   [
+    "plasma_10",
+    "plasma_11"
+   ],
+   [
+    "smith_gate",
+    "gen_21"
+   ],
+   [
+    "smith_gate",
+    "smith_c0"
+   ],
+   [
+    "smith_c0",
+    "smith_c1"
+   ],
+   [
+    "smith_c1",
+    "smith_c2"
+   ],
+   [
+    "smith_c2",
+    "fire_smith_sub"
+   ],
+   [
+    "fire_smith_sub",
+    "fire_smith_0"
+   ],
+   [
+    "fire_smith_0",
+    "fire_smith_1"
+   ],
+   [
+    "fire_smith_1",
+    "fire_smith_2"
+   ],
+   [
+    "fire_smith_2",
+    "fire_smith_3"
+   ],
+   [
+    "fire_smith_3",
+    "fire_smith_4"
+   ],
+   [
+    "fire_smith_4",
+    "fire_smith_5"
+   ],
+   [
+    "fire_smith_5",
+    "fire_smith_6"
+   ],
+   [
+    "fire_smith_6",
+    "fire_smith_7"
+   ],
+   [
+    "fire_smith_7",
+    "fire_smith_8"
+   ],
+   [
+    "fire_smith_8",
+    "fire_smith_9"
+   ],
+   [
+    "fire_smith_9",
+    "fire_smith_10"
+   ],
+   [
+    "fire_smith_10",
+    "fire_smith_11"
+   ],
+   [
+    "smith_c2",
+    "armorer_sub"
+   ],
+   [
+    "armorer_sub",
+    "armorer_0"
+   ],
+   [
+    "armorer_0",
+    "armorer_1"
+   ],
+   [
+    "armorer_1",
+    "armorer_2"
+   ],
+   [
+    "armorer_2",
+    "armorer_3"
+   ],
+   [
+    "armorer_3",
+    "armorer_4"
+   ],
+   [
+    "armorer_4",
+    "armorer_5"
+   ],
+   [
+    "armorer_5",
+    "armorer_6"
+   ],
+   [
+    "armorer_6",
+    "armorer_7"
+   ],
+   [
+    "armorer_7",
+    "armorer_8"
+   ],
+   [
+    "armorer_8",
+    "armorer_9"
+   ],
+   [
+    "armorer_9",
+    "armorer_10"
+   ],
+   [
+    "armorer_10",
+    "armorer_11"
+   ],
+   [
+    "smith_c2",
+    "rune_smith_sub"
+   ],
+   [
+    "rune_smith_sub",
+    "rune_smith_0"
+   ],
+   [
+    "rune_smith_0",
+    "rune_smith_1"
+   ],
+   [
+    "rune_smith_1",
+    "rune_smith_2"
+   ],
+   [
+    "rune_smith_2",
+    "rune_smith_3"
+   ],
+   [
+    "rune_smith_3",
+    "rune_smith_4"
+   ],
+   [
+    "rune_smith_4",
+    "rune_smith_5"
+   ],
+   [
+    "rune_smith_5",
+    "rune_smith_6"
+   ],
+   [
+    "rune_smith_6",
+    "rune_smith_7"
+   ],
+   [
+    "rune_smith_7",
+    "rune_smith_8"
+   ],
+   [
+    "rune_smith_8",
+    "rune_smith_9"
+   ],
+   [
+    "rune_smith_9",
+    "rune_smith_10"
+   ],
+   [
+    "rune_smith_10",
+    "rune_smith_11"
+   ],
+   [
+    "cook_gate",
+    "gen_23"
+   ],
+   [
+    "cook_gate",
+    "cook_c0"
+   ],
+   [
+    "cook_c0",
+    "cook_c1"
+   ],
+   [
+    "cook_c1",
+    "cook_c2"
+   ],
+   [
+    "cook_c2",
+    "field_chef_sub"
+   ],
+   [
+    "field_chef_sub",
+    "field_chef_0"
+   ],
+   [
+    "field_chef_0",
+    "field_chef_1"
+   ],
+   [
+    "field_chef_1",
+    "field_chef_2"
+   ],
+   [
+    "field_chef_2",
+    "field_chef_3"
+   ],
+   [
+    "field_chef_3",
+    "field_chef_4"
+   ],
+   [
+    "field_chef_4",
+    "field_chef_5"
+   ],
+   [
+    "field_chef_5",
+    "field_chef_6"
+   ],
+   [
+    "field_chef_6",
+    "field_chef_7"
+   ],
+   [
+    "field_chef_7",
+    "field_chef_8"
+   ],
+   [
+    "field_chef_8",
+    "field_chef_9"
+   ],
+   [
+    "field_chef_9",
+    "field_chef_10"
+   ],
+   [
+    "field_chef_10",
+    "field_chef_11"
+   ],
+   [
+    "cook_c2",
+    "spice_master_sub"
+   ],
+   [
+    "spice_master_sub",
+    "spice_master_0"
+   ],
+   [
+    "spice_master_0",
+    "spice_master_1"
+   ],
+   [
+    "spice_master_1",
+    "spice_master_2"
+   ],
+   [
+    "spice_master_2",
+    "spice_master_3"
+   ],
+   [
+    "spice_master_3",
+    "spice_master_4"
+   ],
+   [
+    "spice_master_4",
+    "spice_master_5"
+   ],
+   [
+    "spice_master_5",
+    "spice_master_6"
+   ],
+   [
+    "spice_master_6",
+    "spice_master_7"
+   ],
+   [
+    "spice_master_7",
+    "spice_master_8"
+   ],
+   [
+    "spice_master_8",
+    "spice_master_9"
+   ],
+   [
+    "spice_master_9",
+    "spice_master_10"
+   ],
+   [
+    "spice_master_10",
+    "spice_master_11"
+   ],
+   [
+    "cook_c2",
+    "knife_master_sub"
+   ],
+   [
+    "knife_master_sub",
+    "knife_master_0"
+   ],
+   [
+    "knife_master_0",
+    "knife_master_1"
+   ],
+   [
+    "knife_master_1",
+    "knife_master_2"
+   ],
+   [
+    "knife_master_2",
+    "knife_master_3"
+   ],
+   [
+    "knife_master_3",
+    "knife_master_4"
+   ],
+   [
+    "knife_master_4",
+    "knife_master_5"
+   ],
+   [
+    "knife_master_5",
+    "knife_master_6"
+   ],
+   [
+    "knife_master_6",
+    "knife_master_7"
+   ],
+   [
+    "knife_master_7",
+    "knife_master_8"
+   ],
+   [
+    "knife_master_8",
+    "knife_master_9"
+   ],
+   [
+    "knife_master_9",
+    "knife_master_10"
+   ],
+   [
+    "knife_master_10",
+    "knife_master_11"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": [
+   [
+    "steam_golem_sub",
+    "piston_fist_sub"
+   ],
+   [
+    "steam_golem_sub",
+    "clockmaker_sub"
+   ],
+   [
+    "piston_fist_sub",
+    "clockmaker_sub"
+   ],
+   [
+    "thunder_tech_sub",
+    "turreteer_sub"
+   ],
+   [
+    "thunder_tech_sub",
+    "aether_knight_sub"
+   ],
+   [
+    "turreteer_sub",
+    "aether_knight_sub"
+   ],
+   [
+    "boarder_sub",
+    "storm_pilot_sub"
+   ],
+   [
+    "boarder_sub",
+    "boatswain_sub"
+   ],
+   [
+    "storm_pilot_sub",
+    "boatswain_sub"
+   ],
+   [
+    "demolisher_sub",
+    "sniper_sub"
+   ],
+   [
+    "demolisher_sub",
+    "bastion_sub"
+   ],
+   [
+    "sniper_sub",
+    "bastion_sub"
+   ],
+   [
+    "void_blade_sub",
+    "seal_warden_sub"
+   ],
+   [
+    "void_blade_sub",
+    "distorted_sub"
+   ],
+   [
+    "seal_warden_sub",
+    "distorted_sub"
+   ],
+   [
+    "scyther_sub",
+    "dark_shepherd_sub"
+   ],
+   [
+    "scyther_sub",
+    "void_witch_sub"
+   ],
+   [
+    "dark_shepherd_sub",
+    "void_witch_sub"
+   ],
+   [
+    "possessed_sub",
+    "legion_sub"
+   ],
+   [
+    "possessed_sub",
+    "exorcist_sub"
+   ],
+   [
+    "legion_sub",
+    "exorcist_sub"
+   ],
+   [
+    "vampire_duelist_sub",
+    "blood_priest_sub"
+   ],
+   [
+    "vampire_duelist_sub",
+    "necromancer_sub"
+   ],
+   [
+    "blood_priest_sub",
+    "necromancer_sub"
+   ],
+   [
+    "grenadier_sub",
+    "mutagen_sub"
+   ],
+   [
+    "grenadier_sub",
+    "apothecary_sub"
+   ],
+   [
+    "mutagen_sub",
+    "apothecary_sub"
+   ],
+   [
+    "battle_coder_sub",
+    "firewall_sub"
+   ],
+   [
+    "battle_coder_sub",
+    "hacker_sub"
+   ],
+   [
+    "firewall_sub",
+    "hacker_sub"
+   ],
+   [
+    "grove_warden_sub",
+    "nature_healer_sub"
+   ],
+   [
+    "grove_warden_sub",
+    "nature_storm_sub"
+   ],
+   [
+    "nature_healer_sub",
+    "nature_storm_sub"
+   ],
+   [
+    "dragon_rider_sub",
+    "pack_leader_sub"
+   ],
+   [
+    "dragon_rider_sub",
+    "werebeast_sub"
+   ],
+   [
+    "pack_leader_sub",
+    "werebeast_sub"
+   ],
+   [
+    "pathfinder_sub",
+    "sky_knight_sub"
+   ],
+   [
+    "pathfinder_sub",
+    "shade_sub"
+   ],
+   [
+    "sky_knight_sub",
+    "shade_sub"
+   ],
+   [
+    "guard_captain_sub",
+    "blessed_sub"
+   ],
+   [
+    "guard_captain_sub",
+    "warlord_sub"
+   ],
+   [
+    "blessed_sub",
+    "warlord_sub"
+   ],
+   [
+    "slayer_sub",
+    "trapper_sub"
+   ],
+   [
+    "slayer_sub",
+    "trophy_bearer_sub"
+   ],
+   [
+    "trapper_sub",
+    "trophy_bearer_sub"
+   ],
+   [
+    "reactor_tank_sub",
+    "irradiator_sub"
+   ],
+   [
+    "reactor_tank_sub",
+    "plasma_sub"
+   ],
+   [
+    "irradiator_sub",
+    "plasma_sub"
+   ],
+   [
+    "fire_smith_sub",
+    "armorer_sub"
+   ],
+   [
+    "fire_smith_sub",
+    "rune_smith_sub"
+   ],
+   [
+    "armorer_sub",
+    "rune_smith_sub"
+   ],
+   [
+    "field_chef_sub",
+    "spice_master_sub"
+   ],
+   [
+    "field_chef_sub",
+    "knife_master_sub"
+   ],
+   [
+    "spice_master_sub",
+    "knife_master_sub"
+   ],
+   [
+    "brass_gate",
+    "aether_gate"
+   ],
+   [
+    "brass_gate",
+    "captain_gate"
+   ],
+   [
+    "brass_gate",
+    "gunner_gate"
+   ],
+   [
+    "brass_gate",
+    "seamer_gate"
+   ],
+   [
+    "brass_gate",
+    "reaper_gate"
+   ],
+   [
+    "brass_gate",
+    "spirit_gate"
+   ],
+   [
+    "brass_gate",
     "blood_gate"
    ],
    [
-    "eldritch_r9",
-    "blood_r3"
-   ],
-   [
-    "blood_gate",
-    "battlemage_gate"
-   ],
-   [
-    "blood_r9",
-    "battlemage_r3"
-   ],
-   [
-    "battlemage_gate",
+    "brass_gate",
     "alchemist_gate"
    ],
    [
-    "battlemage_r9",
-    "alchemist_r3"
+    "brass_gate",
+    "coder_gate"
+   ],
+   [
+    "brass_gate",
+    "druid_gate"
+   ],
+   [
+    "brass_gate",
+    "tamer_gate"
+   ],
+   [
+    "brass_gate",
+    "wanderer_gate"
+   ],
+   [
+    "brass_gate",
+    "elder_gate"
+   ],
+   [
+    "brass_gate",
+    "hunter_gate"
+   ],
+   [
+    "brass_gate",
+    "atom_gate"
+   ],
+   [
+    "brass_gate",
+    "smith_gate"
+   ],
+   [
+    "brass_gate",
+    "cook_gate"
+   ],
+   [
+    "aether_gate",
+    "captain_gate"
+   ],
+   [
+    "aether_gate",
+    "gunner_gate"
+   ],
+   [
+    "aether_gate",
+    "seamer_gate"
+   ],
+   [
+    "aether_gate",
+    "reaper_gate"
+   ],
+   [
+    "aether_gate",
+    "spirit_gate"
+   ],
+   [
+    "aether_gate",
+    "blood_gate"
+   ],
+   [
+    "aether_gate",
+    "alchemist_gate"
+   ],
+   [
+    "aether_gate",
+    "coder_gate"
+   ],
+   [
+    "aether_gate",
+    "druid_gate"
+   ],
+   [
+    "aether_gate",
+    "tamer_gate"
+   ],
+   [
+    "aether_gate",
+    "wanderer_gate"
+   ],
+   [
+    "aether_gate",
+    "elder_gate"
+   ],
+   [
+    "aether_gate",
+    "hunter_gate"
+   ],
+   [
+    "aether_gate",
+    "atom_gate"
+   ],
+   [
+    "aether_gate",
+    "smith_gate"
+   ],
+   [
+    "aether_gate",
+    "cook_gate"
+   ],
+   [
+    "captain_gate",
+    "gunner_gate"
+   ],
+   [
+    "captain_gate",
+    "seamer_gate"
+   ],
+   [
+    "captain_gate",
+    "reaper_gate"
+   ],
+   [
+    "captain_gate",
+    "spirit_gate"
+   ],
+   [
+    "captain_gate",
+    "blood_gate"
+   ],
+   [
+    "captain_gate",
+    "alchemist_gate"
+   ],
+   [
+    "captain_gate",
+    "coder_gate"
+   ],
+   [
+    "captain_gate",
+    "druid_gate"
+   ],
+   [
+    "captain_gate",
+    "tamer_gate"
+   ],
+   [
+    "captain_gate",
+    "wanderer_gate"
+   ],
+   [
+    "captain_gate",
+    "elder_gate"
+   ],
+   [
+    "captain_gate",
+    "hunter_gate"
+   ],
+   [
+    "captain_gate",
+    "atom_gate"
+   ],
+   [
+    "captain_gate",
+    "smith_gate"
+   ],
+   [
+    "captain_gate",
+    "cook_gate"
+   ],
+   [
+    "gunner_gate",
+    "seamer_gate"
+   ],
+   [
+    "gunner_gate",
+    "reaper_gate"
+   ],
+   [
+    "gunner_gate",
+    "spirit_gate"
+   ],
+   [
+    "gunner_gate",
+    "blood_gate"
+   ],
+   [
+    "gunner_gate",
+    "alchemist_gate"
+   ],
+   [
+    "gunner_gate",
+    "coder_gate"
+   ],
+   [
+    "gunner_gate",
+    "druid_gate"
+   ],
+   [
+    "gunner_gate",
+    "tamer_gate"
+   ],
+   [
+    "gunner_gate",
+    "wanderer_gate"
+   ],
+   [
+    "gunner_gate",
+    "elder_gate"
+   ],
+   [
+    "gunner_gate",
+    "hunter_gate"
+   ],
+   [
+    "gunner_gate",
+    "atom_gate"
+   ],
+   [
+    "gunner_gate",
+    "smith_gate"
+   ],
+   [
+    "gunner_gate",
+    "cook_gate"
+   ],
+   [
+    "seamer_gate",
+    "reaper_gate"
+   ],
+   [
+    "seamer_gate",
+    "spirit_gate"
+   ],
+   [
+    "seamer_gate",
+    "blood_gate"
+   ],
+   [
+    "seamer_gate",
+    "alchemist_gate"
+   ],
+   [
+    "seamer_gate",
+    "coder_gate"
+   ],
+   [
+    "seamer_gate",
+    "druid_gate"
+   ],
+   [
+    "seamer_gate",
+    "tamer_gate"
+   ],
+   [
+    "seamer_gate",
+    "wanderer_gate"
+   ],
+   [
+    "seamer_gate",
+    "elder_gate"
+   ],
+   [
+    "seamer_gate",
+    "hunter_gate"
+   ],
+   [
+    "seamer_gate",
+    "atom_gate"
+   ],
+   [
+    "seamer_gate",
+    "smith_gate"
+   ],
+   [
+    "seamer_gate",
+    "cook_gate"
+   ],
+   [
+    "reaper_gate",
+    "spirit_gate"
+   ],
+   [
+    "reaper_gate",
+    "blood_gate"
+   ],
+   [
+    "reaper_gate",
+    "alchemist_gate"
+   ],
+   [
+    "reaper_gate",
+    "coder_gate"
+   ],
+   [
+    "reaper_gate",
+    "druid_gate"
+   ],
+   [
+    "reaper_gate",
+    "tamer_gate"
+   ],
+   [
+    "reaper_gate",
+    "wanderer_gate"
+   ],
+   [
+    "reaper_gate",
+    "elder_gate"
+   ],
+   [
+    "reaper_gate",
+    "hunter_gate"
+   ],
+   [
+    "reaper_gate",
+    "atom_gate"
+   ],
+   [
+    "reaper_gate",
+    "smith_gate"
+   ],
+   [
+    "reaper_gate",
+    "cook_gate"
+   ],
+   [
+    "spirit_gate",
+    "blood_gate"
+   ],
+   [
+    "spirit_gate",
+    "alchemist_gate"
+   ],
+   [
+    "spirit_gate",
+    "coder_gate"
+   ],
+   [
+    "spirit_gate",
+    "druid_gate"
+   ],
+   [
+    "spirit_gate",
+    "tamer_gate"
+   ],
+   [
+    "spirit_gate",
+    "wanderer_gate"
+   ],
+   [
+    "spirit_gate",
+    "elder_gate"
+   ],
+   [
+    "spirit_gate",
+    "hunter_gate"
+   ],
+   [
+    "spirit_gate",
+    "atom_gate"
+   ],
+   [
+    "spirit_gate",
+    "smith_gate"
+   ],
+   [
+    "spirit_gate",
+    "cook_gate"
+   ],
+   [
+    "blood_gate",
+    "alchemist_gate"
+   ],
+   [
+    "blood_gate",
+    "coder_gate"
+   ],
+   [
+    "blood_gate",
+    "druid_gate"
+   ],
+   [
+    "blood_gate",
+    "tamer_gate"
+   ],
+   [
+    "blood_gate",
+    "wanderer_gate"
+   ],
+   [
+    "blood_gate",
+    "elder_gate"
+   ],
+   [
+    "blood_gate",
+    "hunter_gate"
+   ],
+   [
+    "blood_gate",
+    "atom_gate"
+   ],
+   [
+    "blood_gate",
+    "smith_gate"
+   ],
+   [
+    "blood_gate",
+    "cook_gate"
    ],
    [
     "alchemist_gate",
-    "warrior_gate"
+    "coder_gate"
    ],
    [
-    "alchemist_r9",
-    "warrior_r3"
+    "alchemist_gate",
+    "druid_gate"
    ],
    [
-    "root",
-    "warrior_gate"
+    "alchemist_gate",
+    "tamer_gate"
    ],
    [
-    "root",
-    "archer_gate"
+    "alchemist_gate",
+    "wanderer_gate"
    ],
    [
-    "root",
-    "fire_gate"
+    "alchemist_gate",
+    "elder_gate"
    ],
    [
-    "root",
-    "evocation_gate"
+    "alchemist_gate",
+    "hunter_gate"
+   ],
+   [
+    "alchemist_gate",
+    "atom_gate"
+   ],
+   [
+    "alchemist_gate",
+    "smith_gate"
+   ],
+   [
+    "alchemist_gate",
+    "cook_gate"
+   ],
+   [
+    "coder_gate",
+    "druid_gate"
+   ],
+   [
+    "coder_gate",
+    "tamer_gate"
+   ],
+   [
+    "coder_gate",
+    "wanderer_gate"
+   ],
+   [
+    "coder_gate",
+    "elder_gate"
+   ],
+   [
+    "coder_gate",
+    "hunter_gate"
+   ],
+   [
+    "coder_gate",
+    "atom_gate"
+   ],
+   [
+    "coder_gate",
+    "smith_gate"
+   ],
+   [
+    "coder_gate",
+    "cook_gate"
+   ],
+   [
+    "druid_gate",
+    "tamer_gate"
+   ],
+   [
+    "druid_gate",
+    "wanderer_gate"
+   ],
+   [
+    "druid_gate",
+    "elder_gate"
+   ],
+   [
+    "druid_gate",
+    "hunter_gate"
+   ],
+   [
+    "druid_gate",
+    "atom_gate"
+   ],
+   [
+    "druid_gate",
+    "smith_gate"
+   ],
+   [
+    "druid_gate",
+    "cook_gate"
+   ],
+   [
+    "tamer_gate",
+    "wanderer_gate"
+   ],
+   [
+    "tamer_gate",
+    "elder_gate"
+   ],
+   [
+    "tamer_gate",
+    "hunter_gate"
+   ],
+   [
+    "tamer_gate",
+    "atom_gate"
+   ],
+   [
+    "tamer_gate",
+    "smith_gate"
+   ],
+   [
+    "tamer_gate",
+    "cook_gate"
+   ],
+   [
+    "wanderer_gate",
+    "elder_gate"
+   ],
+   [
+    "wanderer_gate",
+    "hunter_gate"
+   ],
+   [
+    "wanderer_gate",
+    "atom_gate"
+   ],
+   [
+    "wanderer_gate",
+    "smith_gate"
+   ],
+   [
+    "wanderer_gate",
+    "cook_gate"
+   ],
+   [
+    "elder_gate",
+    "hunter_gate"
+   ],
+   [
+    "elder_gate",
+    "atom_gate"
+   ],
+   [
+    "elder_gate",
+    "smith_gate"
+   ],
+   [
+    "elder_gate",
+    "cook_gate"
+   ],
+   [
+    "hunter_gate",
+    "atom_gate"
+   ],
+   [
+    "hunter_gate",
+    "smith_gate"
+   ],
+   [
+    "hunter_gate",
+    "cook_gate"
+   ],
+   [
+    "atom_gate",
+    "smith_gate"
+   ],
+   [
+    "atom_gate",
+    "cook_gate"
+   ],
+   [
+    "smith_gate",
+    "cook_gate"
    ]
   ]
  }

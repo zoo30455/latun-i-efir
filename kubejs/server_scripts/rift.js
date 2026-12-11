@@ -475,8 +475,10 @@ ServerEvents.tick(event => {
         if (Math.random() < 0.12) server.runCommandSilent(`execute at ${p.username} run playsound ${rfPick(['minecraft:block.portal.ambient', 'minecraft:block.amethyst_block.resonate', 'minecraft:block.beacon.ambient', 'minecraft:block.respawn_anchor.ambient', 'minecraft:entity.enderman.teleport'])} ambient ${p.username} ~${Math.floor(Math.random() * 16 - 8)} ~ ~${Math.floor(Math.random() * 16 - 8)} 0.7 ${(0.5 + Math.random() * 0.4).toFixed(2)}`)
       }
       let pd = p.persistentData, dose = pd.getInt('rift_dose')
-      if (t % 100 == 0) pd.putInt('rift_dose', inside ? dose + 1 : Math.max(0, dose - 2))
-      if (inside && t % 100 == 0) {
+      // Зашиватель (класс Древа): порча его не губит, а заряжает; у Искажённого доза сама не спадает
+      let seamer = p.tags.contains('lcls_seamer'), distorted = p.tags.contains('lsub_distorted')
+      if (t % 100 == 0) pd.putInt('rift_dose', inside ? Math.min(seamer ? 40 : 999, dose + 1) : (distorted ? dose : Math.max(0, dose - (seamer ? 1 : 2))))
+      if (inside && t % 100 == 0 && !seamer) {
         if (dose >= 6) server.runCommandSilent(`effect give ${p.username} minecraft:slowness 7 ${dose >= 18 ? 1 : 0} true`)
         if (dose >= 12) server.runCommandSilent(`effect give ${p.username} minecraft:wither 6 ${dose >= 24 ? 1 : 0} true`)
         if (dose >= 6) server.runCommandSilent(`execute at ${p.username} run particle minecraft:reverse_portal ~ ~1 ~ 0.3 0.6 0.3 0.02 ${Math.min(12, dose)} normal ${p.username}`)  // душа уходит из тела
