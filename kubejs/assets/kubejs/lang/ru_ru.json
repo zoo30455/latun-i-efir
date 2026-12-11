@@ -13,5 +13,9 @@
  "item.kubejs.rift_seal_5": "Печать разлома V",
  "item.kubejs.rift_compass": "Стрелка разлома",
  "item.kubejs.rift_tear": "Разрыв пространства",
- "item.kubejs.drevo_xp": "Опыт Древа"
+ "item.kubejs.drevo_xp": "Опыт Древа",
+ "block.kubejs.rift_blight": "Порча разлома",
+ "block.kubejs.rift_crust": "Кора разлома",
+ "block.kubejs.rift_ash": "Пепел разлома",
+ "block.kubejs.rift_growth": "Прорастание разлома"
 }

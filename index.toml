@@ -77,12 +77,20 @@ file = "config/pult/default_options.txt"
 hash = "f43b7a31942ce888f4b132ef2cbf649f5fa44cb24de8afe19e6c3873a17a7079"
 
 [[files]]
+file = "kubejs/assets/kubejs/blockstates/rift_growth.json"
+hash = "e808c97d432fe891df111b274bfde74dde25e40ba40bc8e90b98ef4f8661f462"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "477e7e9d064f07a8eb82ab5d3ed8f484eafbbc77de3aa3f2c23ef86ebf95ace0"
+hash = "d58e021b94b1454a42ccb8ed147fa56c29bae27731fcb5062cca33a9167121df"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ru_ru.json"
-hash = "fc351346aa2eea911fdae832cea9070c74f6699b18c0f81b7d5f173a3f2068a2"
+hash = "c2b03dd6c7e01dac01897f5bad63dd0acdc4ce38a7dee9a3ee3cea61ce85ce58"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/rift_growth_cross.json"
+hash = "9065a8443d21b1f4bd0568cf170af7e36b2c0d1c291a57595b17b5f7b72b42da"
 
 [[files]]
 file = "kubejs/assets/kubejs/sounds.json"
@@ -93,8 +101,40 @@ file = "kubejs/assets/kubejs/sounds/return_by_death.ogg"
 hash = "d8e4fbc4c310ea513d2138082a4a2106d1ab14b57e831cf80b7b11d0ae772fdc"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_ash.png"
+hash = "6926dd02d03f7cbbe81a93b024d7a1215f2f41ad76132e7870025e0053b9431a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_ash.png.mcmeta"
+hash = "b6c55a933b49d2f45fb6374a3c5572b2c11a072c004559704b7a1325c5e51304"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_blight.png"
+hash = "e179fbf344ee87401cfc9f2be68e2aeae07060c409ce8bdfb9744c38dd4a4f72"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_blight.png.mcmeta"
+hash = "0476a5c396e06e18f6268c70cad7b2dd46d1cafa946d33590da7b5562d0ffda7"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/rift_core.png"
 hash = "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_crust.png"
+hash = "c2d7cc6358b8824e6fae9c985126f344d34174fa854f08f224a6686b55dcace2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_crust.png.mcmeta"
+hash = "8709c2cb977c449f9f4ce93b0d0f96afa75d8c9d7dae4b2ca57a9e11eb3f68f6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_growth.png"
+hash = "4118d466317720221e2fbc8dd47184d47d52cbb455b866a42c2743d89a0e8f6f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rift_growth.png.mcmeta"
+hash = "0476a5c396e06e18f6268c70cad7b2dd46d1cafa946d33590da7b5562d0ffda7"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/drevo_xp.png"
@@ -522,7 +562,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "f098b7781cc4269e5a143764006070e1bcd13bc9ad166c7be1c6393bab44cbdb"
+hash = "bbe2f239ae7ddacabcaad990e6003e200fb3e43a2f1758fa41d2aabc5025b842"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
@@ -538,7 +578,7 @@ hash = "ce91c49222ab9c27da1744af4722c23ec4ede0fe5247ee60872e5db615d5cc5e"
 
 [[files]]
 file = "kubejs/startup_scripts/rift_items.js"
-hash = "1de1e28811c1b739e2db9600aa9b644eb56845319047197e70169bb1fef7680d"
+hash = "51e126de3ca82edd4ef29a0eba7b4d99c7f9ecf189ef85e405aecdf0df7240be"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
