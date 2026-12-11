@@ -70,11 +70,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "553002b77fb0c0a04f3ce9f6ee207f6527538f2c4d054e15668b51f9d4ac2502"
+hash = "d5eb03ccf19e2a81b553a1c9b1562c3c48971956c1c297aeeede2bcee080b214"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "553002b77fb0c0a04f3ce9f6ee207f6527538f2c4d054e15668b51f9d4ac2502"
+hash = "d5eb03ccf19e2a81b553a1c9b1562c3c48971956c1c297aeeede2bcee080b214"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
