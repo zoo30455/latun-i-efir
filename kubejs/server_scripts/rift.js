@@ -36,18 +36,19 @@ let RF = {
   ],
   // порча и исцеление земли
   ROT: {
-    'minecraft:grass_block': 'minecraft:sculk', 'minecraft:dirt': 'minecraft:sculk', 'minecraft:podzol': 'minecraft:sculk',
-    'minecraft:coarse_dirt': 'minecraft:sculk', 'minecraft:mycelium': 'minecraft:sculk', 'minecraft:moss_block': 'minecraft:sculk',
-    'minecraft:rooted_dirt': 'minecraft:sculk', 'minecraft:mud': 'minecraft:sculk', 'minecraft:dirt_path': 'minecraft:sculk',
-    'minecraft:stone': 'minecraft:blackstone', 'minecraft:andesite': 'minecraft:blackstone', 'minecraft:diorite': 'minecraft:blackstone',
-    'minecraft:granite': 'minecraft:blackstone', 'minecraft:tuff': 'minecraft:blackstone', 'minecraft:gravel': 'minecraft:blackstone',
-    'minecraft:sand': 'minecraft:soul_sand', 'minecraft:red_sand': 'minecraft:soul_sand',
-    'minecraft:sandstone': 'minecraft:blackstone', 'minecraft:red_sandstone': 'minecraft:blackstone',
-    'minecraft:snow_block': 'minecraft:soul_sand', 'minecraft:clay': 'minecraft:soul_sand', 'minecraft:terracotta': 'minecraft:blackstone',
+    'minecraft:grass_block': 'kubejs:rift_blight', 'minecraft:dirt': 'kubejs:rift_blight', 'minecraft:podzol': 'kubejs:rift_blight',
+    'minecraft:coarse_dirt': 'kubejs:rift_blight', 'minecraft:mycelium': 'kubejs:rift_blight', 'minecraft:moss_block': 'kubejs:rift_blight',
+    'minecraft:rooted_dirt': 'kubejs:rift_blight', 'minecraft:mud': 'kubejs:rift_blight', 'minecraft:dirt_path': 'kubejs:rift_blight',
+    'minecraft:stone': 'kubejs:rift_crust', 'minecraft:andesite': 'kubejs:rift_crust', 'minecraft:diorite': 'kubejs:rift_crust',
+    'minecraft:granite': 'kubejs:rift_crust', 'minecraft:tuff': 'kubejs:rift_crust', 'minecraft:gravel': 'kubejs:rift_crust',
+    'minecraft:sand': 'kubejs:rift_ash', 'minecraft:red_sand': 'kubejs:rift_ash',
+    'minecraft:sandstone': 'kubejs:rift_crust', 'minecraft:red_sandstone': 'kubejs:rift_crust',
+    'minecraft:snow_block': 'kubejs:rift_ash', 'minecraft:clay': 'kubejs:rift_ash', 'minecraft:terracotta': 'kubejs:rift_crust',
   },
-  HEAL: { 'kubejs:rift_blight': 'minecraft:grass_block', 'kubejs:rift_crust': 'minecraft:stone', 'kubejs:rift_ash': 'minecraft:sand', 'minecraft:magma_block': 'minecraft:water', 'minecraft:cobbled_deepslate': 'minecraft:stone',
-          'minecraft:sculk': 'minecraft:grass_block', 'minecraft:blackstone': 'minecraft:stone',
-          'minecraft:soul_sand': 'minecraft:sand', 'minecraft:stripped_dark_oak_log': 'minecraft:oak_log' },
+  HEAL: { 'kubejs:rift_blight': 'minecraft:grass_block', 'kubejs:rift_crust': 'minecraft:stone', 'kubejs:rift_ash': 'minecraft:sand',
+          // старые разломы прошлой версии
+          'minecraft:sculk': 'minecraft:grass_block', 'minecraft:blackstone': 'minecraft:stone', 'minecraft:soul_sand': 'minecraft:sand',
+          'minecraft:magma_block': 'minecraft:water', 'minecraft:cobbled_deepslate': 'minecraft:stone', 'minecraft:stripped_dark_oak_log': 'minecraft:oak_log' },
   DIRS: ['востоке', 'юго-востоке', 'юге', 'юго-западе', 'западе', 'северо-западе', 'севере', 'северо-востоке'],
 }
 
@@ -104,16 +105,12 @@ function rfIsPlant(blk) {
 function rfIsLog(id) { return (id.endsWith('_log') || id.endsWith('_wood')) && id.indexOf('stripped_dark_oak') < 0 }
 
 // Верхний слой мёртвой земли — Порча разлома, иногда с останками мира поверх.
-let RF_DECOR = [
-  [26, 'GROWTH'], [30, 'minecraft:cobweb'], [12, 'minecraft:skeleton_skull'], [10, 'minecraft:bone_block'],
-  [8, 'minecraft:sculk_vein[down=true]'], [6, 'minecraft:sculk_shrieker[can_summon=false]'],
-  [6, 'SOULFIRE'], [6, 'DEADTREE'], [4, 'minecraft:sculk_sensor'], [3, 'minecraft:wither_skeleton_skull'],
-]
+let RF_DECOR = [[1, 'GROWTH']]
 // Чем был верх: земля → Порча (плоть), камень → Кора, песок/снег → Пепел; немного вперемешку, чтобы не было «заливки».
 function rfBlightTop(level, x, y, z, was) {
-  let top = was == 'minecraft:blackstone' ? 'kubejs:rift_crust' : was == 'minecraft:soul_sand' ? 'kubejs:rift_ash' : 'kubejs:rift_blight'
+  let top = was == 'kubejs:rift_crust' ? 'kubejs:rift_crust' : was == 'kubejs:rift_ash' ? 'kubejs:rift_ash' : 'kubejs:rift_blight'
   let r = Math.random()
-  if (r < 0.12) top = 'kubejs:rift_crust'; else if (r < 0.2) top = 'kubejs:rift_ash'; else if (r < 0.26) top = 'minecraft:sculk'
+  if (r < 0.12) top = 'kubejs:rift_crust'; else if (r < 0.2) top = 'kubejs:rift_ash'; 
   level.getBlock(x, y, z).set(top)
   if (Math.random() > 0.05 || String(level.getBlock(x, y + 1, z).id) != 'minecraft:air') return
   let total = 0; RF_DECOR.forEach(d => total += d[0])
@@ -127,7 +124,12 @@ function rfBlightTop(level, x, y, z, was) {
     }
     return
   }
-  if (pick == 'SOULFIRE') { level.getBlock(x, y, z).set('minecraft:soul_soil'); level.getBlock(x, y + 1, z).set('minecraft:soul_fire'); return }
+  if (pick == 'SPIRE') {  // осколок коры, вытолкнутый из земли, с наростом на вершине
+    let h = 2 + Math.floor(Math.random() * 4)
+    for (let i = 1; i <= h; i++) level.getBlock(x, y + i, z).set('kubejs:rift_crust')
+    level.getBlock(x, y + h + 1, z).set('kubejs:rift_growth')
+    return
+  }
   if (pick == 'DEADTREE') {  // голый чёрный ствол с обломком ветки
     let h = 3 + Math.floor(Math.random() * 4)
     for (let i = 1; i <= h; i++) level.getBlock(x, y + i, z).set('minecraft:stripped_dark_oak_log')
@@ -147,7 +149,7 @@ function rfLevelUp(server, rift) {
   if (lv <= rift.lvl) return
   rift.lvl = lv
   let c = `${rift.x} ${rift.y} ${rift.z}`
-  rfCmd(server, `playsound minecraft:entity.warden.roar hostile @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..${rift.r + 48}] ${c} 4 0.5`)
+  rfCmd(server, `playsound minecraft:block.end_portal.spawn hostile @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..${rift.r + 48}] ${c} 4 0.5`)
   rfCmd(server, `particle minecraft:sonic_boom ${c} 0 0 0 0 1 force`)
   rfCmd(server, `particle minecraft:reverse_portal ${c} 2 4 2 0.3 400 force`)
 }
@@ -191,18 +193,18 @@ function rfRotColumn(level, x, z) {
     let id = String(blk.id)
     if (id == 'minecraft:air' || id == 'kubejs:rift_core' || id == 'minecraft:crying_obsidian') { if (ground) return; continue }
     if (id == 'minecraft:lava') return
-    if (id == 'minecraft:water') { blk.set(Math.random() < 0.6 ? 'minecraft:magma_block' : 'minecraft:sculk'); return }  // гнилая вода жжёт
+    if (id == 'minecraft:water') { blk.set(Math.random() < 0.5 ? 'kubejs:rift_crust' : 'kubejs:rift_ash'); return }
     if (rfIsPlant(blk)) { blk.set('minecraft:air'); continue }
     if (rfIsLog(id)) { blk.set('minecraft:stripped_dark_oak_log'); continue }
     let to = RF.ROT[id]
     if (to && ground == 0) { rfBlightTop(level, x, y, z, to); ground++; continue }
     if (to) { blk.set(to); ground++; if (ground >= 8) return; continue }
-    if (id.indexOf('kubejs:rift_') == 0 || id == 'minecraft:sculk' || id == 'minecraft:blackstone' || id == 'minecraft:soul_sand' || id == 'minecraft:magma_block' || id == 'minecraft:cobbled_deepslate') { ground++; if (ground >= 8) return; continue }
+    if (id.indexOf('kubejs:rift_') == 0 || id == 'kubejs:rift_blight' || id == 'kubejs:rift_crust' || id == 'kubejs:rift_ash' || id == 'minecraft:magma_block' || id == 'kubejs:rift_crust') { ground++; if (ground >= 8) return; continue }
     // постройки тоже умирают: стекло бьётся, дерево чернеет, остальное — в скалк/чернокамень
     if (id.indexOf('glass') >= 0 || id.indexOf('torch') >= 0 || id.indexOf('lantern') >= 0 || id.indexOf('bed') >= 0 || id.indexOf('carpet') >= 0) { blk.set('minecraft:air'); continue }
     if (id.indexOf('plank') >= 0 || id.indexOf('door') >= 0 || id.indexOf('fence') >= 0 || id.indexOf('stairs') >= 0 || id.indexOf('slab') >= 0) { blk.set(Math.random() < 0.5 ? 'minecraft:stripped_dark_oak_log' : 'minecraft:air'); continue }
     if (id.indexOf('chest') >= 0 || id.indexOf('barrel') >= 0 || id.indexOf('kubejs') >= 0 || id.indexOf('bedrock') >= 0 || id.indexOf('spawner') >= 0) return
-    blk.set(Math.random() < 0.6 ? 'minecraft:sculk' : (Math.random() < 0.5 ? 'minecraft:blackstone' : 'minecraft:cobbled_deepslate')); ground++; if (ground >= 8) return
+    blk.set(Math.random() < 0.4 ? 'kubejs:rift_blight' : 'kubejs:rift_crust'); ground++; if (ground >= 8) return
   }
 }
 function rfHealColumn(level, x, z) {
@@ -212,8 +214,7 @@ function rfHealColumn(level, x, z) {
     let blk = level.getBlock(x, y, z)
     let id = String(blk.id)
     let to = RF.HEAL[id]
-    if (id == 'minecraft:cobweb' || id.indexOf('skull') >= 0 || id == 'minecraft:soul_fire' || id == 'minecraft:sculk_vein' ||
-        id == 'minecraft:sculk_shrieker' || id == 'minecraft:sculk_sensor' || id == 'kubejs:rift_growth') { blk.set('minecraft:air'); continue }
+    if (id == 'kubejs:rift_growth') { blk.set('minecraft:air'); continue }
     if (to) {
       // под травой — земля, а не трава
       if (to == 'minecraft:grass_block' && y < top && String(level.getBlock(x, y + 1, z).id) != 'minecraft:air') to = 'minecraft:dirt'
@@ -272,7 +273,7 @@ function rfOpen(server, x, z, lvl, announce) {
   for (let r = 1; r <= 2; r++) rfRing(level, rift, r, rfRotColumn)
   list.push(rift)
   rfSave(server)
-  rfCmd(server, `playsound minecraft:entity.warden.emerge hostile @a[x=${rift.x},y=${y},z=${rift.z},distance=..128] ${rift.x} ${y} ${rift.z} 3 0.6`)
+  rfCmd(server, `playsound minecraft:block.portal.trigger hostile @a[x=${rift.x},y=${y},z=${rift.z},distance=..128] ${rift.x} ${y} ${rift.z} 3 0.6`)
   rfCmd(server, `particle minecraft:sonic_boom ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
   rfCmd(server, `particle minecraft:flash ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
   if (announce) {
@@ -466,19 +467,19 @@ ServerEvents.tick(event => {
       let tag = 'rift_zone_' + rift.id, was = p.tags.contains(tag)
       // вход в зону — не сообщение, а удар по чувствам: тьма, гул, сердцебиение
       if (inside && !was) { p.addTag(tag); server.runCommandSilent(`effect give ${p.username} minecraft:darkness 4 0 true`)
-        server.runCommandSilent(`execute at ${p.username} run playsound minecraft:ambient.soul_sand_valley.mood ambient ${p.username} ~ ~ ~ 1 0.6`) }
+        server.runCommandSilent(`execute at ${p.username} run playsound minecraft:block.portal.ambient ambient ${p.username} ~ ~ ~ 1 0.6`) }
       if (!inside && was) p.removeTag(tag)
       if (inside) {  // пепел в воздухе и шорохи — только для этого игрока
-        server.runCommandSilent(`execute at ${p.username} run particle minecraft:white_ash ~ ~6 ~ 10 4 10 0 40 normal ${p.username}`)
-        server.runCommandSilent(`execute at ${p.username} run particle minecraft:ash ~ ~3 ~ 8 3 8 0 25 normal ${p.username}`)
-        if (Math.random() < 0.12) server.runCommandSilent(`execute at ${p.username} run playsound ${rfPick(['minecraft:entity.warden.heartbeat', 'minecraft:block.sculk_sensor.clicking', 'minecraft:ambient.cave', 'minecraft:entity.warden.ambient', 'minecraft:block.sculk_shrieker.shriek'])} ambient ${p.username} ~${Math.floor(Math.random() * 16 - 8)} ~ ~${Math.floor(Math.random() * 16 - 8)} 0.7 ${(0.5 + Math.random() * 0.4).toFixed(2)}`)
+        server.runCommandSilent(`execute at ${p.username} run particle minecraft:portal ~ ~6 ~ 10 4 10 0 40 normal ${p.username}`)
+        server.runCommandSilent(`execute at ${p.username} run particle minecraft:end_rod ~ ~3 ~ 8 3 8 0 4 normal ${p.username}`)
+        if (Math.random() < 0.12) server.runCommandSilent(`execute at ${p.username} run playsound ${rfPick(['minecraft:block.portal.ambient', 'minecraft:block.amethyst_block.resonate', 'minecraft:block.beacon.ambient', 'minecraft:block.respawn_anchor.ambient', 'minecraft:entity.enderman.teleport'])} ambient ${p.username} ~${Math.floor(Math.random() * 16 - 8)} ~ ~${Math.floor(Math.random() * 16 - 8)} 0.7 ${(0.5 + Math.random() * 0.4).toFixed(2)}`)
       }
       let pd = p.persistentData, dose = pd.getInt('rift_dose')
       if (t % 100 == 0) pd.putInt('rift_dose', inside ? dose + 1 : Math.max(0, dose - 2))
       if (inside && t % 100 == 0) {
         if (dose >= 6) server.runCommandSilent(`effect give ${p.username} minecraft:slowness 7 ${dose >= 18 ? 1 : 0} true`)
         if (dose >= 12) server.runCommandSilent(`effect give ${p.username} minecraft:wither 6 ${dose >= 24 ? 1 : 0} true`)
-        if (dose >= 6) server.runCommandSilent(`execute at ${p.username} run particle minecraft:sculk_soul ~ ~1 ~ 0.3 0.6 0.3 0.02 ${Math.min(12, dose)} normal ${p.username}`)  // душа уходит из тела
+        if (dose >= 6) server.runCommandSilent(`execute at ${p.username} run particle minecraft:reverse_portal ~ ~1 ~ 0.3 0.6 0.3 0.02 ${Math.min(12, dose)} normal ${p.username}`)  // душа уходит из тела
         server.runCommandSilent(`effect give ${p.username} minecraft:weakness 7 0 true`)
         if (rift.lvl >= 3) server.runCommandSilent(`effect give ${p.username} minecraft:hunger 7 0 true`)
         if (Math.random() < 0.25) server.runCommandSilent(`effect give ${p.username} minecraft:darkness 3 0 true`)
@@ -513,8 +514,8 @@ ServerEvents.tick(event => {
     })
     let ra = Math.random() * Math.PI * 2, rr = Math.random() * rift.r
     let sx = rift.x + Math.cos(ra) * rr, sz = rift.z + Math.sin(ra) * rr
-    rfCmd(server, `particle minecraft:sculk_soul ${sx.toFixed(1)} ${rfSurface(level, sx, sz, false) + 0.3} ${sz.toFixed(1)} 0.3 0.2 0.3 0.02 3`)
-    if (t % 100 == 0) rfCmd(server, `playsound minecraft:entity.warden.heartbeat hostile @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..${rift.r + 12}] ${rift.x} ${rift.y} ${rift.z} 1 0.7`)
+    rfCmd(server, `particle minecraft:reverse_portal ${sx.toFixed(1)} ${rfSurface(level, sx, sz, false) + 0.3} ${sz.toFixed(1)} 0.3 0.2 0.3 0.02 3`)
+    if (t % 100 == 0) rfCmd(server, `playsound minecraft:block.beacon.ambient hostile @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..${rift.r + 12}] ${rift.x} ${rift.y} ${rift.z} 1 0.7`)
     // рост
     if (t % RF.GROW_EVERY == 0 && rift.r < rift.max) {
       if (rift.r <= 48) rfForce(server, rift, true)
@@ -548,8 +549,8 @@ ServerEvents.tick(event => {
         }
         let my = rfSurface(level, mx, mz, false)
         rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {PersistenceRequired:1b,Tags:["rift_mob","${tag}"]${rift.lvl >= 3 ? ',active_effects:[{id:"minecraft:strength",amplifier:0b,duration:-1,show_particles:0b}]' : ''}}`)
-        rfCmd(server, `particle minecraft:sculk_soul ${mx.toFixed(1)} ${my + 0.2} ${mz.toFixed(1)} 0.4 0.1 0.4 0.05 25`)
-        rfCmd(server, `playsound minecraft:block.sculk_shrieker.shriek hostile @a[x=${Math.floor(mx)},y=${my},z=${Math.floor(mz)},distance=..24] ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} 0.6 0.6`)
+        rfCmd(server, `particle minecraft:reverse_portal ${mx.toFixed(1)} ${my + 0.2} ${mz.toFixed(1)} 0.4 0.1 0.4 0.05 25`)
+        rfCmd(server, `playsound minecraft:entity.enderman.teleport hostile @a[x=${Math.floor(mx)},y=${my},z=${Math.floor(mz)},distance=..24] ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} 0.6 0.6`)
         mobCount[tag] = (mobCount[tag] || 0) + 1
       }
     }
