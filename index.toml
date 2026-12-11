@@ -34,19 +34,35 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter1.snbt"
-hash = "508505778651f8879c207642e4594b84bc4360f8d77d759d1b0cefecbe7be678"
+hash = "4fda9184e168ec5eb82d75b20bf3802cc97fdec89689f226e6701b56ec8dd242"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "a5be6d4db185a838ed4bfb44f37f77011dd414725e4e9fdbe8e3dfc6a575a30e"
+hash = "a9f4986c76d455471d6a13f403fd6b253f65ea28f624aed0be088bad18d0635b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter3.snbt"
-hash = "f27da5cc01f964c4322f5f11b88ed8443ba58bf91150995b8e931627b0e5a9ac"
+hash = "e614ea5f6cc016286f76759cf83dca46ee6521fce69bd3bec4dff81d2893e31c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "fc1275393d5e86987a58218b4b79ccd64fabe2104d8b89ad32d056f63374f798"
+hash = "e918479f92fbd042e3d389d6b71196a24ae73de93d986e6e6cc295dce4917f67"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tab_food.snbt"
+hash = "707b64cdcd4b11300ff537852c78e97a1ace27dee58009d60d8fd05e5cd9866b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tab_home.snbt"
+hash = "ebcf1b1af588255dcf93c3efe00af354bbfe6a8f5f54da9820b36d14233802e2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tab_life.snbt"
+hash = "c5f96bb313d19ebe6a65f1f76238875a9930b9f014981d41e0ad05d121518404"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tab_side.snbt"
+hash = "e93b29bef102208fb359ee3d0cdbe1bda95d1408241a7317a1fa2059e1b859b2"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -54,11 +70,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a18da02de5b2939297ca9acf6fb47efbe3366ab44d01cfee0e6427403ee6a54b"
+hash = "a6b91f9e18a87bf9ad9cdbf72bbad4bb33c7747e642ae954b0a13dda405bde0a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "a18da02de5b2939297ca9acf6fb47efbe3366ab44d01cfee0e6427403ee6a54b"
+hash = "a6b91f9e18a87bf9ad9cdbf72bbad4bb33c7747e642ae954b0a13dda405bde0a"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -562,7 +578,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "bbe2f239ae7ddacabcaad990e6003e200fb3e43a2f1758fa41d2aabc5025b842"
+hash = "bde685370ede58926b4e38b10297c36fd124ef28f954b129583d70cbd4131d57"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"

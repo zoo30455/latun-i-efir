@@ -176,7 +176,6 @@
 	quests: [
 		{
 			dependencies: ["376888D3AD6F06E7"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:writable_book"
 			}
@@ -212,7 +211,6 @@
 		}
 		{
 			dependencies: ["1B6F6DD16D4A1B23"]
-			hide_details_until_startable: true
 			icon: {
 				id: "create:brass_ingot"
 			}
@@ -475,7 +473,6 @@
 		{
 			dependencies: ["1EEFC28590BFFC89"]
 			id: "14131022D645046C"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -831,7 +828,6 @@
 		{
 			dependencies: ["23AD1427BB1D8BBA"]
 			id: "22752BB95BA92529"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -864,7 +860,6 @@
 		{
 			dependencies: ["37AEBEBFAD26214A"]
 			id: "1C5F64345FC9376C"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -1089,7 +1084,6 @@
 		{
 			dependencies: ["23AD1427BB1D8BBA"]
 			id: "5566CB9A0CBBC78E"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -2796,7 +2790,6 @@
 		{
 			dependencies: ["377DC671E9DD8E2A"]
 			id: "730F52DB18F460CE"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -2957,7 +2950,6 @@
 		{
 			dependencies: ["1696877DE3130F0F"]
 			id: "7358BEDB76DF0E76"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -2990,7 +2982,6 @@
 		{
 			dependencies: ["377DC671E9DD8E2A"]
 			id: "104C5878F5F408BC"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3057,7 +3048,6 @@
 		{
 			dependencies: ["1D97C5E974766693"]
 			id: "47A390671BFD06AB"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3089,7 +3079,6 @@
 		{
 			dependencies: ["1D97C5E974766693"]
 			id: "72115B9EEBC46CFB"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3381,8 +3370,26 @@
 			y: -49.60440778139706d
 		}
 		{
-			dependencies: ["4D84D2E83AC282BE"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				104C5878F5F408BC: 0b
+				14131022D645046C: 0b
+				15528DC65C8299F7: 0b
+				15B6617B82D1ED8D: 0b
+				17A3A265131F8D50: 0b
+				1C5F64345FC9376C: 0b
+				22752BB95BA92529: 0b
+				2FE932B21C62FCCF: 0b
+				34E2BB9002EDEA28: 0b
+				4241CA2546963437: 0b
+				47A390671BFD06AB: 0b
+				5566CB9A0CBBC78E: 0b
+				5C637364C299E3EF: 0b
+				6F9C20664DBB2D6D: 0b
+				72115B9EEBC46CFB: 0b
+				730F52DB18F460CE: 0b
+				7358BEDB76DF0E76: 0b
+			}
+			dependencies: ["4D84D2E83AC282BE", "4241CA2546963437", "14131022D645046C", "6F9C20664DBB2D6D", "15528DC65C8299F7", "15B6617B82D1ED8D", "22752BB95BA92529", "1C5F64345FC9376C", "5566CB9A0CBBC78E", "2FE932B21C62FCCF", "730F52DB18F460CE", "17A3A265131F8D50", "7358BEDB76DF0E76", "104C5878F5F408BC", "47A390671BFD06AB", "72115B9EEBC46CFB", "34E2BB9002EDEA28", "5C637364C299E3EF"]
 			icon: {
 				id: "create:precision_mechanism"
 			}
@@ -3668,7 +3675,6 @@
 		{
 			dependencies: ["3ED2AD01006FF8C3"]
 			id: "1DDD3115E31DFA23"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3700,7 +3706,6 @@
 		{
 			dependencies: ["181D6F337E7B7CF5"]
 			id: "75BA8571E0F3B7BE"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3793,8 +3798,12 @@
 			y: -31.747430692957618d
 		}
 		{
-			dependencies: ["32EEE5B46E626C4C"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				1DDD3115E31DFA23: 0b
+				565110799CCB0BD1: 0b
+				75BA8571E0F3B7BE: 0b
+			}
+			dependencies: ["32EEE5B46E626C4C", "1DDD3115E31DFA23", "75BA8571E0F3B7BE", "565110799CCB0BD1"]
 			icon: {
 				id: "create:steam_engine"
 			}
@@ -4183,7 +4192,6 @@
 		{
 			dependencies: ["231A37BD7046B4C5"]
 			id: "7E590446750F4165"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -4216,7 +4224,6 @@
 		{
 			dependencies: ["387988A7CF6FC6BF"]
 			id: "5898B0B8B4A30A95"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -4448,7 +4455,6 @@
 		{
 			dependencies: ["3DA7377CDA023550"]
 			id: "263B616441183199"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -4664,8 +4670,14 @@
 			y: -20.543129910855356d
 		}
 		{
-			dependencies: ["1B52FB9B1729E177"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				17D0B0305959365E: 0b
+				263B616441183199: 0b
+				5898B0B8B4A30A95: 0b
+				5DF30B5E21D863EA: 0b
+				7E590446750F4165: 0b
+			}
+			dependencies: ["1B52FB9B1729E177", "7E590446750F4165", "5898B0B8B4A30A95", "17D0B0305959365E", "5DF30B5E21D863EA", "263B616441183199"]
 			icon: {
 				id: "mekanism:enrichment_chamber"
 			}
@@ -4955,8 +4967,10 @@
 			y: -16.256936019840623d
 		}
 		{
-			dependencies: ["1EF75B714043DE29"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				51D78EE439740405: 0b
+			}
+			dependencies: ["1EF75B714043DE29", "51D78EE439740405"]
 			icon: {
 				id: "immersiveengineering:coke_oven"
 			}
@@ -5615,7 +5629,6 @@
 		{
 			dependencies: ["27E43C9FA48AC8BF"]
 			id: "7908C1D07A6B715E"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -5686,7 +5699,6 @@
 		{
 			dependencies: ["25E20AC0D90DEDEC"]
 			id: "3564C91D42AE0A97"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -9300,8 +9312,15 @@
 			y: -33.615684290461424d
 		}
 		{
-			dependencies: ["361C62E974E62485"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				215B0E9EAD54D1D5: 0b
+				3564C91D42AE0A97: 0b
+				3ACA32A528725B92: 0b
+				491BBEF3FC1CCBEF: 0b
+				522BA0DEE2854D90: 0b
+				7908C1D07A6B715E: 0b
+			}
+			dependencies: ["361C62E974E62485", "522BA0DEE2854D90", "3ACA32A528725B92", "7908C1D07A6B715E", "215B0E9EAD54D1D5", "3564C91D42AE0A97", "491BBEF3FC1CCBEF"]
 			icon: {
 				id: "minecraft:cobweb"
 			}
@@ -9338,7 +9357,6 @@
 		}
 		{
 			dependencies: ["740E0525BACDA578"]
-			hide_details_until_startable: true
 			icon: {
 				id: "cataclysm:mech_eye"
 			}
@@ -9381,7 +9399,6 @@
 		}
 		{
 			dependencies: ["665DED96B3492CBD"]
-			hide_details_until_startable: true
 			icon: {
 				id: "create:brass_casing"
 			}
@@ -9417,7 +9434,6 @@
 		}
 		{
 			dependencies: ["15AC706CD8D92988"]
-			hide_details_until_startable: true
 			icon: {
 				id: "occultism:familiar_ring"
 			}
@@ -9516,7 +9532,6 @@
 		{
 			dependencies: ["687F4BC451E3B69F"]
 			id: "6531FDCA3FC39B84"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -9738,7 +9753,6 @@
 		{
 			dependencies: ["687F4BC451E3B69F"]
 			id: "53050D457473BE7E"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -9803,8 +9817,12 @@
 			y: 6.40346439529666d
 		}
 		{
-			dependencies: ["17424C7AE1B8F092"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				1D9AC33DC2FB7CE6: 0b
+				53050D457473BE7E: 0b
+				6531FDCA3FC39B84: 0b
+			}
+			dependencies: ["17424C7AE1B8F092", "6531FDCA3FC39B84", "53050D457473BE7E", "1D9AC33DC2FB7CE6"]
 			icon: {
 				id: "occultism:book_of_binding_bound_djinni"
 			}
@@ -9844,7 +9862,6 @@
 		}
 		{
 			dependencies: ["692F3D0917B7D13C"]
-			hide_details_until_startable: true
 			icon: {
 				id: "occultism:storage_controller"
 			}
@@ -9884,7 +9901,6 @@
 		}
 		{
 			dependencies: ["129DA5B246B15C13"]
-			hide_details_until_startable: true
 			icon: {
 				id: "malum:spirit_crucible"
 			}
@@ -9933,7 +9949,6 @@
 		}
 		{
 			dependencies: ["415D4655781833FB"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:skeleton_skull"
 			}
@@ -9970,7 +9985,6 @@
 		}
 		{
 			dependencies: ["3F5330CD262F4206"]
-			hide_details_until_startable: true
 			icon: {
 				id: "irons_spellbooks:necronomicon_spell_book"
 			}
@@ -10016,7 +10030,6 @@
 		}
 		{
 			dependencies: ["3324BED9974FE972"]
-			hide_details_until_startable: true
 			icon: {
 				id: "occultism:soul_gem"
 			}
@@ -10052,7 +10065,6 @@
 		}
 		{
 			dependencies: ["79E5886216B7203E"]
-			hide_details_until_startable: true
 			icon: {
 				id: "irons_spellbooks:iron_spell_book"
 			}
@@ -10154,7 +10166,6 @@
 		{
 			dependencies: ["44CC1296510554A0"]
 			id: "2C058E4C106A8AE3"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -10257,7 +10268,6 @@
 		{
 			dependencies: ["1B5532A1327760DC"]
 			id: "45FBDA064E001121"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -10359,7 +10369,6 @@
 		{
 			dependencies: ["4214DD0947EF5864"]
 			id: "3549B9E31B0DC77A"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -10450,7 +10459,6 @@
 		{
 			dependencies: ["46C24469E7C40435"]
 			id: "13F1228A9DABA40F"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -10513,7 +10521,6 @@
 		{
 			dependencies: ["46B5B063E049DF6E"]
 			id: "1AB190E4F163A84D"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -10581,8 +10588,15 @@
 			y: 29.405943205497895d
 		}
 		{
-			dependencies: ["4B63E7556EFFB788"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				13F1228A9DABA40F: 0b
+				1AB190E4F163A84D: 0b
+				2C058E4C106A8AE3: 0b
+				3549B9E31B0DC77A: 0b
+				45FBDA064E001121: 0b
+				563AF54FE1A57C86: 0b
+			}
+			dependencies: ["4B63E7556EFFB788", "2C058E4C106A8AE3", "45FBDA064E001121", "3549B9E31B0DC77A", "13F1228A9DABA40F", "1AB190E4F163A84D", "563AF54FE1A57C86"]
 			icon: {
 				id: "irons_spellbooks:blaze_spell_book"
 			}
@@ -10625,7 +10639,6 @@
 		}
 		{
 			dependencies: ["1932E03C0963D8F6"]
-			hide_details_until_startable: true
 			icon: {
 				id: "ars_nouveau:novice_spell_book"
 			}
@@ -11156,7 +11169,6 @@
 		{
 			dependencies: ["58D759609980D647"]
 			id: "1E4A17FF94C7EC77"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11188,7 +11200,6 @@
 		{
 			dependencies: ["183250A2C01779E4"]
 			id: "169AC76451F2EA6E"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11220,7 +11231,6 @@
 		{
 			dependencies: ["183250A2C01779E4"]
 			id: "2720AA0E81DEBE06"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11385,7 +11395,6 @@
 		{
 			dependencies: ["104EDC3E148C62A7"]
 			id: "3D329E67E551DC90"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11448,7 +11457,6 @@
 		{
 			dependencies: ["4C33C374498A4831"]
 			id: "795708F09014A9B0"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11542,7 +11550,6 @@
 		{
 			dependencies: ["7AD82ABAFC25ADB0", "142BA0FE211DC017"]
 			id: "20E685E5F9C0CA08"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11570,7 +11577,6 @@
 		{
 			dependencies: ["7AD82ABAFC25ADB0"]
 			id: "423C7909DCB5DA3B"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11637,8 +11643,20 @@
 			y: 29.689963779483218d
 		}
 		{
-			dependencies: ["45F30F35F72EE093"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				1030AFB1FCEF8E0E: 0b
+				169AC76451F2EA6E: 0b
+				1E4A17FF94C7EC77: 0b
+				2720AA0E81DEBE06: 0b
+				3D329E67E551DC90: 0b
+				423C7909DCB5DA3B: 0b
+				45E3103393DF0AC5: 0b
+				5911E81D6D6096F4: 0b
+				71F2BA4C857F6439: 0b
+				73CCCB4598409D2D: 0b
+				795708F09014A9B0: 0b
+			}
+			dependencies: ["45F30F35F72EE093", "5911E81D6D6096F4", "73CCCB4598409D2D", "1030AFB1FCEF8E0E", "1E4A17FF94C7EC77", "169AC76451F2EA6E", "2720AA0E81DEBE06", "71F2BA4C857F6439", "3D329E67E551DC90", "795708F09014A9B0", "423C7909DCB5DA3B", "45E3103393DF0AC5"]
 			icon: {
 				id: "ars_nouveau:wilden_tribute"
 			}
@@ -11676,7 +11694,6 @@
 		}
 		{
 			dependencies: ["592E3759ECFF55E3"]
-			hide_details_until_startable: true
 			icon: {
 				id: "mowziesmobs:ice_crystal"
 			}
@@ -11714,7 +11731,6 @@
 		}
 		{
 			dependencies: ["233A04E4EE3658CE"]
-			hide_details_until_startable: true
 			icon: {
 				id: "irons_spellbooks:ice_spell_book"
 			}
@@ -11750,7 +11766,6 @@
 		}
 		{
 			dependencies: ["2F0385226C205FEC"]
-			hide_details_until_startable: true
 			icon: {
 				id: "mysticalagriculture:inferium_essence"
 			}
@@ -12191,7 +12206,6 @@
 		{
 			dependencies: ["40F503D13A5599E0"]
 			id: "501B56D051E1B355"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -12223,7 +12237,6 @@
 		{
 			dependencies: ["4871026FF9A723B5"]
 			id: "7232DC302A567DCE"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14445,7 +14458,6 @@
 		{
 			dependencies: ["13A654CA9272BC01"]
 			id: "19ED9C6474B86541"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14485,7 +14497,6 @@
 		{
 			dependencies: ["13A654CA9272BC01", "337C21C2523D4AC3"]
 			id: "40209DB5C589B740"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14608,7 +14619,6 @@
 		{
 			dependencies: ["5C5AE3FEE4660765"]
 			id: "2D6A437577EBCF4D"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -18095,8 +18105,16 @@
 			y: 41.771200080500336d
 		}
 		{
-			dependencies: ["608A886649E5E01D"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				19ED9C6474B86541: 0b
+				2D6A437577EBCF4D: 0b
+				358CC7D832CDD087: 0b
+				40209DB5C589B740: 0b
+				4166735F050ECA72: 0b
+				501B56D051E1B355: 0b
+				7232DC302A567DCE: 0b
+			}
+			dependencies: ["608A886649E5E01D", "501B56D051E1B355", "7232DC302A567DCE", "4166735F050ECA72", "19ED9C6474B86541", "40209DB5C589B740", "2D6A437577EBCF4D", "358CC7D832CDD087"]
 			icon: {
 				id: "minecraft:shield"
 			}
@@ -18314,7 +18332,6 @@
 		{
 			dependencies: ["6603BFEE536AA8F1"]
 			id: "1E8373E306AA468E"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -18387,7 +18404,6 @@
 		{
 			dependencies: ["715C3BA6DD431EAA"]
 			id: "263EC6D14A08A7AD"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -18419,7 +18435,6 @@
 		{
 			dependencies: ["55CB084F1A416350"]
 			id: "7743492A85957CD8"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -18513,7 +18528,6 @@
 		{
 			dependencies: ["1E2E36F323201B14"]
 			id: "65217B67198CD861"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -18572,7 +18586,6 @@
 		{
 			dependencies: ["369838A8B31D75CB"]
 			id: "27D27EB091AF8C6A"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -18642,7 +18655,6 @@
 				id: "reliquified_irons_spells_and_spellbooks:sinner_crown"
 			}
 			id: "32FE955B9DBC0CBF"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -18670,7 +18682,6 @@
 		{
 			dependencies: ["626F3B6B419C6A4B"]
 			id: "4F991A2A17D52003"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -21062,7 +21073,6 @@
 				id: "block_factorys_bosses:dragon_bones_chestplate"
 			}
 			id: "64057989A4EC389A"
-			optional: true
 			rewards: [
 				{
 					id: "5010745EA2988A3C"
@@ -21146,8 +21156,26 @@
 			y: -13.764872305939443d
 		}
 		{
-			dependencies: ["71DD5C993C28F936"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				12A6955113F5CC91: 0b
+				167F6F73994440EA: 0b
+				1AEC4EEA65B6F365: 0b
+				1E8373E306AA468E: 0b
+				263EC6D14A08A7AD: 0b
+				27D27EB091AF8C6A: 0b
+				2FA736469F294814: 0b
+				32FE955B9DBC0CBF: 0b
+				342F80F7130F430E: 0b
+				3E3E6B75A6D211DE: 0b
+				47BA117BF891DB95: 0b
+				4F991A2A17D52003: 0b
+				5DB01A98FDA765E6: 0b
+				64057989A4EC389A: 0b
+				65217B67198CD861: 0b
+				7743492A85957CD8: 0b
+				7D466E03E8A2513B: 0b
+			}
+			dependencies: ["71DD5C993C28F936", "1E8373E306AA468E", "263EC6D14A08A7AD", "7743492A85957CD8", "65217B67198CD861", "27D27EB091AF8C6A", "32FE955B9DBC0CBF", "4F991A2A17D52003", "12A6955113F5CC91", "7D466E03E8A2513B", "1AEC4EEA65B6F365", "342F80F7130F430E", "167F6F73994440EA", "3E3E6B75A6D211DE", "5DB01A98FDA765E6", "47BA117BF891DB95", "64057989A4EC389A", "2FA736469F294814"]
 			icon: {
 				id: "minecraft:obsidian"
 			}
@@ -21184,7 +21212,6 @@
 		}
 		{
 			dependencies: ["3E37F7F94AAC7400"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:magma_block"
 			}
@@ -21221,7 +21248,6 @@
 		}
 		{
 			dependencies: ["67F1B8BE9FBF86BB"]
-			hide_details_until_startable: true
 			icon: {
 				id: "cataclysm:ignitium_ingot"
 			}
@@ -21267,7 +21293,6 @@
 		}
 		{
 			dependencies: ["4789AA2084B6D104"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:filled_map"
 			}
@@ -21311,7 +21336,6 @@
 		}
 		{
 			dependencies: ["71DD5C993C28F936"]
-			hide_details_until_startable: true
 			icon: {
 				id: "block_factorys_bosses:knight_sword"
 			}

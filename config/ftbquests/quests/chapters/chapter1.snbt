@@ -10,164 +10,92 @@
 		{
 			height: 0.7d
 			id: "4E562C27C2CC58EA"
-			image: "modpack:textures/quests/labels/side_moon.png"
-			rotation: -76.57076938755985d
-			width: 9.255555555555555d
-			x: 6.146179924112779d
-			y: -25.74070435416323d
+			image: "modpack:textures/quests/labels/rifts.png"
+			rotation: -70.76969839596488d
+			width: 3.7624999999999997d
+			x: 10.118672250370166d
+			y: -29.00746404056488d
 		}
 		{
 			height: 0.7d
 			id: "5182B1AF0F594ADC"
-			image: "modpack:textures/quests/labels/rifts.png"
-			rotation: -55.763058404192144d
-			width: 3.7624999999999997d
-			x: 17.619898395931855d
-			y: -25.89096928489944d
+			image: "modpack:textures/quests/labels/create_basics.png"
+			rotation: -14.536786267456838d
+			width: 10.88888888888889d
+			x: 44.22233253120041d
+			y: -11.46696940259006d
 		}
 		{
 			height: 0.7d
 			id: "469343937825AEE9"
-			image: "modpack:textures/quests/labels/side_treasure.png"
-			rotation: -37.37961089095015d
-			width: 9.722222222222221d
-			x: 22.724560867964946d
-			y: -17.361428417045058d
+			image: "modpack:textures/quests/labels/irons_spells.png"
+			rotation: 9.774107603694452d
+			width: 10.344444444444443d
+			x: 37.26377284218243d
+			y: 6.419230358746122d
 		}
 		{
 			height: 0.7d
 			id: "576ED7A34FC06995"
-			image: "modpack:textures/quests/labels/side_fisher.png"
-			rotation: -26.37464374863567d
-			width: 11.044444444444444d
-			x: 26.21315988200997d
-			y: -12.997869512392274d
+			image: "modpack:textures/quests/labels/occultism.png"
+			rotation: 69.92653819268521d
+			width: 11.822222222222221d
+			x: 13.231834436320806d
+			y: 36.20964607967681d
 		}
 		{
 			height: 0.7d
 			id: "77ACC11BCA1AB1BB"
-			image: "modpack:textures/quests/labels/side_garden.png"
-			rotation: -15.369676606321198d
-			width: 9.333333333333334d
-			x: 27.38737582360606d
-			y: -7.528148114755292d
+			image: "modpack:textures/quests/labels/malum.png"
+			rotation: 279.2589322188247d
+			width: 2.3625d
+			x: -5.747487951818854d
+			y: 35.25625472892522d
 		}
 		{
 			height: 0.7d
 			id: "120C6E9AAC2FA717"
-			image: "modpack:textures/quests/labels/create_basics.png"
-			rotation: -2.0065022192250557d
-			width: 10.88888888888889d
-			x: 46.25259399247239d
-			y: -1.6204315768149755d
+			image: "modpack:textures/quests/labels/mekanism_basics.png"
+			rotation: 317.72494318875465d
+			width: 7.5249999999999995d
+			x: -29.747099833180272d
+			y: 27.04411509761888d
 		}
 		{
 			height: 0.7d
 			id: "66083B8599417CE2"
-			image: "modpack:textures/quests/labels/irons_spells.png"
-			rotation: 21.233801062681277d
-			width: 10.344444444444443d
-			x: 35.80119015868005d
-			y: 13.910670125614754d
+			image: "modpack:textures/quests/labels/psi.png"
+			rotation: 330.22002761223604d
+			width: 11.044444444444444d
+			x: -34.7719270988787d
+			y: 19.89793264020477d
 		}
 		{
 			height: 0.7d
 			id: "4DEC3B6261F728C0"
-			image: "modpack:textures/quests/labels/side_ghost.png"
-			rotation: 64.12583138443489d
-			width: 11.122222222222222d
-			x: 12.785377176889865d
-			y: 26.36068447686811d
-		}
-		{
-			height: 0.7d
-			id: "40F6C97F296D66E3"
-			image: "modpack:textures/quests/labels/occultism.png"
-			rotation: 78.73726997835394d
-			width: 11.822222222222221d
-			x: 7.64585571896061d
-			y: 38.393728683455464d
-		}
-		{
-			height: 0.7d
-			id: "657534B82E7FF9B1"
-			image: "modpack:textures/quests/labels/malum.png"
-			rotation: 286.77793918471315d
-			width: 2.3625d
-			x: -10.483604608540418d
-			y: 34.771754442737276d
-		}
-		{
-			height: 0.7d
-			id: "5298156EB8812C07"
-			image: "modpack:textures/quests/labels/side_smith.png"
-			rotation: 311.21213693946777d
-			width: 10.033333333333333d
-			x: -17.692194717401826d
-			y: 20.200995434480763d
-		}
-		{
-			height: 0.7d
-			id: "5AE30B2AAFECE1A9"
-			image: "modpack:textures/quests/labels/mekanism_basics.png"
-			rotation: 323.5500038288328d
-			width: 7.5249999999999995d
-			x: -32.81774428769634d
-			y: 24.239558655057547d
-		}
-		{
-			height: 0.7d
-			id: "44482AA36B16AD1C"
-			image: "modpack:textures/quests/labels/psi.png"
-			rotation: 335.4948361774008d
-			width: 11.044444444444444d
-			x: -36.99636669139774d
-			y: 16.864242643419338d
-		}
-		{
-			height: 0.7d
-			id: "7F9F426055F32FA1"
-			image: "modpack:textures/quests/labels/side_alch.png"
-			rotation: 346.1067687789183d
-			width: 13.475d
-			x: -27.738088972993094d
-			y: 6.861005534602661d
-		}
-		{
-			height: 0.7d
-			id: "1D14D9C2926A450D"
 			image: "modpack:textures/quests/labels/twilight.png"
-			rotation: 381.5459336759875d
+			rotation: 378.3925204733683d
 			width: 6.455555555555555d
-			x: -37.450773273601264d
-			y: -14.786945628298284d
-		}
-		{
-			height: 0.7d
-			id: "1B7C7AB6F11CFD4B"
-			image: "modpack:textures/quests/labels/side_royal.png"
-			rotation: 405.9801314307421d
-			width: 11.433333333333332d
-			x: -20.467252780985394d
-			y: -21.17975772501918d
+			x: -37.641827659291394d
+			y: -12.516312062412394d
 		}
 		{
 			height: 0.5d
-			id: "7F917CAB52E5A4F7"
+			id: "40F6C97F296D66E3"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: -58.21024795773048d
-			y: -116.55588811884307d
+			x: -55.17370096505053d
+			y: -108.01081881621434d
 		}
 		{
 			height: 0.5d
-			id: "5052C071A2C4F8B1"
+			id: "657534B82E7FF9B1"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 58.21024795773048d
-			y: 116.55588811884307d
+			x: 55.17370096505053d
+			y: 108.01081881621434d
 		}
 	]
 	order_index: 1
@@ -175,7 +103,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:writable_book"
 			}
@@ -219,7 +146,6 @@
 		}
 		{
 			dependencies: ["1EABF1D3332E42B9"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:white_bed"
 			}
@@ -263,12 +189,11 @@
 					type: "item"
 				}
 			]
-			x: 8.288731779145446e-16d
-			y: -13.536526261966118d
+			x: 7.923716889665842e-16d
+			y: -12.940411709208961d
 		}
 		{
 			dependencies: ["1797064144D22C8B"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:rotten_flesh"
 			}
@@ -307,166 +232,8 @@
 					value: 2L
 				}
 			]
-			x: 5.999803933955299d
-			y: -12.13424476409607d
-		}
-		{
-			dependencies: ["64ECB80B9F1B45BA"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:clock"
-			}
-			id: "30F6934907F23D80"
-			rewards: [
-				{
-					id: "6B5CC07550E87F41"
-					type: "xp"
-					xp: 50
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "75D2269F0F8E848C"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					id: "2AD88A1A929491E2"
-					type: "checkmark"
-				}
-			]
-			x: 3.9566336424590745d
-			y: -16.57070539518527d
-		}
-		{
-			dependencies: ["30F6934907F23D80"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:wheat"
-			}
-			id: "75E43106A78B6E2B"
-			rewards: [
-				{
-					id: "17023E9217308602"
-					item: {
-						count: 8
-						id: "minecraft:golden_carrot"
-					}
-					type: "item"
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "4825AFAB1F8894D3"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "15076D36CC1CD5E4"
-					type: "checkmark"
-				}
-			]
-			x: 4.397897536581389d
-			y: -18.418754684501984d
-		}
-		{
-			dependencies: ["30F6934907F23D80"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:lapis_lazuli"
-			}
-			id: "4BA064D4F9C03312"
-			rewards: [
-				{
-					id: "1E68F5762441D657"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "7AED926AFB7F478E"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					id: "1759FA62A2C10089"
-					type: "checkmark"
-				}
-			]
-			x: 5.8568838176209d
-			y: -18.070388452300158d
-		}
-		{
-			dep_line_visibility: {
-				4BA064D4F9C03312: 0b
-			}
-			dependencies: ["75E43106A78B6E2B", "4BA064D4F9C03312"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:redstone"
-			}
-			id: "40E7C7509E7C82B6"
-			rewards: [
-				{
-					id: "6311BDD40D19F7B8"
-					item: {
-						count: 2
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-				{
-					id: "1E4E1FEEE8C7CB93"
-					type: "xp"
-					xp: 400
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "1E700077F8A15475"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "1FEE634857C0A930"
-					type: "checkmark"
-				}
-			]
-			x: 4.839161430703703d
-			y: -20.266803973818696d
+			x: 4.262132241078876d
+			y: -12.218366665122975d
 		}
 		{
 			dependencies: ["64ECB80B9F1B45BA"]
@@ -500,8 +267,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 9.585031173494386d
-			y: -14.084402879703562d
+			x: 5.414913402837443d
+			y: -15.523074760113296d
 		}
 		{
 			dependencies: ["6895C1D58D55ECF1"]
@@ -535,8 +302,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 11.894079564246246d
-			y: -14.811242290554569d
+			x: 7.457012359930802d
+			y: -16.82301008521151d
 		}
 		{
 			dependencies: ["6895C1D58D55ECF1"]
@@ -570,8 +337,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 9.413925571032232d
-			y: -16.499091860256968d
+			x: 4.624405421367669d
+			y: -17.811108223861712d
 		}
 		{
 			dependencies: ["6895C1D58D55ECF1"]
@@ -609,8 +376,8 @@
 					type: "item"
 				}
 			]
-			x: 13.134156560853253d
-			y: -13.967317505703368d
+			x: 8.87331582921237d
+			y: -16.32896101588641d
 		}
 		{
 			dependencies: ["6895C1D58D55ECF1"]
@@ -648,8 +415,8 @@
 					type: "item"
 				}
 			]
-			x: 10.654002567639239d
-			y: -15.65516707540577d
+			x: 6.040708890649236d
+			y: -17.31705915453661d
 		}
 		{
 			dependencies: ["198B8C2C90D68524"]
@@ -695,8 +462,8 @@
 					type: "item"
 				}
 			]
-			x: 11.722973961784094d
-			y: -17.22593127110798d
+			x: 6.666504378461029d
+			y: -19.111043548959934d
 		}
 		{
 			dependencies: ["269E25E69F1A4310"]
@@ -734,8 +501,8 @@
 					type: "item"
 				}
 			]
-			x: 12.791945355928947d
-			y: -18.79669546681019d
+			x: 7.292299866272822d
+			y: -20.90502794338325d
 		}
 		{
 			dependencies: ["5B04D6A3C11DC565"]
@@ -773,8 +540,8 @@
 					type: "item"
 				}
 			]
-			x: 13.860916750073802d
-			y: -20.3674596625124d
+			x: 7.918095354084617d
+			y: -22.69901233780657d
 		}
 		{
 			dependencies: ["1FE6D4D0C03CCB27"]
@@ -812,8 +579,8 @@
 					type: "item"
 				}
 			]
-			x: 14.929888144218655d
-			y: -21.938223858214606d
+			x: 8.54389084189641d
+			y: -24.492996732229887d
 		}
 		{
 			dependencies: ["17BD3400B02A285F"]
@@ -851,8 +618,8 @@
 					type: "item"
 				}
 			]
-			x: 15.998859538363508d
-			y: -23.508988053916813d
+			x: 9.169686329708203d
+			y: -26.286981126653203d
 		}
 		{
 			dependencies: ["269E25E69F1A4310"]
@@ -899,12 +666,18 @@
 					type: "item"
 				}
 			]
-			x: 14.032022352535954d
-			y: -17.952770681958988d
+			x: 8.70860333555439d
+			y: -20.41097887405815d
 		}
 		{
-			dependencies: ["64ECB80B9F1B45BA"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				15607DFB04D3C5DD: 0b
+				1D40552817AB7BCA: 0b
+				23E9CFAB277AA46A: 0b
+				421C3B45C2AA6DB9: 0b
+				77E45114982793C7: 0b
+			}
+			dependencies: ["64ECB80B9F1B45BA", "23E9CFAB277AA46A", "1D40552817AB7BCA", "421C3B45C2AA6DB9", "77E45114982793C7", "15607DFB04D3C5DD"]
 			icon: {
 				id: "minecraft:iron_pickaxe"
 			}
@@ -939,183 +712,11 @@
 					type: "item"
 				}
 			]
-			x: 10.756539464006595d
-			y: -8.21793173494202d
+			x: 8.048630239435777d
+			y: -10.132808419814932d
 		}
 		{
 			dependencies: ["11188964EAA5ECA4"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:map"
-			}
-			id: "4BBC275767663213"
-			rewards: [
-				{
-					id: "1C0FCB12B36C80F5"
-					type: "xp"
-					xp: 150
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 120"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "1CB971F155296116"
-					silent: true
-					title: "+120 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					id: "18E03A8368D428DB"
-					structure: "minecraft:desert_pyramid"
-					type: "structure"
-				}
-			]
-			x: 13.537746946298649d
-			y: -10.34275759614634d
-		}
-		{
-			dependencies: ["4BBC275767663213"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:trial_key"
-			}
-			id: "1308CF73DD2C6D4F"
-			rewards: [
-				{
-					id: "3493E0D84CB3DB13"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 120"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "6E5C8B891595A827"
-					silent: true
-					title: "+120 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "171F5AA9956C4AF9"
-					structure: "minecraft:trial_chambers"
-					type: "structure"
-				}
-			]
-			x: 15.047545293828621d
-			y: -11.496234492228686d
-		}
-		{
-			dependencies: ["1308CF73DD2C6D4F"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:glowstone"
-			}
-			id: "4146EB36ABA044E2"
-			rewards: [
-				{
-					id: "2708AD60F54DE34E"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 120"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "11526FBF85C3D981"
-					silent: true
-					title: "+120 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					dimension: "aether:the_aether"
-					id: "1CD83DD8B42F13E7"
-					type: "dimension"
-				}
-			]
-			x: 16.557343641358596d
-			y: -12.649711388311033d
-		}
-		{
-			dependencies: ["4146EB36ABA044E2"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:chest"
-			}
-			id: "2682EEE46368F723"
-			rewards: [
-				{
-					id: "340C79084C7C6273"
-					item: {
-						count: 4
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-				{
-					id: "40F5A13562D0646B"
-					item: {
-						count: 16
-						id: "minecraft:emerald"
-					}
-					type: "item"
-				}
-				{
-					id: "742441324527FE51"
-					item: {
-						count: 1
-						id: "minecraft:heart_of_the_sea"
-					}
-					type: "item"
-				}
-				{
-					id: "50C15206B099F4C6"
-					type: "xp"
-					xp: 500
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "1CDF596EDB0B4C6C"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "30C1DB3CFFA23C8D"
-					type: "checkmark"
-				}
-			]
-			x: 18.06714198888857d
-			y: -13.803188284393377d
-		}
-		{
-			dependencies: ["11188964EAA5ECA4"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:bell"
 			}
@@ -1147,175 +748,11 @@
 					type: "structure"
 				}
 			]
-			x: 12.127488205577226d
-			y: -6.013449348292849d
+			x: 9.90894086381284d
+			y: -8.322688637771597d
 		}
 		{
 			dependencies: ["3A059F5072A81892"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:fishing_rod"
-			}
-			id: "131ADD9C90503DC9"
-			rewards: [
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "1AA5ED600ADD3D7D"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					id: "51013D3E7731BA21"
-					type: "checkmark"
-				}
-			]
-			x: 15.263167766055185d
-			y: -7.568284932526996d
-		}
-		{
-			dependencies: ["131ADD9C90503DC9"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:rotten_flesh"
-			}
-			id: "42F15D1422E5A9CC"
-			rewards: [
-				{
-					id: "19C51A0F672CE8BD"
-					type: "xp"
-					xp: 150
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 120"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "2BD1983878B6DAFD"
-					silent: true
-					title: "+120 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					entity: "born_in_chaos_v1:zombie_fisherman"
-					id: "687C3DA66B466FCD"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 16.96539381317179d
-			y: -8.412338535396962d
-		}
-		{
-			dependencies: ["42F15D1422E5A9CC"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:cod"
-			}
-			id: "23854F8EBF32DC30"
-			rewards: [
-				{
-					id: "670BA23FA4717223"
-					type: "xp"
-					xp: 150
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "3D19477F2CC2B6ED"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					consume_items: true
-					count: 24L
-					id: "77835EB43E8533E5"
-					item: {
-						count: 1
-						id: "minecraft:cod"
-					}
-					type: "item"
-				}
-			]
-			x: 18.6676198602884d
-			y: -9.256392138266929d
-		}
-		{
-			dependencies: ["23854F8EBF32DC30"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:fishing_rod"
-			}
-			id: "11EE3B484885DC7F"
-			rewards: [
-				{
-					id: "6CC69849BD065A32"
-					item: {
-						count: 1
-						id: "minecraft:fishing_rod"
-					}
-					type: "item"
-				}
-				{
-					id: "3881C0716771F0F6"
-					item: {
-						count: 2
-						id: "minecraft:name_tag"
-					}
-					type: "item"
-				}
-				{
-					id: "1D6FA3C41F0D16FF"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "3C3EAAACBE59F3DF"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "767FA424E0B809F9"
-					type: "checkmark"
-				}
-			]
-			x: 20.369845907405008d
-			y: -10.100445741136893d
-		}
-		{
-			dependencies: ["3A059F5072A81892"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:emerald"
 			}
@@ -1356,182 +793,11 @@
 					type: "advancement"
 				}
 			]
-			x: 13.052403404578248d
-			y: -3.58779996725745d
+			x: 11.37057902313348d
+			y: -6.1777170445488405d
 		}
 		{
 			dependencies: ["21EB77A81EA67796"]
-			hide_details_until_startable: true
-			icon: {
-				id: "farmersdelight:cabbage"
-			}
-			id: "34ECFF1D11820650"
-			rewards: [
-				{
-					id: "724FC81289FA4269"
-					type: "xp"
-					xp: 100
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "3DBD5C2AB3ABFB6A"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					consume_items: true
-					count: 16L
-					id: "7DF2BE3CD52D3435"
-					item: {
-						count: 1
-						id: "farmersdelight:cabbage"
-					}
-					type: "item"
-				}
-			]
-			x: 16.427228749865066d
-			y: -4.515460405569722d
-		}
-		{
-			dependencies: ["34ECFF1D11820650"]
-			hide_details_until_startable: true
-			icon: {
-				id: "ars_nouveau:sourceberry_bush"
-			}
-			id: "2E810125655DD658"
-			rewards: [
-				{
-					id: "192256962E6D1246"
-					type: "xp"
-					xp: 150
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "442C260E875C4D5E"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					count: 4L
-					id: "7B504EDBD765DF75"
-					item: {
-						count: 1
-						id: "ars_nouveau:sourceberry_bush"
-					}
-					type: "item"
-				}
-			]
-			x: 18.259276794449335d
-			y: -5.019047500653526d
-		}
-		{
-			dependencies: ["2E810125655DD658"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:carved_pumpkin"
-			}
-			id: "47B56388192333B7"
-			rewards: [
-				{
-					id: "545D9FE57C0B4E94"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 120"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "19F6FEB5D56C72E9"
-					silent: true
-					title: "+120 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					entity: "born_in_chaos_v1:pumpkin_dunce"
-					id: "1DFC747AD957B856"
-					type: "kill"
-					value: 3L
-				}
-			]
-			x: 20.091324839033607d
-			y: -5.5226345957373315d
-		}
-		{
-			dependencies: ["47B56388192333B7"]
-			hide_details_until_startable: true
-			icon: {
-				id: "mysticalagriculture:inferium_essence"
-			}
-			id: "17BA413088F10454"
-			rewards: [
-				{
-					id: "45D6CFD7AE64F264"
-					item: {
-						count: 16
-						id: "farmersdelight:rich_soil"
-					}
-					type: "item"
-				}
-				{
-					id: "3717CC230F552E31"
-					type: "xp"
-					xp: 300
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "62CBCEC763BB12CE"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					count: 32L
-					id: "16D2F2D30321D7FB"
-					item: {
-						count: 1
-						id: "mysticalagriculture:inferium_essence"
-					}
-					type: "item"
-				}
-			]
-			x: 21.92337288361788d
-			y: -6.026221690821137d
-		}
-		{
-			dependencies: ["21EB77A81EA67796"]
-			hide_details_until_startable: true
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1574,8 +840,8 @@
 					type: "item"
 				}
 			]
-			x: 13.169477041373726d
-			y: 3.13088129727538d
+			x: 12.935668843421437d
+			y: 0.3503238175863562d
 		}
 		{
 			dependencies: ["235B8E262CBB2F75"]
@@ -1604,8 +870,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 17.026080486416102d
-			y: -0.5964984029668075d
+			x: 15.914099655019685d
+			y: -4.126568712428932d
 		}
 		{
 			dependencies: ["6BA070D0F8A69CE9"]
@@ -1644,8 +910,8 @@
 					type: "item"
 				}
 			]
-			x: 18.924915520434197d
-			y: -0.6630229366780676d
+			x: 17.753274359361214d
+			y: -4.6034716448064215d
 		}
 		{
 			dependencies: ["1DE4F41122B36A68"]
@@ -1694,8 +960,8 @@
 					type: "item"
 				}
 			]
-			x: 20.823750554452293d
-			y: -0.7295474703893278d
+			x: 19.592449063702745d
+			y: -5.080374577183911d
 		}
 		{
 			dependencies: ["1DE4F41122B36A68"]
@@ -1725,8 +991,8 @@
 					type: "item"
 				}
 			]
-			x: 20.87626992317171d
-			y: 0.7695328196249577d
+			x: 19.968951378737604d
+			y: -3.6283945474405987d
 		}
 		{
 			dependencies: ["18D9EEB3C319DA73"]
@@ -1772,8 +1038,8 @@
 					type: "item"
 				}
 			]
-			x: 22.722585588470388d
-			y: -0.7960720041005879d
+			x: 21.431623768044272d
+			y: -5.557277509561401d
 		}
 		{
 			dependencies: ["45CBDA695C9B0774"]
@@ -1803,13 +1069,12 @@
 					type: "item"
 				}
 			]
-			x: 24.621420622488483d
-			y: -0.8625965378118482d
+			x: 23.270798472385803d
+			y: -6.034180441938891d
 		}
 		{
 			dependencies: ["44BE951130151244"]
 			id: "5340D4D4B89E6358"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -1844,8 +1109,8 @@
 					type: "item"
 				}
 			]
-			x: 26.572775025225994d
-			y: 0.5699592184911771d
+			x: 25.48647549176219d
+			y: -5.059103344573068d
 		}
 		{
 			dependencies: ["44BE951130151244"]
@@ -1900,8 +1165,8 @@
 					type: "item"
 				}
 			]
-			x: 26.520255656506578d
-			y: -0.9291210715231083d
+			x: 25.10997317672733d
+			y: -6.511083374316381d
 		}
 		{
 			dependencies: ["3D5A75C2399DE8E1"]
@@ -1932,8 +1197,8 @@
 					type: "item"
 				}
 			]
-			x: 28.419090690524673d
-			y: -0.9956456052343684d
+			x: 26.949147881068857d
+			y: -6.98798630669387d
 		}
 		{
 			dependencies: ["44BE951130151244"]
@@ -1963,8 +1228,8 @@
 					type: "item"
 				}
 			]
-			x: 26.46773628778716d
-			y: -2.428201361537394d
+			x: 24.73347086169247d
+			y: -7.963063404059693d
 		}
 		{
 			dep_line_visibility: {
@@ -2015,8 +1280,8 @@
 					type: "item"
 				}
 			]
-			x: 30.317925724542764d
-			y: -1.0621701389456286d
+			x: 28.788322585410388d
+			y: -7.4648892390713595d
 		}
 		{
 			dependencies: ["662F8B6B179BB7C7"]
@@ -2046,8 +1311,8 @@
 					type: "item"
 				}
 			]
-			x: 32.26928012728028d
-			y: 0.3703856173573965d
+			x: 31.003999604786777d
+			y: -6.489812141705537d
 		}
 		{
 			dependencies: ["662F8B6B179BB7C7"]
@@ -2078,8 +1343,8 @@
 					type: "item"
 				}
 			]
-			x: 32.216760758560866d
-			y: -1.128694672656889d
+			x: 30.62749728975192d
+			y: -7.941792171448849d
 		}
 		{
 			dependencies: ["18D9EEB3C319DA73"]
@@ -2110,8 +1375,8 @@
 					type: "item"
 				}
 			]
-			x: 22.775104957189804d
-			y: 0.7030082859136976d
+			x: 21.80812608307913d
+			y: -4.105297479818089d
 		}
 		{
 			dependencies: ["44BE951130151244"]
@@ -2149,8 +1414,8 @@
 					type: "item"
 				}
 			]
-			x: 26.62529439394541d
-			y: 2.0690395085054627d
+			x: 25.86297780679705d
+			y: -3.6071233148297557d
 		}
 		{
 			dep_line_visibility: {
@@ -2191,8 +1456,8 @@
 					type: "item"
 				}
 			]
-			x: 28.47161005924409d
-			y: 0.503434684779917d
+			x: 27.325650196103716d
+			y: -5.536006276950557d
 		}
 		{
 			dep_line_visibility: {
@@ -2240,8 +1505,8 @@
 					type: "item"
 				}
 			]
-			x: 34.11559579257895d
-			y: -1.1952192063681488d
+			x: 32.46667199409344d
+			y: -8.418695103826337d
 		}
 		{
 			dependencies: ["7E8E9C80B8CE7901"]
@@ -2272,8 +1537,8 @@
 					type: "item"
 				}
 			]
-			x: 36.01443082659705d
-			y: -1.2617437400794091d
+			x: 34.305846698434976d
+			y: -8.895598036203829d
 		}
 		{
 			dep_line_visibility: {
@@ -2325,8 +1590,8 @@
 					type: "item"
 				}
 			]
-			x: 30.37044509326218d
-			y: 0.4369101510686568d
+			x: 29.164824900445247d
+			y: -6.012909209328047d
 		}
 		{
 			dependencies: ["179200577BAF0A11"]
@@ -2356,8 +1621,8 @@
 					type: "item"
 				}
 			]
-			x: 37.965785229334564d
-			y: 0.1708120162236162d
+			x: 36.52152371781137d
+			y: -7.920520938838006d
 		}
 		{
 			dep_line_visibility: {
@@ -2398,8 +1663,8 @@
 					type: "item"
 				}
 			]
-			x: 37.91326586061515d
-			y: -1.3282682737906693d
+			x: 36.14502140277651d
+			y: -9.372500968581319d
 		}
 		{
 			dep_line_visibility: {
@@ -2434,8 +1699,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 39.81210089463324d
-			y: -1.3947928075019294d
+			x: 37.98419610711803d
+			y: -9.849403900958809d
 		}
 		{
 			dependencies: ["235B8E262CBB2F75"]
@@ -2464,8 +1729,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 15.879921643348611d
-			y: 6.17019575668143d
+			x: 16.20177447767472d
+			y: 2.7909928238644905d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -2495,8 +1760,8 @@
 					type: "item"
 				}
 			]
-			x: 17.107669434518705d
-			y: 8.256492801993279d
+			x: 17.819549186862034d
+			y: 4.591771819275616d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -2526,8 +1791,8 @@
 					type: "item"
 				}
 			]
-			x: 18.194193000732376d
-			y: 5.460161895240231d
+			x: 18.328841692408197d
+			y: 1.6353176688118352d
 		}
 		{
 			dep_line_visibility: {
@@ -2568,8 +1833,8 @@
 					type: "item"
 				}
 			]
-			x: 18.878679008795636d
-			y: 8.944624393928605d
+			x: 19.691970148822428d
+			y: 4.914323739454852d
 		}
 		{
 			dependencies: ["1AA2F8018F442A14"]
@@ -2595,8 +1860,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 20.649688583072567d
-			y: 9.63275598586393d
+			x: 21.56439111078282d
+			y: 5.236875659634086d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -2627,8 +1892,8 @@
 					type: "item"
 				}
 			]
-			x: 17.65093121762554d
-			y: 6.858327348616755d
+			x: 18.074195439635115d
+			y: 3.1135447440437254d
 		}
 		{
 			dependencies: ["6B1C17CC6F76555D"]
@@ -2667,8 +1932,8 @@
 					type: "item"
 				}
 			]
-			x: 19.421940791902472d
-			y: 7.546458940552081d
+			x: 19.94661640159551d
+			y: 3.436096664222961d
 		}
 		{
 			dependencies: ["6B1C17CC6F76555D"]
@@ -2699,8 +1964,8 @@
 					type: "item"
 				}
 			]
-			x: 17.792155442581965d
-			y: 11.740955300681653d
+			x: 19.182677643276268d
+			y: 7.870777889918632d
 		}
 		{
 			dependencies: ["17CF1C4B1B39A4D0"]
@@ -2730,8 +1995,8 @@
 					type: "item"
 				}
 			]
-			x: 21.192950366179403d
-			y: 8.234590532487406d
+			x: 21.819037363555903d
+			y: 3.758648584402196d
 		}
 		{
 			dependencies: ["1BF55C844110EF49"]
@@ -2769,8 +2034,8 @@
 					type: "item"
 				}
 			]
-			x: 22.963959940456334d
-			y: 8.922722124422732d
+			x: 23.6914583255163d
+			y: 4.081200504581432d
 		}
 		{
 			dependencies: ["34C03ED12C342702"]
@@ -2808,8 +2073,8 @@
 					type: "item"
 				}
 			]
-			x: 24.73496951473326d
-			y: 9.610853716358056d
+			x: 25.56387928747669d
+			y: 4.4037524247606665d
 		}
 		{
 			dependencies: ["1AA2F8018F442A14"]
@@ -2839,8 +2104,8 @@
 					type: "item"
 				}
 			]
-			x: 20.106426799965732d
-			y: 11.030921439240455d
+			x: 21.309744858009743d
+			y: 6.715102734865976d
 		}
 		{
 			dependencies: ["1E3EA965F77CAEAE"]
@@ -2870,8 +2135,8 @@
 					type: "item"
 				}
 			]
-			x: 26.505979089010193d
-			y: 10.29898530829338d
+			x: 27.436300249437085d
+			y: 4.726304344939901d
 		}
 		{
 			dep_line_visibility: {
@@ -2905,8 +2170,8 @@
 					type: "item"
 				}
 			]
-			x: 28.27698866328712d
-			y: 10.987116900228704d
+			x: 29.30872121139748d
+			y: 5.048856265119136d
 		}
 		{
 			dependencies: ["1E3EA965F77CAEAE"]
@@ -2936,8 +2201,8 @@
 					type: "item"
 				}
 			]
-			x: 25.962717305903357d
-			y: 11.697150761669905d
+			x: 27.181653996664004d
+			y: 6.204531420171792d
 		}
 		{
 			dep_line_visibility: {
@@ -2971,13 +2236,12 @@
 					type: "item"
 				}
 			]
-			x: 27.733726880180285d
-			y: 12.385282353605229d
+			x: 29.054074958624398d
+			y: 6.527083340351027d
 		}
 		{
 			dependencies: ["1D4FDDF63E84D8FD"]
 			id: "3ECF1BA088DA8689"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3003,13 +2267,12 @@
 					type: "item"
 				}
 			]
-			x: 22.4206981573495d
-			y: 10.320887577799256d
+			x: 23.43681207274322d
+			y: 5.559427579813322d
 		}
 		{
 			dependencies: ["1102387B34DA5072"]
 			id: "2A1686C9766026C8"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3035,8 +2298,8 @@
 					type: "item"
 				}
 			]
-			x: 18.3354172256888d
-			y: 10.342789847305129d
+			x: 19.43732389604935d
+			y: 6.392550814686741d
 		}
 		{
 			dep_line_visibility: {
@@ -3044,7 +2307,6 @@
 			}
 			dependencies: ["2A1686C9766026C8", "611E2DBEE2EC84A7"]
 			id: "543B11C0E766D30A"
-			optional: true
 			rewards: [
 				{
 					id: "6E973B36D8DEECCE"
@@ -3073,8 +2335,8 @@
 					value: 1L
 				}
 			]
-			x: 30.04799823756406d
-			y: 11.675248492164032d
+			x: 31.181142173357873d
+			y: 5.371408185298372d
 		}
 		{
 			dep_line_visibility: {
@@ -3108,12 +2370,19 @@
 					type: "checkmark"
 				}
 			]
-			x: 29.504736454457223d
-			y: 13.073413945540556d
+			x: 30.92649592058479d
+			y: 6.849635260530262d
 		}
 		{
-			dependencies: ["235B8E262CBB2F75"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				1DD049ED85F2AC28: 0b
+				3ECF1BA088DA8689: 0b
+				5340D4D4B89E6358: 0b
+				543B11C0E766D30A: 0b
+				78EE3BF47C019D94: 0b
+				7D522FF1E245A967: 0b
+			}
+			dependencies: ["235B8E262CBB2F75", "78EE3BF47C019D94", "5340D4D4B89E6358", "7D522FF1E245A967", "3ECF1BA088DA8689", "543B11C0E766D30A", "1DD049ED85F2AC28"]
 			icon: {
 				id: "create:water_wheel"
 			}
@@ -3147,12 +2416,11 @@
 					type: "observation"
 				}
 			]
-			x: 10.04125708201376d
-			y: 9.078033898031387d
+			x: 11.019547425290751d
+			y: 6.784086507821105d
 		}
 		{
 			dependencies: ["412851024D41D1A3"]
-			hide_details_until_startable: true
 			icon: {
 				id: "irons_spellbooks:inscription_table"
 			}
@@ -3195,12 +2463,11 @@
 					type: "item"
 				}
 			]
-			x: 8.123661706157383d
-			y: 10.827911327897478d
+			x: 9.443956622946704d
+			y: 8.846803858328354d
 		}
 		{
 			dependencies: ["2BE8CA49F14256C3"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:skeleton_skull"
 			}
@@ -3233,188 +2500,11 @@
 					value: 2L
 				}
 			]
-			x: 5.907288417841928d
-			y: 12.17955199460674d
+			x: 7.488401350282129d
+			y: 10.553582350127616d
 		}
 		{
 			dependencies: ["3366A471D1FC4527"]
-			hide_details_until_startable: true
-			icon: {
-				id: "occultism:chalk_white"
-			}
-			id: "11B5E85DACD99049"
-			rewards: [
-				{
-					id: "14440E2F63AC4D2D"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 120"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "57719CA6CF3E4A81"
-					silent: true
-					title: "+120 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					entity: "born_in_chaos_v1:restless_spirit"
-					id: "48784397A0CA8E31"
-					type: "kill"
-					value: 3L
-				}
-			]
-			x: 7.43467506507499d
-			y: 15.328693152105739d
-		}
-		{
-			dependencies: ["11B5E85DACD99049"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:bone"
-			}
-			id: "4403A8F90C624A25"
-			rewards: [
-				{
-					id: "48A01B80764B7BA4"
-					type: "xp"
-					xp: 150
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "50253EC994FC5D2D"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					consume_items: true
-					count: 16L
-					id: "587BF080C301DBBB"
-					item: {
-						count: 1
-						id: "minecraft:bone"
-					}
-					type: "item"
-				}
-			]
-			x: 8.263827816430082d
-			y: 17.03822692331948d
-		}
-		{
-			dependencies: ["4403A8F90C624A25"]
-			hide_details_until_startable: true
-			icon: {
-				id: "malum:sacred_spirit"
-			}
-			id: "4DE92FF4630A473D"
-			rewards: [
-				{
-					id: "13A0003A9745814F"
-					type: "xp"
-					xp: 300
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "48EA5DCCBEBEB4BE"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					consume_items: true
-					count: 8L
-					id: "686106359FA6464C"
-					item: {
-						count: 1
-						id: "malum:arcane_spirit"
-					}
-					type: "item"
-				}
-				{
-					consume_items: true
-					count: 8L
-					id: "53B8D8BB791DD15B"
-					item: {
-						count: 1
-						id: "malum:sacred_spirit"
-					}
-					type: "item"
-				}
-			]
-			x: 9.092980567785174d
-			y: 18.747760694533227d
-		}
-		{
-			dependencies: ["4DE92FF4630A473D"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:totem_of_undying"
-			}
-			id: "16192E58CA4920F1"
-			rewards: [
-				{
-					id: "19E695907174D407"
-					item: {
-						count: 1
-						id: "minecraft:totem_of_undying"
-					}
-					type: "item"
-				}
-				{
-					id: "1AB2E43B8D80DF08"
-					type: "xp"
-					xp: 400
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "393726C1F3F4319D"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "7681ECABE35762D0"
-					type: "checkmark"
-				}
-			]
-			x: 9.922133319140265d
-			y: 20.457294465746966d
-		}
-		{
-			dependencies: ["3366A471D1FC4527"]
-			hide_details_until_startable: true
 			icon: {
 				id: "occultism:dictionary_of_spirits"
 			}
@@ -3457,8 +2547,8 @@
 					type: "item"
 				}
 			]
-			x: 2.643794968993261d
-			y: 13.275838632750261d
+			x: 4.441468786385506d
+			y: 12.154324753905321d
 		}
 		{
 			dependencies: ["66E76C2C2926F8BF"]
@@ -3488,8 +2578,8 @@
 					type: "item"
 				}
 			]
-			x: 3.3273737699649373d
-			y: 16.708435320807588d
+			x: 5.642755198415709d
+			y: 15.441711399292746d
 		}
 		{
 			dependencies: ["2A3E1FEB832CCACA"]
@@ -3520,8 +2610,8 @@
 					type: "item"
 				}
 			]
-			x: 3.698459404778133d
-			y: 18.571844951467277d
+			x: 6.2948821078035335d
+			y: 17.22629272107449d
 		}
 		{
 			dependencies: ["484B70BE33FE2864"]
@@ -3560,8 +2650,8 @@
 					type: "item"
 				}
 			]
-			x: 4.069545039591329d
-			y: 20.43525458212697d
+			x: 6.947009017191359d
+			y: 19.010874042856237d
 		}
 		{
 			dependencies: ["11E062F8961D1BA0"]
@@ -3591,8 +2681,8 @@
 					type: "item"
 				}
 			]
-			x: 2.969517808094242d
-			y: 22.591626556060238d
+			x: 6.190255935698858d
+			y: 21.310292398365213d
 		}
 		{
 			dependencies: ["11E062F8961D1BA0"]
@@ -3639,8 +2729,8 @@
 					type: "item"
 				}
 			]
-			x: 4.440630674404525d
-			y: 22.29866421278666d
+			x: 7.599135926579184d
+			y: 20.795455364637984d
 		}
 		{
 			dependencies: ["5D40DB2102590CFC"]
@@ -3670,8 +2760,8 @@
 					type: "item"
 				}
 			]
-			x: 4.811716309217721d
-			y: 24.162073843446354d
+			x: 8.251262835967008d
+			y: 22.58003668641973d
 		}
 		{
 			dependencies: ["2BE0AD5769C5F84E"]
@@ -3702,8 +2792,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.182801944030917d
-			y: 26.025483474106043d
+			x: 8.903389745354833d
+			y: 24.364618008201475d
 		}
 		{
 			dependencies: ["56C47DD03C965413"]
@@ -3733,8 +2823,8 @@
 					type: "item"
 				}
 			]
-			x: 5.553887578844113d
-			y: 27.888893104765735d
+			x: 9.555516654742657d
+			y: 26.14919932998322d
 		}
 		{
 			dependencies: ["5F592056B84AC207"]
@@ -3773,8 +2863,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5116346147264599d
-			y: 30.631189765246152d
+			x: 5.981003591489505d
+			y: 29.478291752946657d
 		}
 		{
 			dependencies: ["5F592056B84AC207"]
@@ -3813,13 +2903,12 @@
 					type: "item"
 				}
 			]
-			x: 5.924973213657308d
-			y: 29.752302735425424d
+			x: 10.207643564130482d
+			y: 27.933780651764966d
 		}
 		{
 			dependencies: ["5F592056B84AC207"]
 			id: "145CAE387FCCD925"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3845,8 +2934,8 @@
 					type: "item"
 				}
 			]
-			x: 7.396086079967591d
-			y: 29.459340392151848d
+			x: 11.616523555010808d
+			y: 27.418943618037737d
 		}
 		{
 			dependencies: ["56C47DD03C965413"]
@@ -3876,8 +2965,8 @@
 					type: "item"
 				}
 			]
-			x: 4.08277471253383d
-			y: 28.18185544803931d
+			x: 8.146636663862331d
+			y: 26.664036363710448d
 		}
 		{
 			dependencies: ["22638AE412843309"]
@@ -3907,8 +2996,8 @@
 					type: "item"
 				}
 			]
-			x: 4.4538603473470255d
-			y: 30.045265078699d
+			x: 8.798763573250156d
+			y: 28.448617685492195d
 		}
 		{
 			dependencies: ["22638AE412843309"]
@@ -3946,13 +3035,12 @@
 					type: "item"
 				}
 			]
-			x: 2.9827474810367427d
-			y: 30.338227421972576d
+			x: 7.38988358236983d
+			y: 28.963454719219428d
 		}
 		{
 			dependencies: ["34A53D77405D7291"]
 			id: "5E3F9B8D47711E0E"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -3986,8 +3074,8 @@
 					type: "item"
 				}
 			]
-			x: 4.824945982160222d
-			y: 31.908674709358696d
+			x: 9.450890482637982d
+			y: 30.233199007273942d
 		}
 		{
 			dep_line_visibility: {
@@ -4021,8 +3109,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.296058848470505d
-			y: 31.61571236608512d
+			x: 10.859770473518308d
+			y: 29.718361973546713d
 		}
 		{
 			dependencies: ["5E3F9B8D47711E0E"]
@@ -4060,8 +3148,8 @@
 					type: "item"
 				}
 			]
-			x: 9.073775880990334d
-			y: 45.56404176517521d
+			x: 15.741188274783894d
+			y: 43.07663151670832d
 		}
 		{
 			dependencies: ["3918CC73FB8C8019"]
@@ -4099,8 +3187,8 @@
 					type: "item"
 				}
 			]
-			x: 10.80017462572055d
-			y: 45.67681070226122d
+			x: 17.464487935504646d
+			y: 42.92363563984457d
 		}
 		{
 			dependencies: ["6D08FD16BE83B3F4"]
@@ -4138,8 +3226,8 @@
 					type: "item"
 				}
 			]
-			x: 12.238895327175475d
-			y: 46.63767083890059d
+			x: 19.033407158453798d
+			y: 43.65278715416667d
 		}
 		{
 			dependencies: ["43BB0EA988EE927F"]
@@ -4177,8 +3265,8 @@
 					type: "item"
 				}
 			]
-			x: 13.004433935266327d
-			y: 48.189160477441526d
+			x: 20.027555304852456d
+			y: 45.06871050025207d
 		}
 		{
 			dependencies: ["12811B4F92AB6238"]
@@ -4216,8 +3304,8 @@
 					type: "item"
 				}
 			]
-			x: 12.891664998180316d
-			y: 49.91555922217174d
+			x: 20.180551181716204d
+			y: 46.79201016097282d
 		}
 		{
 			dependencies: ["47E56E5D24107B51"]
@@ -4255,8 +3343,8 @@
 					type: "item"
 				}
 			]
-			x: 11.930804861540953d
-			y: 51.35427992362667d
+			x: 19.45139966739411d
+			y: 48.36092938392197d
 		}
 		{
 			dependencies: ["188D73068D8824FD"]
@@ -4294,8 +3382,8 @@
 					type: "item"
 				}
 			]
-			x: 10.379315223000015d
-			y: 52.11981853171752d
+			x: 18.035476321308707d
+			y: 49.35507753032063d
 		}
 		{
 			dependencies: ["424B0DB992582D27"]
@@ -4333,8 +3421,8 @@
 					type: "item"
 				}
 			]
-			x: 8.6529164782698d
-			y: 52.00704959463151d
+			x: 16.312176660587955d
+			y: 49.508073407184376d
 		}
 		{
 			dependencies: ["31E4B2E322F733B0"]
@@ -4372,8 +3460,8 @@
 					type: "item"
 				}
 			]
-			x: 7.214195776814874d
-			y: 51.04618945799214d
+			x: 14.743257437638803d
+			y: 48.77892189286228d
 		}
 		{
 			dependencies: ["57E37AB482FA35B6"]
@@ -4411,8 +3499,8 @@
 					type: "item"
 				}
 			]
-			x: 6.448657168724021d
-			y: 49.494699819451206d
+			x: 13.749109291240146d
+			y: 47.36299854677688d
 		}
 		{
 			dependencies: ["3FC6A86671F24EB8"]
@@ -4450,8 +3538,8 @@
 					type: "item"
 				}
 			]
-			x: 6.561426105810034d
-			y: 47.76830107472099d
+			x: 13.596113414376397d
+			y: 45.639698886056124d
 		}
 		{
 			dependencies: ["24E579C0559B6A5E"]
@@ -4489,8 +3577,8 @@
 					type: "item"
 				}
 			]
-			x: 7.522286242449395d
-			y: 46.32958037326607d
+			x: 14.325264928698491d
+			y: 44.070779663106975d
 		}
 		{
 			dependencies: ["1862AB3B4BB6633F"]
@@ -4528,8 +3616,8 @@
 					type: "item"
 				}
 			]
-			x: 10.214361120170109d
-			y: 53.821537050649106d
+			x: 18.13312253933521d
+			y: 51.061981449649494d
 		}
 		{
 			dependencies: ["1535D6CFA897B0EE"]
@@ -4567,8 +3655,8 @@
 					type: "item"
 				}
 			]
-			x: 11.938459939210286d
-			y: 53.677826504196055d
+			x: 19.81486421218674d
+			y: 50.655884903527635d
 		}
 		{
 			dependencies: ["269AFEA99DC42554"]
@@ -4606,8 +3694,8 @@
 					type: "item"
 				}
 			]
-			x: 13.503428588360356d
-			y: 54.41541892969606d
+			x: 21.474343496540037d
+			y: 51.14506581462275d
 		}
 		{
 			dependencies: ["3DFF446FB5DBF757"]
@@ -4645,8 +3733,8 @@
 					type: "item"
 				}
 			]
-			x: 14.48993498190053d
-			y: 55.83667703239308d
+			x: 22.666904258296455d
+			y: 52.398448552854184d
 		}
 		{
 			dependencies: ["36D02FC679621B6E"]
@@ -4684,8 +3772,8 @@
 					type: "item"
 				}
 			]
-			x: 14.633645528353581d
-			y: 57.560775851433256d
+			x: 23.073000804418317d
+			y: 54.080190225705714d
 		}
 		{
 			dependencies: ["197682CD0AFCEE73"]
@@ -4723,8 +3811,8 @@
 					type: "item"
 				}
 			]
-			x: 13.896053102853578d
-			y: 59.12574450058332d
+			x: 22.583819893323202d
+			y: 55.73966951005901d
 		}
 		{
 			dependencies: ["259742E5CF4B57DB"]
@@ -4762,8 +3850,8 @@
 					type: "item"
 				}
 			]
-			x: 12.47479500015656d
-			y: 60.1122508941235d
+			x: 21.330437155091772d
+			y: 56.93223027181542d
 		}
 		{
 			dependencies: ["44601F0C299D7465"]
@@ -4801,8 +3889,8 @@
 					type: "item"
 				}
 			]
-			x: 10.750696181116382d
-			y: 60.25596144057655d
+			x: 19.648695482240242d
+			y: 57.338326817937286d
 		}
 		{
 			dependencies: ["7C069E3975D8DCBC"]
@@ -4840,8 +3928,8 @@
 					type: "item"
 				}
 			]
-			x: 9.185727531966313d
-			y: 59.518369015076544d
+			x: 17.989216197886947d
+			y: 56.849145906842175d
 		}
 		{
 			dependencies: ["5055C23C5BD95235"]
@@ -4879,8 +3967,8 @@
 					type: "item"
 				}
 			]
-			x: 8.199221138426138d
-			y: 58.09711091237953d
+			x: 16.79665543613053d
+			y: 55.595763168610745d
 		}
 		{
 			dependencies: ["2A8CC36205EF4EC0"]
@@ -4918,8 +4006,8 @@
 					type: "item"
 				}
 			]
-			x: 8.055510591973087d
-			y: 56.37301209333935d
+			x: 16.390558890008666d
+			y: 53.91402149575921d
 		}
 		{
 			dependencies: ["437A586C233A44C5"]
@@ -4957,8 +4045,8 @@
 					type: "item"
 				}
 			]
-			x: 8.79310301747309d
-			y: 54.80804344418928d
+			x: 16.879739801103778d
+			y: 52.25454221140592d
 		}
 		{
 			dependencies: ["7356DE9E10647743"]
@@ -4996,8 +4084,8 @@
 					type: "item"
 				}
 			]
-			x: 15.746391137791596d
-			y: 62.811090745828054d
+			x: 24.97681132661858d
+			y: 59.098109593051824d
 		}
 		{
 			dependencies: ["30768EF1BA17153B"]
@@ -5035,8 +4123,8 @@
 					type: "item"
 				}
 			]
-			x: 17.37849634060743d
-			y: 62.36549096355214d
+			x: 26.521404278549852d
+			y: 58.407776940001796d
 		}
 		{
 			dependencies: ["1AAA42D6D454EA49"]
@@ -5074,8 +4162,8 @@
 					type: "item"
 				}
 			]
-			x: 18.74448122848789d
-			y: 63.36369527385393d
+			x: 28.02416603363207d
+			y: 59.184972968353115d
 		}
 		{
 			dependencies: ["4E279BAA04335274"]
@@ -5113,8 +4201,8 @@
 					type: "item"
 				}
 			]
-			x: 18.815731319845277d
-			y: 65.05403547141903d
+			x: 28.35348633953498d
+			y: 60.84445321684746d
 		}
 		{
 			dependencies: ["35619DB9D9539763"]
@@ -5152,8 +4240,8 @@
 					type: "item"
 				}
 			]
-			x: 17.53859384265049d
-			y: 66.16365091082467d
+			x: 27.261380289003696d
+			y: 62.13659521114059d
 		}
 		{
 			dependencies: ["1B4FDDCE83D35A0A"]
@@ -5191,8 +4279,8 @@
 					type: "item"
 				}
 			]
-			x: 15.874779366088017d
-			y: 65.8569785341684d
+			x: 25.570226012991835d
+			y: 62.08838967463658d
 		}
 		{
 			dependencies: ["13CA18B881CD324F"]
@@ -5230,8 +4318,8 @@
 					type: "item"
 				}
 			]
-			x: 15.07717412663955d
-			y: 64.36494889604884d
+			x: 24.553497174596746d
+			y: 60.736136359536694d
 		}
 		{
 			dependencies: ["4345F8B810CF6266"]
@@ -5269,8 +4357,8 @@
 					type: "item"
 				}
 			]
-			x: 12.143618440862708d
-			y: 65.09437884620623d
+			x: 21.766285765824556d
+			y: 61.90629428757479d
 		}
 		{
 			dependencies: ["5FD556212B78EFAA"]
@@ -5308,8 +4396,8 @@
 					type: "item"
 				}
 			]
-			x: 12.11232080875691d
-			y: 66.82417360778985d
+			x: 22.000311733642118d
+			y: 63.620470855307715d
 		}
 		{
 			dependencies: ["44188C40EF10BD57"]
@@ -5347,8 +4435,8 @@
 					type: "item"
 				}
 			]
-			x: 11.22031888348318d
-			y: 68.30657099860161d
+			x: 21.3458958830509d
+			y: 65.22200429344522d
 		}
 		{
 			dependencies: ["1FA60303BEECF750"]
@@ -5386,8 +4474,8 @@
 					type: "item"
 				}
 			]
-			x: 9.70662386056562d
-			y: 69.1443638349115d
+			x: 19.978388412730954d
+			y: 66.28176501058694d
 		}
 		{
 			dependencies: ["13F10F0FD1127D70"]
@@ -5425,8 +4513,8 @@
 					type: "item"
 				}
 			]
-			x: 7.976829098981998d
-			y: 69.11306620280571d
+			x: 18.26421184499803d
+			y: 66.5157909784045d
 		}
 		{
 			dependencies: ["5B2878EEDE404E23"]
@@ -5464,8 +4552,8 @@
 					type: "item"
 				}
 			]
-			x: 6.494431708170232d
-			y: 68.22106427753198d
+			x: 16.662678406860522d
+			y: 65.86137512781328d
 		}
 		{
 			dependencies: ["7E2E86714763CA49"]
@@ -5503,8 +4591,8 @@
 					type: "item"
 				}
 			]
-			x: 5.65663887186034d
-			y: 66.70736925461442d
+			x: 15.602917689718815d
+			y: 64.49386765749333d
 		}
 		{
 			dependencies: ["3BE05E8B42A9A4A3"]
@@ -5542,8 +4630,8 @@
 					type: "item"
 				}
 			]
-			x: 5.687936503966136d
-			y: 64.9775744930308d
+			x: 15.368891721901255d
+			y: 62.779691089760405d
 		}
 		{
 			dependencies: ["2EE9E40A45EEDF49"]
@@ -5581,8 +4669,8 @@
 					type: "item"
 				}
 			]
-			x: 6.579938429239865d
-			y: 63.49517710221903d
+			x: 16.023307572492467d
+			y: 61.1781576516229d
 		}
 		{
 			dependencies: ["354000B8808F128C"]
@@ -5620,8 +4708,8 @@
 					type: "item"
 				}
 			]
-			x: 8.093633452157427d
-			y: 62.65738426590914d
+			x: 17.390815042812417d
+			y: 60.11839693448119d
 		}
 		{
 			dependencies: ["54EF0905819BC80F"]
@@ -5659,8 +4747,8 @@
 					type: "item"
 				}
 			]
-			x: 9.82342821374105d
-			y: 62.688681898014934d
+			x: 19.10499161054534d
+			y: 59.88437096666363d
 		}
 		{
 			dependencies: ["2789255C01CE5E7E"]
@@ -5698,8 +4786,8 @@
 					type: "item"
 				}
 			]
-			x: 11.305825604552814d
-			y: 63.580683823288666d
+			x: 20.706525048682845d
+			y: 60.538786817254845d
 		}
 		{
 			dependencies: ["6865A2C5CE6E3264"]
@@ -5737,8 +4825,8 @@
 					type: "item"
 				}
 			]
-			x: 10.706654390548323d
-			y: 71.52624454081291d
+			x: 21.33145318326235d
+			y: 68.48236322125365d
 		}
 		{
 			dependencies: ["1A019F63B7D91C12"]
@@ -5776,8 +4864,8 @@
 					type: "item"
 				}
 			]
-			x: 12.269262976939723d
-			y: 72.23219940133136d
+			x: 22.983754298915507d
+			y: 68.94064139285372d
 		}
 		{
 			dependencies: ["5518C2A3A7069E96"]
@@ -5815,8 +4903,8 @@
 					type: "item"
 				}
 			]
-			x: 13.012511563975607d
-			y: 73.77741763744655d
+			x: 23.954914856426576d
+			y: 70.35378152422376d
 		}
 		{
 			dependencies: ["171F162127F09130"]
@@ -5854,8 +4942,8 @@
 					type: "item"
 				}
 			]
-			x: 12.588625877493952d
-			y: 75.43887446329238d
+			x: 23.790518037688784d
+			y: 72.0605596425926d
 		}
 		{
 			dependencies: ["288F758635C1EDAA"]
@@ -5893,8 +4981,8 @@
 					type: "item"
 				}
 			]
-			x: 11.195946741164175d
-			y: 76.43915576501979d
+			x: 22.56748694125667d
+			y: 73.26235529764956d
 		}
 		{
 			dependencies: ["3E1F6F6614B9CE69"]
@@ -5932,8 +5020,8 @@
 					type: "item"
 				}
 			]
-			x: 9.486124200779502d
-			y: 76.31021880466217d
+			x: 20.8580914096274d
+			y: 73.39683494592259d
 		}
 		{
 			dependencies: ["176A82026D46C20A"]
@@ -5971,8 +5059,8 @@
 					type: "item"
 				}
 			]
-			x: 8.259203225546775d
-			y: 75.11239461894553d
+			x: 19.462176609865484d
+			y: 72.4010740654099d
 		}
 		{
 			dependencies: ["2BDB3BC7418E27EE"]
@@ -6010,8 +5098,8 @@
 					type: "item"
 				}
 			]
-			x: 8.089273775485154d
-			y: 73.40615845669967d
+			x: 19.03290659064444d
+			y: 70.74100023875286d
 		}
 		{
 			dependencies: ["266F65666045DD7A"]
@@ -6049,8 +5137,8 @@
 					type: "item"
 				}
 			]
-			x: 9.055847728833939d
-			y: 71.9898771809421d
+			x: 19.771141564762644d
+			y: 69.1933804591098d
 		}
 		{
 			dependencies: ["71F864FBEFCA2D36"]
@@ -6088,8 +5176,8 @@
 					type: "item"
 				}
 			]
-			x: 15.304042238455803d
-			y: 72.2622482120196d
+			x: 25.98732488671966d
+			y: 68.50549564574166d
 		}
 		{
 			dependencies: ["1A06A0AE7C463B2E"]
@@ -6127,8 +5215,8 @@
 					type: "item"
 				}
 			]
-			x: 15.824173078700504d
-			y: 70.6122077979679d
+			x: 26.24857980086255d
+			y: 66.79525726211973d
 		}
 		{
 			dependencies: ["25E999C70286E23E"]
@@ -6166,8 +5254,8 @@
 					type: "item"
 				}
 			]
-			x: 17.099639806670012d
-			y: 69.44329630225047d
+			x: 27.329952385184782d
+			y: 65.44477483244735d
 		}
 		{
 			dependencies: ["58F6B14C189BE944"]
@@ -6205,8 +5293,8 @@
 					type: "item"
 				}
 			]
-			x: 18.788682142632126d
-			y: 69.06872261616829d
+			x: 28.941689729000057d
+			y: 64.81590903314765d
 		}
 		{
 			dependencies: ["48AA4D5243CF8C0E"]
@@ -6244,8 +5332,8 @@
 					type: "item"
 				}
 			]
-			x: 20.438722556683828d
-			y: 69.58885345641298d
+			x: 30.651928112621988d
+			y: 65.07716394729053d
 		}
 		{
 			dependencies: ["69DFBA67D048C92E"]
@@ -6283,8 +5371,8 @@
 					type: "item"
 				}
 			]
-			x: 21.60763405240125d
-			y: 70.86432018438249d
+			x: 32.00241054229438d
+			y: 66.15853653161277d
 		}
 		{
 			dependencies: ["304CCB52C941E27B"]
@@ -6322,8 +5410,8 @@
 					type: "item"
 				}
 			]
-			x: 21.982207738483442d
-			y: 72.5533625203446d
+			x: 32.631276341594074d
+			y: 67.77027387542805d
 		}
 		{
 			dependencies: ["588F6B509E24E24D"]
@@ -6361,8 +5449,8 @@
 					type: "item"
 				}
 			]
-			x: 21.46207689823874d
-			y: 74.20340293439631d
+			x: 32.370021427451185d
+			y: 69.48051225904997d
 		}
 		{
 			dependencies: ["626A3DF0BA4C4343"]
@@ -6400,8 +5488,8 @@
 					type: "item"
 				}
 			]
-			x: 20.186610170269237d
-			y: 75.37231443011373d
+			x: 31.288648843128957d
+			y: 70.83099468872236d
 		}
 		{
 			dependencies: ["765264139F5E0F62"]
@@ -6439,8 +5527,8 @@
 					type: "item"
 				}
 			]
-			x: 18.49756783430712d
-			y: 75.74688811619592d
+			x: 29.67691149931368d
+			y: 71.45986048802206d
 		}
 		{
 			dependencies: ["60FD1BEE0134504C"]
@@ -6478,8 +5566,8 @@
 					type: "item"
 				}
 			]
-			x: 16.847527420255414d
-			y: 75.22675727595123d
+			x: 27.966673115691748d
+			y: 71.19860557387918d
 		}
 		{
 			dependencies: ["1430C7B07BECC565"]
@@ -6517,8 +5605,8 @@
 					type: "item"
 				}
 			]
-			x: 15.678615924537999d
-			y: 73.95129054798171d
+			x: 26.616190686019365d
+			y: 70.11723298955694d
 		}
 		{
 			dependencies: ["71A0D001891B7F32"]
@@ -6556,8 +5644,8 @@
 					type: "item"
 				}
 			]
-			x: 19.147107593073088d
-			y: 78.93276283311918d
+			x: 30.806769905052537d
+			y: 74.5086503451834d
 		}
 		{
 			dependencies: ["3DB1C63ACCE212D2"]
@@ -6595,8 +5683,8 @@
 					type: "item"
 				}
 			]
-			x: 20.81749408505731d
-			y: 78.66418225597425d
+			x: 32.41630661273868d
+			y: 73.98738443834343d
 		}
 		{
 			dependencies: ["1E87ECD746A90904"]
@@ -6634,8 +5722,8 @@
 					type: "item"
 				}
 			]
-			x: 22.068947778763388d
-			y: 79.80268575246966d
+			x: 33.827378432403016d
+			y: 74.92076693162902d
 		}
 		{
 			dependencies: ["158B38632A24997A"]
@@ -6673,8 +5761,8 @@
 					type: "item"
 				}
 			]
-			x: 21.959098517827535d
-			y: 81.49095696850537d
+			x: 33.97741950321878d
+			y: 76.6059417700631d
 		}
 		{
 			dependencies: ["46FD1B0F5D85967E"]
@@ -6712,8 +5800,8 @@
 					type: "item"
 				}
 			]
-			x: 20.570665036251008d
-			y: 82.45769324394979d
+			x: 32.75344583858165d
+			y: 77.77393792900267d
 		}
 		{
 			dependencies: ["5B12CEE931373682"]
@@ -6751,8 +5839,8 @@
 					type: "item"
 				}
 			]
-			x: 18.9491660645425d
-			y: 81.97492244556705d
+			x: 31.07713457247604d
+			y: 77.54523047798658d
 		}
 		{
 			dependencies: ["6E7CF1D80E7A4AAD"]
@@ -6790,8 +5878,8 @@
 					type: "item"
 				}
 			]
-			x: 18.315623400949672d
-			y: 80.40618083126897d
+			x: 30.210782278797687d
+			y: 76.09204079241174d
 		}
 		{
 			dependencies: ["5F6457FEB4624480"]
@@ -6829,8 +5917,8 @@
 					type: "item"
 				}
 			]
-			x: 15.352712816968085d
-			y: 81.24269097205097d
+			x: 27.410963940938817d
+			y: 77.3725116508425d
 		}
 		{
 			dependencies: ["1A6283C8FF2D44A8"]
@@ -6868,8 +5956,8 @@
 					type: "item"
 				}
 			]
-			x: 15.375836326514479d
-			y: 82.97261431205301d
+			x: 27.69878855958239d
+			y: 79.07847954265063d
 		}
 		{
 			dependencies: ["3EB8DE0C33D98D9F"]
@@ -6907,8 +5995,8 @@
 					type: "item"
 				}
 			]
-			x: 14.530900203205288d
-			y: 84.4823336258676d
+			x: 27.095068045258234d
+			y: 80.69980338431883d
 		}
 		{
 			dependencies: ["14060FBFF1DD7191"]
@@ -6946,8 +6034,8 @@
 					type: "item"
 				}
 			]
-			x: 13.04430439893709d
-			y: 85.36732084256045d
+			x: 25.761568822233606d
+			y: 81.80205076180279d
 		}
 		{
 			dependencies: ["144DC2D4B6E1EA4B"]
@@ -6985,8 +6073,8 @@
 					type: "item"
 				}
 			]
-			x: 11.314381058935046d
-			y: 85.39044435210684d
+			x: 24.055600930425484d
+			y: 82.08987538044637d
 		}
 		{
 			dependencies: ["7F48B54F9DECED38"]
@@ -7024,8 +6112,8 @@
 					type: "item"
 				}
 			]
-			x: 9.804661745120454d
-			y: 84.54550822879766d
+			x: 22.434277088757277d
+			y: 81.48615486612222d
 		}
 		{
 			dependencies: ["15CC26633063AFEE"]
@@ -7063,8 +6151,8 @@
 					type: "item"
 				}
 			]
-			x: 8.919674528427601d
-			y: 83.05891242452945d
+			x: 21.33202971127331d
+			y: 80.15265564309759d
 		}
 		{
 			dependencies: ["2EBB2127732995AC"]
@@ -7102,8 +6190,8 @@
 					type: "item"
 				}
 			]
-			x: 8.896551018881205d
-			y: 81.32898908452741d
+			x: 21.04420509262974d
+			y: 78.44668775128946d
 		}
 		{
 			dependencies: ["2D72BEDDEB998595"]
@@ -7141,8 +6229,8 @@
 					type: "item"
 				}
 			]
-			x: 9.741487142190396d
-			y: 79.81926977071282d
+			x: 21.647925606953894d
+			y: 76.82536390962126d
 		}
 		{
 			dependencies: ["15CB6B332C5BD114"]
@@ -7180,8 +6268,8 @@
 					type: "item"
 				}
 			]
-			x: 11.228082946458596d
-			y: 78.93428255401997d
+			x: 22.981424829978522d
+			y: 75.7231165321373d
 		}
 		{
 			dependencies: ["630AE5DF3E26EE45"]
@@ -7219,8 +6307,8 @@
 					type: "item"
 				}
 			]
-			x: 12.958006286460641d
-			y: 78.91115904447358d
+			x: 24.687392721786647d
+			y: 75.43529191349371d
 		}
 		{
 			dependencies: ["516826AE6F9B42EA"]
@@ -7258,8 +6346,8 @@
 					type: "item"
 				}
 			]
-			x: 14.46772560027523d
-			y: 79.75609516778276d
+			x: 26.308716563454848d
+			y: 76.03901242781787d
 		}
 		{
 			dependencies: ["22FF0D564D13D696"]
@@ -7297,8 +6385,8 @@
 					type: "item"
 				}
 			]
-			x: 13.980395804326909d
-			y: 86.9411729237271d
+			x: 24.13564081115753d
+			y: 84.72327300034003d
 		}
 		{
 			dependencies: ["263DBABCF568D689"]
@@ -7336,8 +6424,8 @@
 					type: "item"
 				}
 			]
-			x: 15.61739111959903d
-			y: 87.5010084323854d
+			x: 25.648087139023083d
+			y: 85.563317977888d
 		}
 		{
 			dependencies: ["2D7177C7B1CBF239"]
@@ -7375,8 +6463,8 @@
 					type: "item"
 				}
 			]
-			x: 16.755152894171655d
-			y: 88.80433786246013d
+			x: 26.537881592041153d
+			y: 87.04704143269885d
 		}
 		{
 			dependencies: ["652E62822352EF24"]
@@ -7414,8 +6502,8 @@
 					type: "item"
 				}
 			]
-			x: 17.08881877936905d
-			y: 90.50193514569105d
+			x: 26.566604465095853d
+			y: 88.77688086326489d
 		}
 		{
 			dependencies: ["1FC152CD27A7F8BA"]
@@ -7453,8 +6541,8 @@
 					type: "item"
 				}
 			]
-			x: 16.52898327071075d
-			y: 92.13893046096317d
+			x: 25.72655948754788d
+			y: 90.28932719113044d
 		}
 		{
 			dependencies: ["6E5159AAEE90E47D"]
@@ -7492,8 +6580,8 @@
 					type: "item"
 				}
 			]
-			x: 15.225653840636019d
-			y: 93.2766922355358d
+			x: 24.24283603273703d
+			y: 91.17912164414851d
 		}
 		{
 			dependencies: ["46E5344651668FD5"]
@@ -7531,8 +6619,8 @@
 					type: "item"
 				}
 			]
-			x: 13.528056557405096d
-			y: 93.6103581207332d
+			x: 22.512996602170986d
+			y: 91.20784451720321d
 		}
 		{
 			dependencies: ["6FF70A7131513FAB"]
@@ -7570,8 +6658,8 @@
 					type: "item"
 				}
 			]
-			x: 11.891061242132974d
-			y: 93.05052261207489d
+			x: 21.000550274305436d
+			y: 90.36779953965524d
 		}
 		{
 			dependencies: ["32E01C358E8CDA7B"]
@@ -7609,8 +6697,8 @@
 					type: "item"
 				}
 			]
-			x: 10.75329946756035d
-			y: 91.74719318200016d
+			x: 20.110755821287363d
+			y: 88.8840760848444d
 		}
 		{
 			dependencies: ["4EEBBF2D253CE37D"]
@@ -7648,8 +6736,8 @@
 					type: "item"
 				}
 			]
-			x: 10.419633582362957d
-			y: 90.04959589876924d
+			x: 20.082032948232662d
+			y: 87.15423665427835d
 		}
 		{
 			dependencies: ["41CC2FBAA92FDDA1"]
@@ -7687,8 +6775,8 @@
 					type: "item"
 				}
 			]
-			x: 10.979469091021256d
-			y: 88.41260058349711d
+			x: 20.922077925780634d
+			y: 85.6417903264128d
 		}
 		{
 			dependencies: ["5DCB1E930C673710"]
@@ -7726,8 +6814,8 @@
 					type: "item"
 				}
 			]
-			x: 12.282798521095984d
-			y: 87.27483880892449d
+			x: 22.405801380591484d
+			y: 84.75199587339473d
 		}
 		{
 			dependencies: ["77B273D1397672A2"]
@@ -7765,8 +6853,8 @@
 					type: "item"
 				}
 			]
-			x: 18.571108240256915d
-			y: 88.18101975053146d
+			x: 27.766336741070514d
+			y: 84.98004979344658d
 		}
 		{
 			dependencies: ["4C8E082297BB7390"]
@@ -7804,8 +6892,8 @@
 					type: "item"
 				}
 			]
-			x: 19.252663790675694d
-			y: 86.59084633524904d
+			x: 28.284739882563194d
+			y: 83.32946576290827d
 		}
 		{
 			dependencies: ["16A9A009E5DEA66F"]
@@ -7843,8 +6931,8 @@
 					type: "item"
 				}
 			]
-			x: 20.637994919069847d
-			y: 85.55449353640121d
+			x: 29.55898218776667d
+			y: 82.15921963212753d
 		}
 		{
 			dependencies: ["20947C387E7C1E49"]
@@ -7882,8 +6970,8 @@
 					type: "item"
 				}
 			]
-			x: 22.355903268336466d
-			y: 85.34965124951295d
+			x: 31.247631460040097d
+			y: 81.78287790679269d
 		}
 		{
 			dependencies: ["75A8927ABEC2465F"]
@@ -7921,8 +7009,8 @@
 					type: "item"
 				}
 			]
-			x: 23.946076683618877d
-			y: 86.03120679993172d
+			x: 32.89821549057841d
+			y: 82.30128104828538d
 		}
 		{
 			dependencies: ["7B29346311075632"]
@@ -7960,8 +7048,8 @@
 					type: "item"
 				}
 			]
-			x: 24.982429482466717d
-			y: 87.41653792832588d
+			x: 34.06846162135915d
+			y: 83.57552335348885d
 		}
 		{
 			dependencies: ["31F0CE44B397F574"]
@@ -7999,8 +7087,8 @@
 					type: "item"
 				}
 			]
-			x: 25.187271769354975d
-			y: 89.13444627759249d
+			x: 34.44480334669399d
+			y: 85.26417262576227d
 		}
 		{
 			dependencies: ["4CD76CBB5978A3D7"]
@@ -8038,8 +7126,8 @@
 					type: "item"
 				}
 			]
-			x: 24.505716218936197d
-			y: 90.72461969287491d
+			x: 33.926400205201304d
+			y: 86.91475665630058d
 		}
 		{
 			dependencies: ["305D748AE334E09C"]
@@ -8077,8 +7165,8 @@
 					type: "item"
 				}
 			]
-			x: 23.120385090542047d
-			y: 91.76097249172274d
+			x: 32.652157899997825d
+			y: 88.08500278708132d
 		}
 		{
 			dependencies: ["1E409BE48C29FD3E"]
@@ -8116,8 +7204,8 @@
 					type: "item"
 				}
 			]
-			x: 21.402476741275425d
-			y: 91.965814778611d
+			x: 30.9635086277244d
+			y: 88.46134451241616d
 		}
 		{
 			dependencies: ["22E7B046EF4732D5"]
@@ -8155,8 +7243,8 @@
 					type: "item"
 				}
 			]
-			x: 19.812303325993014d
-			y: 91.28425922819223d
+			x: 29.31292459718609d
+			y: 87.94294137092348d
 		}
 		{
 			dependencies: ["610C37BB3A6FB63A"]
@@ -8194,8 +7282,8 @@
 					type: "item"
 				}
 			]
-			x: 18.775950527145174d
-			y: 89.89892809979807d
+			x: 28.142678466405346d
+			y: 86.66869906572d
 		}
 		{
 			dependencies: ["229AAC30DAA5E03D"]
@@ -8233,8 +7321,8 @@
 					type: "item"
 				}
 			]
-			x: 26.408248503682476d
-			y: 95.17734569118011d
+			x: 37.590831897721635d
+			y: 82.80820238326311d
 		}
 		{
 			dependencies: ["26F98CC41EF74712"]
@@ -8272,8 +7360,8 @@
 					type: "item"
 				}
 			]
-			x: 22.593059380881208d
-			y: 96.49824019290489d
+			x: 40.07337413784065d
+			y: 87.15726790519001d
 		}
 		{
 			dependencies: ["6421CC3A2FC15EC7"]
@@ -8311,8 +7399,8 @@
 					type: "item"
 				}
 			]
-			x: 22.716661347217705d
-			y: 98.22389717298387d
+			x: 41.7466794948603d
+			y: 86.71770148114592d
 		}
 		{
 			dependencies: ["4E93DD158B5CFA8C"]
@@ -8350,8 +7438,8 @@
 					type: "item"
 				}
 			]
-			x: 21.96087529998333d
-			y: 99.78016093911846d
+			x: 43.415587654349956d
+			y: 87.17367846978289d
 		}
 		{
 			dependencies: ["6E70812411723E0D"]
@@ -8389,8 +7477,8 @@
 					type: "item"
 				}
 			]
-			x: 20.52821350018524d
-			y: 100.75003187196307d
+			x: 44.63291602273265d
+			y: 88.40302020522844d
 		}
 		{
 			dependencies: ["16E76C76A97FC06F"]
@@ -8428,8 +7516,8 @@
 					type: "item"
 				}
 			]
-			x: 18.802556520106258d
-			y: 100.87363383829957d
+			x: 45.07248244677674d
+			y: 90.0763255622481d
 		}
 		{
 			dependencies: ["33E9B5A208C841E5"]
@@ -8467,8 +7555,8 @@
 					type: "item"
 				}
 			]
-			x: 17.24629275397167d
-			y: 100.11784779106519d
+			x: 44.61650545813978d
+			y: 91.74523372173775d
 		}
 		{
 			dependencies: ["71FAE05513E26BB3"]
@@ -8506,8 +7594,8 @@
 					type: "item"
 				}
 			]
-			x: 16.276421821127062d
-			y: 98.6851859912671d
+			x: 43.38716372269422d
+			y: 92.96256209012044d
 		}
 		{
 			dependencies: ["62FDCE848AFE2D8C"]
@@ -8545,8 +7633,8 @@
 					type: "item"
 				}
 			]
-			x: 16.15281985479056d
-			y: 96.95952901118812d
+			x: 41.71385836567457d
+			y: 93.40212851416453d
 		}
 		{
 			dependencies: ["1516428007438284"]
@@ -8584,8 +7672,8 @@
 					type: "item"
 				}
 			]
-			x: 16.908605902024934d
-			y: 95.40326524505353d
+			x: 40.044950206184915d
+			y: 92.94615152552757d
 		}
 		{
 			dependencies: ["7CED6E9F9975A380"]
@@ -8623,8 +7711,8 @@
 					type: "item"
 				}
 			]
-			x: 18.341267701823025d
-			y: 94.43339431220892d
+			x: 38.82762183780222d
+			y: 91.71680979008201d
 		}
 		{
 			dependencies: ["1411ACDC05123793"]
@@ -8662,8 +7750,8 @@
 					type: "item"
 				}
 			]
-			x: 20.06692468190201d
-			y: 94.30979234587242d
+			x: 38.38805541375813d
+			y: 90.04350443306235d
 		}
 		{
 			dependencies: ["7AD12EB79818D009"]
@@ -8701,8 +7789,8 @@
 					type: "item"
 				}
 			]
-			x: 21.623188448036593d
-			y: 95.0655783931068d
+			x: 38.844032402395094d
+			y: 88.3745962735727d
 		}
 		{
 			dependencies: ["5BBCC74EA83DCF4F"]
@@ -8740,8 +7828,8 @@
 					type: "item"
 				}
 			]
-			x: 12.608825880132386d
-			y: 98.68775764271325d
+			x: 34.976664964986654d
+			y: 91.95260449192594d
 		}
 		{
 			dependencies: ["50DEF7497260A057"]
@@ -8779,8 +7867,8 @@
 					type: "item"
 				}
 			]
-			x: 10.010727673995998d
-			y: 99.73173355779505d
+			x: 32.92137022111223d
+			y: 93.8541206017189d
 		}
 		{
 			dependencies: ["6264EF56C7FB5E6B"]
@@ -8818,8 +7906,8 @@
 					type: "item"
 				}
 			]
-			x: 11.730563256039222d
-			y: 104.21425073320826d
+			x: 29.386028420446905d
+			y: 94.84489594465792d
 		}
 		{
 			dependencies: ["42D82238D18A11EB"]
@@ -8857,8 +7945,8 @@
 					type: "item"
 				}
 			]
-			x: 13.451193154863972d
-			y: 104.03368991174385d
+			x: 29.405820122092578d
+			y: 96.5748606112114d
 		}
 		{
 			dependencies: ["16256C58CB655100"]
@@ -8896,8 +7984,8 @@
 					type: "item"
 				}
 			]
-			x: 15.031582768489454d
-			y: 104.73763460283988d
+			x: 28.55797790522511d
+			y: 98.08294981091905d
 		}
 		{
 			dependencies: ["55D6CAFAE0323E8C"]
@@ -8935,8 +8023,8 @@
 					type: "item"
 				}
 			]
-			x: 16.048267976218185d
-			y: 106.13746339500096d
+			x: 27.069680407163148d
+			y: 98.96507226060507d
 		}
 		{
 			dependencies: ["3A987D286E3BE190"]
@@ -8974,8 +8062,8 @@
 					type: "item"
 				}
 			]
-			x: 16.228828797682585d
-			y: 107.8580932938257d
+			x: 25.339715740609652d
+			y: 98.98486396225074d
 		}
 		{
 			dependencies: ["13B48DEF2752A63B"]
@@ -9013,8 +8101,8 @@
 					type: "item"
 				}
 			]
-			x: 15.524884106586565d
-			y: 109.43848290745119d
+			x: 23.831626540902015d
+			y: 98.13702174538328d
 		}
 		{
 			dependencies: ["79158CE0A0F7709D"]
@@ -9052,8 +8140,8 @@
 					type: "item"
 				}
 			]
-			x: 14.125055314425481d
-			y: 110.45516811517992d
+			x: 22.949504091215992d
+			y: 96.64872424732131d
 		}
 		{
 			dependencies: ["4C8AE9C516413435"]
@@ -9091,8 +8179,8 @@
 					type: "item"
 				}
 			]
-			x: 12.404425415600732d
-			y: 110.63572893664433d
+			x: 22.92971238957032d
+			y: 94.91875958076783d
 		}
 		{
 			dependencies: ["7AAB992986675815"]
@@ -9130,8 +8218,8 @@
 					type: "item"
 				}
 			]
-			x: 10.82403580197525d
-			y: 109.9317842455483d
+			x: 23.777554606437786d
+			y: 93.41067038106019d
 		}
 		{
 			dependencies: ["4B1FEEEBB2049B8E"]
@@ -9169,8 +8257,8 @@
 					type: "item"
 				}
 			]
-			x: 9.807350594246518d
-			y: 108.53195545338721d
+			x: 25.26585210449975d
+			y: 92.52854793137416d
 		}
 		{
 			dependencies: ["25F892F021438C4C"]
@@ -9208,8 +8296,8 @@
 					type: "item"
 				}
 			]
-			x: 9.626789772782118d
-			y: 106.81132555456247d
+			x: 26.995816771053246d
+			y: 92.50875622972849d
 		}
 		{
 			dependencies: ["1AAD77A5D3E32B11"]
@@ -9247,8 +8335,8 @@
 					type: "item"
 				}
 			]
-			x: 10.330734463878137d
-			y: 105.23093594093699d
+			x: 28.503905970760883d
+			y: 93.35659844659595d
 		}
 		{
 			dependencies: ["44BC7B3D67ABFBE3"]
@@ -9286,8 +8374,8 @@
 					type: "item"
 				}
 			]
-			x: 18.548651125353658d
-			y: 105.60323257074785d
+			x: 28.886346328101265d
+			y: 101.02448306564396d
 		}
 		{
 			dependencies: ["7F0861CCCA83AC8C"]
@@ -9325,8 +8413,8 @@
 					type: "item"
 				}
 			]
-			x: 19.20742499810971d
-			y: 104.02015492138008d
+			x: 30.52482892274428d
+			y: 101.52994586982015d
 		}
 		{
 			dependencies: ["5923A3E3F9C865AF"]
@@ -9364,8 +8452,8 @@
 					type: "item"
 				}
 			]
-			x: 20.72965776079174d
-			y: 103.23089876804887d
+			x: 31.455074181835865d
+			y: 102.97034915268623d
 		}
 		{
 			dependencies: ["782001E65ABE53F4"]
@@ -9403,8 +8491,8 @@
 					type: "item"
 				}
 			]
-			x: 22.403079786008124d
-			y: 103.60476583650295d
+			x: 31.241810010122613d
+			y: 104.67171220988985d
 		}
 		{
 			dependencies: ["103D981D0711471E"]
@@ -9442,8 +8530,8 @@
 					type: "item"
 				}
 			]
-			x: 23.44467831014593d
-			y: 104.96681957034303d
+			x: 29.984825083716412d
+			y: 105.83794835842124d
 		}
 		{
 			dependencies: ["1F6E73310B59DA64"]
@@ -9481,8 +8569,8 @@
 					type: "item"
 				}
 			]
-			x: 23.36707780768294d
-			y: 106.67973988996424d
+			x: 28.27227661951409d
+			y: 105.92336274311155d
 		}
 		{
 			dependencies: ["558004EA420B1DB6"]
@@ -9520,8 +8608,8 @@
 					type: "item"
 				}
 			]
-			x: 22.206588416155096d
-			y: 107.942032340827d
+			x: 26.90548507677203d
+			y: 104.88798902408902d
 		}
 		{
 			dependencies: ["39B1920000B1454D"]
@@ -9559,8 +8647,8 @@
 					type: "item"
 				}
 			]
-			x: 20.506216019261238d
-			y: 108.16305625635468d
+			x: 26.523987408535216d
+			y: 103.21629007138144d
 		}
 		{
 			dependencies: ["38BE44940ABC8A0E"]
@@ -9598,8 +8686,8 @@
 					type: "item"
 				}
 			]
-			x: 19.0615837590422d
-			y: 107.23939209006468d
+			x: 27.306290613645952d
+			y: 101.69047240382505d
 		}
 		{
 			dependencies: ["1973DBBC4A7367DD"]
@@ -9637,8 +8725,8 @@
 					type: "item"
 				}
 			]
-			x: 25.985782025798958d
-			y: 105.0896461062652d
+			x: 33.4688432562315d
+			y: 101.03703132908025d
 		}
 		{
 			dependencies: ["7F84CB7121283EA9"]
@@ -9676,8 +8764,8 @@
 					type: "item"
 				}
 			]
-			x: 25.917922046440815d
-			y: 103.3608996002155d
+			x: 33.73791543385964d
+			y: 99.32800540118916d
 		}
 		{
 			dependencies: ["1AA5D2BD8CAC2AF1"]
@@ -9715,8 +8803,8 @@
 					type: "item"
 				}
 			]
-			x: 26.723526833441234d
-			y: 101.82983121959379d
+			x: 34.82545173908276d
+			y: 97.98248162072326d
 		}
 		{
 			dependencies: ["1AF57FC4B9F8A04C"]
@@ -9754,8 +8842,8 @@
 					type: "item"
 				}
 			]
-			x: 28.186735234704802d
-			y: 100.9066895005445d
+			x: 36.440047697176794d
+			y: 97.36099199805528d
 		}
 		{
 			dependencies: ["6580B75F2AF55D40"]
@@ -9793,8 +8881,8 @@
 					type: "item"
 				}
 			]
-			x: 29.91548174075451d
-			y: 100.83882952118636d
+			x: 38.14907362506789d
+			y: 97.63006417568343d
 		}
 		{
 			dependencies: ["421F3E8CA78F0C75"]
@@ -9832,8 +8920,8 @@
 					type: "item"
 				}
 			]
-			x: 31.446550121376223d
-			y: 101.64443430818677d
+			x: 39.49459740553378d
+			y: 98.71760048090655d
 		}
 		{
 			dependencies: ["3301415E56B2D3F9"]
@@ -9871,8 +8959,8 @@
 					type: "item"
 				}
 			]
-			x: 32.36969184042552d
-			y: 103.10764270945035d
+			x: 40.116087028201754d
+			y: 100.33219643900058d
 		}
 		{
 			dependencies: ["521C73ADFDD4884D"]
@@ -9910,8 +8998,8 @@
 					type: "item"
 				}
 			]
-			x: 32.43755181978366d
-			y: 104.83638921550005d
+			x: 39.847014850573615d
+			y: 102.04122236689167d
 		}
 		{
 			dependencies: ["60C5AD5879BDBCD2"]
@@ -9949,8 +9037,8 @@
 					type: "item"
 				}
 			]
-			x: 31.631947032783238d
-			y: 106.36745759612177d
+			x: 38.7594785453505d
+			y: 103.38674614735757d
 		}
 		{
 			dependencies: ["41A8F7DF6F0EFEC7"]
@@ -9988,8 +9076,8 @@
 					type: "item"
 				}
 			]
-			x: 30.16873863151967d
-			y: 107.29059931517105d
+			x: 37.14488258725646d
+			y: 104.00823577002555d
 		}
 		{
 			dependencies: ["6401DA81720DB19F"]
@@ -10027,8 +9115,8 @@
 					type: "item"
 				}
 			]
-			x: 28.439992125469953d
-			y: 107.3584592945292d
+			x: 35.43585665936536d
+			y: 103.7391635923974d
 		}
 		{
 			dependencies: ["2E070BFAA0703F60"]
@@ -10066,8 +9154,8 @@
 					type: "item"
 				}
 			]
-			x: 26.90892374484825d
-			y: 106.55285450752878d
+			x: 34.09033287889948d
+			y: 102.65162728717428d
 		}
 		{
 			dependencies: ["1FF47613F86C388E"]
@@ -10105,8 +9193,8 @@
 					type: "item"
 				}
 			]
-			x: 28.906182774307556d
-			y: 109.46677622303001d
+			x: 41.536003480438d
+			y: 99.23506741898738d
 		}
 		{
 			dependencies: ["12CBF1EDD705DEF8"]
@@ -10144,8 +9232,8 @@
 					type: "item"
 				}
 			]
-			x: 30.537755389413405d
-			y: 108.89132834475238d
+			x: 41.24602931084024d
+			y: 97.52946358458044d
 		}
 		{
 			dependencies: ["32677A1A5D122836"]
@@ -10183,8 +9271,8 @@
 					type: "item"
 				}
 			]
-			x: 32.2384626613529d
-			y: 109.20876217116303d
+			x: 41.84770623073077d
+			y: 95.90738025039302d
 		}
 		{
 			dependencies: ["1FF1A36DB6BD82AD"]
@@ -10222,8 +9310,8 @@
 					type: "item"
 				}
 			]
-			x: 33.5526014500481d
-			y: 110.3340215648249d
+			x: 43.17981539532045d
+			y: 94.8034533358766d
 		}
 		{
 			dependencies: ["52982A180764F435"]
@@ -10261,8 +9349,8 @@
 					type: "item"
 				}
 			]
-			x: 34.12804932832574d
-			y: 111.96559417993073d
+			x: 44.8854192297274d
+			y: 94.51347916627884d
 		}
 		{
 			dependencies: ["1215883704D8604F"]
@@ -10300,8 +9388,8 @@
 					type: "item"
 				}
 			]
-			x: 33.810615501915095d
-			y: 113.66630145187023d
+			x: 46.507502563914834d
+			y: 95.11515608616936d
 		}
 		{
 			dependencies: ["3D5E63C027E6A5A2"]
@@ -10339,8 +9427,8 @@
 					type: "item"
 				}
 			]
-			x: 32.68535610825323d
-			y: 114.98044024056544d
+			x: 47.61142947843125d
+			y: 96.44726525075906d
 		}
 		{
 			dependencies: ["44F97115287F89FF"]
@@ -10378,8 +9466,8 @@
 					type: "item"
 				}
 			]
-			x: 31.053783493147378d
-			y: 115.55588811884307d
+			x: 47.901403648029d
+			y: 98.15286908516599d
 		}
 		{
 			dependencies: ["75E3F9B8438F90CC"]
@@ -10417,8 +9505,8 @@
 					type: "item"
 				}
 			]
-			x: 29.35307622120789d
-			y: 115.23845429243242d
+			x: 47.299726728138474d
+			y: 99.77495241935343d
 		}
 		{
 			dependencies: ["61201090251C078E"]
@@ -10456,8 +9544,8 @@
 					type: "item"
 				}
 			]
-			x: 28.03893743251268d
-			y: 114.11319489877056d
+			x: 45.96761756354879d
+			y: 100.87887933386985d
 		}
 		{
 			dependencies: ["534B04D83A21A417"]
@@ -10495,8 +9583,8 @@
 					type: "item"
 				}
 			]
-			x: 27.46348955423505d
-			y: 112.4816222836647d
+			x: 44.26201372914185d
+			y: 101.1688535034676d
 		}
 		{
 			dependencies: ["1EB2064517EEED40"]
@@ -10534,8 +9622,8 @@
 					type: "item"
 				}
 			]
-			x: 27.780923380645692d
-			y: 110.78091501172523d
+			x: 42.63993039495442d
+			y: 100.56717658357708d
 		}
 		{
 			dependencies: ["1C4B3773E6C45C0F"]
@@ -10573,8 +9661,8 @@
 					type: "item"
 				}
 			]
-			x: 23.87184957815773d
-			y: 113.12227059589237d
+			x: 46.45558906128892d
+			y: 104.6048845855347d
 		}
 		{
 			dependencies: ["4AE0158FEC856AC0"]
@@ -10612,8 +9700,8 @@
 					type: "item"
 				}
 			]
-			x: 23.726110275373685d
-			y: 114.76160382549342d
+			x: 48.087752494852076d
+			y: 104.39347051743722d
 		}
 		{
 			dependencies: ["1BF61AD7BEB26AD6"]
@@ -10651,8 +9739,8 @@
 					type: "item"
 				}
 			]
-			x: 22.1219758036738d
-			y: 115.12957933929064d
+			x: 48.79318546052103d
+			y: 105.88041964669407d
 		}
 		{
 			dependencies: ["23980C6319CA3AEF"]
@@ -10690,8 +9778,8 @@
 					type: "item"
 				}
 			]
-			x: 21.276305480421954d
-			y: 113.71766748424398d
+			x: 47.59700357652592d
+			y: 107.01081881621434d
 		}
 		{
 			dependencies: ["10E94E320180CD5B"]
@@ -10729,12 +9817,18 @@
 					type: "item"
 				}
 			]
-			x: 22.35778694907509d
-			y: 112.477082454909d
+			x: 46.152289549821106d
+			y: 106.22249479457568d
 		}
 		{
-			dependencies: ["66E76C2C2926F8BF"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				145CAE387FCCD925: 0b
+				1D7DCA55FAE09172: 0b
+				5E3F9B8D47711E0E: 0b
+				7823D2C4F7C959FD: 0b
+				7B4EE631F6E01D58: 0b
+			}
+			dependencies: ["66E76C2C2926F8BF", "7823D2C4F7C959FD", "145CAE387FCCD925", "7B4EE631F6E01D58", "5E3F9B8D47711E0E", "1D7DCA55FAE09172"]
 			icon: {
 				id: "occultism:otherworld_goggles"
 			}
@@ -10777,12 +9871,11 @@
 					type: "item"
 				}
 			]
-			x: -0.7907053366311001d
-			y: 13.513412903908527d
+			x: 1.08033451233956d
+			y: 12.895236816176755d
 		}
 		{
 			dependencies: ["252D70BD48E0D47D"]
-			hide_details_until_startable: true
 			icon: {
 				id: "malum:spirit_altar"
 			}
@@ -10825,8 +9918,8 @@
 					type: "item"
 				}
 			]
-			x: -3.9074966506744437d
-			y: 12.960285998613859d
+			x: -2.082066086278413d
+			y: 12.771814906903469d
 		}
 		{
 			dependencies: ["5B9FDD89BC32F714"]
@@ -10856,8 +9949,8 @@
 					type: "item"
 				}
 			]
-			x: -4.917817763542741d
-			y: 16.311293496202094d
+			x: -2.645203601971869d
+			y: 16.226214440602284d
 		}
 		{
 			dependencies: ["3F297BDE4D32F4A3"]
@@ -10887,8 +9980,8 @@
 					type: "item"
 				}
 			]
-			x: -5.466277796242674d
-			y: 18.130411852035703d
+			x: -2.950906824776888d
+			y: 18.101459901753067d
 		}
 		{
 			dependencies: ["61F768CC20126B4C"]
@@ -10937,8 +10030,8 @@
 					type: "item"
 				}
 			]
-			x: -6.014737828942608d
-			y: 19.94953020786932d
+			x: -3.2566100475819075d
+			y: 19.976705362903857d
 		}
 		{
 			dependencies: ["3F297BDE4D32F4A3"]
@@ -10978,8 +10071,8 @@
 					type: "item"
 				}
 			]
-			x: -6.902423866637632d
-			y: 17.69741708937786d
+			x: -4.431363767790667d
+			y: 17.860115252170157d
 		}
 		{
 			dep_line_visibility: {
@@ -11012,8 +10105,8 @@
 					type: "item"
 				}
 			]
-			x: -6.563197861642541d
-			y: 21.768648563702932d
+			x: -3.5623132703869262d
+			y: 21.85195082405464d
 		}
 		{
 			dependencies: ["2FB85D1B934FD6D2"]
@@ -11053,8 +10146,8 @@
 					type: "item"
 				}
 			]
-			x: -7.111657894342475d
-			y: 23.58776691953655d
+			x: -3.868016493191946d
+			y: 23.72719628520543d
 		}
 		{
 			dependencies: ["139CA9A9A9C0CEBA"]
@@ -11084,8 +10177,8 @@
 					type: "item"
 				}
 			]
-			x: -9.096263997437365d
-			y: 24.973890512712316d
+			x: -5.654176659010743d
+			y: 25.361097096773303d
 		}
 		{
 			dependencies: ["2FB85D1B934FD6D2"]
@@ -11123,8 +10216,8 @@
 					type: "item"
 				}
 			]
-			x: -8.547803964737433d
-			y: 23.154772156878707d
+			x: -5.348473436205724d
+			y: 23.48585163562252d
 		}
 		{
 			dependencies: ["139CA9A9A9C0CEBA"]
@@ -11172,8 +10265,8 @@
 					type: "item"
 				}
 			]
-			x: -7.660117927042408d
-			y: 25.406885275370158d
+			x: -4.173719715996965d
+			y: 25.602441746356213d
 		}
 		{
 			dependencies: ["1284F2E37F07A689"]
@@ -11212,13 +10305,12 @@
 					type: "item"
 				}
 			]
-			x: -8.20857795974234d
-			y: 27.22600363120377d
+			x: -4.479422938801983d
+			y: 27.477687207507d
 		}
 		{
 			dependencies: ["1284F2E37F07A689"]
 			id: "4A6DA19C6228A224"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -11244,8 +10336,8 @@
 					type: "item"
 				}
 			]
-			x: -9.644724030137299d
-			y: 26.79300886854593d
+			x: -5.959879881815762d
+			y: 27.23634255792409d
 		}
 		{
 			dependencies: ["2C30C1242203AFE6"]
@@ -11285,8 +10377,8 @@
 					type: "item"
 				}
 			]
-			x: -8.757037992442273d
-			y: 29.045121987037383d
+			x: -4.785126161607002d
+			y: 29.352932668657786d
 		}
 		{
 			dependencies: ["55014C2F259AB9DA"]
@@ -11316,8 +10408,8 @@
 					type: "item"
 				}
 			]
-			x: -9.305498025142208d
-			y: 30.864240342871d
+			x: -5.090829384412022d
+			y: 31.228178129808573d
 		}
 		{
 			dep_line_visibility: {
@@ -11351,12 +10443,16 @@
 					type: "checkmark"
 				}
 			]
-			x: -9.853958057842139d
-			y: 32.68335869870461d
+			x: -5.39653260721704d
+			y: 33.10342359095935d
 		}
 		{
-			dependencies: ["5B9FDD89BC32F714"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				459F498E4A3A94BA: 0b
+				4A6DA19C6228A224: 0b
+				71B5BB9241B6553D: 0b
+			}
+			dependencies: ["5B9FDD89BC32F714", "71B5BB9241B6553D", "4A6DA19C6228A224", "459F498E4A3A94BA"]
 			icon: {
 				id: "minecraft:iron_door"
 			}
@@ -11388,12 +10484,11 @@
 					type: "structure"
 				}
 			]
-			x: -6.810606672091368d
-			y: 11.698426389859575d
+			x: -5.119931206324852d
+			y: 11.884467158704815d
 		}
 		{
 			dependencies: ["3A571704BFE3A948"]
-			hide_details_until_startable: true
 			icon: {
 				id: "mowziesmobs:wrought_helmet"
 			}
@@ -11434,158 +10529,11 @@
 					value: 1L
 				}
 			]
-			x: -8.918524477160624d
-			y: 10.18319519557517d
+			x: -7.388739678493917d
+			y: 10.623595491512372d
 		}
 		{
 			dependencies: ["1D887BCF8E5F7A07"]
-			hide_details_until_startable: true
-			icon: {
-				id: "create:brass_ingot"
-			}
-			id: "5825DCF5B8347119"
-			rewards: [
-				{
-					id: "67202EFAB1515E89"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "4ED9313BA04EB1D3"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					consume_items: true
-					count: 16L
-					id: "58402C9DE0A79242"
-					item: {
-						count: 1
-						id: "create:brass_ingot"
-					}
-					type: "item"
-				}
-				{
-					consume_items: true
-					count: 32L
-					id: "7A763A8316135837"
-					item: {
-						count: 1
-						id: "create:andesite_alloy"
-					}
-					type: "item"
-				}
-			]
-			x: -11.224495378851051d
-			y: 12.816158962997164d
-		}
-		{
-			dependencies: ["5825DCF5B8347119"]
-			hide_details_until_startable: true
-			icon: {
-				id: "create:precision_mechanism"
-			}
-			id: "7D8E3F646DC67531"
-			rewards: [
-				{
-					id: "12D2942528C0B97D"
-					type: "xp"
-					xp: 250
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "4AD1ED8C3C42440F"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					consume_items: true
-					count: 2L
-					id: "189E057093A37B55"
-					item: {
-						count: 1
-						id: "create:precision_mechanism"
-					}
-					type: "item"
-				}
-			]
-			x: -12.476308154054426d
-			y: 14.245482151026247d
-		}
-		{
-			dependencies: ["7D8E3F646DC67531"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:anvil"
-			}
-			id: "17C7191D8DB873C1"
-			rewards: [
-				{
-					id: "44ED4669434FF7E4"
-					item: {
-						count: 16
-						id: "minecraft:emerald"
-					}
-					type: "item"
-				}
-				{
-					id: "7D3453628AF85FBF"
-					item: {
-						count: 16
-						id: "create:brass_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "4A20903A446F4EBE"
-					type: "xp"
-					xp: 300
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "35A9820B63885A9D"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "3A94C915B5A52F69"
-					type: "checkmark"
-				}
-			]
-			x: -13.728120929257802d
-			y: 15.674805339055332d
-		}
-		{
-			dependencies: ["1D887BCF8E5F7A07"]
-			hide_details_until_startable: true
 			icon: {
 				id: "mekanism:metallurgic_infuser"
 			}
@@ -11620,8 +10568,8 @@
 					type: "item"
 				}
 			]
-			x: -11.56142474182639d
-			y: 7.040667665781633d
+			x: -10.344147173175198d
+			y: 7.775144658687962d
 		}
 		{
 			dependencies: ["43CD6EB2E8CF5E28"]
@@ -11660,8 +10608,8 @@
 					type: "item"
 				}
 			]
-			x: -13.70376731115847d
-			y: 10.121758175153452d
+			x: -12.164655434656016d
+			y: 11.059308085246062d
 		}
 		{
 			dependencies: ["601F534A2F04AFDE"]
@@ -11691,8 +10639,8 @@
 					type: "item"
 				}
 			]
-			x: -15.232081093606526d
-			y: 11.25058809253663d
+			x: -13.570511062523288d
+			y: 12.337419955777712d
 		}
 		{
 			dependencies: ["2C12D3790E7ABF6A"]
@@ -11731,8 +10679,8 @@
 					type: "item"
 				}
 			]
-			x: -17.65157638977815d
-			y: 11.172854497460817d
+			x: -15.985402377652392d
+			y: 12.505645804308886d
 		}
 		{
 			dependencies: ["2C12D3790E7ABF6A"]
@@ -11772,8 +10720,8 @@
 					type: "item"
 				}
 			]
-			x: -16.760394876054587d
-			y: 12.379418009919808d
+			x: -14.976366690390563d
+			y: 13.615531826309365d
 		}
 		{
 			dependencies: ["684D6A34384F07B6"]
@@ -11812,8 +10760,8 @@
 					type: "item"
 				}
 			]
-			x: -18.288708658502642d
-			y: 13.508247927302987d
+			x: -16.382222318257835d
+			y: 14.893643696841014d
 		}
 		{
 			dep_line_visibility: {
@@ -11863,8 +10811,8 @@
 					type: "item"
 				}
 			]
-			x: -19.8170224409507d
-			y: 14.637077844686166d
+			x: -17.78807794612511d
+			y: 16.171755567372667d
 		}
 		{
 			dependencies: ["26B1E7F77E6DBC84"]
@@ -11902,8 +10850,8 @@
 					type: "item"
 				}
 			]
-			x: -21.345336223398757d
-			y: 15.765907762069343d
+			x: -19.193933573992382d
+			y: 17.449867437904317d
 		}
 		{
 			dependencies: ["13E8E170B21435DB"]
@@ -11933,8 +10881,8 @@
 					type: "item"
 				}
 			]
-			x: -22.873650005846812d
-			y: 16.894737679452522d
+			x: -20.599789201859654d
+			y: 18.727979308435966d
 		}
 		{
 			dependencies: ["189AA4B3BBA0C271"]
@@ -11974,8 +10922,8 @@
 					type: "item"
 				}
 			]
-			x: -24.401963788294868d
-			y: 18.023567596835697d
+			x: -22.005644829726926d
+			y: 20.006091178967615d
 		}
 		{
 			dependencies: ["375A2E31B58CBA48"]
@@ -12013,8 +10961,8 @@
 					type: "item"
 				}
 			]
-			x: -25.93027757074293d
-			y: 19.15239751421888d
+			x: -23.4115004575942d
+			y: 21.28420304949927d
 		}
 		{
 			dependencies: ["189AA4B3BBA0C271"]
@@ -12053,8 +11001,8 @@
 					type: "item"
 				}
 			]
-			x: -25.29314530201843d
-			y: 16.817004084376705d
+			x: -23.014680516988754d
+			y: 18.896205156967138d
 		}
 		{
 			dependencies: ["3099A1C7D7031A12"]
@@ -12092,8 +11040,8 @@
 					type: "item"
 				}
 			]
-			x: -26.821459084466493d
-			y: 17.945834001759888d
+			x: -24.42053614485603d
+			y: 20.17431702749879d
 		}
 		{
 			dependencies: ["1C2060C9CA42E894"]
@@ -12123,13 +11071,12 @@
 					type: "item"
 				}
 			]
-			x: -28.34977286691454d
-			y: 19.07466391914306d
+			x: -25.826391772723298d
+			y: 21.45242889803044d
 		}
 		{
 			dependencies: ["7BD1788D2D73EB54"]
 			id: "3F2A6171D0249FBD"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -12155,8 +11102,8 @@
 					type: "item"
 				}
 			]
-			x: -29.878086649362604d
-			y: 20.203493836526242d
+			x: -27.232247400590577d
+			y: 22.730540768562093d
 		}
 		{
 			dependencies: ["39931635FA427A89"]
@@ -12194,13 +11141,12 @@
 					type: "item"
 				}
 			]
-			x: -27.45859135319098d
-			y: 20.28122743160205d
+			x: -24.81735608546147d
+			y: 22.562314920030918d
 		}
 		{
 			dependencies: ["38AD15C6056C2C06"]
 			id: "12F5E4616B56CB78"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -12226,13 +11172,12 @@
 					type: "item"
 				}
 			]
-			x: -19.179890172226205d
-			y: 12.301684414843995d
+			x: -17.391258005519663d
+			y: 13.783757674840535d
 		}
 		{
 			dependencies: ["39931635FA427A89"]
 			id: "517CD1E17A881BA0"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -12258,13 +11203,12 @@
 					type: "item"
 				}
 			]
-			x: -29.2409543806381d
-			y: 17.868100406684068d
+			x: -26.835427459985127d
+			y: 20.34254287602996d
 		}
 		{
 			dependencies: ["68B8273ED3C7B28C"]
 			id: "13D92ABCA726BA0D"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -12298,8 +11242,8 @@
 					type: "item"
 				}
 			]
-			x: -28.98690513563904d
-			y: 21.410057348985234d
+			x: -26.223211713328748d
+			y: 23.84042679056257d
 		}
 		{
 			dep_line_visibility: {
@@ -12333,8 +11277,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -30.769268163086164d
-			y: 18.99693032406725d
+			x: -28.24128308785241d
+			y: 21.620654746561613d
 		}
 		{
 			dependencies: ["43CD6EB2E8CF5E28"]
@@ -12363,8 +11307,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -15.501942293684657d
-			y: 7.066329471368575d
+			x: -14.269276413692447d
+			y: 8.165469233175488d
 		}
 		{
 			dependencies: ["356EA444FAEB344F"]
@@ -12410,8 +11354,8 @@
 					type: "item"
 				}
 			]
-			x: -17.230797689737777d
-			y: 7.854402449929572d
+			x: -15.91836073503151d
+			y: 9.10914338303532d
 		}
 		{
 			dependencies: ["168A674167EE9090"]
@@ -12450,8 +11394,8 @@
 					type: "item"
 				}
 			]
-			x: -18.9596530857909d
-			y: 8.64247542849057d
+			x: -17.567445056370573d
+			y: 10.052817532895155d
 		}
 		{
 			dependencies: ["6080EEB55470E3A7"]
@@ -12497,8 +11441,8 @@
 					type: "item"
 				}
 			]
-			x: -20.68850848184402d
-			y: 9.430548407051567d
+			x: -19.216529377709637d
+			y: 10.99649168275499d
 		}
 		{
 			dependencies: ["5DF414F2584A3B4D"]
@@ -12532,8 +11476,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -22.417363877897145d
-			y: 10.218621385612565d
+			x: -20.8656136990487d
+			y: 11.940165832614824d
 		}
 		{
 			dependencies: ["3F2B502DFA3D8AD6"]
@@ -12572,8 +11516,8 @@
 					type: "item"
 				}
 			]
-			x: -24.14621927395027d
-			y: 11.006694364173562d
+			x: -22.514698020387765d
+			y: 12.883839982474656d
 		}
 		{
 			dependencies: ["271B179C346820DE"]
@@ -12627,8 +11571,8 @@
 					type: "item"
 				}
 			]
-			x: -25.87507467000339d
-			y: 11.79476734273456d
+			x: -24.163782341726826d
+			y: 13.82751413233449d
 		}
 		{
 			dependencies: ["1215FFFC67000BD5"]
@@ -12667,8 +11611,8 @@
 					type: "item"
 				}
 			]
-			x: -27.60393006605651d
-			y: 12.582840321295556d
+			x: -25.81286666306589d
+			y: 14.771188282194323d
 		}
 		{
 			dependencies: ["271B179C346820DE"]
@@ -12706,8 +11650,8 @@
 					type: "item"
 				}
 			]
-			x: -26.497237547814702d
-			y: 10.429881503745252d
+			x: -24.908788249510906d
+			y: 12.525605457593125d
 		}
 		{
 			dependencies: ["676C228E40C5F50E"]
@@ -12753,8 +11697,8 @@
 					type: "item"
 				}
 			]
-			x: -28.226092943867823d
-			y: 11.217954482306249d
+			x: -26.55787257084997d
+			y: 13.469279607452957d
 		}
 		{
 			dep_line_visibility: {
@@ -12803,8 +11747,8 @@
 					type: "item"
 				}
 			]
-			x: -29.332785462109637d
-			y: 13.370913299856555d
+			x: -27.461950984404954d
+			y: 15.71486243205416d
 		}
 		{
 			dependencies: ["21B33C782A0BC98E"]
@@ -12842,8 +11786,8 @@
 					type: "item"
 				}
 			]
-			x: -31.06164085816275d
-			y: 14.158986278417549d
+			x: -29.111035305744014d
+			y: 16.65853658191399d
 		}
 		{
 			dependencies: ["642929D182D6CEFE"]
@@ -12881,8 +11825,8 @@
 					type: "item"
 				}
 			]
-			x: -44.308794279175835d
-			y: 20.19750383042657d
+			x: -41.74695214346117d
+			y: 23.889330013901635d
 		}
 		{
 			dependencies: ["2E6D89F9F205E303"]
@@ -12920,8 +11864,8 @@
 					type: "item"
 				}
 			]
-			x: -44.24912422994401d
-			y: 21.90182647332668d
+			x: -41.5308516573292d
+			y: 25.580949582767776d
 		}
 		{
 			dependencies: ["1ECA3B604336CAD1"]
@@ -12959,8 +11903,8 @@
 					type: "item"
 				}
 			]
-			x: -45.412069231622894d
-			y: 23.149157667896684d
+			x: -42.57420120650069d
+			y: 26.92991137026251d
 		}
 		{
 			dependencies: ["4C7960048245A6E6"]
@@ -12998,8 +11942,8 @@
 					type: "item"
 				}
 			]
-			x: -47.116391874523d
-			y: 23.208827717128514d
+			x: -44.265820775366834d
+			y: 27.146011856394473d
 		}
 		{
 			dependencies: ["1B8FADF545D12B9D"]
@@ -13037,8 +11981,8 @@
 					type: "item"
 				}
 			]
-			x: -48.363723069093005d
-			y: 22.04588271544963d
+			x: -45.61478256286156d
+			y: 26.102662307222985d
 		}
 		{
 			dependencies: ["76556D178ECA21FE"]
@@ -13076,8 +12020,8 @@
 					type: "item"
 				}
 			]
-			x: -48.42339311832483d
-			y: 20.34156007254952d
+			x: -45.830883048993535d
+			y: 24.411042738356848d
 		}
 		{
 			dependencies: ["30D9945E76605B48"]
@@ -13115,8 +12059,8 @@
 					type: "item"
 				}
 			]
-			x: -47.26044811664595d
-			y: 19.094228877979514d
+			x: -44.78753349982205d
+			y: 23.06208095086211d
 		}
 		{
 			dependencies: ["66AD9C087E424821"]
@@ -13154,8 +12098,8 @@
 					type: "item"
 				}
 			]
-			x: -45.556125473745844d
-			y: 19.034558828747684d
+			x: -43.0959139309559d
+			y: 22.845980464730143d
 		}
 		{
 			dependencies: ["3E9218A3318CC7B3"]
@@ -13193,8 +12137,8 @@
 					type: "item"
 				}
 			]
-			x: -51.09017273680655d
-			y: 22.709114659963973d
+			x: -48.26871354235733d
+			y: 27.013735717477193d
 		}
 		{
 			dependencies: ["1D92A4E971FEC41A"]
@@ -13232,8 +12176,8 @@
 					type: "item"
 				}
 			]
-			x: -50.53881221680039d
-			y: 24.348983873028267d
+			x: -47.56893017225498d
+			y: 28.59597232870377d
 		}
 		{
 			dependencies: ["4B4B25C78A869695"]
@@ -13271,8 +12215,8 @@
 					type: "item"
 				}
 			]
-			x: -50.8812546063634d
-			y: 26.044832530429023d
+			x: -47.754018302213744d
+			y: 30.316121113874964d
 		}
 		{
 			dependencies: ["729D738CC640571A"]
@@ -13310,8 +12254,8 @@
 					type: "item"
 				}
 			]
-			x: -52.02574274375799d
-			y: 27.342259353930306d
+			x: -48.77438371728259d
+			y: 31.713269595142776d
 		}
 		{
 			dependencies: ["4913B4F0FE74B7B8"]
@@ -13349,8 +12293,8 @@
 					type: "item"
 				}
 			]
-			x: -53.66561195682228d
-			y: 27.893619873936466d
+			x: -50.356620328509166d
+			y: 32.41305296524513d
 		}
 		{
 			dependencies: ["63B26FFDB3B693D8"]
@@ -13388,8 +12332,8 @@
 					type: "item"
 				}
 			]
-			x: -55.36146061422304d
-			y: 27.551177484373454d
+			x: -52.07676911368036d
+			y: 32.227964835286365d
 		}
 		{
 			dependencies: ["652BD9B9E68EB544"]
@@ -13427,8 +12371,8 @@
 					type: "item"
 				}
 			]
-			x: -56.65888743772432d
-			y: 26.406689346978865d
+			x: -53.473917594948176d
+			y: 31.20759942021752d
 		}
 		{
 			dependencies: ["2121FD938E1358DE"]
@@ -13466,8 +12410,8 @@
 					type: "item"
 				}
 			]
-			x: -57.21024795773048d
-			y: 24.76682013391457d
+			x: -54.17370096505053d
+			y: 29.62536280899094d
 		}
 		{
 			dependencies: ["7D033E85466DBDEC"]
@@ -13505,8 +12449,8 @@
 					type: "item"
 				}
 			]
-			x: -56.86780556816747d
-			y: 23.070971476513815d
+			x: -53.988612835091764d
+			y: 27.905214023819745d
 		}
 		{
 			dependencies: ["22695AAF26F7EBEA"]
@@ -13544,8 +12488,8 @@
 					type: "item"
 				}
 			]
-			x: -55.72331743077288d
-			y: 21.773544653012532d
+			x: -52.96824742002292d
+			y: 26.508065542551932d
 		}
 		{
 			dependencies: ["4A333C1B5E8A4554"]
@@ -13583,8 +12527,8 @@
 					type: "item"
 				}
 			]
-			x: -54.083448217708586d
-			y: 21.22218413300637d
+			x: -51.386010808796335d
+			y: 25.80828217244958d
 		}
 		{
 			dependencies: ["2BC425BF0D401D64"]
@@ -13622,12 +12566,19 @@
 					type: "item"
 				}
 			]
-			x: -52.387599560307834d
-			y: 21.56462652256938d
+			x: -49.665862023625145d
+			y: 25.993370302408348d
 		}
 		{
-			dependencies: ["43CD6EB2E8CF5E28"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				12F5E4616B56CB78: 0b
+				13D92ABCA726BA0D: 0b
+				19CE14BB01C2C61C: 0b
+				3F2A6171D0249FBD: 0b
+				517CD1E17A881BA0: 0b
+				642929D182D6CEFE: 0b
+			}
+			dependencies: ["43CD6EB2E8CF5E28", "3F2A6171D0249FBD", "12F5E4616B56CB78", "517CD1E17A881BA0", "13D92ABCA726BA0D", "19CE14BB01C2C61C", "642929D182D6CEFE"]
 			icon: {
 				id: "mekanism:ingot_steel"
 			}
@@ -13663,144 +12614,11 @@
 					type: "item"
 				}
 			]
-			x: -13.140513219848843d
-			y: 3.2503008414416334d
+			x: -12.25879709635073d
+			y: 4.144411774225062d
 		}
 		{
 			dependencies: ["6386C7D42A00652B"]
-			hide_details_until_startable: true
-			icon: {
-				id: "theurgy:sal_ammoniac_crystal"
-			}
-			id: "48BF21C7AFAB152E"
-			rewards: [
-				{
-					id: "27FE769DFE474D2A"
-					type: "xp"
-					xp: 150
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "20B53D5C6FA90553"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					consume_items: true
-					count: 16L
-					id: "5AEA10BF69A196C7"
-					item: {
-						count: 1
-						id: "theurgy:sal_ammoniac_crystal"
-					}
-					type: "item"
-				}
-			]
-			x: -16.538120211436862d
-			y: 4.090697611254674d
-		}
-		{
-			dependencies: ["48BF21C7AFAB152E"]
-			hide_details_until_startable: true
-			icon: {
-				id: "theurgy:mercury_shard"
-			}
-			id: "4DDC57906CD83C89"
-			rewards: [
-				{
-					id: "54AE9846016C6DC7"
-					type: "xp"
-					xp: 200
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "53AC70219427F757"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					consume_items: true
-					count: 32L
-					id: "2582AD9C112BBD65"
-					item: {
-						count: 1
-						id: "theurgy:mercury_shard"
-					}
-					type: "item"
-				}
-			]
-			x: -18.38253543544179d
-			y: 4.546913000581752d
-		}
-		{
-			dependencies: ["4DDC57906CD83C89"]
-			hide_details_until_startable: true
-			icon: {
-				id: "theurgy:incubator"
-			}
-			id: "148BA1ADDACA6676"
-			rewards: [
-				{
-					id: "16E3F00E9267D65F"
-					item: {
-						count: 4
-						id: "minecraft:iron_block"
-					}
-					type: "item"
-				}
-				{
-					id: "5B272056B25A5B5F"
-					type: "xp"
-					xp: 400
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "3E39EF199D2ACE45"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "43B9719AC0A1B324"
-					item: {
-						count: 1
-						id: "theurgy:incubator"
-					}
-					type: "item"
-				}
-			]
-			x: -20.226950659446715d
-			y: 5.003128389908833d
-		}
-		{
-			dependencies: ["6386C7D42A00652B"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:sculk"
 			}
@@ -13841,12 +12659,11 @@
 					type: "item"
 				}
 			]
-			x: -13.519330801944422d
-			y: 0.6820835055146711d
+			x: -12.839297200492705d
+			y: 1.6145286003203934d
 		}
 		{
 			dependencies: ["2CB4B4ADE61279F7"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:recovery_compass"
 			}
@@ -13881,12 +12698,11 @@
 					type: "item"
 				}
 			]
-			x: -13.40092464664741d
-			y: -1.911219991465253d
+			x: -12.903226024730722d
+			y: -0.9803128880843124d
 		}
 		{
 			dependencies: ["44B46B03BEC5705F"]
-			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:twilight_portal_miniature_structure"
 			}
@@ -13918,8 +12734,8 @@
 					type: "dimension"
 				}
 			]
-			x: -12.590640470244841d
-			y: -4.97124891651295d
+			x: -12.279379364115293d
+			y: -4.083025549267586d
 		}
 		{
 			dependencies: ["60242D0989B914AA"]
@@ -13949,8 +12765,8 @@
 					type: "dimension"
 				}
 			]
-			x: -15.846072535535745d
-			y: -6.256613482803692d
+			x: -15.600589596075581d
+			y: -5.187363629350984d
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
@@ -13976,13 +12792,12 @@
 					type: "checkmark"
 				}
 			]
-			x: -17.61330708526509d
-			y: -6.954382818790094d
+			x: -17.40353229342545d
+			y: -5.7868614442534d
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
 			id: "3F0AF89D5FF4173A"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14008,8 +12823,8 @@
 					type: "item"
 				}
 			]
-			x: -17.062436556854774d
-			y: -8.349567989629055d
+			x: -16.93024454481828d
+			y: -7.210237257950666d
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
@@ -14049,8 +12864,8 @@
 					type: "item"
 				}
 			]
-			x: -18.16417761367541d
-			y: -5.559197647951135d
+			x: -17.87682004203262d
+			y: -4.363485630556134d
 		}
 		{
 			dependencies: ["6094D16A5C99AA51"]
@@ -14083,13 +12898,12 @@
 					value: 1L
 				}
 			]
-			x: -19.380541634994444d
-			y: -7.6521521547764975d
+			x: -19.206474990775323d
+			y: -6.386359259155817d
 		}
 		{
 			dependencies: ["3002526E88C933DB"]
 			id: "1864CAD7F92785B9"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14116,8 +12930,8 @@
 					type: "item"
 				}
 			]
-			x: -20.596905656313474d
-			y: -9.74510666160186d
+			x: -20.536129939518023d
+			y: -8.409232887755499d
 		}
 		{
 			dependencies: ["3002526E88C933DB"]
@@ -14150,13 +12964,12 @@
 					value: 1L
 				}
 			]
-			x: -21.147776184723792d
-			y: -8.3499214907629d
+			x: -21.009417688125193d
+			y: -6.985857074058233d
 		}
 		{
 			dependencies: ["528B3E77711E941F"]
 			id: "1744B5BB2B4CB7DB"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14190,8 +13003,8 @@
 					type: "item"
 				}
 			]
-			x: -22.364140206042823d
-			y: -10.442875997588263d
+			x: -22.339072636867897d
+			y: -9.008730702657916d
 		}
 		{
 			dependencies: ["528B3E77711E941F"]
@@ -14232,13 +13045,12 @@
 					type: "item"
 				}
 			]
-			x: -22.91501073445314d
-			y: -9.047690826749305d
+			x: -22.812360385475067d
+			y: -7.58535488896065d
 		}
 		{
 			dependencies: ["5E07EC07F8EBD70B"]
 			id: "40D228147AE39E3C"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14264,8 +13076,8 @@
 					type: "item"
 				}
 			]
-			x: -24.13137475577217d
-			y: -11.140645333574668d
+			x: -24.142015334217763d
+			y: -9.608228517560333d
 		}
 		{
 			dependencies: ["5E07EC07F8EBD70B"]
@@ -14298,8 +13110,8 @@
 					value: 1L
 				}
 			]
-			x: -24.68224528418249d
-			y: -9.745460162735707d
+			x: -24.615303082824934d
+			y: -8.184852703863067d
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
@@ -14330,8 +13142,8 @@
 					type: "item"
 				}
 			]
-			x: -25.89860930550152d
-			y: -11.838414669561068d
+			x: -25.944958031567634d
+			y: -10.207726332462748d
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
@@ -14373,13 +13185,12 @@
 					type: "item"
 				}
 			]
-			x: -26.449479833911838d
-			y: -10.44322949872211d
+			x: -26.418245780174804d
+			y: -8.784350518765482d
 		}
 		{
 			dependencies: ["72CFD323BE735FDF"]
 			id: "1CC6CB18CF6FF52A"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14406,8 +13217,8 @@
 					type: "item"
 				}
 			]
-			x: -27.665843855230868d
-			y: -12.536184005547472d
+			x: -27.747900728917504d
+			y: -10.807224147365163d
 		}
 		{
 			dependencies: ["72CFD323BE735FDF"]
@@ -14448,8 +13259,8 @@
 					type: "item"
 				}
 			]
-			x: -28.216714383641186d
-			y: -11.140998834708512d
+			x: -28.221188477524674d
+			y: -9.383848333667897d
 		}
 		{
 			dependencies: ["4C1D7942C52E0A32"]
@@ -14491,8 +13302,8 @@
 					type: "item"
 				}
 			]
-			x: -29.983948933370538d
-			y: -11.838768170694916d
+			x: -30.024131174874547d
+			y: -9.983346148570314d
 		}
 		{
 			dependencies: ["38AD3C812DC54AF2"]
@@ -14525,13 +13336,12 @@
 					value: 1L
 				}
 			]
-			x: -31.75118348309988d
-			y: -12.536537506681317d
+			x: -31.827073872224414d
+			y: -10.58284396347273d
 		}
 		{
 			dependencies: ["291F033D60454EA4"]
 			id: "3761F987E519B948"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14557,13 +13367,12 @@
 					type: "item"
 				}
 			]
-			x: -33.51841803282923d
-			y: -13.234306842667722d
+			x: -33.63001656957429d
+			y: -11.182341778375147d
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
 			id: "49691CB683FF63D7"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14605,13 +13414,12 @@
 					type: "item"
 				}
 			]
-			x: -27.000350362322155d
-			y: -9.04804432788315d
+			x: -26.891533528781974d
+			y: -7.360974705068216d
 		}
 		{
 			dependencies: ["6094D16A5C99AA51"]
 			id: "5BF29C935FF9841E"
-			optional: true
 			rewards: [
 				{
 					command: "/puffish_skills experience add {p} latun:drevo 60"
@@ -14637,8 +13445,8 @@
 					type: "item"
 				}
 			]
-			x: -18.829671106584126d
-			y: -9.047337325615457d
+			x: -18.733187242168153d
+			y: -7.809735072853083d
 		}
 		{
 			dependencies: ["291F033D60454EA4"]
@@ -14669,12 +13477,24 @@
 					type: "checkmark"
 				}
 			]
-			x: -32.96754750441891d
-			y: -14.629492013506681d
+			x: -33.15672882096712d
+			y: -12.605717592072413d
 		}
 		{
-			dependencies: ["60242D0989B914AA"]
-			hide_details_until_startable: true
+			dep_line_visibility: {
+				1744B5BB2B4CB7DB: 0b
+				1864CAD7F92785B9: 0b
+				1CC6CB18CF6FF52A: 0b
+				2B85F2BABD229BC8: 0b
+				3761F987E519B948: 0b
+				3F0AF89D5FF4173A: 0b
+				40D228147AE39E3C: 0b
+				49691CB683FF63D7: 0b
+				5BF29C935FF9841E: 0b
+				6D24FE3EA5B73247: 0b
+				721EA3C25EBF5CEC: 0b
+			}
+			dependencies: ["60242D0989B914AA", "3F0AF89D5FF4173A", "721EA3C25EBF5CEC", "1864CAD7F92785B9", "1744B5BB2B4CB7DB", "40D228147AE39E3C", "6D24FE3EA5B73247", "1CC6CB18CF6FF52A", "3761F987E519B948", "49691CB683FF63D7", "5BF29C935FF9841E", "2B85F2BABD229BC8"]
 			icon: {
 				id: "twilightforest:naga_scale"
 			}
@@ -14720,12 +13540,11 @@
 					value: 1L
 				}
 			]
-			x: -11.091837640803368d
-			y: -7.759425300301305d
+			x: -10.921061115037983d
+			y: -6.941518517258147d
 		}
 		{
 			dependencies: ["734DC170CDFADC9E"]
-			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:lich_trophy"
 			}
@@ -14763,194 +13582,11 @@
 					value: 1L
 				}
 			]
-			x: -9.406637353424921d
-			y: -9.734100725904238d
-		}
-		{
-			dependencies: ["318191C3E434F9A9", "1727BBDC5D1410A1"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:paper"
-			}
-			id: "2224209FA169224F"
-			rewards: [
-				{
-					id: "2E7702B9BB0FE84F"
-					type: "xp"
-					xp: 100
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "289AF21CFBBA948A"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.4d
-			tasks: [
-				{
-					id: "48C3B7E7B9550C9E"
-					type: "checkmark"
-				}
-			]
-			x: -11.838814567862302d
-			y: -12.250946767594433d
-		}
-		{
-			dependencies: ["2224209FA169224F"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:clock"
-			}
-			id: "4C90E6E177C9C6EA"
-			rewards: [
-				{
-					id: "45BFFC954B08865C"
-					type: "xp"
-					xp: 150
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "59BCB7A179923113"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					consume_items: true
-					count: 4L
-					id: "161329958DE63465"
-					item: {
-						count: 1
-						id: "minecraft:clock"
-					}
-					type: "item"
-				}
-			]
-			x: -13.159139341414022d
-			y: -13.617234618797683d
-		}
-		{
-			dependencies: ["4C90E6E177C9C6EA"]
-			hide_details_until_startable: true
-			icon: {
-				id: "create:controls"
-			}
-			id: "1DBE699012EAD38D"
-			rewards: [
-				{
-					id: "1DEA0DD144440903"
-					type: "xp"
-					xp: 400
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "3CDB92B7EEFC6A08"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					consume_items: true
-					count: 2L
-					id: "3CE8E83CEE50D7EE"
-					item: {
-						count: 1
-						id: "create:controls"
-					}
-					type: "item"
-				}
-				{
-					consume_items: true
-					count: 4L
-					id: "2CEF13B4FC4F0CC5"
-					item: {
-						count: 1
-						id: "create:precision_mechanism"
-					}
-					type: "item"
-				}
-			]
-			x: -14.479464114965745d
-			y: -14.983522470000935d
-		}
-		{
-			dependencies: ["1DBE699012EAD38D"]
-			hide_details_until_startable: true
-			icon: {
-				id: "minecraft:gold_block"
-			}
-			id: "57E139E9323FC070"
-			rewards: [
-				{
-					id: "6C3CAEF996E0D345"
-					item: {
-						count: 32
-						id: "minecraft:emerald"
-					}
-					type: "item"
-				}
-				{
-					id: "1C8D07707CD5F9CC"
-					item: {
-						count: 16
-						id: "minecraft:gold_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "5438A02E30174739"
-					type: "xp"
-					xp: 500
-				}
-				{
-					command: "/puffish_skills experience add {p} latun:drevo 60"
-					elevate_perms: true
-					icon: {
-						id: "kubejs:drevo_xp"
-					}
-					id: "78CFCAFDDD1D8310"
-					silent: true
-					title: "+60 к Древу"
-					type: "command"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "16AC85D71F0EB7C0"
-					type: "checkmark"
-				}
-			]
-			x: -15.799788888517467d
-			y: -16.349810321204185d
+			x: -9.316032544790655d
+			y: -8.981413743294187d
 		}
 		{
 			dependencies: ["318191C3E434F9A9"]
-			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:minoshroom_trophy"
 			}
@@ -14983,12 +13619,11 @@
 					value: 1L
 				}
 			]
-			x: -7.375472946247438d
-			y: -11.350768346683433d
+			x: -7.336186351729454d
+			y: -10.65995426896996d
 		}
 		{
 			dependencies: ["5A338648DA2EFF66"]
-			hide_details_until_startable: true
 			icon: {
 				id: "twilightforest:hydra_trophy"
 			}
@@ -15021,12 +13656,11 @@
 					value: 1L
 				}
 			]
-			x: -5.073048054575884d
-			y: -12.54996919027542d
+			x: -5.061178896011186d
+			y: -11.909606348927044d
 		}
 		{
 			dependencies: ["1000282B46FF6674"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:ender_eye"
 			}
@@ -15065,12 +13699,11 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.584042928229872d
-			y: -13.287598179729985d
+			x: -2.582541941005754d
+			y: -12.68009196838803d
 		}
 		{
 			dependencies: ["64ECB80B9F1B45BA"]
-			hide_details_until_startable: true
 			icon: {
 				id: "minecraft:redstone"
 			}
@@ -15102,12 +13735,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.670111850954711d
-			y: -9.445022020549983d
+			x: 3.274034102428676d
+			y: -9.385759726559842d
 		}
 		{
 			dependencies: ["43CD6EB2E8CF5E28"]
-			hide_details_until_startable: true
 			icon: {
 				id: "psi:cad_assembly_iron"
 			}
@@ -15143,8 +13775,8 @@
 					type: "item"
 				}
 			]
-			x: -8.99915185480571d
-			y: 5.480296667448637d
+			x: -7.946044066653359d
+			y: 5.9726182398828715d
 		}
 	]
 }

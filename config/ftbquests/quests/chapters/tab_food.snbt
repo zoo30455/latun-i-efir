@@ -1,0 +1,694 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_food"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "4403BAB46BD4D590"
+	images: [
+		{
+			height: 0.7d
+			id: "73709D9B91857BDA"
+			image: "modpack:textures/quests/labels/food.png"
+			rotation: -90.0d
+			width: 6.688888888888888d
+			x: 1.3375864484020535e-15d
+			y: -21.844444444444445d
+		}
+		{
+			height: 0.5d
+			id: "13856DAB7E39AA57"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -4.000000000000001d
+			y: -18.5d
+		}
+		{
+			height: 0.5d
+			id: "5751023FB3C8CCEC"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 4.000000000000001d
+			y: 18.5d
+		}
+	]
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["660F60C9C50110A7"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "160E23BAEAD94621"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "641FCB1D580E6517"
+					silent: true
+					title: "+300 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "1805B1E80883BA63"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["160E23BAEAD94621"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "419A4169903F8EE9"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "563B426943CBD418"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "30C763F3BBF73F3B"
+					type: "checkmark"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["419A4169903F8EE9"]
+			id: "1A8CA70950697686"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14EE0BF798A24E4B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B5DCAE87171A9DB"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+				{
+					id: "4975C802F689549C"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+				{
+					id: "4FDB82DF83317562"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+				}
+				{
+					id: "4C5BAAA5FF6B033C"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["419A4169903F8EE9"]
+			id: "1B0E5E3F2B754BD6"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16476CC1B5CE2843"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "17797E633D5AC2CC"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "55BF40D06B084488"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dep_line_visibility: {
+				1B0E5E3F2B754BD6: 0b
+			}
+			dependencies: ["1A8CA70950697686", "1B0E5E3F2B754BD6"]
+			id: "337C21C2523D4AC3"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D6CB92771A912F3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "77DB973BAE7B58BD"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "27FC44A69D496417"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["337C21C2523D4AC3"]
+			id: "163DCFB81AE2516F"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "30CF498D4D97C1F0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "38EFB444B9ADCC0F"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["1A8CA70950697686"]
+			id: "31EE4175EC4FC636"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3FA45A011B36C81A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14AF6683970D1D5C"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3C563B24366FB8B5"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999993d
+			y: -11.8d
+		}
+		{
+			dependencies: ["163DCFB81AE2516F"]
+			id: "6013FB04A89C2513"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5291ED53B5394603"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6EAB9A8F04DBE70A"
+					item: {
+						count: 1
+						id: "arsdelight:enchanters_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["6013FB04A89C2513", "2DDA09607F9DF746"]
+			id: "190FB67CBEC2F676"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "33F56DDE83542347"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "313190E2FD163AC6"
+					item: {
+						count: 1
+						id: "aethersdelight:zanite_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "4532A512314DCD0C"
+					item: {
+						count: 1
+						id: "aethersdelight:blue_berry_jam"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6013FB04A89C2513", "16F6E4C38EF54708"]
+			id: "1C73E7AAC152E2FC"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "627970ADDE2EAE80"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "25B83BF5DB203EA4"
+					item: {
+						count: 1
+						id: "lendersdelight:black_steel_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "1777FB7D86DFD4E7"
+					item: {
+						count: 1
+						id: "lendersdelight:grilled_lionfish"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -17.5d
+		}
+		{
+			dependencies: ["1B0E5E3F2B754BD6"]
+			id: "1DCB18AA29BBBD27"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7F918DACD12775A4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "156DDA175E12D855"
+					item: {
+						count: 1
+						id: "choppersdelight:oak_cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["337C21C2523D4AC3", "1102387B34DA5072"]
+			id: "4EF201F06C62EFAD"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3FE0B4772DE6D1F5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3408ECA09E090B59"
+					item: {
+						count: 1
+						id: "farmers_spell:alchemist_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["4EF201F06C62EFAD"]
+			id: "10F8EF9547EAF689"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13AAAFAD34BF9EA3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "674DB127842BD54D"
+					item: {
+						count: 1
+						id: "farmers_spell:amethyst_beetroot_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "43D0DA1ABA439860"
+					item: {
+						count: 1
+						id: "farmers_spell:amethyst_sugar"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -15.6d
+		}
+		{
+			dependencies: ["4EF201F06C62EFAD"]
+			id: "59081106F88C1A33"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7FEFC091BDDA27E1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "178D8663FDAAF5C1"
+					item: {
+						count: 1
+						id: "farmers_spell:butter_beer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -15.6d
+		}
+		{
+			dependencies: ["4EF201F06C62EFAD"]
+			id: "1FE516B9518F0561"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C3DBDA21B9895B0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5226AFECF8FD0787"
+					item: {
+						count: 1
+						id: "farmers_spell:cinderous_stove"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999991d
+			y: -15.6d
+		}
+		{
+			dependencies: ["1A8CA70950697686"]
+			id: "15A335F2876137B9"
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "617D08C8991BA26F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2D79F2FB31A336B0"
+					item: {
+						count: 1
+						id: "drinkbeer:beer_barrel"
+					}
+					type: "item"
+				}
+				{
+					id: "1BC938805443ADE0"
+					item: {
+						count: 1
+						id: "drinkbeer:beer_mug"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -11.8d
+		}
+		{
+			dependencies: ["15A335F2876137B9"]
+			id: "4C3AA8030908A6AE"
+			optional: true
+			rewards: [
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "53C6854456CEF32A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2D626A9E76DA410D"
+					item: {
+						count: 1
+						id: "drinkbeer:bartending_table_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -13.7d
+		}
+		{
+			dep_line_visibility: {
+				15A335F2876137B9: 0b
+				163DCFB81AE2516F: 0b
+			}
+			dependencies: ["163DCFB81AE2516F", "59081106F88C1A33", "15A335F2876137B9"]
+			id: "5D7DBF01B05D7436"
+			rewards: [
+				{
+					id: "26700EFE9A6FD734"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18AC7D41CA6505EC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3E07C413747D64A6"
+					type: "checkmark"
+				}
+			]
+			x: 1.500000000000001d
+			y: -17.5d
+		}
+	]
+}
