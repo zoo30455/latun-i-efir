@@ -255,7 +255,7 @@ lcHeart('brass', { name: 'Завод',
   a2: (p, s) => { if (lcCd(p, 'wind', 100)) { s.z = lcClamp(s.z + 25, 0, 100); lcSnd(p, 'create:wrench_rotate', 1, 0.8); lcMsg(p, '§6Ты заводишь пружину: +25 завода') } } })
 // Резонанс: колдовство у машин возвращает ману и ускоряет машины (время мира вокруг них).
 lcHeart('aether', { name: 'Резонанс', cast: (p, s, e) => {
-    if (lcNearRotation(p)) { lcSetMana(p, lcMana(p) + e.manaCost * 0.35); s.z = lcClamp(s.z + 15, 0, 100); lcPart(p, 'minecraft:electric_spark', p.x, p.y + 1, p.z, 1, 1, 1, 0.1, 25) }
+    if (lcNearRotation(p)) { lcSetMana(p, lcMana(p) + e.manaCost * 0.35); s.z = lcClamp(s.z + 15, 0, 100); lcSpinUp(p, 'create:precision_mechanism', p.x, p.y + 2.3, p.z, 0.9, 20, 2); lcPart(p, 'minecraft:electric_spark', p.x, p.y + 1, p.z, 1, 1, 1, 0.1, 25) }
   }, tick: (p, s, t) => { if (t % 20 == 0) s.z = Math.max(0, s.z - 2) } })
 // Палуба: высоко над землёй (или верхом) — защита и мягкое падение.
 function lcDeck(p) {
@@ -268,7 +268,7 @@ lcHeart('captain', { name: 'Палуба', tick: (p, s, t) => { if (t % 20 == 0)
 // Метка: Shift+ПКМ — пометить цель; по метке +20% урона от канонира.
 lcHeart('gunner', { name: 'Метка',
   a2: (p, s) => { let t = lcLook(p, 64, 0.97); if (!t) return lcMsg(p, '§7Нет цели'); s.mark = String(t.uuid); lcFx(p, t, 'minecraft:glowing', 15, 0); lcSnd(p, 'minecraft:item.spyglass.use', 1, 1.4); lcMsg(p, '§cЦель помечена') },
-  hit: (c) => { if (c.s.mark == String(c.t.uuid)) c.e.setDamage(c.e.damage * 1.2) } })
+  hit: (c) => { if (c.s.mark == String(c.t.uuid)) { c.e.setDamage(c.e.damage * 1.2) } } })
 // Доза наоборот: порча разлома заряжает зашивателя (rift.js его не губит).
 lcHeart('seamer', { name: 'Доза', tick: (p, s, t) => { if (t % 20 == 0) { let d = p.persistentData.getInt('rift_dose'); s.z = d
       if (d >= 18) lcFx(p, p, 'minecraft:strength', 2, 1); else if (d >= 6) lcFx(p, p, 'minecraft:strength', 2, 0)
@@ -276,7 +276,7 @@ lcHeart('seamer', { name: 'Доза', tick: (p, s, t) => { if (t % 20 == 0) { le
 // Жатва: души с убитых; удар по врагу ниже 15% здоровья добивает его за одну душу.
 lcHeart('reaper', { name: 'Души',
   kill: (p, s, v) => { s.z = lcClamp(s.z + 1, 0, 30); lcPart(p, 'minecraft:soul', v.x, v.y + 1, v.z, 0.3, 0.5, 0.3, 0.02, 8) },
-  hit: (c) => { if (c.s.z >= 1 && lcHp(c.t) - c.e.damage < lcMaxHp(c.t) * 0.15 && lcMaxHp(c.t) < 400) { c.s.z -= 1; c.e.setDamage(lcHp(c.t) + 50); lcSnd(c.p, 'minecraft:entity.wither.shoot', 0.5, 1.6) } } })
+  hit: (c) => { if (c.s.z >= 1 && lcHp(c.t) - c.e.damage < lcMaxHp(c.t) * 0.15 && lcMaxHp(c.t) < 400) { c.s.z -= 1; c.e.setDamage(lcHp(c.t) + 50); lcDisp(c.p, 'item', 'malum:soul_stained_steel_scythe', c.t.x, c.t.y + c.t.bbHeight + 3, c.t.z, { sc: 3, a: 1.5, ax: [0, 0, 1] }, { tr: [0, -2.5, 0], sc: 3, a: -1.0, ax: [0, 0, 1] }, 4, 12, c.p.yaw + 90, 0); lcSnd(c.p, 'minecraft:entity.wither.shoot', 0.5, 1.6) } } })
 // Договор: каждый дух снижает максимум здоровья (модификатор пересчитывается по живым слугам).
 lcHeart('spirit', { name: 'Договор', tick: (p, s, t) => { if (t % 40 == 0) { let n = lcMinions(p).length; if (n != s.pact) { s.pact = n
       lcCmd(p.server, `attribute ${p.uuid} minecraft:generic.max_health modifier remove latun:pact`)
@@ -344,7 +344,7 @@ lcHeart('smith', { name: 'Ремесло',
 // Банкет: съеденная еда — немного сил и тем, кто рядом.
 lcHeart('cook', { name: 'Банкет', eat: (p, s, it) => { let big = /stew|soup|pie|feast|meal|roast|platter|pasta|salad/.test(String(it.id))
     lcAllies(p, 6, true).forEach(a => { lcFx(p, a, 'minecraft:regeneration', big ? 8 : 4, big ? 1 : 0); if (big) lcFx(p, a, 'minecraft:saturation', 1, 0) })
-    lcPart(p, 'minecraft:happy_villager', p.x, p.y + 1, p.z, 1.5, 0.5, 1.5, 0, 20) } })
+    for (let i = 0; i < 5; i++) { let a = i / 5 * Math.PI * 2; lcDisp(p, 'item', String(it.id), p.x + Math.cos(a) * 1.2, p.y + 0.5, p.z + Math.sin(a) * 1.2, { sc: 0.3 }, { tr: [0, 1.5, 0], sc: 0.6, a: 3, ax: [0, 1, 0] }, 14, 18, 0, 0) } lcPart(p, 'minecraft:happy_villager', p.x, p.y + 1, p.z, 1.5, 0.5, 1.5, 0, 20) } })
 
 // ═══════════════════════════════ ПОДКЛАССЫ ════════════════════════════════════════════════════
 // ── 1. Латунщик ──
@@ -361,7 +361,7 @@ lcSub('piston_fist', { cls: 'brass', res: 'Импульс',
   hit: (c) => { if (LC.inner) return; let ph = LC.tick % 20, inBeat = ph >= 16 || ph <= 3
     if (!lcEmptyHand(c.p) && !lcHeld(c.p, ['knuckle', 'gauntlet', 'fist'])) { c.e.setDamage(c.e.damage * 0.4); return }
     if (inBeat) { c.e.setDamage(c.e.damage * (lcHas(c.p, 'k') ? 4 : 3) + 2); lcAway(c.p, c.t, 1.2, 0.35); lcBeam(c.p, 'minecraft:piston_head', lcEye(c.p), lcMid(c.t), 0.5, 4); lcSnd(c.p, 'minecraft:block.piston.extend', 1, 0.8); c.s.r = lcClamp(c.s.r + 20, 0, 100)
-      if (lcHas(c.p, 2) && c.s.r >= 100) { c.s.r = 0; lcEnemies(c.p, c.t.x, c.t.y, c.t.z, 3).forEach(e => { lcHurt(c.p, e, 6); lcAway(c.t, e, 1, 0.4) }); lcPart(c.p, 'minecraft:explosion', c.t.x, c.t.y + 1, c.t.z, 0, 0, 0, 0, 1) } }
+      if (lcHas(c.p, 2) && c.s.r >= 100) { c.s.r = 0; lcEnemies(c.p, c.t.x, c.t.y, c.t.z, 3).forEach(e => { lcHurt(c.p, e, 6); lcAway(c.t, e, 1, 0.4) }); lcDisc(c.p, 'minecraft:smooth_stone', c.t.x, c.t.y, c.t.z, 3, 5); lcPart(c.p, 'minecraft:explosion', c.t.x, c.t.y + 1, c.t.z, 0, 0, 0, 0, 1) } }
     else { c.s.z = Math.max(0, c.s.z - 5); c.s.r = Math.max(0, c.s.r - 10) } },
   a1: (p, s) => { if (s.z < 15) return lcMsg(p, '§7Нужно 15 завода'); s.z -= 15; let L = p.lookAngle; lcPush(p, L.x() * 2.2, 0.25, L.z() * 2.2); lcSnd(p, 'minecraft:block.piston.extend', 1, 1.3)
     if (lcHas(p, 1)) lcFx(p, p, 'minecraft:resistance', 2, 1) } })
@@ -383,7 +383,7 @@ lcSub('thunder_tech', { cls: 'aether', res: 'Цепь',
     for (let i = 0; i < jumps; i++) {
       let nxt = null
       lcEnemies(c.p, from.x, from.y, from.z, lcHas(c.p, 1) ? 9 : 6).forEach(e => { if (!nxt && hit.indexOf(String(e.uuid)) < 0 && (lcConductor(e) || rods.some(r => Math.hypot(r.x - e.x, r.z - e.z) < 8))) nxt = e })
-      if (!nxt) break; lcLine(c.p, 'minecraft:electric_spark', lcMid(from), lcMid(nxt), 10); lcHurt(c.p, nxt, dmg, 'minecraft:lightning_bolt'); hit.push(String(nxt.uuid)); from = nxt
+      if (!nxt) break; lcLine(c.p, 'minecraft:electric_spark', lcMid(from), lcMid(nxt), 10); lcHurt(c.p, nxt, dmg, 'minecraft:lightning_bolt'); lcBeam(c.p, 'minecraft:yellow_stained_glass', lcMid(from), lcMid(nxt), 0.07, 5); hit.push(String(nxt.uuid)); from = nxt
     }
     rods.forEach(r => { if (Math.hypot(r.x - c.t.x, r.z - c.t.z) < 10) lcLine(c.p, 'minecraft:electric_spark', { x: r.x, y: r.y + 1, z: r.z }, lcMid(c.t), 10) }) },
   a1: (p, s) => { let pos = lcLookPos(p, 24); if (!pos.hit) return lcMsg(p, '§7Некуда воткнуть'); if (!lcCd(p, 'rod', 40)) return
@@ -399,7 +399,7 @@ lcSub('turreteer', { cls: 'aether', res: 'Турели',
 lcSub('aether_knight', { cls: 'aether', res: 'Клинок',
   hurt: (c) => { let m = lcMana(c.p), absorb = Math.min(c.e.damage * (lcHas(c.p, 1) ? 0.6 : 0.45), m / 4); if (absorb > 0) { lcSetMana(c.p, m - absorb * 4); c.e.setDamage(c.e.damage - absorb) } },
   hit: (c) => { if (LC.inner) return; if (c.s.r >= 100) { c.s.r = 0; let dmg = 8 + (lcHas(c.p, 'k') ? 8 : 0)
-      lcEnemies(c.p, c.t.x, c.t.y, c.t.z, 3).forEach(e => lcHurt(c.p, e, dmg, 'minecraft:magic')); lcPart(c.p, 'minecraft:enchanted_hit', c.t.x, c.t.y + 1, c.t.z, 1, 1, 1, 0.3, 60); lcSnd(c.p, 'minecraft:entity.evoker.cast_spell', 1, 1.2) }
+      lcEnemies(c.p, c.t.x, c.t.y, c.t.z, 3).forEach(e => lcHurt(c.p, e, dmg, 'minecraft:magic')); lcDisp(c.p, 'item', String(c.p.mainHandItem.id) == 'minecraft:air' ? 'minecraft:diamond_sword' : String(c.p.mainHandItem.id), c.t.x, c.t.y + 5, c.t.z, { sc: 3, a: 0.8, ax: [0, 0, 1] }, { tr: [0, -4, 0], sc: 3, a: 0.8, ax: [0, 0, 1] }, 4, 12, c.p.yaw, 0); lcPart(c.p, 'minecraft:enchanted_hit', c.t.x, c.t.y + 1, c.t.z, 1, 1, 1, 0.3, 60); lcSnd(c.p, 'minecraft:entity.evoker.cast_spell', 1, 1.2) }
     else c.s.r = lcClamp(c.s.r + (lcHas(c.p, 2) ? 34 : 25), 0, 100) },
   mana: (p, s, e) => { if (lcInCombat(p) && e.newMana > e.oldMana) e.setNewMana(e.oldMana) } })
 
@@ -455,13 +455,14 @@ lcSub('sniper', { cls: 'gunner', res: 'Дыхание',
     lcEnemies(p, p.x, p.y, p.z, 48).forEach(e => { lcFx(p, e, 'minecraft:slowness', 4, 3); lcFx(p, e, 'minecraft:glowing', 4, 0) }); lcFx(p, p, 'minecraft:night_vision', 4, 0); lcSnd(p, 'minecraft:entity.player.breath', 1, 0.5) },
   hit: (c) => { let d = lcDist(c.p, c.t), ranged = String(c.e.source.type().msgId()).indexOf('arrow') >= 0 || d > 6
     if (d < 6) c.e.setDamage(c.e.damage * 0.5)
-    else if (c.s.breath > LC.tick && ranged) { c.e.setDamage(c.e.damage * 2.5); if (lcHas(c.p, 2)) lcEnemies(c.p, c.t.x, c.t.y, c.t.z, 2.5).forEach(e => { if (e != c.t) lcHurt(c.p, e, c.e.damage * 0.5) }) }
+    else if (c.s.breath > LC.tick && ranged) { c.e.setDamage(c.e.damage * 2.5); lcBeam(c.p, 'minecraft:white_stained_glass', lcEye(c.p), lcMid(c.t), 0.05, 6); if (lcHas(c.p, 2)) lcEnemies(c.p, c.t.x, c.t.y, c.t.z, 2.5).forEach(e => { if (e != c.t) lcHurt(c.p, e, c.e.damage * 0.5) }) }
     else if (ranged) c.e.setDamage(c.e.damage * (1 + Math.min(0.6, d / 80))) } })
 lcSub('bastion', { cls: 'gunner', res: 'Окоп',
   tick: (p, s, t) => { let still = p.isCrouching() && Math.abs(p.motionX) + Math.abs(p.motionZ) < 0.02
     s.dug = still ? (s.dug || 0) + 1 : 0; s.r = Math.min(100, s.dug * 10)
     if (s.dug >= 4 && t % 10 == 0) { lcFx(p, p, 'minecraft:resistance', 1, lcHas(p, 'k') ? 3 : 2); lcFx(p, p, 'minecraft:slowness', 1, 5)
-      if (t % 20 == 0) { let e = lcEnemies(p, p.x, p.y, p.z, lcHas(p, 1) ? 20 : 14)[0]; if (e) { lcLine(p, 'minecraft:flame', lcEye(p), lcMid(e), 12); lcHurt(p, e, lcHas(p, 2) ? 7 : 5, 'minecraft:explosion'); lcSnd(p, 'minecraft:entity.firework_rocket.blast', 0.8, 0.6) } } } },
+      if (t % 20 == 0) { if (!s.bags) { s.bags = true; lcRing3D(p, 'minecraft:mud_bricks', p.x, p.y, p.z, 1.3, 8, 0.8, 60); p.server.scheduleInTicks(60, () => s.bags = false) }
+      let e = lcEnemies(p, p.x, p.y, p.z, lcHas(p, 1) ? 20 : 14)[0]; if (e) { lcFly(p, 'minecraft:fire_charge', lcEye(p), lcMid(e), 5, 0.6, 4); lcHurt(p, e, lcHas(p, 2) ? 7 : 5, 'minecraft:explosion'); lcSnd(p, 'minecraft:entity.firework_rocket.blast', 0.8, 0.6) } } } },
   hurt: (c) => { if (!(c.s.dug >= 4)) c.e.setDamage(c.e.damage * 1.15) } })
 
 // ── 5. Зашиватель ──
@@ -484,7 +485,7 @@ lcSub('distorted', { cls: 'seamer', res: 'Двойник',
   hit: (c) => { if (LC.inner) return; let src = String(c.e.source.type().msgId()); if (src.indexOf('magic') < 0 && src.indexOf('irons') < 0 && src.indexOf('spell') < 0 && src.indexOf('indirect') < 0) return
     let dose = c.p.persistentData.getInt('rift_dose'); c.e.setDamage(c.e.damage * (1 + Math.min(0.6, dose * 0.02)))
     let echo = c.e.damage * (lcHas(c.p, 'k') ? 0.8 : 0.6), t = c.t, p = c.p
-    p.server.scheduleInTicks(20, () => { try { let L = p.lookAngle; lcPart(p, 'minecraft:reverse_portal', p.x - L.z() * 1.5, p.y + 1, p.z + L.x() * 1.5, 0.3, 0.8, 0.3, 0.02, 30); lcLine(p, 'minecraft:witch', { x: p.x - L.z() * 1.5, y: p.y + 1.5, z: p.z + L.x() * 1.5 }, lcMid(t), 10); lcHurt(p, t, echo, 'minecraft:magic') } catch (x) { } }) },
+    p.server.scheduleInTicks(20, () => { try { let L0 = p.lookAngle; lcDisp(p, 'block', 'minecraft:purple_stained_glass', p.x - L0.z() * 1.5, p.y, p.z + L0.x() * 1.5, { tr: [-0.3, 0, -0.15], sc: [0.6, 0.2, 0.3] }, { tr: [-0.3, 0, -0.15], sc: [0.6, 1.8, 0.3] }, 3, 14, p.yaw, 0); lcFly(p, 'minecraft:echo_shard', { x: p.x - L0.z() * 1.5, y: p.y + 1.4, z: p.z + L0.x() * 1.5 }, lcMid(t), 5, 0.6, 4); let L = p.lookAngle; lcPart(p, 'minecraft:reverse_portal', p.x - L.z() * 1.5, p.y + 1, p.z + L.x() * 1.5, 0.3, 0.8, 0.3, 0.02, 30); lcLine(p, 'minecraft:witch', { x: p.x - L.z() * 1.5, y: p.y + 1.5, z: p.z + L.x() * 1.5 }, lcMid(t), 10); lcHurt(p, t, echo, 'minecraft:magic') } catch (x) { } }) },
   cast: (p, s, e) => { let d = p.persistentData.getInt('rift_dose'); if (d > 0) p.persistentData.putInt('rift_dose', d - 1); if (lcHas(p, 1)) lcSetMana(p, lcMana(p) + e.manaCost * 0.2) } })
 
 // ── 6. Жнец ──
@@ -573,15 +574,15 @@ lcSub('necromancer', { cls: 'blood', res: 'Слуги',
     t.persistentData.putString('lc_curse', String(p.uuid)); t.persistentData.putLong('lc_curse_t', LC.tick + 300); lcFx(p, t, 'minecraft:glowing', 15, 0); lcCrown(p, t, 'minecraft:skeleton_skull', 300, 0.6); lcPart(p, 'minecraft:soul', t.x, t.y + 1, t.z, 0.3, 0.6, 0.3, 0.02, 15); lcSnd(p, 'minecraft:entity.zombie_villager.cure', 0.6, 0.5) },
   kill: (p, s, v) => { if (String(v.persistentData.getString('lc_curse')) != String(p.uuid) || v.persistentData.getLong('lc_curse_t') < LC.tick) return
     if (lcMinions(p).length >= (lcHas(p, 'k') ? 6 : lcHas(p, 1) ? 5 : 4)) return; if (lcIsBoss(v)) return
-    lcSummon(p, String(v.type), v.x, v.y, v.z, lcHas(p, 2) ? 1200 : 600, 'Health:' + Math.max(6, lcMaxHp(v) / 2).toFixed(0) + 'f'); lcPart(p, 'minecraft:soul', v.x, v.y + 1, v.z, 0.3, 0.6, 0.3, 0.05, 30) },
+    lcDisc(p, 'minecraft:soul_soil', v.x, v.y, v.z, 1.2, 6, 30); lcPillar(p, 'minecraft:green_stained_glass', v.x, v.y, v.z, 0.9, 2.2, 8, 14); lcSummon(p, String(v.type), v.x, v.y, v.z, lcHas(p, 2) ? 1200 : 600, 'Health:' + Math.max(6, lcMaxHp(v) / 2).toFixed(0) + 'f'); lcPart(p, 'minecraft:soul', v.x, v.y + 1, v.z, 0.3, 0.6, 0.3, 0.05, 30) },
   tick: (p, s, t) => { if (t % 100 == 0) { let n = lcMinions(p).length; if (n) { LC.inner = true; lcCmd(p.server, `damage ${p.uuid} ${(n * 0.5).toFixed(1)} minecraft:magic`); LC.inner = false } } } })
 
 // ── 9. Алхимик ──
 function lcReact(p, a, b) {
   let kinds = [a.d.kind, b.d.kind].sort().join(''), x = (a.x + b.x) / 2, y = (a.y + b.y) / 2, z = (a.z + b.z) / 2, pow = lcHas(p, 'k') ? 1.5 : 1
-  if (kinds == '01') { lcEnemies(p, x, y, z, 4).forEach(e => { lcHurt(p, e, 9 * pow, 'minecraft:magic'); lcFx(p, e, 'minecraft:slowness', 4, 2) }); lcPart(p, 'minecraft:end_rod', x, y + 1, z, 2, 1, 2, 0.2, 80); lcMsg(p, '§dРеакция: кристальный взрыв') }
-  if (kinds == '02') { lcZone(p, 'acid', x, y, z, 160, { r: 4 }); lcMsg(p, '§aРеакция: кислотное облако') }
-  if (kinds == '12') { lcEnemies(p, x, y, z, 4.5).forEach(e => { lcFx(p, e, 'minecraft:slowness', 6, 4); lcFx(p, e, 'minecraft:mining_fatigue', 6, 2); lcHurt(p, e, 4 * pow, 'minecraft:freeze') }); lcPart(p, 'minecraft:snowflake', x, y + 1, z, 2, 1, 2, 0.05, 100); lcMsg(p, '§bРеакция: стылая ртуть') }
+  if (kinds == '01') { lcBurst(p, 'minecraft:amethyst_block', x, y + 1, z, 5, 5); lcEnemies(p, x, y, z, 4).forEach(e => { lcHurt(p, e, 9 * pow, 'minecraft:magic'); lcFx(p, e, 'minecraft:slowness', 4, 2) }); lcPart(p, 'minecraft:end_rod', x, y + 1, z, 2, 1, 2, 0.2, 80); lcMsg(p, '§dРеакция: кристальный взрыв') }
+  if (kinds == '02') { lcDisc(p, 'minecraft:lime_stained_glass', x, y, z, 4, 10, 160); lcZone(p, 'acid', x, y, z, 160, { r: 4 }); lcMsg(p, '§aРеакция: кислотное облако') }
+  if (kinds == '12') { lcBurst(p, 'minecraft:packed_ice', x, y + 1, z, 5, 6); lcEnemies(p, x, y, z, 4.5).forEach(e => { lcFx(p, e, 'minecraft:slowness', 6, 4); lcFx(p, e, 'minecraft:mining_fatigue', 6, 2); lcHurt(p, e, 4 * pow, 'minecraft:freeze') }); lcPart(p, 'minecraft:snowflake', x, y + 1, z, 2, 1, 2, 0.05, 100); lcMsg(p, '§bРеакция: стылая ртуть') }
   lcAt(p, `playsound minecraft:block.amethyst_block.break player @a[distance=..32] ${x.toFixed(1)} ${y.toFixed(1)} ${z.toFixed(1)} 2 0.6`)
 }
 lcSub('grenadier', { cls: 'alchemist', res: 'Бомбы',
@@ -629,7 +630,7 @@ lcSub('hacker', { cls: 'coder', res: 'Нагрев',
 lcSub('grove_warden', { cls: 'druid', res: 'Корни',
   tick: (p, s, t) => { if (t % 10 != 0) return; let still = Math.abs(p.motionX) + Math.abs(p.motionZ) < 0.01; s.r = still ? lcClamp(s.r + (lcHas(p, 1) ? 8 : 5), 0, 100) : Math.max(0, s.r - 20)
     if (s.r >= 30) lcFx(p, p, 'minecraft:resistance', 1, s.r >= 70 ? (lcHas(p, 'k') ? 2 : 1) : 0); if (s.r >= 50) lcFx(p, p, 'minecraft:regeneration', 1, 0)
-    if (s.r >= 60 && t % 20 == 0) lcEnemies(p, p.x, p.y, p.z, lcHas(p, 2) ? 5 : 3.5).forEach(e => { lcFx(p, e, 'minecraft:slowness', 2, 3); lcPart(p, 'minecraft:composter', e.x, e.y + 0.3, e.z, 0.3, 0.1, 0.3, 0, 6) }) },
+    if (s.r >= 60 && t % 20 == 0) lcEnemies(p, p.x, p.y, p.z, lcHas(p, 2) ? 5 : 3.5).forEach(e => { if (!e.persistentData.getBoolean('lc_rooted')) { e.persistentData.putBoolean('lc_rooted', true); lcPillar(p, 'minecraft:mangrove_roots', e.x, e.y - 0.2, e.z, e.bbWidth + 0.4, 1.1, 6, 40); p.server.scheduleInTicks(40, () => e.persistentData.putBoolean('lc_rooted', false)) } lcFx(p, e, 'minecraft:slowness', 2, 3); lcPart(p, 'minecraft:composter', e.x, e.y + 0.3, e.z, 0.3, 0.1, 0.3, 0, 6) }) },
   oath: (p, s) => { lcFx(p, p, 'minecraft:slowness', 2, 0) } })
 const LC_FLOWERS = [['minecraft:poppy', 'minecraft:regeneration', 'лечение'], ['minecraft:dandelion', 'minecraft:absorption', 'щит'], ['minecraft:blue_orchid', 'minecraft:speed', 'скорость'], ['minecraft:cornflower', 'minecraft:resistance', 'стойкость']]
 lcSub('nature_healer', { cls: 'druid', res: 'Сад',
@@ -644,7 +645,7 @@ lcSub('nature_storm', { cls: 'druid', res: 'Споры',
 function lcSporeBurst(server, v) {
   let o = String(v.persistentData.getString('lc_spore')); if (!o) return; let p = lcPlayers(server).find(q => String(q.uuid) == o); if (!p) return
   lcPart(p, 'minecraft:spore_blossom_air', v.x, v.y + 1, v.z, 1.5, 1, 1.5, 0, 60); lcAt(p, `playsound minecraft:block.big_dripleaf.tilt_down player @a[distance=..24] ${v.x.toFixed(1)} ${v.y.toFixed(1)} ${v.z.toFixed(1)} 1 0.5`)
-  lcEnemies(p, v.x, v.y, v.z, lcHas(p, 2) ? 5 : 4).forEach(e => { if (e == v) return; e.persistentData.putString('lc_spore', o); lcFx(p, e, 'minecraft:poison', 6, lcHas(p, 'k') ? 1 : 0); lcHurt(p, e, 4, 'minecraft:magic') })
+  lcBurst(p, 'minecraft:moss_block', v.x, v.y + 1, v.z, 2.5, 5); lcEnemies(p, v.x, v.y, v.z, lcHas(p, 2) ? 5 : 4).forEach(e => { if (e == v) return; lcFly(p, 'minecraft:spore_blossom', lcMid(v), lcMid(e), 6, 0.6, 3); e.persistentData.putString('lc_spore', o); lcFx(p, e, 'minecraft:poison', 6, lcHas(p, 'k') ? 1 : 0); lcHurt(p, e, 4, 'minecraft:magic') })
 }
 
 // ── 12. Укротитель ──
@@ -708,7 +709,7 @@ lcSub('blessed', { cls: 'elder', res: 'Молитва',
   hud: (p, s) => `§eМолятся за тебя: ${lcVillagers(p, 48).length}`,
   a1: (p, s) => { if (!lcCd(p, 'pray', lcHas(p, 1) ? 200 : 300)) return; let v = lcVillagers(p, 48).length, amt = Math.min(lcHas(p, 'k') ? 14 : 10, 2 + v / 3)
     lcLiving(p.level, p.x, p.y, p.z, 10).forEach(e => { if (lcIsFriend(p, e)) { e.heal(amt); lcPart(p, 'minecraft:end_rod', e.x, e.y + 1, e.z, 0.3, 0.6, 0.3, 0.02, 8) } else { let und = false; try { und = e.isInvertedHealAndHarm() } catch (x) { } lcHurt(p, e, amt * (und ? 1.5 : 0.7), 'minecraft:magic') } })
-    lcDisp(p, 'block', 'minecraft:bell', p.x, p.y + 3, p.z, { tr: [-0.5, 0, -0.5], sc: 1 }, { tr: [-0.5, 0, -0.5], sc: 1, a: 0.5, ax: [1, 0, 0] }, 10, 30); lcRing3D(p, 'minecraft:yellow_stained_glass', p.x, p.y, p.z, 10, 24, 0.5, 30); lcSnd(p, 'minecraft:block.bell.resonate', 1, 1.2) },
+    lcDisp(p, 'block', 'minecraft:bell', p.x, p.y + 3, p.z, { tr: [-0.5, 0, -0.5], sc: 1 }, { tr: [-0.5, 0, -0.5], sc: 1, a: 0.5, ax: [1, 0, 0] }, 10, 30); lcSnd(p, 'minecraft:block.bell.resonate', 1, 1.2) },
   hit: (c) => { let ty = String(c.t.type); if (lcIsFriend(c.p, c.t) && !c.t.isPlayer()) { c.e.setDamage(0); lcFx(c.p, c.p, 'minecraft:weakness', 10, 1); lcMsg(c.p, '§eБлагословлённый не бьёт мирных') } } })
 lcSub('warlord', { cls: 'elder', res: 'Набат',
   a1: (p, s) => { let vs = lcVillagers(p, 32); if (!vs.length) return lcMsg(p, '§7Без деревни набат молчит'); if (!lcCd(p, 'alarm', lcHas(p, 1) ? 900 : 1500)) return
@@ -720,7 +721,7 @@ lcSub('warlord', { cls: 'elder', res: 'Набат',
 lcSub('slayer', { cls: 'hunter', res: 'Изучение',
   hit: (c) => { if (LC.inner) return; if (lcMaxHp(c.t) < 40) { c.e.setDamage(c.e.damage * 0.7); return } if (lcMaxHp(c.t) < 60) return
     let n = (c.t.persistentData.getInt('lc_study') || 0) + 1; c.t.persistentData.putInt('lc_study', n); let every = lcHas(c.p, 1) ? 3 : 4
-    if (n % every == 0) { c.e.setDamage(c.e.damage * (lcHas(c.p, 'k') ? 3.2 : 2.5)); lcPart(c.p, 'minecraft:flash', c.t.x, c.t.y + c.t.bbHeight * 0.7, c.t.z, 0, 0, 0, 0, 1); lcSnd(c.p, 'minecraft:entity.player.attack.crit', 1.5, 0.6) }
+    if (n % every == 0) { c.e.setDamage(c.e.damage * (lcHas(c.p, 'k') ? 3.2 : 2.5)); lcDisp(c.p, 'item', 'minecraft:netherite_axe', c.t.x, c.t.y + c.t.bbHeight + 1.5, c.t.z, { sc: 2.2, a: 1.2, ax: [0, 0, 1] }, { tr: [0, -1.5, 0], sc: 2.2, a: -1.2, ax: [0, 0, 1] }, 3, 10, c.p.yaw + 90, 0); lcPart(c.p, 'minecraft:flash', c.t.x, c.t.y + c.t.bbHeight * 0.7, c.t.z, 0, 0, 0, 0, 1); lcSnd(c.p, 'minecraft:entity.player.attack.crit', 1.5, 0.6) }
     else if (n % every == every - 1) lcPart(c.p, 'minecraft:glow', c.t.x, c.t.y + c.t.bbHeight * 0.7, c.t.z, 0.3, 0.3, 0.3, 0, 12) } })
 lcSub('trapper', { cls: 'hunter', res: 'Капканы',
   hud: (p, s) => `§6Капканов: ${LC.zones.filter(z => z.type == 'trap' && z.owner == String(p.uuid) && z.until > LC.tick).length}`,
@@ -757,7 +758,7 @@ lcSub('irradiator', { cls: 'atom', res: 'Облучение',
       lcEnemies(p, x, y, z, 1.4).forEach(e => { if (!e.persistentData.getLong('lc_irr')) lcHurt(p, e, lcHas(p, 'k') ? 9 : 6, 'minecraft:magic'); e.persistentData.putLong('lc_irr', LC.tick + 200); e.persistentData.putString('lc_irr_o', String(p.uuid)) }) }
     lcSnd(p, 'minecraft:block.beacon.ambient', 2, 2); let haz = String(p.getItemBySlot('chest').id).indexOf('hazmat') >= 0 || String(p.getItemBySlot('chest').id).indexOf('meka') >= 0; if (!haz) lcFx(p, p, 'minecraft:poison', 3, 0) } })
 lcSub('plasma', { cls: 'atom', res: 'Батареи',
-  hit: (c) => { if (LC.inner) return; let got = lcEnergy(c.p, lcHas(c.p, 1) ? 3000 : 5000); if (got > 0) { c.e.setDamage(c.e.damage + (lcHas(c.p, 'k') ? 9 : 6)); lcPart(c.p, 'minecraft:electric_spark', c.t.x, c.t.y + 1, c.t.z, 0.4, 0.6, 0.4, 0.2, 20) } else c.e.setDamage(c.e.damage * 0.6) },
+  hit: (c) => { if (LC.inner) return; let got = lcEnergy(c.p, lcHas(c.p, 1) ? 3000 : 5000); if (got > 0) { c.e.setDamage(c.e.damage + (lcHas(c.p, 'k') ? 9 : 6)); lcShell(c.p, 'minecraft:light_blue_stained_glass', c.t, true, 5); lcPart(c.p, 'minecraft:electric_spark', c.t.x, c.t.y + 1, c.t.z, 0.4, 0.6, 0.4, 0.2, 20) } else c.e.setDamage(c.e.damage * 0.6) },
   a1: (p, s) => { if (!lcCd(p, 'overload', lcHas(p, 2) ? 200 : 300)) return; let got = lcEnergy(p, 100000); if (got < 50000) return lcMsg(p, '§7Батареи пусты (нужно 100 kFE)')
     lcBurst(p, 'minecraft:light_blue_stained_glass', p.x, p.y + 1, p.z, 10, 5); lcEnemies(p, p.x, p.y, p.z, 5).forEach(e => { lcHurt(p, e, 12 * got / 100000, 'minecraft:lightning_bolt'); lcLine(p, 'minecraft:electric_spark', lcMid(p), lcMid(e), 8) }); lcSnd(p, 'minecraft:entity.lightning_bolt.thunder', 1, 1.6) } })
 
@@ -766,13 +767,13 @@ lcSub('fire_smith', { cls: 'smith', res: 'Накал',
   a1: (p, s) => { if (!lcCd(p, 'temper', lcHas(p, 1) ? 400 : 600)) return; let until = LC.tick + 600; lcAllies(p, 6, true).forEach(a => { let as = lcS(a); as.fireEdge = until; lcPart(p, 'minecraft:flame', a.x, a.y + 1, a.z, 0.3, 0.5, 0.3, 0.02, 20) })
     lcAllies(p, 6, true).forEach(a => lcCrown(p, a, 'minecraft:blaze_powder', 600, 0.4)); lcSnd(p, 'minecraft:item.firecharge.use', 1, 0.8); lcMsg(p, '§6Огненная заточка: 30 с') },
   hit: (c) => { if (LC.inner) return; c.s.r = lcClamp(c.s.r + (lcHas(c.p, 2) ? 12 : 8), 0, 100)
-    if (c.s.r >= 100) { c.s.r = 0; c.e.setDamage(c.e.damage * (lcHas(c.p, 'k') ? 4 : 3)); lcPart(c.p, 'minecraft:cloud', c.t.x, c.t.y + 1, c.t.z, 0.6, 0.6, 0.6, 0.15, 60); lcSnd(c.p, 'minecraft:block.fire.extinguish', 1.5, 0.8); lcMsg(c.p, '§6Закалка!') } },
+    if (c.s.r >= 100) { c.s.r = 0; c.e.setDamage(c.e.damage * (lcHas(c.p, 'k') ? 4 : 3)); lcShell(c.p, 'minecraft:magma_block', c.t, true, 6); lcPart(c.p, 'minecraft:cloud', c.t.x, c.t.y + 1, c.t.z, 0.6, 0.6, 0.6, 0.15, 60); lcSnd(c.p, 'minecraft:block.fire.extinguish', 1.5, 0.8); lcMsg(c.p, '§6Закалка!') } },
   pre: (p, s, e) => { if (String(e.schoolType).indexOf('ice') >= 0) { lcMsg(p, '§6Лёд не даётся огненному ковалю'); return true } } })
 lcSub('armorer', { cls: 'smith', res: 'Наковальня',
   a1: (p, s) => { if (!lcCd(p, 'fix', lcHas(p, 1) ? 200 : 300)) return; if (!lcTake(p, ['minecraft:iron_ingot', '~ingot'], 1)) return lcMsg(p, '§7Нужен слиток')
     lcCrown(p, p, 'minecraft:anvil', 30, 0.8); lcAllies(p, 6, true).forEach(a => { ['head', 'chest', 'legs', 'feet', 'offhand'].forEach(sl => { try { let it = a.getItemBySlot(sl); if (!it.empty && it.isDamaged()) it.setDamageValue(Math.max(0, it.damageValue - Math.ceil(it.maxDamage * (lcHas(p, 'k') ? 0.2 : 0.12)))) } catch (x) { } }) })
     lcSnd(p, 'minecraft:block.anvil.use', 1, 1) },
-  hurt: (c) => { try { if (c.p.isBlocking()) { let src = c.e.source.actual; if (src && src.isLiving()) { LC.inner = true; lcCmd(c.p.server, `damage ${src.uuid} ${(c.e.damage * (lcHas(c.p, 2) ? 0.5 : 0.3)).toFixed(1)} minecraft:thorns by ${c.p.uuid}`); LC.inner = false } } } catch (x) { } },
+  hurt: (c) => { try { if (c.p.isBlocking()) { let src = c.e.source.actual; if (src && src.isLiving()) { LC.inner = true; lcCmd(c.p.server, `damage ${src.uuid} ${(c.e.damage * (lcHas(c.p, 2) ? 0.5 : 0.3)).toFixed(1)} minecraft:thorns by ${c.p.uuid}`); lcFly(c.p, 'minecraft:shield', lcMid(c.p), lcMid(src), 4, 0.8, 0); LC.inner = false } } } catch (x) { } },
   oath: (p, s) => { lcFx(p, p, 'minecraft:slowness', 2, 0) } })
 const LC_RUNES = ['§cогонь', '§bлёд', '§eмолния', '§5пустота']
 lcSub('rune_smith', { cls: 'smith', res: 'Руна',
@@ -806,7 +807,7 @@ lcSub('spice_master', { cls: 'cook', res: 'Рецепт',
     if (spice && !(lcHas(p, 2) && Math.random() < 0.5)) off.shrink(1)
     let partId = ['minecraft:flame', 'minecraft:snowflake', 'minecraft:splash'][base], dmgType = ['minecraft:on_fire', 'minecraft:freeze', 'minecraft:drown'][base], dmg = 6 * pow
     let apply = (e, k) => { lcHurt(p, e, dmg * (k || 1), dmgType); if (base == 0) lcFire(e, 3); if (base == 1 || spice == 'mint') lcFx(p, e, 'minecraft:slowness', 3, spice == 'mint' ? 4 : 1); if (base == 2) lcAway(p, e, 0.8, 0.2) }
-    if (spice == 'salt') { lcZone(p, 'saltwall', p.x + p.lookAngle.x() * 2.5, p.y, p.z + p.lookAngle.z() * 2.5, 160, { base: base }); lcRing3D(p, 'minecraft:white_stained_glass', p.x, p.y, p.z, 2.5, 12, 2.2, 160); lcMsg(p, '§fСоль: барьер'); return }
+    if (spice == 'salt') { lcZone(p, 'saltwall', p.x + p.lookAngle.x() * 2.5, p.y, p.z + p.lookAngle.z() * 2.5, 160, { base: base }); lcRing3D(p, 'minecraft:quartz_block', p.x, p.y, p.z, 2.5, 12, 1.6, 160); lcMsg(p, '§fСоль: барьер'); return }
     let t = spice == 'sugar' ? (lcLook(p, 32, 0.6) || lcEnemies(p, p.x, p.y, p.z, 20)[0]) : null
     let L = p.lookAngle, e0 = lcEye(p), hitE = t
     if (!hitE) for (let i = 1; i <= 22 && !hitE; i++) { let x = e0.x + L.x() * i, y = e0.y + L.y() * i, z = e0.z + L.z() * i; lcPart(p, partId, x, y, z, 0.1, 0.1, 0.1, 0, 2); hitE = lcEnemies(p, x, y, z, 1.3)[0] || null }
@@ -837,6 +838,91 @@ lcSub('knife_master', { cls: 'cook', res: 'Ножи',
     lcSnd(p, 'minecraft:item.trident.throw', 1, 1.6); if (lcHas(p, 2)) lcFx(p, p, 'minecraft:speed', 2, 1) },
   hit: (c) => { if (!LC.inner && !lcHeld(c.p, ['knife', 'cleaver']) && !lcEmptyHand(c.p)) c.e.setDamage(c.e.damage * 0.5) },
   oath: (p, s) => { if (lcArmor(p) > 8) lcFx(p, p, 'minecraft:slowness', 2, 1) } })
+
+
+// ═══════════════════════════════ ВИЗУАЛ УМЕНИЙ ════════════════════════════════════════════════
+// Своя 3D-анимация у каждого умения. Срабатывает, только если умение действительно применилось
+// (изменились перезарядка, ресурс или режим) — см. lcFire ниже.
+function lcSpinUp(p, item, x, y, z, sc, life, turns) {  // предмет вырастает и крутится вокруг вертикали
+  let tag = lcDisp(p, 'item', item, x, y, z, { sc: 0.1 }, { sc: sc, a: 3.0, ax: [0, 1, 0] }, 8, life, 0, 0)
+  for (let i = 1; i < (turns || 2); i++) p.server.scheduleInTicks(2 + 8 * i, () => lcCmd(p.server, `data merge entity @e[tag=${tag},limit=1] {start_interpolation:0,interpolation_duration:8,${lcTf({ sc: sc, a: (i % 2 ? 6.2 : 3.0), ax: [0, 1, 0] })}}`))
+  return tag
+}
+function lcDisc(p, block, x, y, z, r, ticks, life) {     // плоский диск растёт по земле
+  lcDisp(p, 'block', block, x, y + 0.02, z, { tr: [-0.2, 0, -0.2], sc: [0.4, 0.06, 0.4] }, { tr: [-r, 0, -r], sc: [r * 2, 0.06, r * 2] }, ticks, life || ticks + 6)
+}
+function lcPillar(p, block, x, y, z, w, h, ticks, life) { // столб вырастает из земли
+  lcDisp(p, 'block', block, x, y, z, { tr: [-w / 2, 0, -w / 2], sc: [w, 0.05, w] }, { tr: [-w / 2, 0, -w / 2], sc: [w, h, w] }, ticks, life)
+}
+function lcShell(p, block, e, grow, life) {               // оболочка вокруг тела: сжимается внутрь (grow=false) или раздувается
+  let w = e.bbWidth + 0.6, h = e.bbHeight + 0.4, a = grow ? 0.4 : 2.2, b = grow ? 2.2 : 1
+  lcDisp(p, 'block', block, e.x, e.y, e.z, { tr: [-w * a / 2, -0.2, -w * a / 2], sc: [w * a, h * (grow ? 0.5 : 1.3), w * a] }, { tr: [-w * b / 2, -0.2, -w * b / 2], sc: [w * b, h, w * b] }, 6, life)
+}
+const LC_VFX = {
+  // сердца классов (Shift+ПКМ)
+  'brass:a2': p => lcSpinUp(p, 'create:cogwheel', p.x, p.y + 2.3, p.z, 1.2, 30, 3),
+  'gunner:a2': p => { let t = lcLook(p, 64, 0.97); if (t) lcCrown(p, t, 'minecraft:target', 300, 0.6) },
+  'alchemist:a2': (p, s) => lcSpinUp(p, ['minecraft:blaze_powder', 'minecraft:sugar', 'minecraft:quartz'][s.mode % 3], p.x, p.y + 2.3, p.z, 0.8, 30, 2),
+  'coder:a2': (p, s) => { let h = s.hist[0]; if (h) { lcPillar(p, 'minecraft:cyan_stained_glass', h.x, h.y, h.z, 0.8, 2, 6, 14); lcBeam(p, 'minecraft:cyan_stained_glass', lcMid(p), { x: h.x, y: h.y + 1, z: h.z }, 0.1, 10) } },
+  'smith:a2': p => lcDisp(p, 'block', 'minecraft:smithing_table', p.x + p.lookAngle.x(), p.y + 1.2, p.z + p.lookAngle.z(), { tr: [-0.3, 0.6, -0.3], sc: 0.6 }, { tr: [-0.3, 0, -0.3], sc: 0.6, a: 0.4, ax: [1, 0, 0] }, 3, 16),
+  // 1 Латунщик
+  'steam_golem:a1': p => { lcDisp(p, 'item', 'create:steam_engine', p.x, p.y + 2.4, p.z, { sc: 0.5 }, { sc: 1.6, a: 3.0, ax: [0, 1, 0] }, 6, 16, 0, 0); lcRing3D(p, 'minecraft:white_stained_glass', p.x, p.y, p.z, 4.5, 14, 2.5, 10) },
+  'piston_fist:a1': p => { let L = p.lookAngle; lcBeam(p, 'minecraft:piston', { x: p.x - L.x() * 2, y: p.y + 0.8, z: p.z - L.z() * 2 }, { x: p.x, y: p.y + 0.8, z: p.z }, 0.7, 6) },
+  'clockmaker:a1': p => lcRing3D(p, 'minecraft:yellow_stained_glass', p.x, p.y, p.z, 6, 12, 0.3, 160),
+  'clockmaker:a2': p => { let t = lcLook(p, 16, 0.97) || p; lcDisp(p, 'item', 'minecraft:clock', t.x, t.y + t.bbHeight + 0.8, t.z, { sc: 1.2, a: 0, ax: [0, 0, 1] }, { sc: 1.2, a: -3.0, ax: [0, 0, 1] }, 10, 20, p.yaw + 180, 0); lcShell(p, 'minecraft:lime_stained_glass', t, false, 12) },
+  // 2 Эфирный инженер — громоотвод и турель уже со своими моделями
+  // 3 Капитан неба
+  'boarder:a2': p => { },
+  'storm_pilot:a1': (p, s) => lcSpinUp(p, ['minecraft:lightning_rod', 'minecraft:feather', 'minecraft:blue_ice'][s.mode % 3], p.x, p.y + 2.4, p.z, 1, 30, 2),
+  'storm_pilot:a2': (p, s) => { let m = s.mode % 3; if (m == 0) { let t = lcLook(p, 32, 0.96); if (t) lcPillar(p, 'minecraft:yellow_stained_glass', t.x, t.y, t.z, 0.4, 12, 3, 8) }
+    if (m == 1) for (let i = 0; i < 4; i++) p.server.scheduleInTicks(i * 3, () => lcRing3D(p, 'minecraft:white_stained_glass', p.x, p.y + i * 1.2, p.z, 2 + i, 8, 0.8, 8))
+    if (m == 2) lcDisc(p, 'minecraft:blue_ice', p.x, p.y, p.z, 8, 10, 80) },
+  'boatswain:a1': p => lcAllies(p, 16, true).forEach(a => lcCrown(p, a, 'minecraft:goat_horn', 40, 0.6)),
+  'boatswain:a2': p => lcAllies(p, 10, true).forEach(a => lcCrown(p, a, 'minecraft:golden_apple', 30, 0.5)),
+  // 4 Канонир
+  'sniper:a1': p => { lcShell(p, 'minecraft:tinted_glass', p, true, 20); lcDisp(p, 'item', 'minecraft:spyglass', p.x, p.eyeY + 0.6, p.z, { sc: 0.3 }, { sc: 1.2, a: 1.5, ax: [0, 0, 1] }, 6, 20, p.yaw + 180, 0) },
+  // 5 Зашиватель — стежки/печать/купол со своими моделями
+  // 6 Жнец — серп, фонари, котёл уже свои
+  // 7 Заклинатель духов
+  'possessed:a1': p => { lcShell(p, 'minecraft:red_stained_glass', p, false, 10); lcCrown(p, p, 'minecraft:wither_rose', 400, 0.7) },
+  'legion:a1': p => { let pos = lcLookPos(p, 6); lcPillar(p, 'minecraft:light_blue_stained_glass', pos.x, pos.y, pos.z, 1.2, 3, 6, 14); lcDisc(p, 'minecraft:soul_soil', pos.x, pos.y, pos.z, 1.5, 8, 30) },
+  // 8 Кровавый маг
+  'blood_priest:a1': (p, s) => lcPlayers(p.server).filter(q => (s.link || []).indexOf(String(q.uuid)) >= 0 && q != p).forEach(q => lcBeam(p, 'minecraft:redstone_block', lcMid(p), lcMid(q), 0.06, 30)),
+  // 9 Алхимик
+  'mutagen:a1': (p, s) => { let it = ['minecraft:rabbit_foot', 'minecraft:turtle_helmet', 'minecraft:prismarine_shard'][s.mode % 3]; lcDisp(p, 'item', it, p.x, p.y + 3, p.z, { sc: 1.5 }, { tr: [0, -2, 0], sc: 0.1, a: 6.2, ax: [0, 1, 0] }, 12, 15, 0, 0); lcShell(p, 'minecraft:green_stained_glass', p, false, 14) },
+  // 10 Программист
+  'battle_coder:a1': (p, s) => lcSpinUp(p, s.loop ? 'minecraft:repeater' : 'minecraft:comparator', p.x, p.y + 2.3, p.z, 0.8, 24, 2),
+  'firewall:a2': (p, s) => lcSpinUp(p, s.mode ? 'minecraft:red_banner' : 'minecraft:light_blue_banner', p.x, p.y + 2.3, p.z, 0.8, 24, 1),
+  // 11 Друид
+  'nature_healer:a1': (p, s) => { let pos = lcLookPos(p, 10); lcDisp(p, 'item', LC_FLOWERS[(s.mode + 3) % 4][0], pos.x, pos.y + 1, pos.z, { sc: 0.2 }, { tr: [0, 1.5, 0], sc: 1.8, a: 3, ax: [0, 1, 0] }, 10, 20, 0, 0) },
+  'nature_healer:a2': (p, s) => lcSpinUp(p, LC_FLOWERS[s.mode % 4][0], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
+  // 12 Укротитель
+  'pack_leader:a1': p => lcLiving(p.level, p.x, p.y, p.z, 32).forEach(e => { try { if (e.owner && String(e.owner.uuid) == String(p.uuid)) lcCrown(p, e, 'minecraft:bone', 60, 0.5) } catch (x) { } }),
+  'pack_leader:a2': (p, s) => lcSpinUp(p, ['minecraft:iron_sword', 'minecraft:white_banner', 'minecraft:bow'][s.mode % 3], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
+  'werebeast:a1': p => { lcShell(p, 'minecraft:black_stained_glass', p, false, 12); lcDisp(p, 'item', 'minecraft:rabbit_foot', p.x, p.y + 4, p.z, { sc: 3 }, { tr: [0, -3, 0], sc: 0.2 }, 10, 14, 0, 0, 'billboard:"center"') },
+  // 13 Скиталец
+  'pathfinder:a1': p => { lcSpinUp(p, 'minecraft:compass', p.x, p.y + 2.5, p.z, 1.5, 40, 3); let t = lcLook(p, 64, 0.94); if (t) lcCrown(p, t, 'minecraft:target', 200, 0.6) },
+  'sky_knight:a1': p => { lcDisc(p, 'minecraft:white_wool', p.x, p.y, p.z, 2.5, 6, 10); for (let i = 0; i < 6; i++) { let a = i / 6 * Math.PI * 2; lcFly(p, 'minecraft:feather', { x: p.x, y: p.y + 0.5, z: p.z }, { x: p.x + Math.cos(a) * 3, y: p.y + 0.2, z: p.z + Math.sin(a) * 3 }, 8, 0.6, 2) } },
+  'shade:a2': (p, s) => { let d = s.decoy; if (!d) return; lcShell(p, 'minecraft:black_stained_glass', p, true, 8); lcPillar(p, 'minecraft:black_stained_glass', d.x, d.y, d.z, 1, 2.2, 4, 10) },
+  // 14 Староста
+  'blessed:a1': p => lcAllies(p, 10, true).forEach(a => lcPillar(p, 'minecraft:yellow_stained_glass', a.x, a.y, a.z, 0.9, 6, 6, 20)),
+  'warlord:a1': p => lcVillagers(p, 32).slice(0, 12).forEach(v => lcCrown(p, v, 'minecraft:iron_sword', 200, 0.6)),
+  // 15 Охотник
+  'trophy_bearer:a2': (p, s) => { let tr = String(p.persistentData.getString('lc_trophies')).split('|').filter(x => x); if (tr.length) lcSpinUp(p, 'minecraft:wither_skeleton_skull', p.x, p.y + 2.4, p.z, 0.8, 24, 1) },
+  // 16 Атомщик — свои купола/лучи уже есть
+  // 17 Кузнец
+  'rune_smith:a1': (p, s) => lcSpinUp(p, ['minecraft:fire_charge', 'minecraft:blue_ice', 'minecraft:lightning_rod', 'minecraft:ender_eye'][s.mode % 4], p.x, p.y + 2.3, p.z, 0.9, 30, 2),
+  // 18 Повар
+  'field_chef:a2': (p, s) => lcSpinUp(p, LC_DISHES[s.mode % 3][1], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
+  'spice_master:a2': (p, s) => lcSpinUp(p, ['minecraft:fire_charge', 'minecraft:snowball', 'minecraft:heart_of_the_sea'][s.mode % 3], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
+  'knife_master:a2': (p, s) => lcSpinUp(p, ['farmersdelight:iron_knife', 'farmersdelight:netherite_knife', 'farmersdelight:golden_knife', 'minecraft:trident'][s.mode % 4], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
+}
+function lcSnap(s) { return JSON.stringify([s.cd, s.mode, Math.round(s.z), Math.round(s.r), s.loop, s.link, s.decoy, (s.muts || []).length]) }
+function lcUse(p, s, key, fn) {   // вызвать умение и, если оно сработало, сыграть его анимацию
+  let before = lcSnap(s), zl = LC.zones.length
+  lcCall(fn, [p, s])
+  if (lcSnap(s) != before || LC.zones.length != zl) { let v = LC_VFX[key]; if (v) lcCall(v, [p, s]) }
+}
 
 // ═══════════════════════════════ СОБЫТИЯ ══════════════════════════════════════════════════════
 function lcDef(p) { let k = lcSubKey(p); return k ? LC.subs[k] : null }
@@ -885,8 +971,8 @@ ItemEvents.rightClicked(event => {
   let p = event.player; if (!lcIsFocus(event.item.id)) return; if (String(event.hand) != 'MAIN_HAND') return
   let s = lcS(p), d = lcDef(p), h = LC.hearts[lcCls(p)]
   if (!lcCls(p)) { p.tell(Text.of('§7Фокус пуст: выбери класс в Древе (клавиша K / меню навыков).')); return }
-  if (p.isCrouching()) { if (d && d.a2 && lcHas(p, 1)) lcCall(d.a2, [p, s]); else if (h && h.a2) lcCall(h.a2, [p, s]); else if (d && d.a2) lcMsg(p, '§7Второе умение откроется в Древе') }
-  else { if (d && d.a1) lcCall(d.a1, [p, s]); else lcMsg(p, '§7Выбери подкласс в Древе') }
+  if (p.isCrouching()) { if (d && d.a2 && lcHas(p, 1)) lcUse(p, s, d.key + ':a2', d.a2); else if (h && h.a2) lcUse(p, s, lcCls(p) + ':a2', h.a2); else if (d && d.a2) lcMsg(p, '§7Второе умение откроется в Древе') }
+  else { if (d && d.a1) lcUse(p, s, d.key + ':a1', d.a1); else lcMsg(p, '§7Выбери подкласс в Древе') }
   event.cancel()
 })
 
@@ -981,7 +1067,7 @@ function lcZoneTick(server, p, zn) {
         if (proj && !zn.d.rule) { let m = e.getDeltaMovement(); e.setMotion(-m.x() * 1.2, m.y(), -m.z() * 1.2); e.hurtMarked = true }
         else if (e.isLiving() && !lcIsFriend(p, e)) { lcPush(e, (across >= 0 ? 1 : -1) * nx * 0.8 * (zn.d.rule ? -1 : 1), 0.1, (across >= 0 ? 1 : -1) * nz * 0.8 * (zn.d.rule ? -1 : 1)) } } catch (x) { } }) }
   if (zn.type == 'trap') { if (age % 40 == 0) lcPart(p, 'minecraft:crit', zn.x, zn.y + 0.1, zn.z, 0.3, 0, 0.3, 0, 2)
-    let e = lcEnemies(p, zn.x, zn.y, zn.z, 1.6)[0]; if (e) { lcFx(p, e, 'minecraft:slowness', 3, 255); lcFx(p, e, 'minecraft:weakness', 3, 3); e.persistentData.putLong('lc_trapped', LC.tick + 60); lcAt(p, `playsound minecraft:block.chain.break player @a[distance=..32] ${zn.x.toFixed(1)} ${zn.y.toFixed(1)} ${zn.z.toFixed(1)} 1.5 0.6`); zn.until = 0; lcCmd(server, `kill @e[tag=${zn.d.vis}]`); lcMsg(p, '§6Капкан сработал!') } }
+    let e = lcEnemies(p, zn.x, zn.y, zn.z, 1.6)[0]; if (e) { lcFx(p, e, 'minecraft:slowness', 3, 255); lcFx(p, e, 'minecraft:weakness', 3, 3); e.persistentData.putLong('lc_trapped', LC.tick + 60); lcDisp(p, 'block', 'minecraft:iron_bars', e.x, e.y, e.z, { tr: [-(e.bbWidth + 0.4) / 2, 2, -(e.bbWidth + 0.4) / 2], sc: [e.bbWidth + 0.4, e.bbHeight + 0.2, e.bbWidth + 0.4] }, { tr: [-(e.bbWidth + 0.4) / 2, 0, -(e.bbWidth + 0.4) / 2], sc: [e.bbWidth + 0.4, e.bbHeight + 0.2, e.bbWidth + 0.4] }, 3, 60); lcAt(p, `playsound minecraft:block.chain.break player @a[distance=..32] ${zn.x.toFixed(1)} ${zn.y.toFixed(1)} ${zn.z.toFixed(1)} 1.5 0.6`); zn.until = 0; lcCmd(server, `kill @e[tag=${zn.d.vis}]`); lcMsg(p, '§6Капкан сработал!') } }
   if (zn.type == 'flower' && age % 20 == 0) { let f = LC_FLOWERS[zn.d.f], b = p.level.getBlock(zn.d.bx, zn.d.by, zn.d.bz); if (String(b.id) != f[0]) { zn.until = 0; return }
     let weak = String(p.level.getBlock(zn.d.bx, zn.d.by - 1, zn.d.bz).id).indexOf('grass') < 0 && String(p.level.getBlock(zn.d.bx, zn.d.by - 1, zn.d.bz).id).indexOf('dirt') < 0
     lcLiving(p.level, zn.x, zn.y, zn.z, lcHas(p, 2) ? 5 : 3.5).forEach(e => { if (lcIsFriend(p, e)) lcFx(p, e, f[1], 2, weak ? 0 : (lcHas(p, 'k') ? 1 : 0)) }); lcPart(p, 'minecraft:happy_villager', zn.x, zn.y + 0.5, zn.z, 0.4, 0.3, 0.4, 0, 3) }

@@ -110,79 +110,79 @@ hash = "9065a8443d21b1f4bd0568cf170af7e36b2c0d1c291a57595b17b5f7b72b42da"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/class_focus.json"
-hash = "73330260cbf4f5c9ef61522c0cf9a01c9b95992c5903cba9cdc1b13bfe0bf26a"
+hash = "cee4c8c17f379fc71097c965eac7550046e0e51654890e2a9dbf818729fb2d8c"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_aether.json"
-hash = "56b1b1388b0447368074e5b7d6c6fc486490bdf85adcc78fcfd1aa2cef86c11a"
+hash = "58c152e0d1f9cc9c2713f8b075acc02ac90d67d7c4e7b2da34f1da2e92f640b0"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_alchemist.json"
-hash = "ecc2e69ee554f3f533da627e5c78f75723bbcc205fdb154c6fc8514a88cdc55d"
+hash = "189e2092f8b0c8564040796110e71ee9769b01e420fb3deaca15de5efec28bc9"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_atom.json"
-hash = "e91d228f874a5d87079d2a2630a188787283a0c22f4aef98303d0cc8125e9a27"
+hash = "faf1ec2c6e06f74a2ac82b16c2a3f20b7a2f27377ca253e9f16aab19b78fecee"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_blood.json"
-hash = "ffe58362a580e7589d44fb7da84c32f44093c9aca2e001908a200f3967d7ce6c"
+hash = "1f8e0e5969fc4d41f4957b2be94664b730c7d5763297da2a9c5906529bd1a642"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_brass.json"
-hash = "e6cff1c42fca1ebdb04f522fc8ed336666779163a89a7092cc61b596d3447e77"
+hash = "1d1e62de5f5e2db9b33341ad96758f007467daf020056224c1b4a19da2d82c40"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_captain.json"
-hash = "e1159af86ff0c0627492a718d3d28a135e406da1320fe6ccd92fab576ce3b0ba"
+hash = "f1d6d266769ce05b686531e2ace31a60ff6870bc616b895a4fb4d77fd781006d"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_coder.json"
-hash = "4e0dd9be790f325d7dde30fa2750e6c3f1c49856de2a845d7876831c28b0d7a5"
+hash = "1bbf32a0772aadb1de7ff499a0528ae428860cb88f931da2f6db1fb5ea49470f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_cook.json"
-hash = "dca5ca9d28c53ce5870009f9e04fa47e046c4c0834f2b2fcfe662634bd315169"
+hash = "a15d8763436c513c62971f2af487a4d873aca237b5b48eb34bb46183590f6153"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_druid.json"
-hash = "138c6fbad4d30bdd997f2a34f830a04dde7db7cd9c35e989153d7f86262d72ce"
+hash = "f5755cba0f2ada19e4e72e2eb6107a14b30545f93e033b0a2135a8a6191fa095"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_elder.json"
-hash = "83fd0f1dd8fdd67b769159a454cb125ce5ed63251c3fc0b2709000cef8f76abf"
+hash = "bd105dff440c50c6b0e8769923ae56b691eddbf8858235e445801c5a91feb02f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_gunner.json"
-hash = "a2baac163b4346ab0944d6e3788f153165bc66dc8e2068b73c3198b1a7fd9000"
+hash = "7d6eb445abf9da8686c1a67d26489b45db203be747295d6b370242c70a85ac4f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_hunter.json"
-hash = "898b471c68725561628c2b87de2968dfb4a5f63f8348f6b3c7d2f6bf13734290"
+hash = "32374df9ec4965c325a6e6c342c900c47caac015556a1ed7025f66ed9611e5d8"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_reaper.json"
-hash = "87127ec0c6ea6220cd99474b21257114f99ba7d84bfb3852c0fa6530ea7d4500"
+hash = "b5f40de95c58b6dad8042438d0069696d1de36697601c97633ea1203ff1e12ae"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_seamer.json"
-hash = "2f31765d09a04cde2557a6321fc24f55a2706e6ecaf91a33853b5b1b16cb0afb"
+hash = "ac2d5e78204badec3a2521a788bbaa7c67170a3347dc72f02aab3fdd7498c3ca"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_smith.json"
-hash = "8397faf8b13141d2bcf716cbcfeca45c31b36ff541207d3ae38f58c3fc4a681e"
+hash = "0f2b559773b2618f00c397a532632cf94e53629a3cf1afee84f5e4b715a12b5d"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_spirit.json"
-hash = "7a580dd56d63d4099540834bb1515b00b02b7f8cd148cee328768bbcd768f307"
+hash = "4fad0c93c47b03dfde6e373e5353022ec18f3a95b72f3e1ecd61247d2b7f7f64"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_tamer.json"
-hash = "50545063737e8613f5cf735950a85b84e12041235be87e841b71344140565843"
+hash = "48a29d26520db51db883f2c8790ac3ab071e4fd459f0e83d70c96e28f87f9e39"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/focus_wanderer.json"
-hash = "a6a2e63c2b24d9108b89f7a03f860498b4e3126c051478ae09abc9db9b43b69f"
+hash = "679568834de07d3e70ff766ee3a53c8c4de696221d8af008d80069911b84db77"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/spice_pepper.json"
@@ -361,16 +361,160 @@ file = "kubejs/assets/latun/textures/gui/drevo/aether.png"
 hash = "ae2adaf600ad33c5826fd5e7608b353d668a3da66bd2a4615585ecfd8f45ae37"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/aether_knight.png"
+hash = "37deff75c440783dd3dc370b36c3e4f0e82b1cbe70df21ff909d92627bf012d4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/aether_knight_1.png"
+hash = "3bd694b575333d2711a7c72e844f09ba1d660f16c9794204fc4efdb0afa32859"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/aether_knight_2.png"
+hash = "5db2b514474226cf77f7306eedbd8c236224ed46915a55ca46d1763f29c9036b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/aether_knight_k.png"
+hash = "f1dce93bfd83654f87d0bc88b0ee70a05580978fc34a9349626cb7315a2e7831"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/alchemist.png"
 hash = "32b51d395060cc3fba4bfc83fe7ce691cc2d1ff7fa855f638672f8ae23b76022"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/apothecary.png"
+hash = "4ed73a8686573708a0147afffd8c6e07278c9fe45c6f19678b9faa86e8df6db7"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/apothecary_1.png"
+hash = "687e5a65cf84b609352f7dcd6568209e7cda06c8a4b4b10c910ad42f5791feae"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/apothecary_2.png"
+hash = "b670dde059e2e78a8adcac5d2c074658738acb8bf86a74ecb4203ae8c24ee0cc"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/apothecary_k.png"
+hash = "ee33acf44f1a0f8b15d39501bd1ba05367ede20c2f55ecc1e34d39c316034c10"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/armorer.png"
+hash = "dc1a571dcbf1b450224687b435dad62925ad611447fb2208800cf8f4952225c2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/armorer_1.png"
+hash = "f62a5243506f5208bfb17130bd533f49496d12e4e1f756c75bb29e46e27de24d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/armorer_2.png"
+hash = "1b9fdff1612bc627decebce6c2380f243eff5135a767c54913e829f92d664442"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/armorer_k.png"
+hash = "5fd3fb1b9aa5ade42ae0287622dea482417997ea96a36413d4816e9c4bbee820"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/atom.png"
 hash = "48033caab3630baa84ca21e6528129da45412832374a321973029f1dc291e950"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/bastion.png"
+hash = "920fac3d0ec674d99fc59b6f675b107e00f2e48b5c15141e9d182e661ae9fd32"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/bastion_1.png"
+hash = "6621be888f44a3845f44769af5868beb67d3c844dbaf68a2757e4c638940364c"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/bastion_2.png"
+hash = "5c980a84842120727f2b373d5afc47fc294dbc42d90beed428ecc9ed4a257948"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/bastion_k.png"
+hash = "5c58aa8b279ab98a718400490642b772ad149b1dd24c62f9776aee0bc69870f2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/battle_coder.png"
+hash = "50af85f994bf77e35c89e47d9a06403c578814c021b2f8999675c65ae8ade1a2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/battle_coder_1.png"
+hash = "6d6366c8803125e395f7ccdd824bf0ce77e69a72e17819b74950c45955f7933f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/battle_coder_2.png"
+hash = "ad6e65b6ab28130795c5c9f2b885770a09ccc76bb8e73304d8ef5f81e2442fbd"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/battle_coder_k.png"
+hash = "172dc661295df4844ed7585a928d42f1001f56745c1a49b3fec92d9247b6831f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blessed.png"
+hash = "8b363c3694a01c4eb6a783c5f3f61ef010f6a1fb70af72b300678b1b41d70bb7"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blessed_1.png"
+hash = "c33a0a21385d7d2f8f0c907c57f21235d1217fa050b1d0a4f75ca5f6bf537c3e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blessed_2.png"
+hash = "8ec9aa5478e02f5b5aacb6ce1c77ddc5103b3cf8332937d4fb1d448cbf53acd6"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blessed_k.png"
+hash = "ce1e6d1aaa8c942e271ac1c1ef42a039f1b94fa7efc741d55006ae92ef6be0c5"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/blood.png"
 hash = "3656282b2e54e74984a8af262cb6204afa737c99d937d0aa435e7d3c0a0aa473"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blood_priest.png"
+hash = "0d97a21415d1bfdfc53358a3b0d4aded80b651eeecd2d372ea4557224e1fece3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blood_priest_1.png"
+hash = "aa651e6ea1c5943a3da28111895b6b5ab4f01ed960f66941517a3c7d0fcdcf5d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blood_priest_2.png"
+hash = "8eaed572e4108b0b7a0759acf90f4af6de397be3734060c14a7ad6b49c0db21b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/blood_priest_k.png"
+hash = "bc08ec6bbd96d0e39e2d4159a73c10b9b44425c375f190cdc4300b044998ee54"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boarder.png"
+hash = "793efee4109ba1e8f9b72c657ac2f33a3928a260be6de0e32bd9f247f96a9783"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boarder_1.png"
+hash = "aab5eef4d0096ab3bac23abac0d43df8c3ea474fbae0291587d36f9811e3040d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boarder_2.png"
+hash = "44d48f65174fa77b5a4054106382680b29a9cc61dfeef6ef979420cba2dba41d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boarder_k.png"
+hash = "9036962f8a962f180b7787cb574c0af3e660d3cabd484bfe8435b8be52896b4e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boatswain.png"
+hash = "ac0294a3cc4e182d9c7bfcadd20ffd0744ef29073399a5701a43636d784aa79a"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boatswain_1.png"
+hash = "d6f668b6b4da93e10b1f165690d288fc90645059d68539110fe6da6a96e42ab3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boatswain_2.png"
+hash = "177cf61e6a987a862e41395a93b84a97dc2fd1a388b4ffe690a02969c228080c"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/boatswain_k.png"
+hash = "bf4db4962574a4e723aa328f68a071739756e0368daafb0218dd079ec961703c"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/brass.png"
@@ -381,12 +525,92 @@ file = "kubejs/assets/latun/textures/gui/drevo/captain.png"
 hash = "20fa9dd5cd193dd5ce6a9fd1c3a0d48c1d8581b31593156a3db4cf5849d15787"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/clockmaker.png"
+hash = "66cde02bceb242907d117761df2453343c1003f1211fa05ea9894732359c618f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/clockmaker_1.png"
+hash = "bd3854e975b64542a48d9748e1abc16367fb11faf069977c89e596ecb591d4eb"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/clockmaker_2.png"
+hash = "6ad17243b08a85ad32faa4884d0840f48558a18beabf3d06ec5ecb8a447e6e64"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/clockmaker_k.png"
+hash = "6dc90a3f6d38e60ad059ca022767acc1f45a687093872adfba24d79e7d31b8f0"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/coder.png"
 hash = "4892c82f3f63efc8215f8ea5ac7f64c08798bc7f04b0c7666e908733159f1aa2"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/cook.png"
 hash = "f5a4b0fae00dea4a8358d22499ccfe9cc8cb95e0f0e63ef2d9d63d5d738c1bc4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dark_shepherd.png"
+hash = "47363599f66f7457c9b96bd1faafb05691c8749d372d2a2e81bd4f792f7d813e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dark_shepherd_1.png"
+hash = "2e2b665b0282696f84022319e29191f14fd1fbe7be7b83c92a403284792a71fd"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dark_shepherd_2.png"
+hash = "faddb5aacf52c0aa611adf273c7c0b3d21672779daff8d527b6927c7ec20c898"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dark_shepherd_k.png"
+hash = "c51d7b5d7260db7986fa4d690078efb0f1d6bfbe4971453f73f172615b6b1fd0"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/demolisher.png"
+hash = "18b690b0ecbb6e867326be6913a769ff42e92460bd6509d812281a6da7371eee"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/demolisher_1.png"
+hash = "57e778ffdf8e61542d854a5253dfd060f8201641edf28ba7a8d9afd8c55333d1"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/demolisher_2.png"
+hash = "1da4e9b10f0ac8fd738386ba0ae025d386e0e84da5c555d76c9b1bcc55204f12"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/demolisher_k.png"
+hash = "9b6c4bfbe2b31de66c6818e661bf63c0a05f1b675ba5573efa6ef3cda9a82dd5"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/distorted.png"
+hash = "0a23251738ce6d809e2af9d40aacf05a024886d60a43fc9b3d62f32cdc981056"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/distorted_1.png"
+hash = "954ea7e9e50a78a969913bb419d159b6bfed83674bb5911c087b3b0e8f29fffb"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/distorted_2.png"
+hash = "37e561e1aa8af1d5a327ba2dd078d5d2ebc044ee760204ad939725d3604e6e1e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/distorted_k.png"
+hash = "88023ae40f0ad1ce43be0958ad5d1e9bece09ad7a2b63c7b6799efe03cfc98cb"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dragon_rider.png"
+hash = "4a1628bd406cd38f2097da1d2fa15e16d8cd142def1d271cff402cbe347a0993"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dragon_rider_1.png"
+hash = "efebef339dd0b2ae45b7e2c99b11a44869c0212e554c266c6bd5a02abdb64812"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dragon_rider_2.png"
+hash = "0d313c3d10683c377cf4d99684d4e3e47cc1aa5af7c74457f5614c5e25fa3b3b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/dragon_rider_k.png"
+hash = "c365fba16ff3ac3aed2bb17f758b146e362e2e8017bb78dd26e201fa1912c975"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/druid.png"
@@ -397,36 +621,744 @@ file = "kubejs/assets/latun/textures/gui/drevo/elder.png"
 hash = "83b766820a5ef6126de6af0cccd86bfbffadf0feb126f5bb870730806a7b0a4e"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/exorcist.png"
+hash = "d519419a2492ab0af9e87ae6cd9ab00807ef3adfd874d4eae09e6a06b7183108"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/exorcist_1.png"
+hash = "ae48bc9a3c51a0a61cc4d406e4e7491fe9b60349233a8517c0abc79e771c0fce"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/exorcist_2.png"
+hash = "820ad4d9e8a90d4788e4ecdf7c70cff02e749c2ea2f276bc8edd8af21a0843e7"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/exorcist_k.png"
+hash = "53945bb7eaa505fdd4cb43c2abb584a5a698eaa17e618402c6999b956ee43099"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/field_chef.png"
+hash = "014ae66716fd53c5a9825f22f4deec2a90a347d9727627ab6e9e66824f678e08"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/field_chef_1.png"
+hash = "173c4c9d0908cbe4d145d664f2963fac1b729785c904c279d4ec632988522c81"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/field_chef_2.png"
+hash = "faa01f0c912d79522d21b7bb21e956ca1e7c9494affe56ddb4110023eb781e52"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/field_chef_k.png"
+hash = "111eae8777e2f7827666772c1373bc8dfca728166f927f456df36217028105aa"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/fire_smith.png"
+hash = "576583ee3394b9abc3cc9bed7c0b1e7b77c4ede7f0a9bf947735b972cf2fe3ad"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/fire_smith_1.png"
+hash = "a47fb3dd4ad77f6aed9eff977f66444c751a607e56cbc0bc8f458826365bb23f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/fire_smith_2.png"
+hash = "a71e42f8ff1d0eb09a559018168cac9b9111f13e4300e4907e752678171c0fd9"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/fire_smith_k.png"
+hash = "a83fd03b0c43b24a861d8d02415424138d5427a0049e5d76bc990f8a72889efa"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/firewall.png"
+hash = "43860768764fbaf263513892909f581adbdd5fa8fd327e42379bea336b07fa90"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/firewall_1.png"
+hash = "cb95f7f9b869e35c6d9bb8ecf41945d3562ab6f1282d35604661d5581ecb9596"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/firewall_2.png"
+hash = "f50308ed6d126069b01dd5eb218abb41aa41f38f9f40411192543ed4118a074e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/firewall_k.png"
+hash = "a034e7c4376ced1be634f5cc695e9611ba709807a48f2bb863bce59cddb422ea"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grenadier.png"
+hash = "9b7b85b9c2b90ee2b136e0cba64327394d3eff1bbe2450d1600393ae202503b0"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grenadier_1.png"
+hash = "a2b237627e3843311aca1dd1a03d95edf1315a56b3ebd43a59d8e9a39ce5ea38"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grenadier_2.png"
+hash = "545ca78beecf02fcea6fa9cea16d2b19c813ce77d5e6ec318d886ea252b35a01"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grenadier_k.png"
+hash = "2ea92ca252d5a85384f9cc1faad717f08885864c228de1531c1a75a2039276cb"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grove_warden.png"
+hash = "2b88276e8fd29b312d9d82478acaf11ae4f5075e385b24e5d784408c7ffc9ea3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grove_warden_1.png"
+hash = "f51b52ccccedc229775612b56b9dd792d119806b0e6acb932bc8101a137b297a"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grove_warden_2.png"
+hash = "123598551d2ea92f79025d91ab5d011ec13a0cefb7dbd25c58c52f1797bf5e04"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/grove_warden_k.png"
+hash = "4f91530e5ff5f78dcc35ecc5d6dca04dd8c288280f417286fc47a5ae5baa1254"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/guard_captain.png"
+hash = "ee61f1eb02df67eb114a7ff6c185359304010021b8cb365ee4726ffc1d9397c5"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/guard_captain_1.png"
+hash = "319261ae0e1a37416436e4615b1e2fd24a14af0bfa0579f475b6285dffebab75"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/guard_captain_2.png"
+hash = "8892e2fae642e94210ec15588fdc8a672ae29337d9227d201fbbab65c9805107"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/guard_captain_k.png"
+hash = "9e965771075a67cde4407f808caacf73a2709cec07201e5fc8568bcc2b97b1b2"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/gunner.png"
 hash = "09910d32705685e1643bcdf644d8adf9e48093cf1147b87f1c4e1228edd73937"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/hacker.png"
+hash = "93a0cf77788b525c5de50c56b81b8997b0f88da10c23e6541864bd9bcb89fd5c"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/hacker_1.png"
+hash = "7fe4fc8e31b25b3dbfaf7bbb947bcc6c254be08ca79e01a3df2ade2f763d3bc2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/hacker_2.png"
+hash = "0f0214dfd03674a12c4f576f6d8d1a50d9fb088b1fdb3dde7b99efe32a77af0d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/hacker_k.png"
+hash = "e5f2580a30bf1f611ad8d84a6875a76d2e44a47008267b1945f43048fb2917f7"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/hunter.png"
 hash = "148567301b87fd47bf79001d454079fc38ceb83d5fd38364d4a6cc82661a644d"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/irradiator.png"
+hash = "34631ef56a5ff701342f8b3c8486c9fc3f73a57cfe637a3c246204a2f1dc87ef"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/irradiator_1.png"
+hash = "c89ec78c5ed5e4637e3e49f35d2290929e58857d0e4a1de720691654c93bb5ff"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/irradiator_2.png"
+hash = "58b4321c2a44c612beb72c45e9f191c8dc63de8e9c3cce4789f2a56641276169"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/irradiator_k.png"
+hash = "7cf0d2cb413b1c575117e3fb5c5ec546be6aee6f93d9d7b048c840337d3bbebe"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/knife_master.png"
+hash = "4e1b7784bd4161cac1d852deb9c4d26c39607c6bfca3523f954c5b06d95aa8bb"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/knife_master_1.png"
+hash = "e5e3dc2eaf75262a33ed09a0d1512713a33dd1f6ce2896d33acb84528c9af366"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/knife_master_2.png"
+hash = "008e6f5580fcdfb683b5d88b4cd7c31582f38e297e105dd4bcb59588c50b1d9c"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/knife_master_k.png"
+hash = "21794cc199a93240503fae8fb86810604d10c821bd5740220d6b2af2fad7d056"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/legion.png"
+hash = "c0e3c5a983c71f10b007b81dbd2ca43fb186a3d5b628fae4067c05912b9c4b16"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/legion_1.png"
+hash = "ce651a3efc2d27cf871d53059f80ed65c087291f61b80a7dfc1df7910e97d6d9"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/legion_2.png"
+hash = "f926d35af97c1809c9348dcd699df032a7dd90a2ae540f7695db93c94bb16193"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/legion_k.png"
+hash = "aaf3b6c115943809dd782726fd5b2cc7f86e05906815d4f8c9579d9c6a3d5b0a"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/mutagen.png"
+hash = "1969b1480bb38a8cce0ac3cfb63a6c1f54964ad04a63274d44393770ac45598f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/mutagen_1.png"
+hash = "a4c2fd0f379bd678bae52eae33ecf0d76bc1f1808cdb7d2911d829affa4f5f50"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/mutagen_2.png"
+hash = "d425601367e8acbc49e2cc21826b8cc3ff7bb3e8a056236880740f916d353cd4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/mutagen_k.png"
+hash = "93d1d904c7f5ac85f48a14db1a6ff5174cb7e18ca54ef305f2829543b25615f4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_healer.png"
+hash = "2b2486301cc73399e04e0015244520ccf4836299ce82ed959b799bab16e79919"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_healer_1.png"
+hash = "a8c0847507c7b4bdcf2c7295b3af70eee1259375bc05f5ccd9c987f1c71e41f1"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_healer_2.png"
+hash = "a540324dc8199ab4f38e4128418ee68d9a86755e8b480a3c370fa66ba4173ae3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_healer_k.png"
+hash = "92375ebbf124a14746d5db314c367aca9a443ab4be0b8381dff89e6401116f1d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_storm.png"
+hash = "089455dc778a098064b76a37274897a46555947306cd67533555c5eda6945773"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_storm_1.png"
+hash = "47c8a60bd407595209ecb720c5e43aece9e3e610031c9f8eb45146596b1cbb4b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_storm_2.png"
+hash = "897c8f7d4952f128f7ef4214a27d2cbdb547c2b21533ce9b5721d964037fa433"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/nature_storm_k.png"
+hash = "e627234532929ee716eb51159ced1e7b5cba60b13322c966a0ea42e81672f14e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/necromancer.png"
+hash = "cc9bbffdddcf5e98730aada6863f52c3dfd333753f2d9e02d956b3c2647d92bd"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/necromancer_1.png"
+hash = "aacdd8ebe45a0e31af6708c9b20a59708810254ebc79893f1ae01ca13e1cd5a0"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/necromancer_2.png"
+hash = "4ca196143473bfc41b3553a38e4a085a3cdd7d612746d5db5a1bc9e3d7b1c070"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/necromancer_k.png"
+hash = "c6ae47588fdf063d2b0f003e66b45bfbc5c1f19318d837b90f4a0a7d6a673591"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pack_leader.png"
+hash = "07da1210833924fa89886146c63f4b080b71da44eb4401f9e1bfa3820f8c3d2d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pack_leader_1.png"
+hash = "19db31e73a622658800e5b5a8e265a2b0fe65b682db7ececc34c22101ad03e79"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pack_leader_2.png"
+hash = "23ad9bdd75480297061e94e8be4d846a89ae42c2c8c83052d9c3714c3e6d076d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pack_leader_k.png"
+hash = "15287d3d2956d410149587b3fa33563174416ae69a12526feace9f329a229486"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pathfinder.png"
+hash = "651759a52634f52819cc43114ef349a2591c9b2f19575d708d0e12e2db525651"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pathfinder_1.png"
+hash = "e4620bf739c798c7ec33b7ed5385a4c93441608184b6d3703cbcc3c128a9ba90"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pathfinder_2.png"
+hash = "bcbf45d61c2a45c1ccc958edf2747270b7378e73dd3a9bb02220672b708f1cd4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/pathfinder_k.png"
+hash = "f7c6b12e288d959f1ebfa5f1fe0c16a4e4f8ec39696a8ac4cb2108a6bf45694a"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/piston_fist.png"
+hash = "d8ebd90fb2ba7a121ce3ca0653ef16b02f850b3799afe77765da76c600dabfd2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/piston_fist_1.png"
+hash = "954088ab7ff9aa85c2eac1a379fdc6e4c0ad34573bab320d9ee9f24c8b74a5a8"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/piston_fist_2.png"
+hash = "540c28d126d53872f9e95490744a0d3b2df81643760b23dcaea79c1654d55afc"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/piston_fist_k.png"
+hash = "f5f3ec9e164a33501c480c1bc4fd946bdad0f4bab94046a86ae50f092ebf30bf"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/plasma.png"
+hash = "8d14100e00809a19204f900172cc298d34c74de65fe0b1fff3134a4a608f08ad"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/plasma_1.png"
+hash = "680ae242b849d090cbb438baede92dc312dc0157e629ad66ae238217d0440adc"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/plasma_2.png"
+hash = "f69842c94c5c2460e47f1cae1f5505ebd957b2cb34413dc52393886d83b54ead"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/plasma_k.png"
+hash = "444c310e92c6dbb137f622163c4a3f9d3bb2d42cdcc14b33040950b560fd2c27"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/possessed.png"
+hash = "85076ced3e72c496ac0dbee9be61540756843b3143e9f751a912805a3f272d5a"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/possessed_1.png"
+hash = "209ff58f0fe9485f62eadf9dea17454dbbb7eec4e975624f7fada80d42e10cfc"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/possessed_2.png"
+hash = "2af501330c601264ddca3cd79357decc01d8fe38fec9133aad2e91d2faa23fb6"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/possessed_k.png"
+hash = "e1d5787cc8101f47d467e7b80a2a05cc79c7105afe34fa54ad6430c5d67c6bfa"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/reactor_tank.png"
+hash = "bba74677024878662cb580538616685d8cc3dcb2a8cb6e5b11b985aa05ed62b1"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/reactor_tank_1.png"
+hash = "d91bae9f32d4c9b0498fbca91dbc82868ae84250a4f5a331debf54c3734d64f9"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/reactor_tank_2.png"
+hash = "57385db6d0ac277764ad84b94e35c52889f28b461ab0753eb9b618879ff7c1af"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/reactor_tank_k.png"
+hash = "d62ecfce7430f5100be5042ec72bc835dee06f59d38b9eef1b4847b27ae17fad"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/reaper.png"
 hash = "a88a98423b4eb3fd02913225ce535ff45454bc57cce932024be2a293fbda0d62"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/root.png"
+hash = "76dda25bcf0ba7c456bb05531668671768f43a43b426584c63e25973c0e421a9"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/rune_smith.png"
+hash = "67ef78aa193916dedb8f90ab2c46f65e0b2bdba72dea4e690afc36001032199c"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/rune_smith_1.png"
+hash = "e61f552f2eb14838f3cd7fda6602084440380e70c238324062dda7aaf50965dd"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/rune_smith_2.png"
+hash = "eddacd0f2fbf6a198528e84c43085a549e8d94e33f18c7fa26f472829cbebc11"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/rune_smith_k.png"
+hash = "aad689e64878e5a69d87108822b89fcf9693e83b954904388a43a57267eddaa4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/scyther.png"
+hash = "f6c4e0f9b4c0034432e920b5561fed988388ab7ee01335dfd9293b456990f3b2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/scyther_1.png"
+hash = "6d90ddb96d9cd364e502c203c5aafcdf07b2ceff7e2b55f051cb58c3328b0d49"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/scyther_2.png"
+hash = "272b368f83d65ec6931536450c0bea14fe9fdf675a98c4094b797c934c1d5909"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/scyther_k.png"
+hash = "60af34df2ae1f425f441ee69e99c3656407daba2017d63dbd7f761f4ee11f953"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/seal_warden.png"
+hash = "ba9b048520be888a90f3b9123c93b2a5fb72e82e88a3cd16168ee6efeb94cff4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_1.png"
+hash = "afb3957ed3eefa7f8e9db10af337821edbb9d3f16bf1ad28791aef3653431f84"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_2.png"
+hash = "cae36012352e490064992a343549481027502dcb1b7aa024a21a9d432c4ff4f6"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_k.png"
+hash = "09f2c19ffca6ac40fcaaedbae2b626f09a648613d12c8472350d839d266e992d"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/seamer.png"
 hash = "e18916409eeb16123e15beae7f10fc768b29f3eaededc800590c356c12c346a2"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/shade.png"
+hash = "00550b96cf89ea6f216f69eec6cff745c9044ef6c6a65eea7fc1935f26f54953"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/shade_1.png"
+hash = "0ed72d5730304f2e0b685f03c4c1196bdf7fb498a39f7998b30f8c77c4c65820"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/shade_2.png"
+hash = "2aae30d31a92002c6f260a13771f0eaf29e02312255bef518d2b6e9638c65c50"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/shade_k.png"
+hash = "580286d9b230e8471e359bdd0ae45becf5111152d471376f53f75bc5746696d8"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sky_knight.png"
+hash = "113392d36bfd4362dc8559faeba5cb09b3669149a7edd07241b3f93b93d114ad"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sky_knight_1.png"
+hash = "f907114cef98a667973a62db08c7dd54f9d218311127429c38497c58d11d379a"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sky_knight_2.png"
+hash = "90c50a5aa481fad8d4873c265949cca803bab7247669c96d562f527158ddd493"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sky_knight_k.png"
+hash = "b1c70aaf89af450ff43a7adabaf992f56781943b417d4c15b06fb312fe7308f8"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/slayer.png"
+hash = "6bec66be47d16195ce94497d27f13387b245df94230464952ec8844dc40daa42"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/slayer_1.png"
+hash = "f9d0f1328390f5fd73199a3cf22a2138d118193b6656ea468fe1eaf64cfd6c10"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/slayer_2.png"
+hash = "a7ca42fb3022f246dd93e5e952717c272400faa08b6e573bb0aa1b4964396fd3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/slayer_k.png"
+hash = "28b86ba4a277ad5607ed1db26fc06c073446d93c01ab3f727b13c98582337d74"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/smith.png"
 hash = "eeff7398d13299cb892d962f9458b37ff99422dea8231a87bf7ff7aa44c06f88"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sniper.png"
+hash = "fa741640557c8c6081640df9188b98c94026d92585811e595d7d94c469d51449"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sniper_1.png"
+hash = "97827d30975ef4d6f288723e8dc93185b91e237ddf308a648692da30b618ca0b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sniper_2.png"
+hash = "728b5eaada7cfedc48db349adb086f236bb8b2197a2e40a04ca6613e9e93c7c5"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/sniper_k.png"
+hash = "912a29319c70469e4c3f0b7478935c5f0b9c00b0d09c419e8344d4bccf3710ce"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/spice_master.png"
+hash = "6c63a2f2dcad176585e6b597ff1616b9f9c12e0e099faf3cdaf713250bca2dca"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/spice_master_1.png"
+hash = "eeee0b25919fd247b4a8fa3416ab49a3a82bc08af1216fce79d4563580753c59"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/spice_master_2.png"
+hash = "8e42d58913e250646188164f48a95597279ac30cdca2b2c9c4c3f9817e131289"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/spice_master_k.png"
+hash = "21f6cb318e79664c810526f5c7cf440c9cd7cb5564cdaaa22980a083c2acb8b2"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/spirit.png"
 hash = "2513084b6769765ec2c20177a61ee27ecdf2ef405fe01e9d0c6afa77a60e4556"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_armor.png"
+hash = "52461a22495e18f7e46953e764318fd73bd080447b9328fc1db566c1e2cc6e49"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_aspd.png"
+hash = "3112eac54e3df8a287c70e40fde037268834132026d97e9d8ec8ba6635cccb4e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_cdr.png"
+hash = "940e4f392c9332f992e7c88226084d44e337480019fba772577f813469837da4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_heal.png"
+hash = "8606ded4554c2a2de5c5b22399938f31af9a917103b07f5dfb24435efc24d326"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_hp.png"
+hash = "f507cc4b4a9cd8d1f6ef9f15803135074a6f6d062c4c364a848c99dd9a62681f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_leech.png"
+hash = "e2da018eb52f651445d1dd1865089c5f0b0adddd8694151252ed2dba17fc16cf"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_magres.png"
+hash = "d5f0b8590087210eb1dd0ca562bab90ea947e7669738516608766165c8322cf4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_mana.png"
+hash = "5529212f03ff13bf01263658f7186f7c29a3ff0a200b21af9190f32ccb9a8238"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_melee.png"
+hash = "c1c668c103c661b8fce80c13b4c4c046bfc0618f8953a1923f008a4df8e15147"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_pet.png"
+hash = "3e64fb919e645212ed425f42f4b7c6d7096ee216ab4da81c66b94f753e518388"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_ranged.png"
+hash = "e2544edcfea8e693f2c3609d38820c81a3b8a997fcc7453feff76c126bb1530b"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_res.png"
+hash = "6373ce4e20763dbcedeaa7817f42c650591f2bcc7ceec4d79e19db080cd83bb3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_school.png"
+hash = "154f8b0d42691a67d841bd110ea3a97df64ac05a466c14f02379a2a31f468de5"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_speed.png"
+hash = "25fc974483a977a1880a46e16d1b020cf6826b53e5c1ac09a6cd5ba67a964b3d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_spell.png"
+hash = "4f4eb007b6a5a8c09e1d7fd27be1dbe35046240274ca955fed9b6ede89d50ee8"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/stat_summon.png"
+hash = "65fad1c3507b404ae6c4eb57e0487f9797702fb403f035c958af5c3d07d71ccb"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/steam_golem.png"
+hash = "b69998dd2fb18252be29fb9e8961bf6c1578174eac59a2bf065072fbedcaf470"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/steam_golem_1.png"
+hash = "2d29551014a515a5c55781527594b9a62870bb31c1bda3d9b9ba7a0b962536ed"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/steam_golem_2.png"
+hash = "17a8174c71dd999f5847e8d6f29a56fcf9aaa7d44ccaebb9cd4550ec7caa3fbc"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/steam_golem_k.png"
+hash = "7e9c94c402a8dd1cd7d69db5d12829114657a11ad0b4aae9830c7566ec0c4267"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/storm_pilot.png"
+hash = "1ec9ebd73985cc7d9c2780af24e9c3c84af7db20df2caa4cdaedc4d8968e76b3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/storm_pilot_1.png"
+hash = "8fcee70432eefee0bdbd248df629729a72b676863942e2234861915b64d9fee3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/storm_pilot_2.png"
+hash = "50cd4070d6d9dafcb476aad19a8d011036c00bf5f68b5ebcb24ced7a107310f4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/storm_pilot_k.png"
+hash = "d4559c7f04dcdf572465642181cb4b2fe28cd7db9e78c2f788f5406f1e040ea8"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/tamer.png"
 hash = "512412c7f43745a2b1b72b25667f7e08a01696dd9b3c6fc87fc45b981a9cdf6b"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/thunder_tech.png"
+hash = "3e8377ae328935e58a5a9884e3b6a71cbc2866c47c8ae25fd20172b80521498d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/thunder_tech_1.png"
+hash = "5b5fa415e6ad83c1043231f9dd2c73b19e877ff44c4604de8f653c0a075303ca"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/thunder_tech_2.png"
+hash = "9770f2649ed659de0675013849917bc72cfa249edab6e6d01963010add29432d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/thunder_tech_k.png"
+hash = "3ce86033a07a7a3a28ce6368f4e79239a199b0b1aebbc228b59c0eef770c957d"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trapper.png"
+hash = "020f696c8196ab8156dd80fc4a389245ae6367a98339d5d2fe51ef3ad3b37446"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trapper_1.png"
+hash = "f0ff4271d1701459b194db2c8272d50d3f41ff22fa06f750dd7734b8a8bf82d4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trapper_2.png"
+hash = "eb48c24509ad82a84277dfda909daeff30d4caa39416b8adcaba78252a405b94"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trapper_k.png"
+hash = "11d5760f7fcef9a0353876b02afed4c5e87599f261f0624368f3dc9170b6cca1"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trophy_bearer.png"
+hash = "a9bcc340197dd8e6f6893e51fb740a0c18931215edadf5d20297ca84bb13e79a"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trophy_bearer_1.png"
+hash = "401cc488778ad51811071aed9c9f9db7da63d1ad65712c2ad58e7f1a0e06ded2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trophy_bearer_2.png"
+hash = "70c77b64279125516fc5fe9fd083c1a2416fbac380ecdba00502e60ae2d115ab"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/trophy_bearer_k.png"
+hash = "e7a6de946449466e54cb9dbf5e835ef90a0ca07d711719c019a975450a3a72a5"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/turreteer.png"
+hash = "e9fb182aa51f0c457404239ba2348edf9f6b05f6fc50a9fdbc0b1e7c95c55132"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/turreteer_1.png"
+hash = "12ebfc61a890a975fefdd90362c6ddc6efa3e8daf07cd7c6ab64b35ab581d886"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/turreteer_2.png"
+hash = "03355f691603766ad20b5f08dfe00797b1272c7589d399d4f9b3745a5b2f459c"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/turreteer_k.png"
+hash = "4c5251d9654b623af9259f3b5515c668d13d0040a617d57cdae01465c5e4aa4f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/vampire_duelist.png"
+hash = "d42af0916de648fee9046b1772bfa72cf4ffb76a93b9d01e4cf9de5b991c5422"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/vampire_duelist_1.png"
+hash = "46ac0bb176f6cfeb6d6f88f564ae8f3865e00a6a9b06f760c06bebfc2115d2a6"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/vampire_duelist_2.png"
+hash = "a83421f30089c4d8436e38ad6352b5d9103aabcacb76ad4816a73c9dd629dd67"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/vampire_duelist_k.png"
+hash = "e1368a97d0d12087ee05be153da7642d83f3cd9a46476c5997dbc9a57d8e6905"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_blade.png"
+hash = "e00256d6ef321119772221147ce6c9807222835508d669542b095682af49cc11"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_blade_1.png"
+hash = "af67f7574acf099f433d5cb4e21374e7eb4f01ec2de010c7dbbd666e5b30f4b4"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_blade_2.png"
+hash = "debc8e7645b3ab857e1db8825133e49c1ef1478922fd8d7cc8ee8882465b1e87"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_blade_k.png"
+hash = "881cf9cf73ff904471c449b02e66694e77ce647a1f84dea103ecd2270c39fed0"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_witch.png"
+hash = "d091e92876f3dc410cd44c8936764fe34f0f2a4a695b011dd56aad102f3426dc"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_witch_1.png"
+hash = "7537e7009f664cc18a42dbdec8fb28e603f27a8069d2033ce5ee77adf545613e"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_witch_2.png"
+hash = "6f156b9a9918381f37dc54c6c8b1b3379c825019272bb8dd7c58bdf86658e2d5"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_witch_k.png"
+hash = "580ee3e948141358cc4023b4b312fc7271cca359803b5cbff4a56d12cc8945dd"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/wanderer.png"
 hash = "4157a94cc34f0df2064ac210a4e719d4a66c50eb38cead47f83d5e76f221258f"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/warlord.png"
+hash = "43d276ab427ceaac26767144057f1e9f497d66393a6948c7ce43c10f782bbb64"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/warlord_1.png"
+hash = "1c477455e5344c885144d170bbef244de0d88c08b8aad43d84a95591ae6fc9d6"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/warlord_2.png"
+hash = "2363cd21497f41c85c925e43f3f7aef0404d199e3d542baa247fe8f8489a7dcf"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/warlord_k.png"
+hash = "a00a42ca1b4eadcc4d480be1e0caaee680c2e303e2bed0cd28ce2b8b0084a5fd"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/werebeast.png"
+hash = "5f8f05dd52fb2649184d45fec10751d32da41b4e5ce6a0d0545a934160fe5474"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/werebeast_1.png"
+hash = "13e4ef0e7c1c525cc02ccbf07b9f303844f8f64587d7a0522bdb5acffb111d87"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/werebeast_2.png"
+hash = "5584b73d16ab5021a580dcd1580411bd708906e6187572f90ca84e11af23caa2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/werebeast_k.png"
+hash = "7fbac53c680515ad323a3b998002604982bea0cf763ac3205e3d64d465d66ff0"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/aether_portal.png"
@@ -770,7 +1702,7 @@ hash = "31fcb1e15871911b1ba6d466132738f571b3706b86ff96d8297ef29f29641c21"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "b2dcf07ba21ca248833388fc6ab316064924874189373afc9a02cffdd5fb038f"
+hash = "ae6bd452d81713363e8eeb4480932fd06f0e68ec6eec846ee0ae7eff9dd5e303"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
@@ -794,7 +1726,7 @@ hash = "92e7a655006e3c16d217f84a6da6875921502b74724f7affd8c3ea8e993db4d8"
 
 [[files]]
 file = "kubejs/server_scripts/classes.js"
-hash = "a22fdcb73cdd99ac51d0bb01c3fcc038487e103c5948073e19a9be97bfbf3264"
+hash = "53d0c7bcbfa7e80b6ebcafb533c4c7879fac4c6fa7700e4501dc6ecde3e6655b"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -834,7 +1766,7 @@ hash = "ec023ee699649a4c5201968cc6886a9a6fbbecc976393f96b58d774bb0bb1566"
 
 [[files]]
 file = "kubejs/startup_scripts/classes_items.js"
-hash = "57428f20b0a19c377c2bdd2cda05dfe132f26bf0fe83a6a625fada512a8aa05b"
+hash = "1ad1845863379342d7f5359d8c303c0dac021539241bbcac29257c65eaf889be"
 
 [[files]]
 file = "kubejs/startup_scripts/raid_items.js"
