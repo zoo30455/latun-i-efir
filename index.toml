@@ -1758,7 +1758,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "e2c5ab1bff005a43b3bf93b7c56a6f9c2698d8cd19f7cec4a320a69dfea566dd"
+hash = "9b880d0dd323e7eb466d528c3e13eb09e492b3d174f366fdfb27388925e23fec"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"

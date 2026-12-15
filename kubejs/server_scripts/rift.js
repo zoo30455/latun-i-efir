@@ -225,8 +225,36 @@ function rfHealColumn(level, x, z) {
   }
 }
 // Кольцо (r-1, r] вокруг центра.
+// Разломы растут без предела, поэтому большой разлом нельзя перебирать квадратом (радиус 477 = 2 млн колонок,
+// сервер вставал на 5 секунд). Идём по чанкам: далёкие от кольца и незагруженные пропускаем, в остальных
+// отбрасываем клетки 4×4, которые кольцо не задевает.
+function rfNearRing(rift, r, cx, cz, half) {  // может ли кольцо пройти через квадрат со стороной 2*half
+  let dx = cx - rift.x, dz = cz - rift.z, e = Math.sqrt(dx * dx + dz * dz), reach = half * 1.42 + 1
+  if (e - reach > r * 1.31 || e + reach < (r - 1) * 0.39) return false
+  if (e < 40) return true
+  let a = Math.atan2(dz, dx), s = rift.id * 1.7, k = rfShapeK(rift, a)
+  let dk = 0.66 * Math.cos(3 * a + s) + 0.7 * Math.cos(5 * a + s * 2.3) + 0.99 * Math.cos(11 * a + s * 3.1)
+  // наклон формы в этой точке + запас на её изгиб внутри квадрата
+  let slope = (1 + (Math.abs(dk) + 14.4 * reach / e) / k) / k
+  return Math.abs(e / k - r + 0.5) <= 0.5 + slope * reach * 1.15
+}
 function rfRing(level, rift, r, fn) {
   let R = Math.ceil(r * 1.5)
+  if (r > 40) {
+    let bx = Math.floor(rift.x), bz = Math.floor(rift.z)
+    for (let cx = (bx - R) >> 4; cx <= (bx + R) >> 4; cx++) for (let cz = (bz - R) >> 4; cz <= (bz + R) >> 4; cz++) {
+      let x0 = cx * 16, z0 = cz * 16
+      if (!rfNearRing(rift, r, x0 + 7.5, z0 + 7.5, 7.5) || !rfLoaded(level, x0, z0)) continue
+      for (let qx = x0; qx < x0 + 16; qx += 4) for (let qz = z0; qz < z0 + 16; qz += 4) {
+        if (!rfNearRing(rift, r, qx + 1.5, qz + 1.5, 1.5)) continue
+        for (let x = qx; x < qx + 4; x++) for (let z = qz; z < qz + 4; z++) {
+          let d = rfDist(rift, x, z)
+          if (d <= r && d > r - 1) fn(level, x, z)
+        }
+      }
+    }
+    return
+  }
   for (let dx = -R; dx <= R; dx++) for (let dz = -R; dz <= R; dz++) {
     let d = rfDist(rift, rift.x + dx, rift.z + dz)
     if (d <= r && d > r - 1) fn(level, rift.x + dx, rift.z + dz)
