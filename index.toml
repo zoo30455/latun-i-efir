@@ -1758,7 +1758,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "9b880d0dd323e7eb466d528c3e13eb09e492b3d174f366fdfb27388925e23fec"
+hash = "f63dcfc929f006073f72c3c31b901f80f2678b04e66e5bb0d3ed45cf7150b68c"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
@@ -2651,7 +2651,7 @@ metafile = true
 
 [[files]]
 file = "mods/pult-0.1.0.jar"
-hash = "c2f7519f4aeb865eb31a40e61c7670f95cf450bc004478bac35a4c64d3cbb1a9"
+hash = "0d32a1e71720bfd625c76e568248e58051e8f7018f840f18ff27d8869ff7b041"
 
 [[files]]
 file = "mods/questsvisual.pw.toml"
