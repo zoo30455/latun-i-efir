@@ -218,7 +218,7 @@ function rfRotDown(level, x, top, z) {
     if (to) { rfPut(blk, to); ground++; if (ground >= 8) return; continue }
     if (id.indexOf('kubejs:rift_') == 0 || id == 'kubejs:rift_blight' || id == 'kubejs:rift_crust' || id == 'kubejs:rift_ash' || id == 'minecraft:magma_block' || id == 'kubejs:rift_crust') { ground++; if (ground >= 8) return; continue }
     // постройки тоже умирают: стекло бьётся, дерево чернеет, остальное — в скалк/чернокамень
-    if (id.indexOf('glass') >= 0 || id.indexOf('torch') >= 0 || id.indexOf('lantern') >= 0 || id.indexOf('bed') >= 0 || id.indexOf('carpet') >= 0) { rfPut(blk, 'minecraft:air'); continue }
+    if (id.indexOf('glass') >= 0 || id.indexOf('torch') >= 0 || id.indexOf('lantern') >= 0 || id.endsWith('_bed') || id.indexOf('carpet') >= 0) { rfPut(blk, 'minecraft:air'); continue }
     if (id.indexOf('plank') >= 0 || id.indexOf('door') >= 0 || id.indexOf('fence') >= 0 || id.indexOf('stairs') >= 0 || id.indexOf('slab') >= 0) { rfPut(blk, Math.random() < 0.5 ? 'minecraft:stripped_dark_oak_log' : 'minecraft:air'); continue }
     if (id.indexOf('chest') >= 0 || id.indexOf('barrel') >= 0 || id.indexOf('kubejs') >= 0 || id.indexOf('bedrock') >= 0 || id.indexOf('spawner') >= 0) return
     let st = blk.blockState
@@ -229,13 +229,14 @@ function rfRotDown(level, x, top, z) {
     rfPut(blk, Math.random() < 0.4 ? 'kubejs:rift_blight' : 'kubejs:rift_crust'); ground++; if (ground >= 8) return
   }
 }
-function rfHealColumn(level, x, z) {
+function rfHealColumn(level, x, z, only) {
   if (!rfLoaded(level, x, z)) return
   let top = rfSurface(level, x, z, true) - 1
+  if (String(level.getBlock(x, top + 1, z).id) == 'kubejs:rift_growth') top++
   for (let y = top; y > top - 16; y--) {
     let blk = level.getBlock(x, y, z)
     let id = String(blk.id)
-    let to = RF.HEAL[id]
+    let to = (only || RF.HEAL)[id]
     if (id == 'kubejs:rift_growth') { rfPut(blk, 'minecraft:air'); continue }
     if (to) {
       // под травой — земля, а не трава
@@ -323,7 +324,7 @@ function rfFindSpot(server, player) {
     if (y < level.getSeaLevel() - 2 || y > 200) continue
     let below = String(level.getBlock(x, y - 1, z).id)
     if (below.indexOf('water') >= 0 || below.indexOf('lava') >= 0 || below.indexOf('ice') >= 0) continue
-    if (list.some(r => rfSq(r.x - x) + rfSq(r.z - z) < 64 * 64)) continue
+    if (list.some(r => rfSq(r.x - x) + rfSq(r.z - z) < 64 * 64 || rfDist(r, x, z) <= r.r + RF.ZONE)) continue
     if (villagers.filter(v => rfSq(v.x - x) + rfSq(v.z - z) < 40 * 40).length >= 3) continue
     if (level.getPlayers().some(p => rfSq(p.x - x) + rfSq(p.z - z) < 32 * 32)) continue
     return [x, z]
@@ -438,25 +439,85 @@ ItemEvents.rightClicked('kubejs:rift_compass', event => {
 })
 
 // ── жизнь разломов ───────────────────────────────────────────────────
+// Перепись живых раз в 5 секунд: один проход по миру на все разломы сразу.
+function rfCensus(level) {
+  let c = { all: [], mobs: [], folk: [] }
+  level.getEntities().forEach(e => {
+    if (!e.isLiving() || e.isPlayer()) return
+    let ty = String(e.type), o = { e: e, x: e.x, z: e.z, mob: e.tags.contains('rift_mob'), undead: false }
+    o.villager = ty.indexOf('villager') >= 0
+    o.folk = o.villager || ty.indexOf('golem') >= 0 || ty.indexOf('guard') >= 0
+    try { o.undead = e.isInvertedHealAndHarm() } catch (x) { }
+    c.all.push(o)
+    if (o.mob) c.mobs.push(o); else if (o.villager) c.folk.push(o)
+  })
+  return c
+}
+function rfAggro(e, o, list, dist) {
+  let best = null, bd = dist * dist
+  for (let k of list) { let d = rfSq(k.x - o.x) + rfSq(k.z - o.z); if (d < bd && k.e.isAlive()) { bd = d; best = k.e } }
+  if (best) try { e.setTarget(best) } catch (x) { }
+}
+// Земля закрытого разлома оживает и позже: когда к ней приходит игрок, рядом с ним раз в секунду лечится один чанк.
+// Меняются только блоки самой порчи, поэтому новые постройки из чёрного камня и песка душ не страдают.
+const RF_ONLY = { 'kubejs:rift_blight': 'minecraft:grass_block', 'kubejs:rift_crust': 'minecraft:stone', 'kubejs:rift_ash': 'minecraft:sand' }
+let RF_SCARS = null, RF_SCAR_SEEN = {}
+function rfScars(server) {
+  if (RF_SCARS) return RF_SCARS
+  let raw = String(server.persistentData.getString('rift_scars') || '')
+  try { RF_SCARS = raw ? JSON.parse(raw) : [] } catch (e) { RF_SCARS = [] }
+  return RF_SCARS
+}
+function rfScarAdd(server, rift) {
+  rfScars(server).push({ id: rift.id, x: rift.x, z: rift.z, r: Math.max(rift.hr || 0, rift.top || 0) })
+  server.persistentData.putString('rift_scars', JSON.stringify(RF_SCARS))
+  RF_SCAR_SEEN = {}
+}
+function rfScarTick(server, level, p) {
+  let scars = rfScars(server).filter(s => rfDist(s, p.x, p.z) <= s.r + 112)
+  if (!scars.length) return
+  let pcx = Math.floor(p.x) >> 4, pcz = Math.floor(p.z) >> 4
+  for (let ring = 0; ring <= 7; ring++) for (let dx = -ring; dx <= ring; dx++) for (let dz = -ring; dz <= ring; dz++) {
+    if (Math.max(Math.abs(dx), Math.abs(dz)) != ring) continue
+    let cx = pcx + dx, cz = pcz + dz, key = cx + ',' + cz
+    if (RF_SCAR_SEEN[key]) continue
+    let mx = cx * 16 + 8, mz = cz * 16 + 8
+    if (!scars.some(s => rfDist(s, mx, mz) <= s.r + 24)) { RF_SCAR_SEEN[key] = true; continue }
+    if (!rfLoaded(level, mx, mz)) continue
+    RF_SCAR_SEEN[key] = true
+    let open = rfLoad(server).filter(r => !r.closing && rfDist(r, mx, mz) <= r.r + 24)
+    for (let x = cx * 16; x < cx * 16 + 16; x++) for (let z = cz * 16; z < cz * 16 + 16; z++) {
+      if (!open.some(r => rfDist(r, x, z) <= r.r) && scars.some(s => rfDist(s, x, z) <= s.r)) rfHealColumn(level, x, z, RF_ONLY)
+    }
+    return
+  }
+}
+
 ServerEvents.tick(event => {
   let server = event.server
   let t = server.tickCount
   if (t % 20 != 0) return
   let level = server.overworld()
   if (t % RF.SPAWN_EVERY == 0) rfTrySpawn(server)
+  if (rfScars(server).length) server.overworld().getPlayers().forEach(p => rfScarTick(server, level, p))
   let list = rfLoad(server)
   if (!list.length) return
   let changed = false
   let players = level.getPlayers()
-  let mobCount = null
+  let mobCount = null, living = null
   list.forEach(rift => {
-    if (!rfLoaded(level, rift.x, rift.z)) return
+    if (!rfLoaded(level, rift.x, rift.z)) {  // закрыт, и все ушли: остаток заживёт, когда к нему подойдут
+      if (rift.closing) { rift.top = Math.max(rift.top || 0, rift.r, rift.hr || 0); rift.done = true; rfScarAdd(server, rift); changed = true }
+      return
+    }
     let near = players.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < rfSq(rift.r + 200))
     if (rift.closing) {  // земля оживает: кольцо за кольцом от края к центру
       if (t % 40 == 0) {
-        if (!rift.healing) { rift.healing = true; rift.r = Math.max(rift.r, rift.hr || 0) }
-        for (let k = 1 + Math.floor(rift.r / 120); k > 0 && rift.r >= 0; k--) { rfRing(level, rift, rift.r, rfHealColumn); rift.r -= 1 }
-        if (rift.r < 0) rift.done = true
+        if (!rift.healing) { rift.healing = true; rift.top = rift.r = Math.max(rift.r, rift.hr || 0) }
+        let others = list.filter(o => !o.closing)
+        let heal = (lv, x, z) => { if (!others.some(o => rfDist(o, x, z) <= o.r)) rfHealColumn(lv, x, z) }
+        for (let k = 1 + Math.floor(rift.r / 120); k > 0 && rift.r >= 0; k--) { rfRing(level, rift, rift.r, heal); rift.r -= 1 }
+        if (rift.r < 0) { rift.done = true; rfScarAdd(server, rift) }
         changed = true
       }
       return
@@ -466,20 +527,16 @@ ServerEvents.tick(event => {
     rift.max = 9999
     // зона отчуждения: мёртвая земля + ZONE блоков вокруг
     let zr = rift.r + RF.ZONE
-    if (t % 100 == 0) level.getEntities().forEach(e => {
-      if (!e.isLiving() || e.isPlayer() || rfDist(rift, e.x, e.z) > zr) return
-      let undead = false; try { undead = e.isInvertedHealAndHarm() } catch (x) { }
-      let tags = e.tags
-      if (tags.contains('rift_mob')) {  // твари идут на жителей
-        try { if (!e.target) { let v = level.getEntities().find(o => o.isLiving() && String(o.type).indexOf('villager') >= 0 && rfSq(o.x - e.x) + rfSq(o.z - e.z) < 400); if (v) e.setTarget(v) } } catch (x) { }
-        return
-      }
-      let ty = String(e.type)
-      if ((ty.indexOf('golem') >= 0 || ty.indexOf('guard') >= 0 || ty.indexOf('villager') >= 0) && !e.target) {  // жители и стражи бьют тварей
-        try { let m = level.getEntities().find(o => o.tags.contains('rift_mob') && rfSq(o.x - e.x) + rfSq(o.z - e.z) < 576); if (m) e.setTarget(m) } catch (x) { }
-      }
-      if (!undead && Math.random() < 0.3) server.runCommandSilent(`effect give ${e.uuid} minecraft:wither 4 0 true`)
-    })
+    if (t % 100 == 0) {
+      if (!living) living = rfCensus(level)
+      living.all.forEach(o => {
+        let e = o.e
+        if (!e.isAlive() || rfDist(rift, o.x, o.z) > zr) return
+        if (o.mob) { if (!e.target) rfAggro(e, o, living.folk, 20); return }  // твари идут на жителей
+        if (o.folk && !e.target) rfAggro(e, o, living.mobs, 24)  // жители и стражи бьют тварей
+        if (!o.undead && Math.random() < 0.3) server.runCommandSilent(`effect give ${e.uuid} minecraft:wither 4 0 true`)
+      })
+    }
     players.forEach(p => {
       if (p.isCreative() || p.isSpectator()) return
       let inside = rfDist(rift, p.x, p.z) < zr
@@ -569,7 +626,7 @@ ServerEvents.tick(event => {
           mx = q.x + Math.cos(b) * e2; mz = q.z + Math.sin(b) * e2
         }
         let my = rfSurface(level, mx, mz, false)
-        rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {PersistenceRequired:1b,Tags:["rift_mob","${tag}"]${rift.lvl >= 3 ? ',active_effects:[{id:"minecraft:strength",amplifier:0b,duration:-1,show_particles:0b}]' : ''}}`)
+        rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {Tags:["rift_mob","${tag}"]${rift.lvl >= 3 ? ',active_effects:[{id:"minecraft:strength",amplifier:0b,duration:-1,show_particles:0b}]' : ''}}`)
         rfCmd(server, `particle minecraft:reverse_portal ${mx.toFixed(1)} ${my + 0.2} ${mz.toFixed(1)} 0.4 0.1 0.4 0.05 25`)
         rfCmd(server, `playsound minecraft:entity.enderman.teleport hostile @a[x=${Math.floor(mx)},y=${my},z=${Math.floor(mz)},distance=..24] ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} 0.6 0.6`)
         mobCount[tag] = (mobCount[tag] || 0) + 1

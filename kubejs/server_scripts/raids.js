@@ -231,6 +231,8 @@ EntityEvents.death(event => {
 ServerEvents.tick(event => {
   let server = event.server
   if (server.tickCount % 40 != 0) return
+  // нет рейдов — незачем перебирать всех сущностей всех миров
+  if (![1, 2, 3].some(n => server.persistentData.getBoolean('tm_raid_active_' + n))) return
   let seen = { 1: false, 2: false, 3: false }
   server.getAllLevels().forEach(level => {
     level.getEntities().forEach(ent => {

@@ -1601,6 +1601,10 @@ file = "kubejs/data/apotheosis/gear_sets/cultist.json"
 hash = "f9ba757fc70de17a138caeeb86ace40d6aa55ebfa1c9243794b59c97e507e750"
 
 [[files]]
+file = "kubejs/data/cataclysm_spellbooks/irons_spellbooks/upgrade_orb_type/technomancy_power.json"
+hash = "1ef8010e96bcdff260ae84ccad57c59d504dbfb3b9219be07d85e06ed8b4e949"
+
+[[files]]
 file = "kubejs/data/discerning_the_eldritch/loot_table/spawners/cultist_base/apothic_ominous_items.json"
 hash = "9445da173a32d30d6d1b4d1ba5519d071a283b9feae6ddea9a0acba2bfb01604"
 
@@ -1750,7 +1754,7 @@ hash = "476fa3f1b6f5c5b260145b36e98a56f60cd02076ec71229d5a1f395817885f7a"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "fd7f27c9419d63619b14462caf774d72c3abcb3b9a9bdbc9b8f20b1ce394a31d"
+hash = "94305e9582f8bfc89587a6ea2f358ea70ae9e1f622ea05ba8ac8492d95d05a02"
 
 [[files]]
 file = "kubejs/server_scripts/return_by_death.js"
@@ -1758,7 +1762,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "f63dcfc929f006073f72c3c31b901f80f2678b04e66e5bb0d3ed45cf7150b68c"
+hash = "ef0353fa55e355d578004b6c820547123d74bf4bb158480c675e726795f94647"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
