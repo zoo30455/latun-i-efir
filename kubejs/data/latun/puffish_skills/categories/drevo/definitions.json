@@ -20107,7 +20107,7 @@
  },
  "cook_gate": {
   "title": "Класс: Повар",
-  "description": "КЛАСС «ПОВАР». Выбрав его, ты закрываешь все другие классы.\n\nСердце класса — Банкет: всё, что ты ешь, лечит и тех, кто рядом; сытные блюда — сильнее.\n\nПодклассы: Полевой шеф, Магистр пряностей, Мастер ножей.\nУмения — в стойке: клавиша J, цифры 1–9; оружие остаётся в руке.",
+  "description": "КЛАСС «ПОВАР». Выбрав его, ты закрываешь все другие классы.\n\nСердце класса — Жар кухни: копится у плиты, костра, котла, горелки Create и от еды, усиливает все умения (до +25%). Съеденное лечит и соседей. Ножом и сковородой бьёшь на 15% больнее. Ячейка «Походная кухня» — котёл, который кормит и греет всех рядом.\n\nПодклассы: Лудоман, Магистр пряностей, Мастер ножей.\nУмения — в стойке: клавиша J, цифры 1–9; оружие остаётся в руке.",
   "icon": {
    "type": "texture",
    "data": {
@@ -20219,13 +20219,13 @@
   ],
   "cost": 2
  },
- "field_chef_sub": {
-  "title": "Полевой шеф",
-  "description": "✚ ПОДДЕРЖКА · подкласс класса «Повар»\n\nБлюда из воздуха: колдуешь блюдо-заклинание, кто первым к нему подошёл — тот и съел. Горячее — сильнее.\n\n§aСразу:§r Ячейка 1 стойки (любая еда в сумке) — подать блюдо. Ячейка 2 — сменить блюдо.\n§cКлятва:§r Без еды в сумке не колдуешь.\n\nВыбрав его, ты закрываешь два других подкласса.",
+ "gambler_sub": {
+  "title": "Лудоман",
+  "description": "♠ АЗАРТ · подкласс класса «Повар»\n\nКазино на кухне: бьёшь вблизи и издали, ставишь еду. Проигрыши и съеденное копят банк джекпота: на 100% три семёрки выпадут точно. Каждый седьмой удар — двойной.\nСтавка — еда или фишка из левой руки, иначе самая простая из сумки. Сытная даёт больше, блюда модов — своё: Create огонь, Ars ману, дичь гидр и драконов силу.\n\n§aСразу:§r 1 «Ещё карту» — карта летит во врага и ложится в руку: 21 — очко, больше — перебор. 2 «Вскрыться» — рывок со сковородой, твоя рука против крупье. 3 «Однорукий бандит» — ставка: пара — бонус, тройка — ещё и заклинание, три семёрки — джекпот на всех.\n§cКлятва:§r Ставки не возвращают, а перебор и крах бьют по тебе.\n\nВыбрав его, ты закрываешь два других подкласса.",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/field_chef.png"
+    "texture": "latun:textures/gui/drevo/gambler.png"
    }
   },
   "frame": {
@@ -20238,19 +20238,19 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "lsub_field_chef"
+     "tag": "lsub_gambler"
     }
    }
   ],
   "cost": 3
  },
- "field_chef_0": {
-  "title": "Полевой шеф I: к лечению",
-  "description": "Полевой шеф: +8% к лечению",
+ "gambler_0": {
+  "title": "Лудоман I: к урону в ближнем бою",
+  "description": "Лудоман: +6% к урону в ближнем бою",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_heal.png"
+    "texture": "latun:textures/gui/drevo/stat_melee.png"
    }
   },
   "frame": {
@@ -20263,21 +20263,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:healing",
-     "value": 0.08,
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
      "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_1": {
-  "title": "Полевой шеф I: к максимуму маны",
-  "description": "Полевой шеф: +20 к максимуму маны",
+ "gambler_1": {
+  "title": "Лудоман I: к урону стрелковым оружием",
+  "description": "Лудоман: +6% к урону стрелковым оружием",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_mana.png"
+    "texture": "latun:textures/gui/drevo/stat_ranged.png"
    }
   },
   "frame": {
@@ -20290,21 +20290,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:max_mana",
-     "value": 20,
-     "operation": "addition"
+     "attribute": "puffish_attributes:ranged_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_2": {
-  "title": "Полевой шеф: умение I",
-  "description": "Готовишь чаще.",
+ "gambler_2": {
+  "title": "Лудоман: умение I",
+  "description": "Ячейка 4, «Рулетка»: колесо затягивает врагов. Стоя ставишь на красное (огонь), присев — на чёрное (иссушение и лечение). Зеро платит больше всех.",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/field_chef_1.png"
+    "texture": "latun:textures/gui/drevo/gambler_4.png"
    }
   },
   "frame": {
@@ -20317,19 +20317,19 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "lab_field_chef_1"
+     "tag": "lab_gambler_1"
     }
    }
   ],
   "cost": 4
  },
- "field_chef_3": {
-  "title": "Полевой шеф I: к сокращению перезарядки заклинаний",
-  "description": "Полевой шеф: +4% к сокращению перезарядки заклинаний",
+ "gambler_3": {
+  "title": "Лудоман I: к здоровью",
+  "description": "Лудоман: +2 к здоровью",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_cdr.png"
+    "texture": "latun:textures/gui/drevo/stat_hp.png"
    }
   },
   "frame": {
@@ -20342,21 +20342,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:cooldown_reduction",
-     "value": 0.04,
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
      "operation": "addition"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_4": {
-  "title": "Полевой шеф II: к лечению",
-  "description": "Полевой шеф: +8% к лечению",
+ "gambler_4": {
+  "title": "Лудоман II: к урону в ближнем бою",
+  "description": "Лудоман: +6% к урону в ближнем бою",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_heal.png"
+    "texture": "latun:textures/gui/drevo/stat_melee.png"
    }
   },
   "frame": {
@@ -20369,21 +20369,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:healing",
-     "value": 0.08,
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
      "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_5": {
-  "title": "Полевой шеф: умение II",
-  "description": "Горячее блюдо ещё сильнее.",
+ "gambler_5": {
+  "title": "Лудоман: умение II",
+  "description": "Ещё разок: проигравшие барабаны в половине случаев крутятся снова бесплатно, банк копится в полтора раза быстрее.",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/field_chef_2.png"
+    "texture": "latun:textures/gui/drevo/gambler_b.png"
    }
   },
   "frame": {
@@ -20396,19 +20396,19 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "lab_field_chef_2"
+     "tag": "lab_gambler_2"
     }
    }
   ],
   "cost": 4
  },
- "field_chef_6": {
-  "title": "Полевой шеф II: к максимуму маны",
-  "description": "Полевой шеф: +20 к максимуму маны",
+ "gambler_6": {
+  "title": "Лудоман II: к урону стрелковым оружием",
+  "description": "Лудоман: +6% к урону стрелковым оружием",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_mana.png"
+    "texture": "latun:textures/gui/drevo/stat_ranged.png"
    }
   },
   "frame": {
@@ -20421,21 +20421,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:max_mana",
-     "value": 20,
-     "operation": "addition"
+     "attribute": "puffish_attributes:ranged_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_7": {
-  "title": "Полевой шеф II: к сокращению перезарядки заклинаний",
-  "description": "Полевой шеф: +4% к сокращению перезарядки заклинаний",
+ "gambler_7": {
+  "title": "Лудоман II: к здоровью",
+  "description": "Лудоман: +2 к здоровью",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_cdr.png"
+    "texture": "latun:textures/gui/drevo/stat_hp.png"
    }
   },
   "frame": {
@@ -20448,21 +20448,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:cooldown_reduction",
-     "value": 0.04,
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
      "operation": "addition"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_8": {
-  "title": "Полевой шеф: ключевая вершина",
-  "description": "КЛЮЧЕВАЯ ВЕРШИНА: Ничего лишнего: кухня решает.",
+ "gambler_8": {
+  "title": "Лудоман: ключевая вершина",
+  "description": "КЛЮЧЕВАЯ ВЕРШИНА: Ячейка 5, «Ва-банк»: ставишь 3 окорочка сытости и весь банк. Множитель растёт до ×5 — нажми ещё раз, чтобы забрать и обрушить огромную сковороду. Не успел до краха — всё сгорело.",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/field_chef_k.png"
+    "texture": "latun:textures/gui/drevo/gambler_k.png"
    }
   },
   "frame": {
@@ -20475,19 +20475,19 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "lab_field_chef_k"
+     "tag": "lab_gambler_k"
     }
    }
   ],
   "cost": 6
  },
- "field_chef_9": {
-  "title": "Полевой шеф III: к лечению",
-  "description": "Полевой шеф: +8% к лечению",
+ "gambler_9": {
+  "title": "Лудоман III: к урону в ближнем бою",
+  "description": "Лудоман: +6% к урону в ближнем бою",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_heal.png"
+    "texture": "latun:textures/gui/drevo/stat_melee.png"
    }
   },
   "frame": {
@@ -20500,21 +20500,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:healing",
-     "value": 0.08,
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
      "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_10": {
-  "title": "Полевой шеф III: к максимуму маны",
-  "description": "Полевой шеф: +20 к максимуму маны",
+ "gambler_10": {
+  "title": "Лудоман III: к урону стрелковым оружием",
+  "description": "Лудоман: +6% к урону стрелковым оружием",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_mana.png"
+    "texture": "latun:textures/gui/drevo/stat_ranged.png"
    }
   },
   "frame": {
@@ -20527,21 +20527,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:max_mana",
-     "value": 20,
-     "operation": "addition"
+     "attribute": "puffish_attributes:ranged_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
- "field_chef_11": {
-  "title": "Полевой шеф III: к сокращению перезарядки заклинаний",
-  "description": "Полевой шеф: +4% к сокращению перезарядки заклинаний",
+ "gambler_11": {
+  "title": "Лудоман III: к здоровью",
+  "description": "Лудоман: +2 к здоровью",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_cdr.png"
+    "texture": "latun:textures/gui/drevo/stat_hp.png"
    }
   },
   "frame": {
@@ -20554,8 +20554,8 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:cooldown_reduction",
-     "value": 0.04,
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
      "operation": "addition"
     }
    }

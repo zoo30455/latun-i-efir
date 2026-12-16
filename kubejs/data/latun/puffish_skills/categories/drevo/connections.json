@@ -3055,55 +3055,55 @@
    ],
    [
     "cook_c2",
-    "field_chef_sub"
+    "gambler_sub"
    ],
    [
-    "field_chef_sub",
-    "field_chef_0"
+    "gambler_sub",
+    "gambler_0"
    ],
    [
-    "field_chef_0",
-    "field_chef_1"
+    "gambler_0",
+    "gambler_1"
    ],
    [
-    "field_chef_1",
-    "field_chef_2"
+    "gambler_1",
+    "gambler_2"
    ],
    [
-    "field_chef_2",
-    "field_chef_3"
+    "gambler_2",
+    "gambler_3"
    ],
    [
-    "field_chef_3",
-    "field_chef_4"
+    "gambler_3",
+    "gambler_4"
    ],
    [
-    "field_chef_4",
-    "field_chef_5"
+    "gambler_4",
+    "gambler_5"
    ],
    [
-    "field_chef_5",
-    "field_chef_6"
+    "gambler_5",
+    "gambler_6"
    ],
    [
-    "field_chef_6",
-    "field_chef_7"
+    "gambler_6",
+    "gambler_7"
    ],
    [
-    "field_chef_7",
-    "field_chef_8"
+    "gambler_7",
+    "gambler_8"
    ],
    [
-    "field_chef_8",
-    "field_chef_9"
+    "gambler_8",
+    "gambler_9"
    ],
    [
-    "field_chef_9",
-    "field_chef_10"
+    "gambler_9",
+    "gambler_10"
    ],
    [
-    "field_chef_10",
-    "field_chef_11"
+    "gambler_10",
+    "gambler_11"
    ],
    [
     "cook_c2",
@@ -3418,11 +3418,11 @@
     "rune_smith_sub"
    ],
    [
-    "field_chef_sub",
+    "gambler_sub",
     "spice_master_sub"
    ],
    [
-    "field_chef_sub",
+    "gambler_sub",
     "knife_master_sub"
    ],
    [

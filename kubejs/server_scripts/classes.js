@@ -16,6 +16,11 @@ try { LC_MAGIC = Java.loadClass('io.redspace.ironsspellbooks.api.magic.MagicData
 let LC_ENERGY = null
 try { LC_ENERGY = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage').ITEM } catch (e) { }
 
+// Отложенный повтор. В Rhino переменная цикла for одна на все замыкания: к моменту запуска она уже равна концу цикла.
+// Поэтому «каждые N тиков с номером шага» — только через lcSteps: fn(i) получает свой номер.
+function lcSteps(p, from, to, gap, fn) { for (let i = from; i <= to; i++) lcStep1(p, i, i * gap, fn) }
+function lcStep1(p, i, ticks, fn) { p.server.scheduleInTicks(Math.max(1, ticks), () => lcCall(fn, [i])) }
+
 // ── базовые помощники ─────────────────────────────────────────────────────────────────────────
 function lcCmd(server, c) { try { server.runCommandSilent(c) } catch (e) { } }
 function lcAt(p, c) { lcCmd(p.server, `execute in ${p.level.dimension} positioned ${p.x.toFixed(2)} ${p.y.toFixed(2)} ${p.z.toFixed(2)} run ${c}`) }
@@ -77,7 +82,7 @@ try { LC_PATTR = Java.loadClass('net.puffish.attributesmod.api.PuffishAttributes
 const LC_SUMMONERS = ['turreteer', 'legion', 'necromancer', 'hacker', 'pack_leader', 'warlord']
 function lcAttr(p, name) { try { let v = Number(p.getAttributeTotalValue('irons_spellbooks:' + name)); return v > 0 ? lcClamp(v, 0.5, 3) : 1 } catch (e) { return 1 } }
 function lcPower(p, type) {
-  if (!type || type == 'minecraft:player_attack' || type == 'minecraft:generic') return 1
+  if (!type || type == 'minecraft:player_attack' || type == 'minecraft:generic' || type == 'minecraft:arrow') return 1  // удар и бросок усиливает сам Puffish
   let sub = lcSubKey(p)
   if (LC_SUMMONERS.indexOf(sub) >= 0) return lcAttr(p, 'summon_damage')
   if (type == 'minecraft:explosion') { if (sub != 'demolisher') return 1
@@ -89,7 +94,7 @@ function lcPower(p, type) {
 // raw — урон уже посчитан от чужого удара или заклинания, второй раз бонусы не нужны.
 function lcHurt(p, t, amt, type, raw) {
   if (!t || amt <= 0) return
-  if (!raw) amt *= lcPower(p, type)
+  if (!raw) { amt *= lcPower(p, type); if (lcCls(p) == 'cook') amt *= 1 + lcS(p).z * 0.0025 }  // жар кухни: до +25%
   try { if (!t.isAlive()) return } catch (e) { return }
   LC.inner = true
   try { p.server.runCommandSilent(`damage ${t.uuid} ${amt.toFixed(1)} ${type || 'minecraft:player_attack'} by ${p.uuid}`) } catch (e) { }
@@ -362,8 +367,44 @@ lcHeart('smith', { name: 'Ремесло',
     if (!lcTake(p, ['minecraft:iron_ingot', '~ingot'], 1)) return lcMsg(p, '§7Нужен любой слиток')
     it.setDamageValue(Math.max(0, it.damageValue - Math.ceil(it.maxDamage * 0.25))); lcSnd(p, 'minecraft:block.anvil.use', 0.7, 1.2) },
   hit: (c) => { c.e.setDamage(c.e.damage * 1.08) } })
-// Банкет: съеденная еда — немного сил и тем, кто рядом.
-lcHeart('cook', { name: 'Банкет', eat: (p, s, it) => { let big = /stew|soup|pie|feast|meal|roast|platter|pasta|salad/.test(String(it.id))
+// Жар кухни: копится у горячей плиты, котла, костра или горелки Create и от съеденных блюд; усиливает все умения повара.
+const LC_HOT = /campfire|stove|cooking_pot|skillet|furnace|smoker|blaze_burner|oven|grill/
+function lcNearKitchen(p) {
+  let bx = Math.floor(p.x), by = Math.floor(p.y), bz = Math.floor(p.z)
+  for (let dy = -1; dy <= 2; dy++) for (let dx = -3; dx <= 3; dx++) for (let dz = -3; dz <= 3; dz++) {
+    try { let b = p.level.getBlock(bx + dx, by + dy, bz + dz); if (!LC_HOT.test(String(b.id))) continue
+      let pr = b.properties, lit = pr ? pr.get('lit') : null, bl = pr ? pr.get('blaze') : null
+      if (String(lit) != 'false' && String(bl) != 'none' && String(bl) != 'smouldering') return true } catch (e) { }
+  }
+  return false
+}
+function lcHeat(p, n) { let s = lcS(p); s.z = lcClamp(s.z + n, 0, 100) }
+// {n: сытность, st: стак, ns: мод} для первой подходящей еды: сначала левая рука, потом самое простое из сумки
+function lcNutr(st) { try { let f = st.getFoodProperties(null); return f ? Number(f.nutrition()) : 0 } catch (e) { return lcIsFood(st) ? 4 : 0 } }
+function lcFindFood(p) {
+  let off = p.offhandItem
+  if (!off.empty && String(off.id) == 'kubejs:casino_chip') return { n: 8, st: off, id: 'kubejs:casino_chip', ns: 'chip' }
+  let o = off.empty ? 0 : lcNutr(off); if (o > 0) return { n: o, st: off, id: String(off.id), ns: String(off.id).split(':')[0] }
+  let inv = p.inventory, best = null
+  for (let i = 0; i < inv.containerSize; i++) { let st = inv.getItem(i); if (st.empty) continue; let id = String(st.id)
+    if (/golden_apple|golden_carrot|chorus|dragon|hydra|spider_eye|pufferfish|rotten/.test(id)) continue  // редкое и ядовитое сами не ставим: положи в левую руку
+    let n = lcNutr(st); if (n > 0 && (!best || n < best.n)) best = { n: n, st: st, id: id, ns: id.split(':')[0] } }
+  return best
+}
+lcHeart('cook', { name: 'Жар кухни',
+  tick: (p, s, t) => { if (t % 20 == 0) { s.hot = lcNearKitchen(p); if (s.hot) lcHeat(p, 5); else if (t % 100 == 0) lcHeat(p, -1) } },
+  hit: (c) => { if (lcHeld(c.p, ['knife', 'skillet', 'cleaver', 'rolling_pin'])) { c.e.setDamage(c.e.damage * 1.15); lcHeat(c.p, 1) } },
+  // Походная кухня: котёл на костре — еда, лечение и жар всем поварам рядом.
+  a2: (p, s) => { if ((s.cd.camp || 0) > LC.tick) return lcCd(p, 'camp', 900)
+    let f = lcFindFood(p); if (!f) return lcMsg(p, '§7Нужна любая еда в сумке: будет что варить'); if (!lcCd(p, 'camp', 900)) return
+    let dish = f.id; f.st.shrink(1); let L = p.lookAngle, d = Math.hypot(L.x(), L.z()) || 1, x = p.x + L.x() / d * 1.8, z = p.z + L.z() / d * 1.8, y = p.y
+    lcZone(p, 'camp', x, y, z, 300, {})
+    lcDisp(p, 'block', 'minecraft:campfire', x, y, z, { tr: [-0.5, 0, -0.5], sc: [1, 0.1, 1] }, { tr: [-0.5, 0, -0.5], sc: 1 }, 5, 300)
+    lcDisp(p, 'block', 'farmersdelight:cooking_pot', x, y, z, { tr: [-0.5, 3, -0.5], sc: 1 }, { tr: [-0.5, 0.45, -0.5], sc: 1 }, 7, 300)
+    lcDisp(p, 'item', dish == 'kubejs:casino_chip' ? 'farmersdelight:beef_stew' : dish, x, y + 1.5, z, { sc: 0.1 }, { sc: 0.6 }, 10, 300, 0, 0, 'billboard:"vertical"')
+    lcSnd(p, 'minecraft:block.lantern.place', 1, 0.7); lcMsg(p, '§6Походная кухня: стой рядом, чтобы поесть и согреться') },
+  eat: (p, s, it) => { let big = /stew|soup|pie|feast|meal|roast|platter|pasta|salad|ham|curry|burger|pizza/.test(String(it.id)); lcHeat(p, big ? 15 : 5)
+    let d = lcDef(p); if (d && d.eat) lcCall(d.eat, [p, s, it, big])
     lcAllies(p, 6, true).forEach(a => { lcFx(p, a, 'minecraft:regeneration', big ? 8 : 4, big ? 1 : 0); if (big) lcFx(p, a, 'minecraft:saturation', 1, 0) })
     for (let i = 0; i < 5; i++) { let a = i / 5 * Math.PI * 2; lcDisp(p, 'item', String(it.id), p.x + Math.cos(a) * 1.2, p.y + 0.5, p.z + Math.sin(a) * 1.2, { sc: 0.3 }, { tr: [0, 1.5, 0], sc: 0.6, a: 3, ax: [0, 1, 0] }, 14, 18, 0, 0) } lcPart(p, 'minecraft:happy_villager', p.x, p.y + 1, p.z, 1.5, 0.5, 1.5, 0, 20) } })
 
@@ -673,7 +714,7 @@ function lcSporeBurst(server, v) {
 lcSub('dragon_rider', { cls: 'tamer', res: 'Седло',
   hit: (c) => { let riding = false; try { riding = !!c.p.vehicle } catch (x) { } c.e.setDamage(c.e.damage * (riding ? (lcHas(c.p, 'k') ? 1.8 : 1.5) : 0.5)) },
   a1: (p, s) => { let mount = null; try { mount = p.vehicle } catch (x) { } if (!mount) return lcMsg(p, '§7Сначала оседлай зверя'); if (!lcCd(p, 'breath', lcHas(p, 1) ? 100 : 160)) return
-    let L = p.lookAngle; for (let f = 0; f < 3; f++) p.server.scheduleInTicks(f * 3, () => lcFly(p, 'minecraft:fire_charge', { x: mount.x, y: mount.y + 1.5, z: mount.z }, { x: mount.x + L.x() * 8, y: mount.y + 1.5 + L.y() * 8, z: mount.z + L.z() * 8 }, 6, 1.2, 2)); for (let i = 1; i <= 7; i++) { let x = mount.x + L.x() * i, y = mount.y + 1 + L.y() * i, z = mount.z + L.z() * i; lcPart(p, 'minecraft:flame', x, y, z, 0.4 + i * 0.1, 0.3, 0.4 + i * 0.1, 0.02, 12)
+    let L = p.lookAngle; lcSteps(p, 0, 2, 3, f => lcFly(p, 'minecraft:fire_charge', { x: mount.x, y: mount.y + 1.5, z: mount.z }, { x: mount.x + L.x() * 8, y: mount.y + 1.5 + L.y() * 8, z: mount.z + L.z() * 8 }, 6, 1.2, 2)); for (let i = 1; i <= 7; i++) { let x = mount.x + L.x() * i, y = mount.y + 1 + L.y() * i, z = mount.z + L.z() * i; lcPart(p, 'minecraft:flame', x, y, z, 0.4 + i * 0.1, 0.3, 0.4 + i * 0.1, 0.02, 12)
       lcEnemies(p, x, y, z, 1.6 + i * 0.15).forEach(e => { lcHurt(p, e, lcHas(p, 2) ? 6 : 4, 'minecraft:on_fire'); lcFire(e, 4) }) }
     lcSnd(p, 'minecraft:entity.ender_dragon.shoot', 1, 1) } })
 const LC_HOWL = ['§cОкружить', '§aОтступить', '§eЗагнать']
@@ -810,15 +851,127 @@ lcSub('rune_smith', { cls: 'smith', res: 'Руна',
 
 // ── 18. Повар (кухонная магия) ──
 function lcIsFood(item) { try { return item.getFoodProperties(null) != null } catch (e) { try { return !!item.item.foodProperties } catch (x) { return /bread|stew|soup|pie|apple|meat|beef|pork|chicken|mutton|cookie|cake|carrot|potato|fish|salmon|cod/.test(String(item.id)) } } }
-const LC_DISHES = [['Суп-щит', 'minecraft:mushroom_stew'], ['Пирог-лечение', 'minecraft:pumpkin_pie'], ['Рагу-ярость', 'minecraft:rabbit_stew']]
-lcSub('field_chef', { cls: 'cook', res: 'Блюдо',
-  hud: (p, s) => 'Блюдо: §6' + LC_DISHES[s.mode % 3][0],
-  a2: (p, s) => { s.mode = (s.mode + 1) % 3; lcMsg(p, 'Готовлю: §6' + LC_DISHES[s.mode][0]) },
-  a1: (p, s) => { if (!lcCd(p, 'dish', lcHas(p, 1) ? 120 : 200)) return
-    let inv = p.inventory, ok = false; for (let i = 0; i < inv.containerSize && !ok; i++) { let st = inv.getItem(i); if (!st.empty && lcIsFood(st)) { st.shrink(1); ok = true } }
-    if (!ok) return lcMsg(p, '§7Нужна хоть какая-то еда в сумке'); let pos = lcLookPos(p, 8), k = s.mode % 3, zn = lcZone(p, 'dish', pos.x, pos.y + 0.3, pos.z, 160, { k: k })
-    lcCmd(p.server, `execute in ${p.level.dimension} run summon minecraft:item_display ${pos.x.toFixed(2)} ${(pos.y + 1).toFixed(2)} ${pos.z.toFixed(2)} {Tags:["lc_dish","lcdish${zn.born}"],billboard:"center",item:{id:"${LC_DISHES[k][1]}",count:1}}`)
-    lcSnd(p, 'minecraft:block.campfire.crackle', 2, 1.2); lcPart(p, 'minecraft:campfire_cosy_smoke', pos.x, pos.y + 1, pos.z, 0.1, 0.3, 0.1, 0.01, 6) } })
+// ЛУДОМАН. Казино на кухне: блэкджек картами (даль + удар сковородой), барабаны, рулетка и «взлёт». Ставки — еда.
+// s.hand/s.aces — рука в блэкджеке; s.r — банк джекпота 0–100: растёт от проигрышей и съеденного.
+const LC_REEL = [  // символ, подпись, пара, тройка
+  ['create:blaze_cake', '§6Огненный торт', (p, k) => lcgFront(p, 7).forEach(e => { lcgHit(p, e, 6 * k, 'minecraft:on_fire'); lcFire(e, 4) }), 'fireball'],
+  ['ars_nouveau:source_berry_pie', '§dМагоягодный пирог', (p, k) => { lcSetMana(p, lcMana(p) + 60 * k); lcFx(p, p, 'minecraft:speed', 8, 1) }, 'starfall'],
+  ['twilightforest:hydra_chop', '§aОтбивная гидры', (p, k) => lcAllies(p, 6, true).forEach(a => a.heal(5 * k)), 'healing_circle'],
+  ['iceandfire:fire_stew', '§cДраконье рагу', (p, k) => lcFx(p, p, 'minecraft:strength', 8 * k, 0), 'dragon_breath'],
+  ['farmersdelight:honey_glazed_ham', '§eМедовый окорок', (p, k) => lcFx(p, p, 'minecraft:absorption', 15, k > 1 ? 2 : 1), 'fortify'] ]
+const LC_SEVEN = 'kubejs:casino_seven'
+const LC_PRIZE = ['farmersdelight:honey_glazed_ham', 'farmersdelight:shepherds_pie', 'farmersdelight:pasta_with_meatballs', 'twilightforest:hydra_chop', 'iceandfire:fire_stew', 'ars_nouveau:source_berry_pie']
+function lcgHit(p, e, amt, type) { try { e.invulnerableTime = 0 } catch (x) { } lcHurt(p, e, amt, type) }
+function lcgFront(p, r) { let L = p.lookAngle, d = Math.hypot(L.x(), L.z()) || 1; return lcEnemies(p, p.x + L.x() / d * r * 0.6, p.y + 1, p.z + L.z() / d * r * 0.6, r * 0.65) }
+function lcgBank(p, n) { let s = lcS(p); s.r = lcClamp(s.r + n * (n > 0 && lcHas(p, 2) ? 1.5 : 1), 0, 100) }
+function lcgLuck(p) { try { return lcClamp(Number(p.getAttributeTotalValue('minecraft:generic.luck')) * 0.03, -0.1, 0.15) } catch (e) { return 0 } }
+// ставка: съедает еду (левая рука важнее) и даёт «чаевые» от мода, из которого блюдо
+function lcgBet(p) {
+  let f = lcFindFood(p); if (!f) { lcMsg(p, '§7Ставить нечего: нужна еда или фишка'); return null }
+  f.st.shrink(1)
+  if (f.ns == 'create' || f.ns == 'createaddition') f.perk = 'fire'
+  else if (/^(ars|farmers_spell|irons)/.test(f.ns)) { f.perk = 'mana'; lcSetMana(p, lcMana(p) + 25) }
+  else if (/^(twilightforest|iceandfire|cataclysm|aether)/.test(f.ns)) { f.perk = 'beast'; lcFx(p, p, 'minecraft:strength', 6, 0) }
+  else if (f.ns != 'chip') { f.perk = 'home'; p.heal(2) }
+  return f
+}
+function lcgFace(p, up, dist) { let L = p.lookAngle, d = Math.hypot(L.x(), L.z()) || 1, fx = L.x() / d, fz = L.z() / d; return { x: p.x + fx * dist, y: p.eyeY + up, z: p.z + fz * dist, rx: -fz, rz: fx } }
+function lcgSet(p, tag, item) { lcCmd(p.server, `data merge entity @e[tag=${tag},limit=1] {item:{id:"${item}",count:1}}`) }
+function lcgJackpot(p) {
+  let s = lcS(p), pay = 12 + s.r * 0.2; s.r = 0
+  lcEnemies(p, p.x, p.y + 1, p.z, 9).forEach(e => { lcgHit(p, e, pay, 'minecraft:player_attack'); lcFx(p, e, 'minecraft:glowing', 4, 0); lcAway(p, e, 0.8, 0.4) })
+  lcAllies(p, 10, true).forEach(a => { a.heal(8); lcFx(p, a, 'minecraft:absorption', 20, 1); lcFx(p, a, 'minecraft:strength', 12, 1); lcFx(p, a, 'minecraft:haste', 12, 1) })
+  for (let i = 0; i < 16; i++) { let a = i / 16 * Math.PI * 2, r = 2 + Math.random() * 4; lcArc(p, 'item', i % 4 ? 'createdeco:gold_coin' : 'kubejs:casino_chip', { x: p.x, y: p.y + 1.5, z: p.z }, { x: p.x + Math.cos(a) * r, y: p.y + 0.2, z: p.z + Math.sin(a) * r }, 16 + Math.floor(Math.random() * 8), 0.7) }
+  lcPart(p, 'minecraft:totem_of_undying', p.x, p.y + 1.5, p.z, 1, 1, 1, 0.5, 90); lcSnd(p, 'minecraft:ui.toast.challenge_complete', 1, 1); lcSnd(p, 'minecraft:block.bell.use', 2, 1.6)
+  p.give(Item.of('kubejs:casino_chip', 6)); p.give(Item.of(LC_PRIZE[Math.floor(Math.random() * LC_PRIZE.length)]))
+  lcPlayers(p.server).forEach(q => q.tell(Text.of(`§6§lДЖЕКПОТ! §r§e${p.username}§7 сорвал банк и накрывает на всех.`)))
+}
+// барабаны: сначала решает удача, потом ленты докручиваются до ответа
+function lcgSpin(p, f) {
+  let s = lcS(p), rich = f.n >= 8 ? 0.08 : 0, luck = lcgLuck(p) + rich + s.z * 0.0005, roll = Math.random(), res, n = LC_REEL.length
+  let pj = s.r >= 100 ? 1 : 0.02 + s.r * 0.0012, rnd = () => Math.floor(Math.random() * n), a = rnd(), b = (a + 1 + Math.floor(Math.random() * (n - 1))) % n, c = b
+  while (c == a || c == b) c = rnd()
+  if (roll < pj) res = [-1, -1, -1]
+  else if (Math.random() < 0.15 + luck) res = [a, a, a]
+  else if (Math.random() < 0.55 + luck) { res = [a, a, b]; if (Math.random() < 0.5) res = [a, b, a] }
+  else res = [a, b, c]
+  s.busy = LC.tick + 34
+  let o = lcgFace(p, 1.1, 3.2), yaw = p.yaw, tags = [], sym = i => i < 0 ? LC_SEVEN : LC_REEL[i][0]
+  lcDisp(p, 'block', 'create:brass_casing', o.x, o.y, o.z, { tr: [-1.3, -0.1, 0.1], sc: [2.6, 0.1, 0.25] }, { tr: [-1.3, -0.6, 0.1], sc: [2.6, 1.2, 0.25] }, 4, 46, yaw, 0)
+  lcDisp(p, 'item', 'create:hand_crank', o.x + o.rx * 1.6, o.y, o.z + o.rz * 1.6, { sc: 0.9 }, { sc: 0.9, a: 2.4, ax: [1, 0, 0] }, 6, 46, yaw, 0)
+  for (let i = 0; i < 3; i++) { let k = (i - 1) * 0.8; tags.push(lcDisp(p, 'item', sym(rnd()), o.x + o.rx * k, o.y, o.z + o.rz * k, { sc: 0.7 }, null, 0, 46, yaw, 0)) }
+  lcSteps(p, 1, 13, 2, j => { let t = j * 2; for (let i = 0; i < 3; i++) { let stop = 12 + i * 7; if (t < stop) lcgSet(p, tags[i], sym(rnd())); else if (t < stop + 2) { lcgSet(p, tags[i], sym(res[i])); lcSnd(p, 'minecraft:block.note_block.bit', 0.8, 0.8 + i * 0.25) } } lcSnd(p, 'minecraft:ui.button.click', 0.25, 1.8) })
+  p.server.scheduleInTicks(30, () => lcCall(lcgPay, [p, res, f]))
+}
+function lcgPay(p, res, f) {
+  if (!p.isAlive()) return
+  let s = lcS(p), hot = f.n >= 8 ? 1.3 : 1
+  if (res[0] < 0) return lcgJackpot(p)
+  let same = res[0] == res[1] && res[1] == res[2], w = res[0]
+  if (f.perk == 'fire') { let t = lcLook(p, 20, 0.9); if (t && !lcIsFriend(p, t)) { lcgHit(p, t, 4, 'minecraft:on_fire'); lcFire(t, 4) } }
+  if (same) { lcMsg(p, LC_REEL[w][1] + ' ×3! Крупный выигрыш'); LC_REEL[w][2](p, 2 * hot); lcSnd(p, 'minecraft:entity.player.levelup', 1, 1.2); lcCmd(p.server, `execute in ${p.level.dimension} run cast ${p.username} irons_spellbooks:${LC_REEL[w][3]} 3`); lcgBank(p, 5); return }
+  if (res[0] == res[1] || res[0] == res[2]) { lcMsg(p, LC_REEL[w][1] + ' ×2: выигрыш'); LC_REEL[w][2](p, hot); lcSnd(p, 'minecraft:block.note_block.bell', 1, 1.4); lcgBank(p, 5); return }
+  if (lcHas(p, 2) && !f.again && Math.random() < 0.5) { lcMsg(p, '§eЕщё разок! Бесплатное вращение'); f.again = true; return lcgSpin(p, f) }
+  lcgBank(p, 18); lcMsg(p, `§7Подгорело. Банк джекпота: §6${Math.round(s.r)}%`); lcSnd(p, 'minecraft:block.fire.extinguish', 0.8, 0.8); lcPart(p, 'minecraft:large_smoke', p.x, p.y + 1.5, p.z, 0.4, 0.3, 0.4, 0.02, 12)
+}
+// блэкджек: значение карты, туз = 11 или 1
+function lcgDraw() { let r = 1 + Math.floor(Math.random() * 13); return r == 1 ? 11 : Math.min(10, r) }
+function lcgDeal() { let h = 0, a = 0; while (h < 17) { let v = lcgDraw(); if (v == 11) a++; h += v; while (h > 21 && a > 0) { h -= 10; a-- } } return h }
+function lcgFold(s) { s.hand = 0; s.aces = 0; s.handT = 0 }
+function lcgCrash(p, win) {
+  let s = lcS(p), m = s.crash; s.crash = 0; if (!m) return
+  lcCmd(p.server, `kill @e[tag=lccr${lcShort(p)}]`); s.slotCd = s.slotCd || {}; s.cdMax = s.cdMax || {}
+  lcCd(p, 'allin', 700); s.slotCd.a5 = 'allin'; s.cdMax.allin = s.cd.allin - LC.tick
+  if (!win) { lcMsg(p, '§cКРАХ! Ставка сгорела на ×' + m.toFixed(1)); LC.inner = true; lcCmd(p.server, `damage ${p.uuid} 4 minecraft:generic`); LC.inner = false; lcgBank(p, 25); lcSnd(p, 'minecraft:entity.generic.explode', 0.7, 1.5); lcPart(p, 'minecraft:large_smoke', p.x, p.y + 2.5, p.z, 0.4, 0.4, 0.4, 0.05, 30); return }
+  let dmg = s.stake * m, o = lcgFace(p, 0, 4)
+  lcDisp(p, 'item', 'farmersdelight:skillet', o.x, p.y + 6, o.z, { sc: 2.4, a: 1.5, ax: [1, 0, 0] }, { tr: [0, -5.7, 0], sc: 2.4, a: 1.5, ax: [1, 0, 0] }, 4, 12, p.yaw, 0)
+  p.server.scheduleInTicks(5, () => { lcEnemies(p, o.x, p.y + 0.5, o.z, 4.5).forEach(e => { lcgHit(p, e, dmg, 'minecraft:player_attack'); lcPush(e, 0, 0.5, 0) }); lcDisc(p, 'minecraft:gold_block', o.x, p.y, o.z, 4.5, 4, 10); lcPart(p, 'minecraft:explosion', o.x, p.y + 0.5, o.z, 1.5, 0.2, 1.5, 0, 6); lcSnd(p, 'minecraft:block.anvil.land', 1.2, 0.6) })
+  lcMsg(p, `§6Забрал на ×${m.toFixed(1)}: удар ${Math.round(dmg)}`)
+}
+lcSub('gambler', { cls: 'cook', res: 'Банк', need: { a2: null, a3: null, a4: 1, a5: 'k' },
+  hud: (p, s) => (s.crash ? `§6ВЗЛЁТ ×${s.crash.toFixed(1)} §7жми 5!` : `Рука: ${s.hand ? '§e' + s.hand : '§8—'}`) + ` §r§8|§r Банк: §6${Math.round(s.r)}%`,
+  // 1. Ещё карту: карта летит в цель; ровно 21 — очко, больше — перебор
+  a1: (p, s) => { if ((s.cd.card || 0) > LC.tick) return; s.cd.card = LC.tick + Math.round(14 * lcCdMul(p))
+    let v = lcgDraw(), L = p.lookAngle, e0 = lcEye(p), hit = null, end = null
+    for (let i = 1; i <= 22 && !hit; i++) { let x = e0.x + L.x() * i, y = e0.y + L.y() * i, z = e0.z + L.z() * i; end = { x: x, y: y, z: z }; if (!lcFree(p, x, y, z)) break; hit = lcEnemies(p, x, y, z, 1.2)[0] || null }
+    lcFly(p, 'kubejs:casino_card', e0, hit ? lcMid(hit) : end, 5, 0.6, 6.2); lcSnd(p, 'minecraft:item.book.page_turn', 1, 1.6)
+    s.hand = (s.hand || 0) + v; if (v == 11) s.aces = (s.aces || 0) + 1; while (s.hand > 21 && s.aces > 0) { s.hand -= 10; s.aces-- } s.handT = LC.tick + 240
+    let h = s.hand; if (hit) { let t = hit; p.server.scheduleInTicks(4, () => lcgHit(p, t, h == 21 ? 14 : 1.8 + v * 0.4, 'minecraft:arrow')) }
+    if (h == 21) { lcgFold(s); lcgBank(p, 10); p.heal(4); lcMsg(p, '§6§lОчко! 21'); lcSnd(p, 'minecraft:block.note_block.bell', 1, 2); if (hit) { let t = hit; p.server.scheduleInTicks(5, () => { lcEnemies(p, t.x, t.y + 1, t.z, 3).forEach(e => { if (e != t) lcgHit(p, e, 7, 'minecraft:arrow') }); lcPart(p, 'minecraft:firework', t.x, t.y + 1, t.z, 0.5, 0.5, 0.5, 0.15, 40) }) } }
+    else if (h > 21) { lcgFold(s); lcgBank(p, 8); s.cd.card = LC.tick + 50; LC.inner = true; lcCmd(p.server, `damage ${p.uuid} 2 minecraft:generic`); LC.inner = false; lcMsg(p, `§cПеребор: ${h}. Карты сгорели`); lcSnd(p, 'minecraft:block.note_block.bass', 1, 0.6) }
+    else lcMsg(p, `§fКарта ${v == 11 ? 'туз' : v} §7→ на руках §e${h}`) },
+  // 2. Вскрыться: рывок и удар сковородой; сила — рука против крупье
+  a2: (p, s) => { if (!s.hand) return lcMsg(p, '§7Сначала возьми карту'); if (!lcCd(p, 'show', 70)) return
+    let h = s.hand, d = lcgDeal(), win = d > 21 || h > d, tie = h == d, dmg = h * (win ? 0.9 : tie ? 0.55 : 0.3) + (lcHeld(p, ['skillet', 'knife', 'cleaver']) ? 3 : 0); lcgFold(s)
+    let L = p.lookAngle, n = Math.hypot(L.x(), L.z()) || 1; lcPush(p, L.x() / n * 1.3, 0.2, L.z() / n * 1.3)
+    p.server.scheduleInTicks(6, () => { let o = lcgFace(p, 0, 1.6); lcDisp(p, 'item', 'farmersdelight:skillet', o.x, o.y, o.z, { sc: 1.8, a: -1.4, ax: [0, 1, 0] }, { sc: 1.8, a: 1.4, ax: [0, 1, 0] }, 4, 9, p.yaw, 0)
+      lcEnemies(p, o.x, p.y + 1, o.z, 3).forEach(e => { lcgHit(p, e, dmg, 'minecraft:player_attack'); lcAway(p, e, win ? 1.1 : 0.4, 0.3) }); lcSnd(p, win ? 'minecraft:block.anvil.land' : 'minecraft:block.wood.hit', 0.8, 1.4) })
+    if (!win && !tie) lcgBank(p, 12); lcMsg(p, `§e${h}§7 против §f${d > 21 ? d + ' (перебор)' : d}§7 у крупье: ${win ? '§aпобеда!' : tie ? '§eничья' : '§cпроигрыш'}`) },
+  // 3. Однорукий бандит: ставка едой
+  a3: (p, s) => { if ((s.busy || 0) > LC.tick) return lcMsg(p, '§7Барабаны ещё крутятся…'); if ((s.cd.slot || 0) > LC.tick) return lcCd(p, 'slot', 180); let f = lcgBet(p); if (!f) return; lcCd(p, 'slot', 180); lcgSpin(p, f) },
+  // 4. Рулетка: стоишь — красное, присел — чёрное
+  a4: (p, s) => { if ((s.cd.wheel || 0) > LC.tick) return lcCd(p, 'wheel', 320); let f = lcgBet(p); if (!f) return; lcCd(p, 'wheel', 320)
+    let t = lcLook(p, 18, 0.93), pos = t && !lcIsFriend(p, t) ? { x: t.x, y: t.y, z: t.z } : lcLookPos(p, 10), black = p.isCrouching(), r = 3.8, N = 15, w = 2 * Math.PI * r / N
+    let sy = pos.y; for (let i = 0; i < 6 && lcFree(p, pos.x, sy - 0.1, pos.z); i++) sy -= 0.5; sy = Math.floor(sy + 0.6)
+    for (let i = 0; i < N; i++) { let a = i / N * Math.PI * 2; lcDisp(p, 'block', i == 0 ? 'minecraft:lime_concrete' : i % 2 ? 'minecraft:red_concrete' : 'minecraft:black_concrete', pos.x + Math.cos(a) * r, sy, pos.z + Math.sin(a) * r, { tr: [-w / 2, 0.03, -0.1], sc: [w, 0.05, 0.1] }, { tr: [-w / 2, 0.03, -0.6], sc: [w, 0.12, 1.2] }, 5, 62, -a * 180 / Math.PI + 90, 0) }
+    lcDisp(p, 'item', 'create:flywheel', pos.x, sy + 0.2, pos.z, { sc: [0.5, 0.2, 0.5], a: 0 }, { sc: [1.5, 0.25, 1.5], a: 3.1, ax: [0, 1, 0] }, 40, 62, 0, 0)
+    let slot = Math.random() < 0.09 ? 0 : 1 + Math.floor(Math.random() * 14); if (slot && (slot % 2 == 0) != black && Math.random() < 0.12 + lcgLuck(p) + (f.n >= 8 ? 0.08 : 0)) slot = slot == 14 ? 13 : slot + 1
+    let ball = 'lcball' + (++LC.disp); lcCmd(p.server, `execute in ${p.level.dimension} run summon item_display ${(pos.x + r).toFixed(2)} ${(sy + 0.45).toFixed(2)} ${pos.z.toFixed(2)} {Tags:["lcfx","${ball}"],item:{id:"minecraft:ender_pearl",count:1},teleport_duration:2,billboard:"center",brightness:{sky:15,block:15},${lcTf({ sc: 0.7 })}}`)
+    let total = Math.PI * 2 * (3 + slot / N), steps = 20; lcSteps(p, 1, steps, 2, i => { let q = i / steps, a = total * (1 - (1 - q) * (1 - q)); lcCmd(p.server, `execute in ${p.level.dimension} run tp @e[tag=${ball},limit=1] ${(pos.x + Math.cos(a) * r).toFixed(2)} ${(sy + 0.45).toFixed(2)} ${(pos.z + Math.sin(a) * r).toFixed(2)}`); if (i % 2) lcCmd(p.server, `execute in ${p.level.dimension} run playsound minecraft:block.note_block.hat player @a[distance=..32] ${pos.x.toFixed(1)} ${sy} ${pos.z.toFixed(1)} 1 ${(1.8 - q).toFixed(2)}`) })
+    p.server.scheduleInTicks(62, () => lcCmd(p.server, `kill @e[tag=${ball}]`))
+    lcZone(p, 'wheel', pos.x, sy, pos.z, 45, { r: r, slot: slot, black: black, n: f.n, perk: f.perk }); lcMsg(p, 'Ставка на ' + (black ? '§8ЧЁРНОЕ' : '§cКРАСНОЕ')) },
+  // 5. Ва-банк («взлёт»): множитель растёт, пока не заберёшь — или пока не рухнет
+  a5: (p, s) => { if (s.crash) return lcgCrash(p, true); if ((s.cd.allin || 0) > LC.tick) return lcCd(p, 'allin', 700)
+    if (lcFood(p) < 7) return lcMsg(p, '§7Ва-банк играют на сытость: нужно хотя бы 4 окорочка'); let fd = p.foodData; fd.setFoodLevel(fd.getFoodLevel() - 6)
+    s.stake = 7 + s.r * 0.08; s.r = 0; s.crash = 1; s.crashT = LC.tick; lcMsg(p, '§6ВЗЛЁТ! Нажми ещё раз, чтобы забрать')
+    lcCmd(p.server, `execute in ${p.level.dimension} run summon item_display ${p.x} ${p.y} ${p.z} {Tags:["lcfx","lccr${lcShort(p)}"],item:{id:"farmersdelight:skillet",count:1},billboard:"vertical",brightness:{sky:15,block:15},${lcTf({ tr: [0, 0.8, 0], sc: 0.6 })}}`); lcCmd(p.server, `ride @e[tag=lccr${lcShort(p)},limit=1] mount ${p.uuid}`); lcSnd(p, 'minecraft:entity.firework_rocket.launch', 1, 0.7) },
+  eat: (p, s, it, big) => { lcgBank(p, big ? 12 : 5); lcMsg(p, `§7Вклад в банк: §6${Math.round(s.r)}%`) },
+  // каждый седьмой свой удар — двойной
+  hit: (c) => { if (LC.inner) return; let s = c.s; s.seven = (s.seven || 0) + 1; if (s.seven < 7) return; s.seven = 0; c.e.setDamage(c.e.damage * 2); lcgBank(c.p, 3); lcDisp(c.p, 'item', LC_SEVEN, c.t.x, c.t.y + c.t.bbHeight + 0.4, c.t.z, { sc: 0.3 }, { tr: [0, 0.8, 0], sc: 1 }, 6, 14, 0, 0, 'billboard:"center"'); lcSnd(c.p, 'minecraft:block.note_block.bell', 0.8, 1.8) },
+  tick: (p, s, t) => { if (s.hand && s.handT < LC.tick) { lcgFold(s); lcMsg(p, '§7Карты сброшены') }
+    if (s.crash && t % 10 == 0 && LC.tick - s.crashT >= 10) { if (Math.random() < 0.1 - lcgLuck(p) * 0.2) return lcgCrash(p, false); s.crash *= 1.2
+      lcCmd(p.server, `data merge entity @e[tag=lccr${lcShort(p)},limit=1] {start_interpolation:0,interpolation_duration:8,${lcTf({ tr: [0, 0.8 + s.crash * 0.2, 0], sc: 0.5 + s.crash * 0.3 })}}`); lcPart(p, 'minecraft:flame', p.x, p.y + 2.4, p.z, 0.2, 0.1, 0.2, 0.03, 6)
+      lcSnd(p, 'minecraft:block.note_block.pling', 0.8, Math.min(2, 0.5 + s.crash * 0.3)); lcMsg(p, `§6§l×${s.crash.toFixed(1)} §r§7— забрать: §f5`); if (s.crash >= 5.5) lcgCrash(p, true) } } })
 const LC_BASE = ['§cогонь', '§bлёд', '§9вода']
 lcSub('spice_master', { cls: 'cook', res: 'Рецепт',
   hud: (p, s) => { let off = String(p.offhandItem.id); let sp = off.indexOf('pepper') >= 0 ? '§cперец' : off.indexOf('salt') >= 0 ? '§fсоль' : off == 'minecraft:sugar' ? '§dсахар' : off.indexOf('peppermint') >= 0 || off.indexOf('mint') >= 0 ? '§aмята' : '§8без специй'; return 'Основа: ' + LC_BASE[s.mode % 3] + ' §r+ ' + sp },
@@ -866,7 +1019,7 @@ lcSub('knife_master', { cls: 'cook', res: 'Ножи',
 // (изменились перезарядка, ресурс или режим) — см. lcFire ниже.
 function lcSpinUp(p, item, x, y, z, sc, life, turns) {  // предмет вырастает и крутится вокруг вертикали
   let tag = lcDisp(p, 'item', item, x, y, z, { sc: 0.1 }, { sc: sc, a: 3.0, ax: [0, 1, 0] }, 8, life, 0, 0)
-  for (let i = 1; i < (turns || 2); i++) p.server.scheduleInTicks(2 + 8 * i, () => lcCmd(p.server, `data merge entity @e[tag=${tag},limit=1] {start_interpolation:0,interpolation_duration:8,${lcTf({ sc: sc, a: (i % 2 ? 6.2 : 3.0), ax: [0, 1, 0] })}}`))
+  lcSteps(p, 1, (turns || 2) - 1, 8, i => lcCmd(p.server, `data merge entity @e[tag=${tag},limit=1] {start_interpolation:0,interpolation_duration:8,${lcTf({ sc: sc, a: (i % 2 ? 6.2 : 3.0), ax: [0, 1, 0] })}}`))
   return tag
 }
 function lcDisc(p, block, x, y, z, r, ticks, life) {     // плоский диск растёт по земле
@@ -896,7 +1049,7 @@ const LC_VFX = {
   'boarder:a2': p => { },
   'storm_pilot:a1': (p, s) => lcSpinUp(p, ['minecraft:lightning_rod', 'minecraft:feather', 'minecraft:blue_ice'][s.mode % 3], p.x, p.y + 2.4, p.z, 1, 30, 2),
   'storm_pilot:a2': (p, s) => { let m = s.mode % 3; if (m == 0) { let t = lcLook(p, 32, 0.96); if (t) lcPillar(p, 'minecraft:yellow_stained_glass', t.x, t.y, t.z, 0.4, 12, 3, 8) }
-    if (m == 1) for (let i = 0; i < 4; i++) p.server.scheduleInTicks(i * 3, () => lcRing3D(p, 'minecraft:white_stained_glass', p.x, p.y + i * 1.2, p.z, 2 + i, 8, 0.8, 8))
+    if (m == 1) lcSteps(p, 0, 3, 3, i => lcRing3D(p, 'minecraft:white_stained_glass', p.x, p.y + i * 1.2, p.z, 2 + i, 8, 0.8, 8))
     if (m == 2) lcDisc(p, 'minecraft:blue_ice', p.x, p.y, p.z, 8, 10, 80) },
   'boatswain:a1': p => lcAllies(p, 16, true).forEach(a => lcCrown(p, a, 'minecraft:goat_horn', 40, 0.6)),
   'boatswain:a2': p => lcAllies(p, 10, true).forEach(a => lcCrown(p, a, 'minecraft:golden_apple', 30, 0.5)),
@@ -934,7 +1087,6 @@ const LC_VFX = {
   // 17 Кузнец
   'rune_smith:a1': (p, s) => lcSpinUp(p, ['minecraft:fire_charge', 'minecraft:blue_ice', 'minecraft:lightning_rod', 'minecraft:ender_eye'][s.mode % 4], p.x, p.y + 2.3, p.z, 0.9, 30, 2),
   // 18 Повар
-  'field_chef:a2': (p, s) => lcSpinUp(p, LC_DISHES[s.mode % 3][1], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
   'spice_master:a2': (p, s) => lcSpinUp(p, ['minecraft:fire_charge', 'minecraft:snowball', 'minecraft:heart_of_the_sea'][s.mode % 3], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
   'knife_master:a2': (p, s) => lcSpinUp(p, ['farmersdelight:iron_knife', 'farmersdelight:netherite_knife', 'farmersdelight:golden_knife', 'minecraft:trident'][s.mode % 4], p.x, p.y + 2.3, p.z, 0.8, 24, 1),
 }
@@ -949,12 +1101,15 @@ function lcUse(p, s, key, fn) {   // вызвать умение и, если о
 // ═══════════════════════════════ СТОЙКА УМЕНИЙ (мод «Пульт», клавиша J) ═══════════════════════════
 // В стойке хотбар заменяется полоской умений; цифра N → «/lclass cast N». Сервер шлёт состав полоски,
 // перезарядки и строку ресурса: sendData('latun_abil') → client_scripts/abilities.js → AbilityBar.update.
-const LC_ABN = {"steam_golem": ["Сброс пара", "Умение II"], "piston_fist": ["Поршневой рывок", "Умение II"], "clockmaker": ["Поставить циферблат", "Перевести стрелки"], "thunder_tech": ["Воткнуть громоотвод", "Умение II"], "turreteer": ["Поставить турель", "Умение II"], "aether_knight": ["Умение I", "Умение II"], "boarder": ["Крюк-кошка", "Притянуть врага"], "storm_pilot": ["Сменить погоду", "Заклинание погоды"], "boatswain": ["Свисток: команда", "Подлатать экипаж"], "demolisher": ["Бросить бомбу / подрыв", "Подорвать раньше"], "sniper": ["Задержать дыхание", "Умение II"], "bastion": ["Умение I", "Умение II"], "void_blade": ["Дёрнуть нитку", "Умение II"], "seal_warden": ["Запечатать цель", "Купол"], "distorted": ["Умение I", "Умение II"], "scyther": ["Умение I", "Умение II"], "dark_shepherd": ["Отдать душу", "Умение II"], "void_witch": ["Сварить заклинание", "Умение II"], "possessed": ["Одержимость", "Умение II"], "legion": ["Призвать духа", "Умение II"], "exorcist": ["Святой круг", "Умение II"], "vampire_duelist": ["Вызвать на дуэль", "Умение II"], "blood_priest": ["Кровная нить", "Переливание"], "necromancer": ["Проклясть", "Умение II"], "grenadier": ["Бросить бомбу", "Умение II"], "mutagen": ["Мутировать", "Умение II"], "apothecary": ["Лечебное облако", "Умение II"], "battle_coder": ["Цикл: запуск/стоп", "Умение II"], "firewall": ["Поставить стену", "Сменить правило"], "hacker": ["Взлом", "Умение II"], "grove_warden": ["Умение I", "Умение II"], "nature_healer": ["Посадить цветок", "Сменить цветок"], "nature_storm": ["Умение I", "Умение II"], "dragon_rider": ["Огненное дыхание", "Умение II"], "pack_leader": ["Вой", "Сменить команду"], "werebeast": ["Обернуться", "Умение II"], "pathfinder": ["Показать следы", "Умение II"], "sky_knight": ["Прыжок ввысь", "Умение II"], "shade": ["Тень и невидимость", "Поменяться с тенью"], "guard_captain": ["Вызов на себя", "Умение II"], "blessed": ["Молитва", "Умение II"], "warlord": ["Набат", "Умение II"], "slayer": ["Умение I", "Умение II"], "trapper": ["Поставить капкан", "Умение II"], "trophy_bearer": ["Приём маски", "Сменить маску"], "reactor_tank": ["Сбросить перегрев", "Умение II"], "irradiator": ["Луч облучения", "Умение II"], "plasma": ["Разряд", "Умение II"], "fire_smith": ["Огненная заточка", "Умение II"], "armorer": ["Починить броню", "Умение II"], "rune_smith": ["Вписать руну", "Умение II"], "field_chef": ["Подать блюдо", "Сменить блюдо"], "spice_master": ["Заклинание", "Сменить основу"], "knife_master": ["Бросить нож", "Сменить нож"]}
-const LC_HEARTN = { brass: 'Завести пружину', gunner: 'Пометить цель', alchemist: 'Сменить начало', coder: 'Откат во времени', smith: 'Подлатать вещь' }
+const LC_ABN = {"steam_golem": ["Сброс пара", "Умение II"], "piston_fist": ["Поршневой рывок", "Умение II"], "clockmaker": ["Поставить циферблат", "Перевести стрелки"], "thunder_tech": ["Воткнуть громоотвод", "Умение II"], "turreteer": ["Поставить турель", "Умение II"], "aether_knight": ["Умение I", "Умение II"], "boarder": ["Крюк-кошка", "Притянуть врага"], "storm_pilot": ["Сменить погоду", "Заклинание погоды"], "boatswain": ["Свисток: команда", "Подлатать экипаж"], "demolisher": ["Бросить бомбу / подрыв", "Подорвать раньше"], "sniper": ["Задержать дыхание", "Умение II"], "bastion": ["Умение I", "Умение II"], "void_blade": ["Дёрнуть нитку", "Умение II"], "seal_warden": ["Запечатать цель", "Купол"], "distorted": ["Умение I", "Умение II"], "scyther": ["Умение I", "Умение II"], "dark_shepherd": ["Отдать душу", "Умение II"], "void_witch": ["Сварить заклинание", "Умение II"], "possessed": ["Одержимость", "Умение II"], "legion": ["Призвать духа", "Умение II"], "exorcist": ["Святой круг", "Умение II"], "vampire_duelist": ["Вызвать на дуэль", "Умение II"], "blood_priest": ["Кровная нить", "Переливание"], "necromancer": ["Проклясть", "Умение II"], "grenadier": ["Бросить бомбу", "Умение II"], "mutagen": ["Мутировать", "Умение II"], "apothecary": ["Лечебное облако", "Умение II"], "battle_coder": ["Цикл: запуск/стоп", "Умение II"], "firewall": ["Поставить стену", "Сменить правило"], "hacker": ["Взлом", "Умение II"], "grove_warden": ["Умение I", "Умение II"], "nature_healer": ["Посадить цветок", "Сменить цветок"], "nature_storm": ["Умение I", "Умение II"], "dragon_rider": ["Огненное дыхание", "Умение II"], "pack_leader": ["Вой", "Сменить команду"], "werebeast": ["Обернуться", "Умение II"], "pathfinder": ["Показать следы", "Умение II"], "sky_knight": ["Прыжок ввысь", "Умение II"], "shade": ["Тень и невидимость", "Поменяться с тенью"], "guard_captain": ["Вызов на себя", "Умение II"], "blessed": ["Молитва", "Умение II"], "warlord": ["Набат", "Умение II"], "slayer": ["Умение I", "Умение II"], "trapper": ["Поставить капкан", "Умение II"], "trophy_bearer": ["Приём маски", "Сменить маску"], "reactor_tank": ["Сбросить перегрев", "Умение II"], "irradiator": ["Луч облучения", "Умение II"], "plasma": ["Разряд", "Умение II"], "fire_smith": ["Огненная заточка", "Умение II"], "armorer": ["Починить броню", "Умение II"], "rune_smith": ["Вписать руну", "Умение II"], "gambler": ["Ещё карту", "Вскрыться", "Однорукий бандит", "Рулетка", "Ва-банк"], "spice_master": ["Заклинание", "Сменить основу"], "knife_master": ["Бросить нож", "Сменить нож"]}
+const LC_HEARTN = { brass: 'Завести пружину', gunner: 'Пометить цель', alchemist: 'Сменить начало', coder: 'Откат во времени', smith: 'Подлатать вещь', cook: 'Походная кухня' }
+function lcOpen(p, d, a) { let n = d.need ? d.need[a] : (a == 'a2' ? 1 : null); return n == null || lcHas(p, n) }
 function lcSlots(p) {
   let k = lcSubKey(p), c = lcCls(p), d = k ? LC.subs[k] : null, h = c ? LC.hearts[c] : null, out = []
   if (d && d.a1) out.push({ id: 'a1', name: LC_ABN[k] ? LC_ABN[k][0] : 'Умение I', icon: `latun:textures/gui/drevo/${k}_1.png`, fn: d.a1, key: k + ':a1' })
-  if (d && d.a2) out.push({ id: 'a2', name: LC_ABN[k] ? LC_ABN[k][1] : 'Умение II', icon: `latun:textures/gui/drevo/${k}_2.png`, fn: d.a2, key: k + ':a2', locked: !lcHas(p, 1) })
+  if (d && d.a2) out.push({ id: 'a2', name: LC_ABN[k] ? LC_ABN[k][1] : 'Умение II', icon: `latun:textures/gui/drevo/${k}_2.png`, fn: d.a2, key: k + ':a2', locked: !lcOpen(p, d, 'a2') })
+  // у некоторых подклассов ячеек больше двух (Лудоман): def.need говорит, какой узел древа открывает ячейку
+  ;['a3', 'a4', 'a5'].forEach((a, i) => { if (d && d[a]) out.push({ id: a, name: LC_ABN[k][i + 2], icon: `latun:textures/gui/drevo/${k}_${i + 3}.png`, fn: d[a], key: k + ':' + a, locked: !lcOpen(p, d, a) }) })
   if (h && h.a2) out.push({ id: 'h2', name: LC_HEARTN[c] || h.name, icon: `latun:textures/gui/drevo/${c}.png`, fn: h.a2, key: c + ':a2' })
   return out
 }
@@ -1030,7 +1185,7 @@ ItemEvents.rightClicked(event => {
   let p = event.player; if (!lcIsFocus(event.item.id)) return; if (String(event.hand) != 'MAIN_HAND') return
   let s = lcS(p), d = lcDef(p), h = LC.hearts[lcCls(p)]
   if (!lcCls(p)) { p.tell(Text.of('§7Фокус пуст: выбери класс в Древе (клавиша K / меню навыков).')); return }
-  if (p.isCrouching()) { if (d && d.a2 && lcHas(p, 1)) lcUse(p, s, d.key + ':a2', d.a2); else if (h && h.a2) lcUse(p, s, lcCls(p) + ':a2', h.a2); else if (d && d.a2) lcMsg(p, '§7Второе умение откроется в Древе') }
+  if (p.isCrouching()) { if (d && d.a2 && lcOpen(p, d, 'a2')) lcUse(p, s, d.key + ':a2', d.a2); else if (h && h.a2) lcUse(p, s, lcCls(p) + ':a2', h.a2); else if (d && d.a2) lcMsg(p, '§7Второе умение откроется в Древе') }
   else { if (d && d.a1) lcUse(p, s, d.key + ':a1', d.a1); else lcMsg(p, '§7Выбери подкласс в Древе') }
   event.cancel()
 })
@@ -1097,7 +1252,7 @@ ServerEvents.tick(event => {
 })
 
 function lcZoneTick(server, p, zn) {
-  let age = LC.tick - zn.born
+  let age = Math.floor((LC.tick - zn.born) / 5) * 5  // зоны тикают раз в 5 тиков: без округления «age % 10» срабатывало лишь у каждой пятой
   if (zn.type == 'dial') { lcRing(p, 'minecraft:enchant', zn.x, zn.y + 0.2, zn.z, zn.d.r, 24); if (age % 10 != 0) return
     lcLiving(p.level, zn.x, zn.y, zn.z, zn.d.r).forEach(e => { if (lcIsFriend(p, e)) { lcFx(p, e, 'minecraft:speed', 1, 1); lcFx(p, e, 'minecraft:haste', 1, 1) } else { lcFx(p, e, 'minecraft:slowness', 1, 4); lcFx(p, e, 'minecraft:mining_fatigue', 1, 2); if (Math.random() < 0.3) lcPush(e, 0, 0, 0) } }) }
   if (zn.type == 'rod' && age % 20 == 0) lcPart(p, 'minecraft:electric_spark', zn.x, zn.y + 0.5, zn.z, 0.05, 0.4, 0.05, 0, 3)
@@ -1125,12 +1280,9 @@ function lcZoneTick(server, p, zn) {
   if (zn.type == 'flower' && age % 20 == 0) { let f = LC_FLOWERS[zn.d.f], b = p.level.getBlock(zn.d.bx, zn.d.by, zn.d.bz); if (String(b.id) != f[0]) { zn.until = 0; return }
     let weak = String(p.level.getBlock(zn.d.bx, zn.d.by - 1, zn.d.bz).id).indexOf('grass') < 0 && String(p.level.getBlock(zn.d.bx, zn.d.by - 1, zn.d.bz).id).indexOf('dirt') < 0
     lcLiving(p.level, zn.x, zn.y, zn.z, lcHas(p, 2) ? 5 : 3.5).forEach(e => { if (lcIsFriend(p, e)) lcFx(p, e, f[1], 2, weak ? 0 : (lcHas(p, 'k') ? 1 : 0)) }); lcPart(p, 'minecraft:happy_villager', zn.x, zn.y + 0.5, zn.z, 0.4, 0.3, 0.4, 0, 3) }
-  if (zn.type == 'dish') { let k = zn.d.k
-    let eater = lcLiving(p.level, zn.x, zn.y + 1, zn.z, 2.2).find(e => e.isPlayer())
-    if (eater) { let hot = age < 40 ? (lcHas(p, 2) ? 2 : 1) : 0
-      lcAllies(eater, 4, true).forEach(a => { if (k == 0) lcFx(p, a, 'minecraft:absorption', 20, 1 + hot); if (k == 1) a.heal(6 + hot * 3); if (k == 2) { lcFx(p, a, 'minecraft:strength', 15, hot ? 1 : 0); lcFx(p, a, 'minecraft:speed', 15, hot) } })
-      lcAt(eater, 'playsound minecraft:entity.generic.eat player @a[distance=..16] ~ ~ ~ 1 1'); zn.until = 0 }
-    else if (age % 10 == 0) lcPart(p, age < 40 ? 'minecraft:campfire_cosy_smoke' : 'minecraft:smoke', zn.x, zn.y + 1.4, zn.z, 0.05, 0.2, 0.05, 0.005, 2) }
+  if (zn.type == 'camp') { if (age % 10 == 0) lcPart(p, 'minecraft:campfire_cosy_smoke', zn.x, zn.y + 1.4, zn.z, 0.1, 0.2, 0.1, 0.01, 2)
+    if (age % 40 == 0) lcLiving(p.level, zn.x, zn.y + 1, zn.z, 5).forEach(e => { if (!e.isPlayer()) return; lcFx(p, e, 'minecraft:regeneration', 3, 0); try { let fd = e.foodData; if (fd.getFoodLevel() < 20) fd.setFoodLevel(Math.min(20, fd.getFoodLevel() + 1)) } catch (x) { } if (lcCls(e) == 'cook') lcHeat(e, 8) }) }
+  if (zn.type == 'wheel' && age < 42) lcEnemies(p, zn.x, zn.y + 1, zn.z, zn.d.r + 1.2).forEach(e => { let dx = zn.x - e.x, dz = zn.z - e.z, d = Math.hypot(dx, dz); lcFx(p, e, 'minecraft:slowness', 1, 2); if (d > 1 && lcMaxHp(e) < 200) lcPush(e, dx / d * 0.18, 0, dz / d * 0.18) })
   if (zn.type == 'saltwall') { if (age % 5 == 0) lcRing(p, 'minecraft:white_ash', zn.x, zn.y + 1, zn.z, 2, 16); lcEnemies(p, zn.x, zn.y, zn.z, 2.5).forEach(e => lcAway(zn, e, 0.7, 0.15)) }
   if (zn.type == 'holy' && age % 10 == 0) { lcRing(p, 'minecraft:end_rod', zn.x, zn.y + 0.2, zn.z, zn.d.r, 24)
     lcLiving(p.level, zn.x, zn.y, zn.z, zn.d.r).forEach(e => { if (lcIsFriend(p, e)) { lcFx(p, e, 'minecraft:regeneration', 2, 1); lcFx(p, e, 'minecraft:resistance', 2, 0) } else { let und = false; try { und = e.isInvertedHealAndHarm() } catch (x) { } if (und) lcHurt(p, e, 3, 'minecraft:magic') } }) }
@@ -1144,7 +1296,11 @@ function lcZoneTick(server, p, zn) {
 function lcZoneEnd(server, p, zn) {
   if (zn.type == 'turret') lcCmd(server, `kill @e[tag=lct${zn.born}]`)
   if (zn.type == 'trap' && zn.d.vis) lcCmd(server, `kill @e[tag=${zn.d.vis}]`)
-  if (zn.type == 'dish') lcCmd(server, `kill @e[tag=lcdish${zn.born}]`)
+  if (zn.type == 'wheel' && p) { let z = zn.d, es = lcEnemies(p, zn.x, zn.y + 1, zn.z, z.r + 1.2), k = z.n >= 8 ? 1.25 : 1, isBlack = z.slot && z.slot % 2 == 0
+    let col = !z.slot ? 'lime' : isBlack ? 'black' : 'red'; lcDisc(p, `minecraft:${col}_stained_glass`, zn.x, zn.y + 0.2, zn.z, z.r, 4, 16)
+    if (!z.slot) { es.forEach(e => { lcgHit(p, e, 22 * k, 'minecraft:player_attack'); lcFx(p, e, 'minecraft:slowness', 3, 6) }); lcgBank(p, 30); lcMsg(p, '§a§lЗЕРО! §r§aКазино платит всем'); lcSnd(p, 'minecraft:entity.player.levelup', 1, 0.8) }
+    else if (isBlack == z.black) { es.forEach(e => { if (isBlack) { lcgHit(p, e, 12 * k, 'minecraft:magic'); lcFx(p, e, 'minecraft:wither', 4, 1) } else { lcgHit(p, e, 13 * k, 'minecraft:on_fire'); lcFire(e, 5) } }); if (isBlack && es.length) p.heal(Math.min(8, 2 + es.length * 2)); lcMsg(p, `${isBlack ? '§8Чёрное' : '§cКрасное'}! §aСтавка сыграла`); lcSnd(p, 'minecraft:block.note_block.bell', 1, 1.5) }
+    else { es.forEach(e => lcgHit(p, e, 4, 'minecraft:player_attack')); lcgBank(p, 18); lcMsg(p, `Выпало ${isBlack ? '§8чёрное' : '§cкрасное'}§7: мимо. Банк: §6${Math.round(lcS(p).r)}%`); lcSnd(p, 'minecraft:block.note_block.bass', 1, 0.7) } }
   if (zn.type == 'flower' && p) { let b = p.level.getBlock(zn.d.bx, zn.d.by, zn.d.bz); if (String(b.id) == LC_FLOWERS[zn.d.f][0]) b.set('minecraft:air') }
   if (zn.type == 'bomb' && p) lcBoom(p, zn)
   if (zn.type == 'abomb' && p) {
@@ -1181,6 +1337,7 @@ PlayerEvents.tick(event => {
 ServerEvents.recipes(event => {
   event.shapeless('4x kubejs:spice_pepper', ['minecraft:blaze_powder', '#c:seeds']).id('latun:spice_pepper')
   event.shapeless('4x kubejs:spice_salt', ['minecraft:water_bucket', 'minecraft:bone_meal', 'minecraft:bone_meal']).id('latun:spice_salt')
+  event.shapeless('8x kubejs:casino_chip', ['createdeco:gold_coin', '#c:foods/bread', '#c:foods/bread', '#c:dyes/red']).id('latun:casino_chip')  // фишка — ставка Лудомана
 })
 
 // /lclass — показать свой класс; /lclass reset — сбросить состояние (для отладки).

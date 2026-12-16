@@ -98,11 +98,11 @@ hash = "e808c97d432fe891df111b274bfde74dde25e40ba40bc8e90b98ef4f8661f462"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "23ff1b93cb8893c68ade74d14b1db39d76b2a3e65d0319d9f6859966d98f02b6"
+hash = "4513b49cd0f0e7726d96649cfb87bf5bb216acc09c976115d5359bd3c7e47693"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ru_ru.json"
-hash = "1bcc0c6d64c08b68c89bd71ec83877d33aec7307619da5d98e14a9c0100247ce"
+hash = "906c6fbaffbc0265c6a683753578dbd6e902fe2b40cbb2f55078f910dbd41c9c"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/rift_growth_cross.json"
@@ -235,6 +235,18 @@ hash = "4118d466317720221e2fbc8dd47184d47d52cbb455b866a42c2743d89a0e8f6f"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/rift_growth.png.mcmeta"
 hash = "0476a5c396e06e18f6268c70cad7b2dd46d1cafa946d33590da7b5562d0ffda7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/casino_card.png"
+hash = "662a5cbfab7649bae4291f93b28d9e9f96f41f39f3a48bce2afd537d5fec36f7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/casino_chip.png"
+hash = "8bf34cab0a35987b38c3b5dea3e2122b0ce9470b46fda315032f053dddc9c8f3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/casino_seven.png"
+hash = "9a4e432e814f888f43d80234f09e5d1cc7afb09e31fba99a8ad541c436e0999b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/class_focus.png"
@@ -683,6 +695,38 @@ hash = "f50308ed6d126069b01dd5eb218abb41aa41f38f9f40411192543ed4118a074e"
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/firewall_k.png"
 hash = "a034e7c4376ced1be634f5cc695e9611ba709807a48f2bb863bce59cddb422ea"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler.png"
+hash = "c3da6440b13e9de73128d12d31f22e68aec90e6a1911533ef7a16584959c0c01"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler_1.png"
+hash = "35ea4c67379608cd257273cd1c083a39f169d88fe453243ec4b131016cba57e3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler_2.png"
+hash = "10304d76793dba7509eafbc1642a609f001da70874ebb1bf9d7a84936b74c1d5"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler_3.png"
+hash = "cd113ad4eb46c7ca4dc4fc178383160f8504db8f208342716944170ff8f48a61"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler_4.png"
+hash = "4136edb6cf912b975e5c8d86ff9acbc199f90e221d5a3ebd7d33f678b90efa04"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler_5.png"
+hash = "b6bbd51ca8a2f91d89332db6256160ed88a3be18c190815245e24fbdf3046003"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler_b.png"
+hash = "7fa9eec9a9f6412011ebddbee52ee8fe6d6f22eb2211115c8e2e0760b5801ad3"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/gambler_k.png"
+hash = "b6bbd51ca8a2f91d89332db6256160ed88a3be18c190815245e24fbdf3046003"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/grenadier.png"
@@ -1706,11 +1750,11 @@ hash = "ff0d9b7187ffa70f86c058f1369f030b0f0322bc4a82c9506d543684ca34615b"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/connections.json"
-hash = "31fcb1e15871911b1ba6d466132738f571b3706b86ff96d8297ef29f29641c21"
+hash = "a1f5d3125dc823922c1a612d6993873c3220f06f9d1768785405c8b05d4d24ae"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "4665bda2ae22ac35f16ed7834de663ea7f68be88a99a96d1a5668b3b67f8103d"
+hash = "c61ff669e480a784b603757afbad123c9357977007f5769a8663bb6e6ae117f0"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
@@ -1718,7 +1762,7 @@ hash = "95e68329bc4d28b7cef69010ba7c7598fe68ab553c616572b165dbcf19303b27"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/skills.json"
-hash = "c5fe1f2aaa037fc699d6b1a801f5e5ab8edd648a1262dc91e391cc27643c85e1"
+hash = "eb763cdd5f375213be75f1fbde3cbfc572fe95308b492b69b7f1de891727d8a1"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/config.json"
@@ -1734,7 +1778,7 @@ hash = "0b9cbf40b0a28f79d6b402f6d0b9e84a29a2bdf4dfbef5f2ba920bf7c6fffe7b"
 
 [[files]]
 file = "kubejs/server_scripts/classes.js"
-hash = "d73c43c0a767bebc54ddb1cefc6e93c065f79b43d688bc4d3808f75c2319bfc6"
+hash = "61cc701b163de4eb7b99f9362d14571f7dedfbe7ddbd93190c8a0317907c8055"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -1774,7 +1818,7 @@ hash = "ec023ee699649a4c5201968cc6886a9a6fbbecc976393f96b58d774bb0bb1566"
 
 [[files]]
 file = "kubejs/startup_scripts/classes_items.js"
-hash = "1ad1845863379342d7f5359d8c303c0dac021539241bbcac29257c65eaf889be"
+hash = "2b8df5d8020495e35db0bcb407d49ebd60435caaf9105d9524c552af00e44da1"
 
 [[files]]
 file = "kubejs/startup_scripts/raid_items.js"

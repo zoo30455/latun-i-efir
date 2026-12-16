@@ -3800,68 +3800,68 @@
   "x": -150,
   "y": -413
  },
- "field_chef_sub": {
-  "definition": "field_chef_sub",
+ "gambler_sub": {
+  "definition": "gambler_sub",
   "x": -249,
   "y": -502
  },
- "field_chef_0": {
-  "definition": "field_chef_0",
+ "gambler_0": {
+  "definition": "gambler_0",
   "x": -280,
   "y": -564
  },
- "field_chef_1": {
-  "definition": "field_chef_1",
+ "gambler_1": {
+  "definition": "gambler_1",
   "x": -308,
   "y": -620
  },
- "field_chef_2": {
-  "definition": "field_chef_2",
+ "gambler_2": {
+  "definition": "gambler_2",
   "x": -335,
   "y": -675
  },
- "field_chef_3": {
-  "definition": "field_chef_3",
+ "gambler_3": {
+  "definition": "gambler_3",
   "x": -363,
   "y": -731
  },
- "field_chef_4": {
-  "definition": "field_chef_4",
+ "gambler_4": {
+  "definition": "gambler_4",
   "x": -390,
   "y": -786
  },
- "field_chef_5": {
-  "definition": "field_chef_5",
+ "gambler_5": {
+  "definition": "gambler_5",
   "x": -418,
   "y": -842
  },
- "field_chef_6": {
-  "definition": "field_chef_6",
+ "gambler_6": {
+  "definition": "gambler_6",
   "x": -446,
   "y": -898
  },
- "field_chef_7": {
-  "definition": "field_chef_7",
+ "gambler_7": {
+  "definition": "gambler_7",
   "x": -473,
   "y": -953
  },
- "field_chef_8": {
-  "definition": "field_chef_8",
+ "gambler_8": {
+  "definition": "gambler_8",
   "x": -501,
   "y": -1009
  },
- "field_chef_9": {
-  "definition": "field_chef_9",
+ "gambler_9": {
+  "definition": "gambler_9",
   "x": -528,
   "y": -1064
  },
- "field_chef_10": {
-  "definition": "field_chef_10",
+ "gambler_10": {
+  "definition": "gambler_10",
   "x": -556,
   "y": -1120
  },
- "field_chef_11": {
-  "definition": "field_chef_11",
+ "gambler_11": {
+  "definition": "gambler_11",
   "x": -583,
   "y": -1175
  },
