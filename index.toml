@@ -34,35 +34,35 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter1.snbt"
-hash = "4fda9184e168ec5eb82d75b20bf3802cc97fdec89689f226e6701b56ec8dd242"
+hash = "d25ae2bb94a99e62b4870cb9e32ca89e9bdc9e4b46b2ac678d0ee808be0344ed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "a9f4986c76d455471d6a13f403fd6b253f65ea28f624aed0be088bad18d0635b"
+hash = "67629dad426d382bf790772ca87cb56fba73d6041f06da7b20e7c219f9da3169"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter3.snbt"
-hash = "e614ea5f6cc016286f76759cf83dca46ee6521fce69bd3bec4dff81d2893e31c"
+hash = "f44814236c1449be739bffd2446f7c433f7c8beb0e658dc89e98892147afbfd8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "e918479f92fbd042e3d389d6b71196a24ae73de93d986e6e6cc295dce4917f67"
+hash = "4ddb4442a23e65733800a8e15153bca541479a53288019205cc5ddd28e566c48"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_food.snbt"
-hash = "707b64cdcd4b11300ff537852c78e97a1ace27dee58009d60d8fd05e5cd9866b"
+hash = "bcf18f2b7bb5c1e2f0b5fc020c24eb724be90a0fd9e755dcfed0825d0b8abf5b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_home.snbt"
-hash = "ebcf1b1af588255dcf93c3efe00af354bbfe6a8f5f54da9820b36d14233802e2"
+hash = "492411e2de02735f8da6b24f15f89d1c795af9866ece0fd70eccc95320be21a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_life.snbt"
-hash = "c5f96bb313d19ebe6a65f1f76238875a9930b9f014981d41e0ad05d121518404"
+hash = "80fc6913d9913e86337e27a1e67ff127bf93162d7fa051a995a07421fda4ad68"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_side.snbt"
-hash = "e93b29bef102208fb359ee3d0cdbe1bda95d1408241a7317a1fa2059e1b859b2"
+hash = "bbed0d6d7b4c55baf35b450129260164d259ae533908682bc8c63f5f6834a3dc"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -70,11 +70,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "afbd6f09f85edf24bb87d44d3b99a41a85db2881c92e08403587c22bfb1d79e8"
+hash = "ab27cbfff5a63c123e6bab3f6ce0063dc4a11a558a4566894979036571fc5d73"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "afbd6f09f85edf24bb87d44d3b99a41a85db2881c92e08403587c22bfb1d79e8"
+hash = "ab27cbfff5a63c123e6bab3f6ce0063dc4a11a558a4566894979036571fc5d73"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -1710,11 +1710,11 @@ hash = "31fcb1e15871911b1ba6d466132738f571b3706b86ff96d8297ef29f29641c21"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "6075350bb039214996dcad3031c13ccb06c2b4e626848a2920a1f9f4c562577f"
+hash = "4665bda2ae22ac35f16ed7834de663ea7f68be88a99a96d1a5668b3b67f8103d"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
-hash = "d48215da99ae343ee3dda142040b4293749aca834331efe5d0176e725ffb5c48"
+hash = "95e68329bc4d28b7cef69010ba7c7598fe68ab553c616572b165dbcf19303b27"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/skills.json"
@@ -1730,11 +1730,11 @@ hash = "c16e25a0e2f82e4ab16fe0bbbf6276c85d05e37e2fff3112e0baccd81ae636f6"
 
 [[files]]
 file = "kubejs/server_scripts/boss_nights.js"
-hash = "92e7a655006e3c16d217f84a6da6875921502b74724f7affd8c3ea8e993db4d8"
+hash = "0b9cbf40b0a28f79d6b402f6d0b9e84a29a2bdf4dfbef5f2ba920bf7c6fffe7b"
 
 [[files]]
 file = "kubejs/server_scripts/classes.js"
-hash = "d4d521f53b06ae774212da3585874d2775475202784ab89d7274a152ced3ec34"
+hash = "d73c43c0a767bebc54ddb1cefc6e93c065f79b43d688bc4d3808f75c2319bfc6"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -1754,7 +1754,7 @@ hash = "476fa3f1b6f5c5b260145b36e98a56f60cd02076ec71229d5a1f395817885f7a"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "94305e9582f8bfc89587a6ea2f358ea70ae9e1f622ea05ba8ac8492d95d05a02"
+hash = "91851f2893e43899e9577b3a71bf25ffd40fd904b3096a088f256fb28e9b7bff"
 
 [[files]]
 file = "kubejs/server_scripts/return_by_death.js"
@@ -1762,7 +1762,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "ef0353fa55e355d578004b6c820547123d74bf4bb158480c675e726795f94647"
+hash = "3cfb2437f7b35d0b10237448e6214d6e8dfded2260bec610767ea4cbc4f81f4e"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"

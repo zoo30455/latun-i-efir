@@ -26,7 +26,9 @@ function lcSubKey(p) { let s = lcS(p); if (s.subAt != LC.tick || s.subAt == null
   return s.sub }
 function lcCls(p) { lcSubKey(p); return lcS(p).cls }
 function lcHas(p, n) { let k = lcSubKey(p); return k != null && p.tags.contains(`lab_${k}_${n}`) }
-function lcCd(p, name, ticks) { let s = lcS(p); let t = s.cd[name] || 0; if (LC.tick < t) { lcMsg(p, `§7Ещё ${Math.ceil((t - LC.tick) / 20)} с.`); return false } s.cd[name] = LC.tick + ticks; return true }
+function lcCd(p, name, ticks) { let s = lcS(p); let t = s.cd[name] || 0; if (LC.tick < t) { lcMsg(p, `§7Ещё ${Math.ceil((t - LC.tick) / 20)} с.`); return false } s.cd[name] = LC.tick + Math.max(1, Math.round(ticks * lcCdMul(p))); return true }
+// «Перезарядка» из древа и снаряжения действует и на умения, но не больше чем вдвое.
+function lcCdMul(p) { return lcClamp(2 - lcAttr(p, 'cooldown_reduction'), 0.5, 1.5) }
 function lcMsg(p, txt) { try { p.setStatusMessage(Text.of(txt)) } catch (e) { } }
 function lcClamp(v, a, b) { return v < a ? a : v > b ? b : v }
 function lcFx(p, target, id, sec, amp) { lcCmd(p.server, `effect give ${target.uuid} ${id} ${Math.max(1, Math.round(sec))} ${amp || 0} true`) }
@@ -68,9 +70,26 @@ function lcEnemies(p, x, y, z, r) { return lcLiving(p.level, x, y, z, r).filter(
 function lcAllies(p, r, self) { return lcLiving(p.level, p.x, p.y, p.z, r).filter(e => (e != p || self) && (e.isPlayer() || e.tags.contains('lc_min_' + lcShort(p)))) }
 function lcShort(p) { return String(p.uuid).substring(0, 8) }
 
+// Бонусы древа и снаряжения к умениям. Обычные удары усиливает сам Puffish («урон в ближнем бою»),
+// а магию, взрывы и призванных считаем здесь: иначе «сила заклинаний» умениям мага ничего не даёт.
+let LC_PATTR = null, LC_DYN = null
+try { LC_PATTR = Java.loadClass('net.puffish.attributesmod.api.PuffishAttributes'); LC_DYN = Java.loadClass('net.puffish.attributesmod.api.DynamicModification') } catch (e) { }
+const LC_SUMMONERS = ['turreteer', 'legion', 'necromancer', 'hacker', 'pack_leader', 'warlord']
+function lcAttr(p, name) { try { let v = Number(p.getAttributeTotalValue('irons_spellbooks:' + name)); return v > 0 ? lcClamp(v, 0.5, 3) : 1 } catch (e) { return 1 } }
+function lcPower(p, type) {
+  if (!type || type == 'minecraft:player_attack' || type == 'minecraft:generic') return 1
+  let sub = lcSubKey(p)
+  if (LC_SUMMONERS.indexOf(sub) >= 0) return lcAttr(p, 'summon_damage')
+  if (type == 'minecraft:explosion') { if (sub != 'demolisher') return 1
+    try { return lcClamp(Number(LC_DYN.create().withPositive(LC_PATTR.RANGED_DAMAGE, p)['applyTo(double)'](1)), 0.5, 3) } catch (e) { return 1 } }
+  return lcAttr(p, 'spell_power')
+}
+
 // Урон от имени игрока. LC.inner не даёт механикам срабатывать на собственный урон по кругу.
-function lcHurt(p, t, amt, type) {
+// raw — урон уже посчитан от чужого удара или заклинания, второй раз бонусы не нужны.
+function lcHurt(p, t, amt, type, raw) {
   if (!t || amt <= 0) return
+  if (!raw) amt *= lcPower(p, type)
   try { if (!t.isAlive()) return } catch (e) { return }
   LC.inner = true
   try { p.server.runCommandSilent(`damage ${t.uuid} ${amt.toFixed(1)} ${type || 'minecraft:player_attack'} by ${p.uuid}`) } catch (e) { }
@@ -172,6 +191,8 @@ function lcSummon(p, type, x, y, z, life, nbt) {
   let extra = nbt ? ',' + nbt : ''
   lcCmd(p.server, `execute in ${p.level.dimension} run summon ${type} ${x.toFixed(1)} ${y.toFixed(1)} ${z.toFixed(1)} {Tags:["lc_min","${tag}"],PersistenceRequired:0b${extra}}`)
   lcCmd(p.server, `team join ${team} @e[tag=${tag},tag=!lc_teamed]`)
+  let sm = lcAttr(p, 'summon_damage') - 1  // «урон призванных» из древа
+  if (sm > 0.005) lcCmd(p.server, `execute as @e[tag=${tag},tag=!lc_teamed] run attribute @s minecraft:generic.attack_damage modifier add latun:summon ${sm.toFixed(3)} add_multiplied_base`)
   lcCmd(p.server, `tag @e[tag=${tag},tag=!lc_teamed] add lc_teamed`)
   LC.zones.push({ type: 'minion_life', owner: String(p.uuid), until: LC.tick + life, tag: tag, mtype: type })
 }
@@ -383,7 +404,7 @@ lcSub('thunder_tech', { cls: 'aether', res: 'Цепь',
     for (let i = 0; i < jumps; i++) {
       let nxt = null
       lcEnemies(c.p, from.x, from.y, from.z, lcHas(c.p, 1) ? 9 : 6).forEach(e => { if (!nxt && hit.indexOf(String(e.uuid)) < 0 && (lcConductor(e) || rods.some(r => Math.hypot(r.x - e.x, r.z - e.z) < 8))) nxt = e })
-      if (!nxt) break; lcLine(c.p, 'minecraft:electric_spark', lcMid(from), lcMid(nxt), 10); lcHurt(c.p, nxt, dmg, 'minecraft:lightning_bolt'); lcBeam(c.p, 'minecraft:yellow_stained_glass', lcMid(from), lcMid(nxt), 0.07, 5); hit.push(String(nxt.uuid)); from = nxt
+      if (!nxt) break; lcLine(c.p, 'minecraft:electric_spark', lcMid(from), lcMid(nxt), 10); lcHurt(c.p, nxt, dmg, 'minecraft:lightning_bolt', true); lcBeam(c.p, 'minecraft:yellow_stained_glass', lcMid(from), lcMid(nxt), 0.07, 5); hit.push(String(nxt.uuid)); from = nxt
     }
     rods.forEach(r => { if (Math.hypot(r.x - c.t.x, r.z - c.t.z) < 10) lcLine(c.p, 'minecraft:electric_spark', { x: r.x, y: r.y + 1, z: r.z }, lcMid(c.t), 10) }) },
   a1: (p, s) => { let pos = lcLookPos(p, 24); if (!pos.hit) return lcMsg(p, '§7Некуда воткнуть'); if (!lcCd(p, 'rod', 40)) return
@@ -485,7 +506,7 @@ lcSub('distorted', { cls: 'seamer', res: 'Двойник',
   hit: (c) => { if (LC.inner) return; let src = String(c.e.source.type().msgId()); if (src.indexOf('magic') < 0 && src.indexOf('irons') < 0 && src.indexOf('spell') < 0 && src.indexOf('indirect') < 0) return
     let dose = c.p.persistentData.getInt('rift_dose'); c.e.setDamage(c.e.damage * (1 + Math.min(0.6, dose * 0.02)))
     let echo = c.e.damage * (lcHas(c.p, 'k') ? 0.8 : 0.6), t = c.t, p = c.p
-    p.server.scheduleInTicks(20, () => { try { let L0 = p.lookAngle; lcDisp(p, 'block', 'minecraft:purple_stained_glass', p.x - L0.z() * 1.5, p.y, p.z + L0.x() * 1.5, { tr: [-0.3, 0, -0.15], sc: [0.6, 0.2, 0.3] }, { tr: [-0.3, 0, -0.15], sc: [0.6, 1.8, 0.3] }, 3, 14, p.yaw, 0); lcFly(p, 'minecraft:echo_shard', { x: p.x - L0.z() * 1.5, y: p.y + 1.4, z: p.z + L0.x() * 1.5 }, lcMid(t), 5, 0.6, 4); let L = p.lookAngle; lcPart(p, 'minecraft:reverse_portal', p.x - L.z() * 1.5, p.y + 1, p.z + L.x() * 1.5, 0.3, 0.8, 0.3, 0.02, 30); lcLine(p, 'minecraft:witch', { x: p.x - L.z() * 1.5, y: p.y + 1.5, z: p.z + L.x() * 1.5 }, lcMid(t), 10); lcHurt(p, t, echo, 'minecraft:magic') } catch (x) { } }) },
+    p.server.scheduleInTicks(20, () => { try { let L0 = p.lookAngle; lcDisp(p, 'block', 'minecraft:purple_stained_glass', p.x - L0.z() * 1.5, p.y, p.z + L0.x() * 1.5, { tr: [-0.3, 0, -0.15], sc: [0.6, 0.2, 0.3] }, { tr: [-0.3, 0, -0.15], sc: [0.6, 1.8, 0.3] }, 3, 14, p.yaw, 0); lcFly(p, 'minecraft:echo_shard', { x: p.x - L0.z() * 1.5, y: p.y + 1.4, z: p.z + L0.x() * 1.5 }, lcMid(t), 5, 0.6, 4); let L = p.lookAngle; lcPart(p, 'minecraft:reverse_portal', p.x - L.z() * 1.5, p.y + 1, p.z + L.x() * 1.5, 0.3, 0.8, 0.3, 0.02, 30); lcLine(p, 'minecraft:witch', { x: p.x - L.z() * 1.5, y: p.y + 1.5, z: p.z + L.x() * 1.5 }, lcMid(t), 10); lcHurt(p, t, echo, 'minecraft:magic', true) } catch (x) { } }) },
   cast: (p, s, e) => { let d = p.persistentData.getInt('rift_dose'); if (d > 0) p.persistentData.putInt('rift_dose', d - 1); if (lcHas(p, 1)) lcSetMana(p, lcMana(p) + e.manaCost * 0.2) } })
 
 // ── 6. Жнец ──

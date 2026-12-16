@@ -289,7 +289,9 @@ function siegeTarget(level, players) {
 
 function spawnWave(server, level, s) {
   let day = Math.floor(level.getDayTime() / DAY)
-  let tierMax = day < 10 ? 0 : day < 25 ? 1 : 2
+  // третий пул (драугры, гаргульи) — только после 3 разных побеждённых боссов: один лишь возраст мира орду не раздувает
+  let slainRaw = String(server.persistentData.getString('bn_slain') || ''), slain = slainRaw ? slainRaw.split(',').length : 0
+  let tierMax = day < 10 ? 0 : day < 25 || slain < 3 ? 1 : 2
   let count = Math.min(3 + Math.floor(day / 8), 9) + 2 * (s.players - 1)
   let ang = Math.random() * Math.PI * 2
   let cx = s.x + Math.cos(ang) * 28, cz = s.z + Math.sin(ang) * 28
@@ -370,7 +372,7 @@ ServerEvents.tick(event => {
 // ── рецепты ──────────────────────────────────────────────────────────
 ServerEvents.recipes(event => {
   // Печать I — знаки защитника с осад + обе половины ремесла
-  event.shapeless('kubejs:raid_seal_1', ['2x kubejs:siege_badge', 'create:brass_ingot', 'irons_spellbooks:arcane_essence', 'minecraft:echo_shard'])
+  event.shapeless('kubejs:raid_seal_1', ['2x kubejs:siege_badge', 'create:brass_ingot', 'irons_spellbooks:arcane_essence', 'minecraft:ender_pearl'])
     .id('kubejs:raids/seal_1')
   // Печать II — трофеи + сталь Mekanism + камень истока Ars + душевная сталь Malum
   event.shapeless('kubejs:raid_seal_2', ['3x kubejs:raid_trophy', 'mekanism:alloy_reinforced', 'ars_nouveau:source_gem',

@@ -187,7 +187,7 @@ ServerEvents.commandRegistry(event => {
   let status = ctx => {
     let pd = ctx.source.server.persistentData
     let n = pd.getInt('bn_night'), pw = bnPower(n + 1)
-    ctx.source.sendSystemMessage(Text.of(`§6Ночи Разлома: ${pd.getBoolean('bn_off') ? '§cвыключены' : '§aвключены'}§6. ` +
+    ctx.source.sendSystemMessage(Text.of(`§6Ночи Разлома: ${pd.getBoolean('bn_on') ? '§aвключены' : '§cвыключены'}§6. ` +
       `Прошло ночей: §e${n}§6, повержено разных боссов: §e${bnSlain(ctx.source.server).length}§6. Следующая — ночь §e${n + 1}§6: ярус ${bnTierIndex(ctx.source.server, n + 1) + 1}/4, здоровье +${Math.round(pw.hp * 100)}%, урон +${Math.round(pw.dmg * 100)}%, боссов: ${pw.count}.`))
     return 1
   }

@@ -47,6 +47,7 @@
 			id: "1E240671D009AF29"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -77,6 +78,7 @@
 			id: "69192C32EB2E07A2"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -104,6 +106,7 @@
 			id: "7C9F2519A0582787"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -132,6 +135,7 @@
 			optional: true
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -163,6 +167,7 @@
 			id: "5890EE4D9EDAD848"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -198,6 +203,7 @@
 			id: "5C3DE18F8B98D33A"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -229,6 +235,7 @@
 			id: "7BB7FE323184C00D"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -268,6 +275,7 @@
 			id: "5472D0A918C123FC"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -308,6 +316,7 @@
 			optional: true
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -339,6 +348,7 @@
 			id: "1727BBDC5D1410A1"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -366,6 +376,7 @@
 			id: "3F00CF41C287AE8A"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -405,6 +416,7 @@
 			id: "43CCD948BD484165"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -453,6 +465,7 @@
 			optional: true
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -484,6 +497,7 @@
 			id: "1DB13A8C7463C5FA"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -515,6 +529,7 @@
 			id: "7F947526F841F379"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -542,6 +557,7 @@
 			id: "4820333CA4233843"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -570,6 +586,7 @@
 			optional: true
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -602,6 +619,7 @@
 			optional: true
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
@@ -638,6 +656,7 @@
 					xp: 500
 				}
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {

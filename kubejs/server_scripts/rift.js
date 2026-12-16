@@ -6,9 +6,9 @@
 // • Уровень разлома (I–V) — по числу разных побеждённых боссов (тот же счёт, что у Ночей Разлома):
 //   0 / 2 / 5 / 9 / 14. Чем сильнее игроки, тем сильнее раны.
 // • Разлом растёт (3 блока радиуса в минуту, без предела, даже если рядом никого нет)
-//   и превращает округу в мёртвую землю: трава → скалк, камень → чернокамень, песок → песок душ,
+//   и превращает округу в мёртвую землю: трава → порча, камень → кора, песок → пепел,
 //   деревья → мёртвые стволы, листва и цветы исчезают. Из него лезут твари.
-// • Закрыть: ПКМ по ядру Печатью разлома не ниже его уровня. Земля отступает к жизни,
+// • Закрыть: ПКМ по ядру Печатью разлома его уровня (или несколькими слабее: L² стежков, печать N даёт N²). Земля отступает к жизни,
 //   всем рядом — Осколки разлома и опыт. Брошенный разлом так и остаётся мёртвой землёй.
 // • Стрелка разлома (ПКМ) показывает сторону, расстояние и уровень ближайшего разлома.
 //
@@ -73,6 +73,12 @@ function rfLoad(server) {
   // hr — докуда могли дотянуться лепестки: при закрытии земля лечится начиная оттуда.
   RF_CACHE.forEach(r => { if (r.v == 2) return
     r.hr = Math.ceil(RF_SHAPE.reach(r.r * 1.31)); r.r = Math.round(r.r * 0.87); r.v = 2 })
+  // Раньше уровень рос за минуты, и к 12-му дню все разломы стали V при нуле побеждённых боссов.
+  // Один раз пересчитываем: уровень по силе игроков плюс рост по новым порогам, но не выше прежнего.
+  let now = rfLevelNow(server)
+  RF_CACHE.forEach(r => { if (r.lv2) return
+    r.base = Math.min(r.base == null ? r.lvl : r.base, now)
+    r.lvl = Math.min(r.lvl, rfLevelFor(r)); r.lv2 = true })
   return RF_CACHE
 }
 function rfSave(server) { server.persistentData.putString('rifts', JSON.stringify(RF_CACHE || [])) }
@@ -158,11 +164,18 @@ function rfBlightTop(level, x, y, z, was) {
 }
 // Разлом крепнет с размером: брошенный надолго — опаснее и требует печать сильнее.
 let RF_LVL_AT = [300, 700, 1300, 2200]  // радиусы повышения: примерно 1,5 / 4 / 7 / 12 часов роста
-function rfLevelUp(server, rift) {
-  if (rift.base == null) rift.base = rift.lvl
+function rfLevelFor(rift) {
   let lv = rift.base
   RF_LVL_AT.forEach(a => { if (rift.r >= a) lv++ })
-  lv = Math.min(5, lv)
+  return Math.min(5, lv)
+}
+// Стежки: разлом уровня L держат L² стежков, печать N даёт N². Сильная печать закрывает разом,
+// слабыми можно зашить по частям — поэтому открытый разлом никогда не бывает тупиком.
+function rfStitchNeed(rift) { return rift.lvl * rift.lvl }
+function rfStitchLeft(rift, n) { return Math.ceil((rfStitchNeed(rift) - (rift.st || 0)) / (n * n)) }
+function rfLevelUp(server, rift) {
+  if (rift.base == null) rift.base = rift.lvl
+  let lv = rfLevelFor(rift)
   if (lv <= rift.lvl) return
   rift.lvl = lv
   let c = `${rift.x} ${rift.y} ${rift.z}`
@@ -403,13 +416,19 @@ function rfCoreClick(event) {
   let id = String(item.id)
   let need = RF.ROMAN[rift.lvl - 1]
   if (id.indexOf('kubejs:rift_seal_') != 0) {
-    player.tell(Text.of(`§5Разлом ${need}.§7 Рана мира: дотронуться — как сунуть руку в мороз. Закрыть её можно §dПечатью разлома ${need}§7 или сильнее (ПКМ по сердцу разрыва).`))
+    player.tell(Text.of(`§5Разлом ${need}.§7 Рана мира: дотронуться — как сунуть руку в мороз. Закрыть её можно одной §dПечатью разлома ${need}§7 (ПКМ по сердцу разрыва) или несколькими слабее: Печатей I нужно §d${rfStitchLeft(rift, 1)}§7.`))
     return
   }
   let n = parseInt(id.substring('kubejs:rift_seal_'.length))
-  if (n < rift.lvl) {
-    player.tell(Text.of(`§cПечать ${RF.ROMAN[n - 1]} трескается и не держит — этот разлом уровня ${need}. Нужна Печать ${need} или сильнее.`))
-    server.runCommandSilent(`execute at ${player.username} run playsound minecraft:block.glass.break player ${player.username}`)
+  let was = rift.st || 0
+  rift.st = was + n * n
+  if (rift.st < rfStitchNeed(rift)) {  // слабая печать: стежок лёг, но рана ещё открыта
+    if (!player.isCreative()) item.shrink(1)
+    rfSave(server)
+    player.tell(Text.of(`§dСтежок лёг.§7 Шов разлома ${need}: §d${rift.st}§7 из §d${rfStitchNeed(rift)}§7. Ещё ${rfStitchLeft(rift, n)} таких печатей — и рана закроется.`))
+    let c = `${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5}`
+    rfCmd(server, `particle minecraft:end_rod ${c} 0.3 1 0.3 0.08 40 force`)
+    rfCmd(server, `playsound minecraft:block.amethyst_block.resonate block @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..32] ${c} 1.5 0.8`)
     return
   }
   if (!player.isCreative()) item.shrink(1)
@@ -635,6 +654,17 @@ ServerEvents.tick(event => {
   })
   if (list.some(r => r.done)) { RF_CACHE = list.filter(r => !r.done); changed = true }
   if (changed) rfSave(server)
+})
+
+// ── осколки с тварей: без них Печать II не собрать, пока не закрыт первый разлом ──
+const RF_SHARD_CHANCE = [0.06, 0.08, 0.10, 0.12, 0.15]
+EntityEvents.death(event => {
+  let e = event.entity
+  if (!e.tags.contains('rift_mob')) return
+  let k = null; try { k = event.source.player || event.source.actual } catch (x) { }
+  if (!k || !k.isPlayer()) return
+  let lvl = 1; rfLoad(event.server).forEach(r => { if (e.tags.contains('rift_' + r.id)) lvl = r.lvl })
+  if (Math.random() < RF_SHARD_CHANCE[lvl - 1]) event.level.getBlock(Math.floor(e.x), Math.floor(e.y), Math.floor(e.z)).popItem(Item.of('kubejs:rift_shard'))
 })
 
 // ── лут в мёртвой земле ──────────────────────────────────────────────

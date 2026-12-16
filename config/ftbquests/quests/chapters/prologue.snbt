@@ -13,8 +13,8 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: -5.5055002922557525d
-			y: -5.5518313724282065d
+			x: -5.965634224467134d
+			y: -5.965634224467134d
 		}
 		{
 			height: 0.5d
@@ -22,8 +22,8 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 5.5055002922557525d
-			y: 5.5518313724282065d
+			x: 5.965634224467134d
+			y: 5.965634224467134d
 		}
 	]
 	order_index: 0
@@ -50,6 +50,7 @@
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -80,6 +81,7 @@
 			id: "5903F075560CA21C"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -99,17 +101,49 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.7871928602513535e-16d
-			y: -4.5518313724282065d
+			x: 3.040574029365113e-16d
+			y: -4.965634224467134d
 		}
 		{
 			dependencies: ["5903F075560CA21C"]
+			icon: {
+				id: "kubejs:drevo_xp"
+			}
+			id: "615029672A9A7AC2"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17D6BEBED4D1C7F1"
+					silent: true
+					title: "+300 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "481C8C4B8A22B70D"
+					type: "checkmark"
+				}
+			]
+			x: 2.4828171122335667d
+			y: -4.300365384289978d
+		}
+		{
+			dependencies: ["615029672A9A7AC2"]
 			icon: {
 				id: "minecraft:crafting_table"
 			}
 			id: "11A5417B96793A6B"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -129,8 +163,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.46090583410962d
-			y: -3.829244222907033d
+			x: 4.300365384289978d
+			y: -2.4828171122335667d
 		}
 		{
 			dependencies: ["11A5417B96793A6B"]
@@ -140,6 +174,7 @@
 			id: "660F60C9C50110A7"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -159,8 +194,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.140491453819165d
-			y: -1.8908990887596584d
+			x: 4.965634224467134d
+			y: 5.512961447870095e-16d
 		}
 		{
 			dependencies: ["660F60C9C50110A7"]
@@ -170,6 +205,7 @@
 			id: "59570E1F3747B5BA"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -189,8 +225,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.5055002922557525d
-			y: 0.6477931456143852d
+			x: 4.300365384289978d
+			y: 2.4828171122335676d
 		}
 		{
 			dependencies: ["59570E1F3747B5BA"]
@@ -205,6 +241,7 @@
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -228,8 +265,8 @@
 					type: "item"
 				}
 			]
-			x: 3.4400446222449768d
-			y: 2.9808156333435085d
+			x: 2.4828171122335667d
+			y: 4.300365384289978d
 		}
 		{
 			dependencies: ["19B7476C05882565"]
@@ -244,6 +281,7 @@
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -267,8 +305,8 @@
 					type: "item"
 				}
 			]
-			x: 1.282399090865233d
-			y: 4.367450218922898d
+			x: -1.901127176211527e-15d
+			y: 4.965634224467134d
 		}
 		{
 			dependencies: ["54149DF58C0CF8B8"]
@@ -278,6 +316,7 @@
 			id: "181D48587AFF37A3"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -297,8 +336,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -1.2823990908652325d
-			y: 4.367450218922898d
+			x: -2.482817112233568d
+			y: 4.300365384289978d
 		}
 		{
 			dependencies: ["181D48587AFF37A3"]
@@ -308,6 +347,7 @@
 			id: "1A0B252EA19FB020"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -327,8 +367,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.440044622244976d
-			y: 2.9808156333435103d
+			x: -4.30036538428998d
+			y: 2.482817112233565d
 		}
 		{
 			dependencies: ["1A0B252EA19FB020"]
@@ -343,6 +383,7 @@
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -367,8 +408,8 @@
 					type: "item"
 				}
 			]
-			x: -4.505500292255752d
-			y: 0.6477931456143858d
+			x: -4.965634224467134d
+			y: -1.5970697732750158e-15d
 		}
 		{
 			dependencies: ["60EAE74AD522424D"]
@@ -378,6 +419,7 @@
 			id: "30C4A9B6FD765EEB"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -397,8 +439,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.140491453819165d
-			y: -1.8908990887596582d
+			x: -4.300365384289976d
+			y: -2.48281711223357d
 		}
 		{
 			dependencies: ["30C4A9B6FD765EEB"]
@@ -410,6 +452,7 @@
 					xp: 100
 				}
 				{
+					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
 					icon: {
@@ -429,8 +472,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.4609058341096195d
-			y: -3.8292442229070334d
+			x: -2.4828171122335654d
+			y: -4.300365384289979d
 		}
 	]
 }

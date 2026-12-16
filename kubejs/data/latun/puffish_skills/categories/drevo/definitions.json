@@ -128,7 +128,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -155,7 +155,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -236,7 +236,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -263,7 +263,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -452,7 +452,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -479,7 +479,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -560,7 +560,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -587,7 +587,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -755,7 +755,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -913,7 +913,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1019,7 +1019,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1125,7 +1125,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1177,7 +1177,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1283,7 +1283,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1414,7 +1414,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1520,7 +1520,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1626,7 +1626,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -1757,7 +1757,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -2347,7 +2347,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -2478,7 +2478,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -2584,7 +2584,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -2663,7 +2663,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -2769,7 +2769,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -2900,7 +2900,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -3120,7 +3120,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -3226,7 +3226,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -3357,7 +3357,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -3806,7 +3806,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -3912,7 +3912,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -4043,7 +4043,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -4157,7 +4157,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -4211,7 +4211,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -4219,7 +4219,7 @@
  },
  "demolisher_sub": {
   "title": "Подрывник",
-  "description": "⚔ БОЕЦ · подкласс класса «Канонир»\n\nФитиль: ты видишь фитиль своих бомб. Подрыв в нужный миг — урон ×1,6, бомбы рядом детонируют цепью.\n\n§aСразу:§r Ячейка 1 стойки — бросить бомбу (тратит порох). Ячейка 2 — подорвать раньше (лучше всего, когда «СЕЙЧАС»).\n§cКлятва:§r Взрывчатка — только из запасов (порох).\n\nВыбрав его, ты закрываешь два других подкласса.",
+  "description": "🏹 СТРЕЛОК · подкласс класса «Канонир»\n\nФитиль: ты видишь фитиль своих бомб. Подрыв в нужный миг — урон ×1,6, бомбы рядом детонируют цепью.\n\n§aСразу:§r Ячейка 1 стойки — бросить бомбу (тратит порох). Ячейка 2 — подорвать раньше (лучше всего, когда «СЕЙЧАС»).\n§cКлятва:§r Взрывчатка — только из запасов (порох).\n\nВыбрав его, ты закрываешь два других подкласса.",
   "icon": {
    "type": "texture",
    "data": {
@@ -4243,12 +4243,12 @@
   "cost": 3
  },
  "demolisher_0": {
-  "title": "Подрывник I: к урону в ближнем бою",
-  "description": "Подрывник: +6% к урону в ближнем бою",
+  "title": "Подрывник I: к урону стрелковым оружием",
+  "description": "Подрывник: +6% к урону стрелковым оружием",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_melee.png"
+    "texture": "latun:textures/gui/drevo/stat_ranged.png"
    }
   },
   "frame": {
@@ -4261,21 +4261,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:melee_damage",
+     "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
  "demolisher_1": {
-  "title": "Подрывник I: к скорости атаки",
-  "description": "Подрывник: +6% к скорости атаки",
+  "title": "Подрывник I: к скорости бега",
+  "description": "Подрывник: +4% к скорости бега",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_aspd.png"
+    "texture": "latun:textures/gui/drevo/stat_speed.png"
    }
   },
   "frame": {
@@ -4288,8 +4288,8 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:generic.attack_speed",
-     "value": 0.06,
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
      "operation": "multiply_base"
     }
    }
@@ -4349,12 +4349,12 @@
   "cost": 2
  },
  "demolisher_4": {
-  "title": "Подрывник II: к урону в ближнем бою",
-  "description": "Подрывник: +6% к урону в ближнем бою",
+  "title": "Подрывник II: к урону стрелковым оружием",
+  "description": "Подрывник: +6% к урону стрелковым оружием",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_melee.png"
+    "texture": "latun:textures/gui/drevo/stat_ranged.png"
    }
   },
   "frame": {
@@ -4367,9 +4367,9 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:melee_damage",
+     "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -4401,12 +4401,12 @@
   "cost": 4
  },
  "demolisher_6": {
-  "title": "Подрывник II: к скорости атаки",
-  "description": "Подрывник: +6% к скорости атаки",
+  "title": "Подрывник II: к скорости бега",
+  "description": "Подрывник: +4% к скорости бега",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_aspd.png"
+    "texture": "latun:textures/gui/drevo/stat_speed.png"
    }
   },
   "frame": {
@@ -4419,8 +4419,8 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:generic.attack_speed",
-     "value": 0.06,
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
      "operation": "multiply_base"
     }
    }
@@ -4480,12 +4480,12 @@
   "cost": 6
  },
  "demolisher_9": {
-  "title": "Подрывник III: к урону в ближнем бою",
-  "description": "Подрывник: +6% к урону в ближнем бою",
+  "title": "Подрывник III: к урону стрелковым оружием",
+  "description": "Подрывник: +6% к урону стрелковым оружием",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_melee.png"
+    "texture": "latun:textures/gui/drevo/stat_ranged.png"
    }
   },
   "frame": {
@@ -4498,21 +4498,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:melee_damage",
+     "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
  "demolisher_10": {
-  "title": "Подрывник III: к скорости атаки",
-  "description": "Подрывник: +6% к скорости атаки",
+  "title": "Подрывник III: к скорости бега",
+  "description": "Подрывник: +4% к скорости бега",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_aspd.png"
+    "texture": "latun:textures/gui/drevo/stat_speed.png"
    }
   },
   "frame": {
@@ -4525,8 +4525,8 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:generic.attack_speed",
-     "value": 0.06,
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
      "operation": "multiply_base"
     }
    }
@@ -4606,7 +4606,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -4712,7 +4712,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -4843,7 +4843,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5028,7 +5028,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5134,7 +5134,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5240,7 +5240,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5406,7 +5406,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5512,7 +5512,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5643,7 +5643,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5828,7 +5828,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -5934,7 +5934,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6040,7 +6040,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6443,7 +6443,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6470,7 +6470,7 @@
     "data": {
      "attribute": "puffish_attributes:life_steal",
      "value": 0.02,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6497,7 +6497,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6549,7 +6549,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6655,7 +6655,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6786,7 +6786,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6892,7 +6892,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -6998,7 +6998,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -7129,7 +7129,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -7692,7 +7692,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -7798,7 +7798,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -7929,7 +7929,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8062,7 +8062,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8193,7 +8193,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8299,7 +8299,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8378,7 +8378,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8484,7 +8484,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8615,7 +8615,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8835,7 +8835,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -8941,7 +8941,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9072,7 +9072,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9178,7 +9178,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9284,7 +9284,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9415,7 +9415,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9548,7 +9548,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9679,7 +9679,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9785,7 +9785,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9872,7 +9872,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9926,7 +9926,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -9978,7 +9978,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10084,7 +10084,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10215,7 +10215,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10400,7 +10400,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10506,7 +10506,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10612,7 +10612,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10664,7 +10664,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10770,7 +10770,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -10901,7 +10901,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -11543,7 +11543,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -11649,7 +11649,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -11755,7 +11755,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -11834,7 +11834,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -11965,7 +11965,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12071,7 +12071,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12158,7 +12158,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12212,7 +12212,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12343,7 +12343,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12449,7 +12449,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12555,7 +12555,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12607,7 +12607,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12713,7 +12713,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -12844,7 +12844,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -13301,7 +13301,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -13355,7 +13355,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -13407,7 +13407,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -13513,7 +13513,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -13644,7 +13644,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -13777,7 +13777,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -13908,7 +13908,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14014,7 +14014,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14093,7 +14093,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14199,7 +14199,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14330,7 +14330,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14471,7 +14471,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14550,7 +14550,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14656,7 +14656,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14787,7 +14787,7 @@
     "data": {
      "attribute": "puffish_attributes:ranged_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14893,7 +14893,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -14999,7 +14999,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15130,7 +15130,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15236,7 +15236,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15342,7 +15342,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15473,7 +15473,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15614,7 +15614,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15772,7 +15772,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15878,7 +15878,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -15984,7 +15984,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16036,7 +16036,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16142,7 +16142,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16273,7 +16273,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16406,7 +16406,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16537,7 +16537,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16643,7 +16643,7 @@
     "data": {
      "attribute": "puffish_attributes:tamed_damage",
      "value": 0.1,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16730,7 +16730,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16784,7 +16784,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16836,7 +16836,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -16942,7 +16942,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -17073,7 +17073,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -17135,7 +17135,7 @@
  },
  "trapper_sub": {
   "title": "Ловчий",
-  "description": "⚙ ПРИЗЫВАТЕЛЬ · подкласс класса «Охотник на чудовищ»\n\nКапкан: попавший беспомощен 3 с и получает от тебя ×1,5.\n\n§aСразу:§r Ячейка 1 стойки — поставить капкан под ноги (до 3).\n§cКлятва:§r Без капканов урон ×0,8.\n\nВыбрав его, ты закрываешь два других подкласса.",
+  "description": "⚔ БОЕЦ · подкласс класса «Охотник на чудовищ»\n\nКапкан: попавший беспомощен 3 с и получает от тебя ×1,5.\n\n§aСразу:§r Ячейка 1 стойки — поставить капкан под ноги (до 3).\n§cКлятва:§r Без капканов урон ×0,8.\n\nВыбрав его, ты закрываешь два других подкласса.",
   "icon": {
    "type": "texture",
    "data": {
@@ -17159,12 +17159,12 @@
   "cost": 3
  },
  "trapper_0": {
-  "title": "Ловчий I: к урону призванных",
-  "description": "Ловчий: +8% к урону призванных",
+  "title": "Ловчий I: к урону в ближнем бою",
+  "description": "Ловчий: +6% к урону в ближнем бою",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_summon.png"
+    "texture": "latun:textures/gui/drevo/stat_melee.png"
    }
   },
   "frame": {
@@ -17177,21 +17177,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:summon_damage",
-     "value": 0.08,
-     "operation": "addition"
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
  "trapper_1": {
-  "title": "Ловчий I: к урону питомцев",
-  "description": "Ловчий: +10% к урону питомцев",
+  "title": "Ловчий I: к скорости атаки",
+  "description": "Ловчий: +6% к скорости атаки",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_pet.png"
+    "texture": "latun:textures/gui/drevo/stat_aspd.png"
    }
   },
   "frame": {
@@ -17204,9 +17204,9 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:tamed_damage",
-     "value": 0.1,
-     "operation": "addition"
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
@@ -17238,12 +17238,12 @@
   "cost": 4
  },
  "trapper_3": {
-  "title": "Ловчий I: к максимуму маны",
-  "description": "Ловчий: +20 к максимуму маны",
+  "title": "Ловчий I: к здоровью",
+  "description": "Ловчий: +2 к здоровью",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_mana.png"
+    "texture": "latun:textures/gui/drevo/stat_hp.png"
    }
   },
   "frame": {
@@ -17256,8 +17256,8 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:max_mana",
-     "value": 20,
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
      "operation": "addition"
     }
    }
@@ -17265,12 +17265,12 @@
   "cost": 2
  },
  "trapper_4": {
-  "title": "Ловчий II: к урону призванных",
-  "description": "Ловчий: +8% к урону призванных",
+  "title": "Ловчий II: к урону в ближнем бою",
+  "description": "Ловчий: +6% к урону в ближнем бою",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_summon.png"
+    "texture": "latun:textures/gui/drevo/stat_melee.png"
    }
   },
   "frame": {
@@ -17283,9 +17283,9 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:summon_damage",
-     "value": 0.08,
-     "operation": "addition"
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
@@ -17317,12 +17317,12 @@
   "cost": 4
  },
  "trapper_6": {
-  "title": "Ловчий II: к урону питомцев",
-  "description": "Ловчий: +10% к урону питомцев",
+  "title": "Ловчий II: к скорости атаки",
+  "description": "Ловчий: +6% к скорости атаки",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_pet.png"
+    "texture": "latun:textures/gui/drevo/stat_aspd.png"
    }
   },
   "frame": {
@@ -17335,21 +17335,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:tamed_damage",
-     "value": 0.1,
-     "operation": "addition"
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
  "trapper_7": {
-  "title": "Ловчий II: к максимуму маны",
-  "description": "Ловчий: +20 к максимуму маны",
+  "title": "Ловчий II: к здоровью",
+  "description": "Ловчий: +2 к здоровью",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_mana.png"
+    "texture": "latun:textures/gui/drevo/stat_hp.png"
    }
   },
   "frame": {
@@ -17362,8 +17362,8 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:max_mana",
-     "value": 20,
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
      "operation": "addition"
     }
    }
@@ -17396,12 +17396,12 @@
   "cost": 6
  },
  "trapper_9": {
-  "title": "Ловчий III: к урону призванных",
-  "description": "Ловчий: +8% к урону призванных",
+  "title": "Ловчий III: к урону в ближнем бою",
+  "description": "Ловчий: +6% к урону в ближнем бою",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_summon.png"
+    "texture": "latun:textures/gui/drevo/stat_melee.png"
    }
   },
   "frame": {
@@ -17414,21 +17414,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:summon_damage",
-     "value": 0.08,
-     "operation": "addition"
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
  "trapper_10": {
-  "title": "Ловчий III: к урону питомцев",
-  "description": "Ловчий: +10% к урону питомцев",
+  "title": "Ловчий III: к скорости атаки",
+  "description": "Ловчий: +6% к скорости атаки",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_pet.png"
+    "texture": "latun:textures/gui/drevo/stat_aspd.png"
    }
   },
   "frame": {
@@ -17441,21 +17441,21 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "puffish_attributes:tamed_damage",
-     "value": 0.1,
-     "operation": "addition"
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.06,
+     "operation": "multiply_base"
     }
    }
   ],
   "cost": 2
  },
  "trapper_11": {
-  "title": "Ловчий III: к максимуму маны",
-  "description": "Ловчий: +20 к максимуму маны",
+  "title": "Ловчий III: к здоровью",
+  "description": "Ловчий: +2 к здоровью",
   "icon": {
    "type": "texture",
    "data": {
-    "texture": "latun:textures/gui/drevo/stat_mana.png"
+    "texture": "latun:textures/gui/drevo/stat_hp.png"
    }
   },
   "frame": {
@@ -17468,8 +17468,8 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "irons_spellbooks:max_mana",
-     "value": 20,
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
      "operation": "addition"
     }
    }
@@ -17522,7 +17522,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -17628,7 +17628,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -17759,7 +17759,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -18058,7 +18058,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -18164,7 +18164,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -18270,7 +18270,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -18665,7 +18665,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -18771,7 +18771,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -18902,7 +18902,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19043,7 +19043,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19122,7 +19122,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19228,7 +19228,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19359,7 +19359,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19544,7 +19544,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19650,7 +19650,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19756,7 +19756,7 @@
     "data": {
      "attribute": "puffish_attributes:resistance",
      "value": 0.04,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19808,7 +19808,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -19914,7 +19914,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -20045,7 +20045,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -20159,7 +20159,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -20213,7 +20213,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -20265,7 +20265,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -20371,7 +20371,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -20502,7 +20502,7 @@
     "data": {
      "attribute": "puffish_attributes:healing",
      "value": 0.08,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -20951,7 +20951,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -21057,7 +21057,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
@@ -21188,7 +21188,7 @@
     "data": {
      "attribute": "puffish_attributes:melee_damage",
      "value": 0.06,
-     "operation": "addition"
+     "operation": "multiply_base"
     }
    }
   ],
