@@ -4323,7 +4323,7 @@
 					type: "command"
 				}
 			]
-			shape: "diamond"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -4335,8 +4335,8 @@
 					type: "item"
 				}
 			]
-			x: 3.533641572257344d
-			y: -25.6962985417026d
+			x: 2.038295799969907d
+			y: -25.814370643835527d
 		}
 		{
 			dependencies: ["3F8352FF2F9AD5CD"]
@@ -4355,7 +4355,7 @@
 					type: "command"
 				}
 			]
-			shape: "diamond"
+			shape: "circle"
 			size: 1.1d
 			tasks: [
 				{
@@ -4376,8 +4376,8 @@
 					type: "item"
 				}
 			]
-			x: 3.683199568292388d
-			y: -27.59040318660002d
+			x: 2.187853796004951d
+			y: -27.70847528873295d
 		}
 		{
 			dependencies: ["1F677583F2D6D51D"]
@@ -4396,7 +4396,7 @@
 					type: "command"
 				}
 			]
-			shape: "circle"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4408,8 +4408,8 @@
 					type: "item"
 				}
 			]
-			x: 2.038295799969907d
-			y: -25.814370643835527d
+			x: 3.533641572257344d
+			y: -25.6962985417026d
 		}
 		{
 			dependencies: ["182B2C99CE70DF83"]
@@ -4428,23 +4428,31 @@
 					type: "command"
 				}
 			]
-			shape: "circle"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					id: "4AC5BEF3F34459FF"
 					item: {
 						count: 1
-						id: "appliedcreate:me_blueprint_cannon"
+						id: "create:schematicannon"
+					}
+					type: "item"
+				}
+				{
+					id: "7AA4B34AF8205C1D"
+					item: {
+						count: 1
+						id: "ae2:interface"
 					}
 					type: "item"
 				}
 			]
-			x: 2.187853796004951d
-			y: -27.70847528873295d
+			x: 3.683199568292388d
+			y: -27.59040318660002d
 		}
 		{
-			dependencies: ["562B76242753B0CD"]
+			dependencies: ["79719855E0E0BA92"]
 			id: "14A80F616C712F85"
 			rewards: [
 				{
@@ -4467,7 +4475,7 @@
 					id: "30AE7194A24B8E5B"
 					item: {
 						count: 1
-						id: "appliedcreate:spatial_assembler"
+						id: "appliedcreate:stress_storage_cell_16k"
 					}
 					type: "item"
 				}
@@ -4716,13 +4724,13 @@
 				306C885F6639E5F7: 0b
 				46E6A917F19C6D28: 0b
 				4AF573C55C917E40: 0b
+				562B76242753B0CD: 0b
 				59D01E51A2CF651D: 0b
 				59D0F37F549BA51E: 0b
 				607540BA5FCD0433: 0b
 				703127373461A86E: 0b
-				79719855E0E0BA92: 0b
 			}
-			dependencies: ["65EAA45134057E43", "2BF878976A8B5964", "4AF573C55C917E40", "59D01E51A2CF651D", "46E6A917F19C6D28", "59D0F37F549BA51E", "306C885F6639E5F7", "79719855E0E0BA92", "14A80F616C712F85", "14C0A617ECCDD07E", "1566E3154C377C51", "607540BA5FCD0433", "1DF92828A56DC866", "703127373461A86E"]
+			dependencies: ["65EAA45134057E43", "2BF878976A8B5964", "4AF573C55C917E40", "59D01E51A2CF651D", "46E6A917F19C6D28", "59D0F37F549BA51E", "306C885F6639E5F7", "562B76242753B0CD", "14A80F616C712F85", "14C0A617ECCDD07E", "1566E3154C377C51", "607540BA5FCD0433", "1DF92828A56DC866", "703127373461A86E"]
 			icon: {
 				id: "create_new_age:generator_coil"
 			}
