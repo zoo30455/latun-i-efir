@@ -205,6 +205,14 @@
 			id: "59570E1F3747B5BA"
 			rewards: [
 				{
+					id: "23438E7444B93240"
+					item: {
+						count: 1
+						id: "kubejs:rift_shard"
+					}
+					type: "item"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true

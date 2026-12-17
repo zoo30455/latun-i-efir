@@ -1,0 +1,39 @@
+{
+ "type": "neoforge:add_table",
+ "table": "latun:svyazka/rai",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "aether:chests/dungeon/bronze/bronze_dungeon"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "aether:chests/dungeon/bronze/bronze_dungeon_reward"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "aether:chests/dungeon/gold/gold_dungeon_reward"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "aether:chests/dungeon/silver/silver_dungeon"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "aether:chests/dungeon/silver/silver_dungeon_reward"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "aether:chests/ruined_portal"
+    }
+   ]
+  },
+  {
+   "condition": "minecraft:random_chance",
+   "chance": 0.4
+  }
+ ]
+}

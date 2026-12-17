@@ -38,7 +38,7 @@ hash = "d25ae2bb94a99e62b4870cb9e32ca89e9bdc9e4b46b2ac678d0ee808be0344ed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "67629dad426d382bf790772ca87cb56fba73d6041f06da7b20e7c219f9da3169"
+hash = "205ff427e01ace3e0b256a3872e63f4cc26cfb5012955824173b7cf0751a959f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter3.snbt"
@@ -46,7 +46,7 @@ hash = "2e773ab25ccf34f861b56f93251d1efb5a19a2c9e72aba1a9878bc65b29fe500"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "4ddb4442a23e65733800a8e15153bca541479a53288019205cc5ddd28e566c48"
+hash = "95aaac5ce22f095efefb34aaefb6e04e9496029688eed997a9f1b74693c1a961"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_food.snbt"
@@ -70,11 +70,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "9ce8bde4e5a351fd76631378cb7844250ae4dffff9cc3c3feff7e908fa054a2c"
+hash = "ddadf1d41de88104de342fb69238ce75b696cae14e1313b531faf5c307b62af1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "9ce8bde4e5a351fd76631378cb7844250ae4dffff9cc3c3feff7e908fa054a2c"
+hash = "ddadf1d41de88104de342fb69238ce75b696cae14e1313b531faf5c307b62af1"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -98,11 +98,11 @@ hash = "e808c97d432fe891df111b274bfde74dde25e40ba40bc8e90b98ef4f8661f462"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "4513b49cd0f0e7726d96649cfb87bf5bb216acc09c976115d5359bd3c7e47693"
+hash = "fe2852feef6ebca9999d22b7100e5ac695e799857c8a113eda2670abbc2e8daa"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ru_ru.json"
-hash = "906c6fbaffbc0265c6a683753578dbd6e902fe2b40cbb2f55078f910dbd41c9c"
+hash = "4b77c24691a119727b03abd3f0bb5908e1761ec5a1e01f3743a2e954300cac17"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/rift_growth_cross.json"
@@ -251,6 +251,10 @@ hash = "9a4e432e814f888f43d80234f09e5d1cc7afb09e31fba99a8ad541c436e0999b"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/class_focus.png"
 hash = "d3efc4b9de112a58906cd69d1b2db824e3e179d15ad22a1a5a1504020bcaa5c0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cursed_slug.png"
+hash = "2693e9c5988cf99ced5a1bfe8871d903b727ce714b00b20311f594bc28244f30"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/drevo_xp.png"
@@ -1641,6 +1645,10 @@ file = "kubejs/client_scripts/abilities.js"
 hash = "5877011f22880db2c76a7f0273c37acfd32f9d432e7120f2b1c93fff6851d7ac"
 
 [[files]]
+file = "kubejs/client_scripts/svyazka_tips.js"
+hash = "e4f1e78957992372b9485c7eb9c4e5d33ed32b408b8d9f94e6699edfa29f5574"
+
+[[files]]
 file = "kubejs/data/apotheosis/gear_sets/cultist.json"
 hash = "f9ba757fc70de17a138caeeb86ace40d6aa55ebfa1c9243794b59c97e507e750"
 
@@ -1749,6 +1757,38 @@ file = "kubejs/data/kubejs/tags/worldgen/structure/spawn_village.json"
 hash = "aa6598f98cebe0db01ca97ab91137510e2e9bc2ff64ce4042835779d658c4fe3"
 
 [[files]]
+file = "kubejs/data/latun/loot_modifiers/svyazka_drakony.json"
+hash = "9a8b1a7fa1f3740a62c4977cfa0de2eef4b8c6b33508611bc042a59eab512ece"
+
+[[files]]
+file = "kubejs/data/latun/loot_modifiers/svyazka_les.json"
+hash = "88b9aaf5175897e280e28f76657c262025dad137f775c894a6a727adfa730877"
+
+[[files]]
+file = "kubejs/data/latun/loot_modifiers/svyazka_podzemelya.json"
+hash = "4b68d1d256ff24fd42a4cac11d0fee085f94a9138413a2702586ac7e5dfd116a"
+
+[[files]]
+file = "kubejs/data/latun/loot_modifiers/svyazka_rai.json"
+hash = "433b1b968f7e05cb180a6d44c84e9e9ec1b02c52e4ad08e755e56adc1aad911c"
+
+[[files]]
+file = "kubejs/data/latun/loot_table/svyazka/drakony.json"
+hash = "2336a21ce0f4d4c0d85ba84ae9cfccc696f286f3c3ebff4920ac6325593ed7c5"
+
+[[files]]
+file = "kubejs/data/latun/loot_table/svyazka/les.json"
+hash = "2180ac60a41d5735325226ee9f46ff50079b8a932e24d6e3d049d58adf32ca45"
+
+[[files]]
+file = "kubejs/data/latun/loot_table/svyazka/podzemelya.json"
+hash = "ebc6b988946193d959aa49ab010be4ec78111c004169580bd78258ba0171a3d5"
+
+[[files]]
+file = "kubejs/data/latun/loot_table/svyazka/rai.json"
+hash = "86b278f2e2fef06ec12e3689e1e09b29aca23b29ef5c50c0171abf8fdf3c7798"
+
+[[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/category.json"
 hash = "ff0d9b7187ffa70f86c058f1369f030b0f0322bc4a82c9506d543684ca34615b"
 
@@ -1773,8 +1813,28 @@ file = "kubejs/data/latun/puffish_skills/config.json"
 hash = "020647967e8f07c95da5357a49cfabc89630da5a82d79b39c7ff6406ded1e35a"
 
 [[files]]
+file = "kubejs/data/latun/tags/damage_type/elemental_fire.json"
+hash = "c22238f408f0faa650cc821fa78b9a10eabe478d2db485276a45a01bcfcec999"
+
+[[files]]
+file = "kubejs/data/latun/tags/item/blade_blank.json"
+hash = "06b9ef7cf406158c0ce2a94423df0166e8d633cf84259572bf3d878c161d0e4e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/is_lightning.json"
+hash = "28f4655f9e56196b141515305c41d04e107d752291412b876fe642fd1a1af9e4"
+
+[[files]]
 file = "kubejs/data/minecraft/worldgen/structure_set/villages.json"
 hash = "c16e25a0e2f82e4ab16fe0bbbf6276c85d05e37e2fff3112e0baccd81ae636f6"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "eceb277a10b4af635c627d61fb55943a27edb22fac11dcff0729370f653d0798"
+
+[[files]]
+file = "kubejs/data/neoforge/tags/damage_type/is_magic.json"
+hash = "2d2ca56ff81253befa5516c6b19bd9dd1c9b45a4bfde7efea5cc761bab7e715a"
 
 [[files]]
 file = "kubejs/data/somakespells/irons_spellbooks_spell_config/desert_wrath.json"
@@ -1826,11 +1886,19 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "3cfb2437f7b35d0b10237448e6214d6e8dfded2260bec610767ea4cbc4f81f4e"
+hash = "bdb53fa58951a2eb1711655bf70ede92600170b8e2a7a26733ca809871afccba"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
 hash = "d674700636696279ea887be5fe5f2815c1177c2c5e4ae44fe48bfdcf4bf9d93a"
+
+[[files]]
+file = "kubejs/server_scripts/svyazka.js"
+hash = "552fb14aaf83e5ba0a63ce7130516ff23082486fbfb38223f62836f48605bc82"
+
+[[files]]
+file = "kubejs/server_scripts/svyazka_recipes.js"
+hash = "42936e4d4e33f17cc0984edca607688633b6a4a0a91317ee2f1826c8dba95a25"
 
 [[files]]
 file = "kubejs/server_scripts/twilight_apotheosis.js"
@@ -1847,6 +1915,10 @@ hash = "ce91c49222ab9c27da1744af4722c23ec4ede0fe5247ee60872e5db615d5cc5e"
 [[files]]
 file = "kubejs/startup_scripts/rift_items.js"
 hash = "51e126de3ca82edd4ef29a0eba7b4d99c7f9ecf189ef85e405aecdf0df7240be"
+
+[[files]]
+file = "kubejs/startup_scripts/svyazka_items.js"
+hash = "3c4b2ca94b7136956152c7b1e931498d25384fe63c94f917105867d009de26ff"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -2703,6 +2775,11 @@ hash = "5c5a2d396e12165c98c86febba7109b204d402ad4073f59123a34ecc595e0fff"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "6d03328a8a82d0de1c1fe7749682063e26bcb2f33640a6262078c633da5a7d8a"
+metafile = true
+
+[[files]]
 file = "mods/prometheus-api.pw.toml"
 hash = "0bc291eea5e1cc93cdb927ce01ffb3b62687f7b89ad2a0f4669fe0898307cb47"
 metafile = true
@@ -2719,7 +2796,7 @@ metafile = true
 
 [[files]]
 file = "mods/pult-0.1.0.jar"
-hash = "9f9adf04cca30c3ee469461c68376b78b519db10cefaffe6f2f22e9a8923e60d"
+hash = "784dd88ab36c827aa67a2d3aa93065c1e679e4cb848cab40ca66c973ee6192ae"
 
 [[files]]
 file = "mods/questsvisual.pw.toml"

@@ -1,0 +1,52 @@
+{
+ "values": [
+  {
+   "id": "irons_spellbooks:lightning_magic",
+   "required": false
+  },
+  {
+   "id": "createaddition:tesla_coil",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:tesla",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:tesla_primary",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:wire_shock",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:razor_shock",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:electrocuted",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_lightning",
+   "required": false
+  },
+  {
+   "id": "apprenticecodex:shiden",
+   "required": false
+  },
+  {
+   "id": "apprenticecodex:lightning_arrow",
+   "required": false
+  },
+  {
+   "id": "apprenticecodex:shock",
+   "required": false
+  },
+  {
+   "id": "aether:thunder_crystal",
+   "required": false
+  }
+ ]
+}

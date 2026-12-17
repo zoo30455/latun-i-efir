@@ -306,6 +306,7 @@ function rfOpen(server, x, z, lvl, announce) {
   for (let r = 1; r <= 2; r++) rfRing(level, rift, r, rfRotColumn)
   list.push(rift)
   rfSave(server)
+  if (global.latun.riftOpened) server.scheduleInTicks(60, () => global.latun.riftOpened(server, rift))
   rfCmd(server, `playsound minecraft:block.portal.trigger hostile @a[x=${rift.x},y=${y},z=${rift.z},distance=..128] ${rift.x} ${y} ${rift.z} 3 0.6`)
   rfCmd(server, `particle minecraft:sonic_boom ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
   rfCmd(server, `particle minecraft:flash ${rift.x + 0.5} ${rift.y + 0.5} ${rift.z + 0.5} 0 0 0 0 1 force`)
@@ -392,6 +393,7 @@ function rfClose(server, rift, closer) {
     })
     server.tell(Text.of(`§b§l✦ ${closer.username} закрывает разлом ${RF.ROMAN[rift.lvl - 1]}.§r§b Мёртвая земля отступает.`))
     server.persistentData.putInt('rift_closed', server.persistentData.getInt('rift_closed') + 1)
+    if (global.latun.riftClosed) global.latun.riftClosed(server, rift, closer)  // svyazka.js: находки и благодарность деревни
   }
   rfSave(server)
 }
@@ -673,6 +675,7 @@ EntityEvents.death(event => {
 function rfInZone(x, z) {
   return !!RF_CACHE && RF_CACHE.some(r => rfDist(r, x, z) <= r.r + RF.ZONE)
 }
+global.latun.inRift = (x, z) => rfInZone(x, z)  // спрашивает svyazka.js: камни перемещения молчат у разлома
 let RF_JUNK = {}
 ;['minecraft:wheat_seeds', 'minecraft:beetroot_seeds', 'minecraft:melon_seeds', 'minecraft:pumpkin_seeds', 'immersiveengineering:seed', 'occultism:datura_seeds',
   'minecraft:moss_carpet', 'minecraft:kelp', 'minecraft:lily_pad', 'minecraft:azalea', 'minecraft:flowering_azalea', 'minecraft:brown_mushroom', 'minecraft:red_mushroom',

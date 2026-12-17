@@ -1,0 +1,64 @@
+{
+ "values": [
+  {
+   "id": "aces_spell_utils:hydro_magic",
+   "required": false
+  },
+  {
+   "id": "aces_spell_utils:ritual_magic",
+   "required": false
+  },
+  {
+   "id": "aces_spell_utils:technomancy_magic",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:abyssal_magic",
+   "required": false
+  },
+  {
+   "id": "hazentouvelib:corrupt_magic",
+   "required": false
+  },
+  {
+   "id": "hazentouvelib:cosmic_magic",
+   "required": false
+  },
+  {
+   "id": "hazentouvelib:radiance_magic",
+   "required": false
+  },
+  {
+   "id": "hazentouvelib:shadow_magic",
+   "required": false
+  },
+  {
+   "id": "iss_magicfromtheeast:dune_magic",
+   "required": false
+  },
+  {
+   "id": "iss_magicfromtheeast:spirit_magic",
+   "required": false
+  },
+  {
+   "id": "iss_magicfromtheeast:symmetry_magic",
+   "required": false
+  },
+  {
+   "id": "somakespells:aqua_magic",
+   "required": false
+  },
+  {
+   "id": "discerning_the_eldritch:ritual_magic",
+   "required": false
+  },
+  {
+   "id": "somakespells:fire_damage",
+   "required": false
+  },
+  {
+   "id": "somakespells:ice_damage",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "type": "neoforge:add_table",
+ "table": "latun:svyazka/drakony",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/cyclops_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/fire_dragon_female_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/fire_dragon_male_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/fire_dragon_roost"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/graveyard"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/hydra_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/ice_dragon_female_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/ice_dragon_male_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/ice_dragon_roost"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/lightning_dragon_female_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/lightning_dragon_male_cave"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/lightning_dragon_roost"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "iceandfire:chest/mausoleum_chest"
+    }
+   ]
+  },
+  {
+   "condition": "minecraft:random_chance",
+   "chance": 0.4
+  }
+ ]
+}

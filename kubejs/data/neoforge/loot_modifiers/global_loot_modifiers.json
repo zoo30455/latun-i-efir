@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "entries": [
+  "latun:svyazka_les",
+  "latun:svyazka_rai",
+  "latun:svyazka_drakony",
+  "latun:svyazka_podzemelya"
+ ]
+}
