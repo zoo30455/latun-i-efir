@@ -2264,7 +2264,7 @@
 				24A1DF76092DDEDE: 0b
 				735D36E49E8E0CAA: 0b
 			}
-			dependencies: ["695ADCC0BB0D868B", "24A1DF76092DDEDE", "735D36E49E8E0CAA"]
+			dependencies: ["695ADCC0BB0D868B", "24A1DF76092DDEDE", "735D36E49E8E0CAA", "78FA1F8F097A08FB"]
 			id: "7E84FAA0F6E84DE0"
 			rewards: [
 				{
@@ -2399,9 +2399,11 @@
 		}
 		{
 			dep_line_visibility: {
+				24A1DF76092DDEDE: 0b
 				40D68AE2ED7173F1: 0b
+				735D36E49E8E0CAA: 0b
 			}
-			dependencies: ["7E84FAA0F6E84DE0", "40D68AE2ED7173F1"]
+			dependencies: ["695ADCC0BB0D868B", "24A1DF76092DDEDE", "735D36E49E8E0CAA", "40D68AE2ED7173F1"]
 			id: "1DD049ED85F2AC28"
 			rewards: [
 				{
@@ -2430,8 +2432,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 30.92649592058479d
-			y: 6.849635260530262d
+			x: 28.79942870585132d
+			y: 8.005310415582917d
 		}
 		{
 			dep_line_visibility: {

@@ -34,11 +34,11 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter1.snbt"
-hash = "d25ae2bb94a99e62b4870cb9e32ca89e9bdc9e4b46b2ac678d0ee808be0344ed"
+hash = "88f00901196281ec45aa0411b24f1b32bf7d97a614875aa16122cd7315bd1c23"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "205ff427e01ace3e0b256a3872e63f4cc26cfb5012955824173b7cf0751a959f"
+hash = "1f48e21241982d21d37dcefc44b51ecbae02373acde2e48110702c9ea77cc97a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter3.snbt"
@@ -70,11 +70,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ddadf1d41de88104de342fb69238ce75b696cae14e1313b531faf5c307b62af1"
+hash = "5339770c7a16079e485524d6ed1f7e1be6097eda9e96b18bed82920025380bbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "ddadf1d41de88104de342fb69238ce75b696cae14e1313b531faf5c307b62af1"
+hash = "5339770c7a16079e485524d6ed1f7e1be6097eda9e96b18bed82920025380bbf"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -1489,6 +1489,10 @@ file = "kubejs/assets/modpack/textures/quests/labels/draconic.png"
 hash = "8fbc0b5f8e6724801ee14e35c90873f62c5ee9d1a2a9558c9cd0e45e92e1ccf6"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/efir.png"
+hash = "d59ccd2d6718c529138ba3287ffb54e159e65d25b098f58b4228fbd4cd78fce0"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/familiars.png"
 hash = "55ce91f59547aa55d524eb896e0fc433815025cabe95602c14091c04d3b7b80b"
 
@@ -1898,7 +1902,7 @@ hash = "552fb14aaf83e5ba0a63ce7130516ff23082486fbfb38223f62836f48605bc82"
 
 [[files]]
 file = "kubejs/server_scripts/svyazka_recipes.js"
-hash = "42936e4d4e33f17cc0984edca607688633b6a4a0a91317ee2f1826c8dba95a25"
+hash = "f06d1199bfc5d957ac778bb32ccdc405b4e2640a8b127a731d29d1aa2b7022c8"
 
 [[files]]
 file = "kubejs/server_scripts/twilight_apotheosis.js"
@@ -2796,7 +2800,7 @@ metafile = true
 
 [[files]]
 file = "mods/pult-0.1.0.jar"
-hash = "784dd88ab36c827aa67a2d3aa93065c1e679e4cb848cab40ca66c973ee6192ae"
+hash = "1cc61da6c00b4b3723d8b8a960cfd9b43f9b3f114059e5e87a08b18b3c39627a"
 
 [[files]]
 file = "mods/questsvisual.pw.toml"

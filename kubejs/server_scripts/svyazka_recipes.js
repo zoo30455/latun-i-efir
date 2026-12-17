@@ -72,3 +72,28 @@ ServerEvents.recipes(event => {
     'hazennstuff:crafting/materials/eldritch_rune_to_dte', 'hazennstuff:crafting/materials/eldritch_rune_to_hns', 'hazennstuff:crafting/materials/steel_nugget'].forEach(id => event.remove({ id: id }))
   ;['rune', 'upgrade_orb'].forEach(t => ['somakespells', 'hazennstuff'].forEach(m => event.shapeless(`discerning_the_eldritch:eldritch_${t}`, [`${m}:eldritch_${t}`]).id(K(`eldritch_${t}_${m}`))))
 })
+
+// ═══ Слово и Письмо: Iron's и Ars не растут друг без друга ═══
+// Первые книги обоих модов свободны. Дальше Письму нужны руны и чернила, а Слову — исток и эссенции.
+ServerEvents.recipes(event => {
+  const K = n => 'kubejs:efir/' + n, I = x => x[0] == '#' ? { tag: x.substring(1) } : { item: x }
+  const book = (tier, ings) => { event.remove({ id: `ars_nouveau:${tier}_book_upgrade` })
+    event.custom({ type: 'ars_nouveau:book_upgrade', category: 'misc', ingredients: ings.map(I), result: { id: `ars_nouveau:${tier}_spell_book`, count: 1 } }).id(K(tier + '_book')) }
+  book('apprentice', ['ars_nouveau:novice_spell_book', '#c:obsidians', '#c:gems/diamond', '#c:gems/diamond', 'minecraft:quartz_block', 'minecraft:quartz_block', '#c:rods/blaze',
+    'irons_spellbooks:arcane_rune', 'irons_spellbooks:uncommon_ink'])
+  book('archmage', ['ars_nouveau:apprentice_spell_book', '#c:ender_pearls', '#c:ender_pearls', '#c:gems/emerald', 'minecraft:totem_of_undying', 'minecraft:nether_star', 'ars_nouveau:wilden_tribute',
+    'irons_spellbooks:cooldown_rune', 'irons_spellbooks:epic_ink'])
+
+  // вещь Iron's → [новая сетка, деталь Ars]. Остальное в рецепте не меняем, запись книги берём из самого рецепта
+  const WORD = { diamond_spell_book: [['DHS', 'TET', 'DHS'], 'source_gem_block'], netherite_spell_book: [['TNT', 'BRB', 'SLS'], 'conjuration_essence'], dragonskin_spell_book: [['DSD', 'DRD', 'DOD'], 'abjuration_essence'],
+    ice_spell_book: [['VVV', 'MRM', 'CSC'], 'water_essence'], druidic_spell_book: [['ZSC', 'HRA', 'CGZ'], 'earth_essence', 'Z'], upgrade_orb: [['ISI', 'CXC', 'ISI'], 'source_gem_block'] }
+  let done = {}
+  Object.keys(WORD).forEach(n => { let w = WORD[n], part = { item: 'ars_nouveau:' + w[1] }
+    event.forEachRecipe({ id: 'irons_spellbooks:' + n }, r => { let j = JSON.parse(String(r.json)), sym = w[2] || 'S'
+      if (n == 'upgrade_orb') { j.key.X = j.key.S }  // S был мифрилом
+      j.pattern = w[0]; j.key[sym] = part; event.remove({ id: 'irons_spellbooks:' + n }); event.custom(j).id(K(n)); done[n] = 1 })
+    let seq = 'irons_spellbooks:sequenced_assembly/' + n
+    event.forEachRecipe({ id: seq }, r => { let j = JSON.parse(String(r.json)), last = j.sequence.length - 1, t = j.sequence[last].ingredients[0]
+      j.sequence.splice(last, 0, { type: 'create:deploying', ingredients: [t, part], results: j.sequence[last].results }); event.remove({ id: seq }); event.custom(j).id(K('line_' + n)); done['line_' + n] = 1 }) })
+  console.info('[svyazka] слово и письмо: ' + Object.keys(done).join(', '))
+})
