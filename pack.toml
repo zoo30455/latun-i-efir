@@ -1,11 +1,11 @@
 name = "Латунь и Эфир"
-version = "2026.12.17"
+version = "2026.12.18"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "46a566e8909af5e5cd2f4363b506ae4323c081d59adfa4f8c9d183902b3a2741"
+hash = "bc7cacbd99187dfb5e3587cc54dedc82a15e9d1f9b913c38e7d4a416da7c0557"
 
 [versions]
 minecraft = "1.21.1"

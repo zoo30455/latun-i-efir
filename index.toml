@@ -93,6 +93,10 @@ file = "config/pult/default_options.txt"
 hash = "935c087f77526915c5397a38ce73a6edafa0b3259c2a2a96664e7a4cf5972f7b"
 
 [[files]]
+file = "config/settlement_roads.json"
+hash = "fac8f4aaf52247b222014f5f4a559a6b8da810ef1996857dabd8234cfcb84c90"
+
+[[files]]
 file = "kubejs/assets/kubejs/blockstates/rift_growth.json"
 hash = "e808c97d432fe891df111b274bfde74dde25e40ba40bc8e90b98ef4f8661f462"
 
@@ -602,11 +606,19 @@ hash = "0a23251738ce6d809e2af9d40aacf05a024886d60a43fc9b3d62f32cdc981056"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/distorted_1.png"
-hash = "954ea7e9e50a78a969913bb419d159b6bfed83674bb5911c087b3b0e8f29fffb"
+hash = "8c64ab09dc4a0f5e1619c044eaf2c43870a568ffd06ee7fa0f4a3ae9b4718b1a"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/distorted_2.png"
-hash = "37e561e1aa8af1d5a327ba2dd078d5d2ebc044ee760204ad939725d3604e6e1e"
+hash = "f3b233482bd1e7becf1a3f4b51d449ec8157b72f17f013ab1b9a5db789c5df51"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/distorted_3.png"
+hash = "b933827eaf9fd00da0eb7f53235aa11b41f2fa40f5930117f23035f1dd138131"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/distorted_4.png"
+hash = "3595cba47b1de0fceb6697c6fad3333b1d5ebceb3c71895a2b8d41bb392b192c"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/distorted_k.png"
@@ -961,6 +973,14 @@ file = "kubejs/assets/latun/textures/gui/drevo/piston_fist_2.png"
 hash = "540c28d126d53872f9e95490744a0d3b2df81643760b23dcaea79c1654d55afc"
 
 [[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/piston_fist_3.png"
+hash = "d8ebd90fb2ba7a121ce3ca0653ef16b02f850b3799afe77765da76c600dabfd2"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/piston_fist_4.png"
+hash = "f5f3ec9e164a33501c480c1bc4fd946bdad0f4bab94046a86ae50f092ebf30bf"
+
+[[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/piston_fist_k.png"
 hash = "f5f3ec9e164a33501c480c1bc4fd946bdad0f4bab94046a86ae50f092ebf30bf"
 
@@ -1058,11 +1078,19 @@ hash = "ba9b048520be888a90f3b9123c93b2a5fb72e82e88a3cd16168ee6efeb94cff4"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_1.png"
-hash = "afb3957ed3eefa7f8e9db10af337821edbb9d3f16bf1ad28791aef3653431f84"
+hash = "82b9a22b2d51df7e43c275601c68e1e680cda4c50e7bffe3adffc86514a3dcd5"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_2.png"
-hash = "cae36012352e490064992a343549481027502dcb1b7aa024a21a9d432c4ff4f6"
+hash = "f87bab4dd9f7b1c4d9cb5f187a5bbfc56c430eda4249423fe64a2f573749059c"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_3.png"
+hash = "884e80d2efbc905d850e6a7b18732f7a179094c1c7f0e25386782961c4d7e004"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_4.png"
+hash = "cf699018b26391cfc6a4835743e0b159d9da9201486e073932e0f173a9807850"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/seal_warden_k.png"
@@ -1346,11 +1374,19 @@ hash = "e00256d6ef321119772221147ce6c9807222835508d669542b095682af49cc11"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/void_blade_1.png"
-hash = "af67f7574acf099f433d5cb4e21374e7eb4f01ec2de010c7dbbd666e5b30f4b4"
+hash = "6d078cd8cdd6846b95e947bf6d673c48f00e3be33671f0e86a18aff5e14efb33"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/void_blade_2.png"
-hash = "debc8e7645b3ab857e1db8825133e49c1ef1478922fd8d7cc8ee8882465b1e87"
+hash = "aeadb45c25a4d602a0dac1428394b59e0712e32eaaf01880025d2bf219ef0982"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_blade_3.png"
+hash = "b647895cdd50aa32d69925651a2542fc170187d0aaa0ba06e0f453feca0427f0"
+
+[[files]]
+file = "kubejs/assets/latun/textures/gui/drevo/void_blade_4.png"
+hash = "8173ec8d587c81cc12898b8a38ec856cdf1462009f23c3b04f103e83ad605132"
 
 [[files]]
 file = "kubejs/assets/latun/textures/gui/drevo/void_blade_k.png"
@@ -1646,7 +1682,7 @@ hash = "b19a7b2485b6a070051ddeb478da73362664373123a2b33707c400e7219b74c2"
 
 [[files]]
 file = "kubejs/client_scripts/abilities.js"
-hash = "5877011f22880db2c76a7f0273c37acfd32f9d432e7120f2b1c93fff6851d7ac"
+hash = "15bfe77072fc480c683119702d8b0d894a5cc3654f17a7c7fab353fa75c94d12"
 
 [[files]]
 file = "kubejs/client_scripts/svyazka_tips.js"
@@ -1802,7 +1838,7 @@ hash = "a1f5d3125dc823922c1a612d6993873c3220f06f9d1768785405c8b05d4d24ae"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "c61ff669e480a784b603757afbad123c9357977007f5769a8663bb6e6ae117f0"
+hash = "ed5e20110402410b7d0475bfe5f73f5b079cfdfe360fce6728c9acbf808a437c"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
@@ -1862,7 +1898,7 @@ hash = "e5b76a8bca634bbd321bf3ed9a79e3b239a2c0f08e4a891da3ad993979101ca3"
 
 [[files]]
 file = "kubejs/server_scripts/classes.js"
-hash = "61cc701b163de4eb7b99f9362d14571f7dedfbe7ddbd93190c8a0317907c8055"
+hash = "d9a777dfce1024b4096edb08d6cb62926fe9f51d7b89aa8e074c80a658bfbdd9"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -1882,7 +1918,7 @@ hash = "476fa3f1b6f5c5b260145b36e98a56f60cd02076ec71229d5a1f395817885f7a"
 
 [[files]]
 file = "kubejs/server_scripts/raids.js"
-hash = "91851f2893e43899e9577b3a71bf25ffd40fd904b3096a088f256fb28e9b7bff"
+hash = "2f5c435f852ecb472d24c681ab50253718c155f9b1f07f85385ac7fe2fd0ba94"
 
 [[files]]
 file = "kubejs/server_scripts/return_by_death.js"
@@ -1890,7 +1926,7 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "bdb53fa58951a2eb1711655bf70ede92600170b8e2a7a26733ca809871afccba"
+hash = "3835458c078aa46b804206c1910749eb6147a4e7cefdee1e418ea4bdf36c8653"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
@@ -2202,6 +2238,11 @@ metafile = true
 [[files]]
 file = "mods/corgilib.pw.toml"
 hash = "1a289daa8546f4f840189b04397243f6a2447afe61a1d84f765a08dc8ba90d01"
+metafile = true
+
+[[files]]
+file = "mods/countereds-settlement-roads.pw.toml"
+hash = "fc8c19afe21dd50a9ac90f1cacac7d781fe408aa6a2b6adf925c1873caabca8a"
 metafile = true
 
 [[files]]
@@ -2689,6 +2730,11 @@ hash = "a476103aa822fc2da03fbaac819092f769ffadd050e2c3bd576cf91fe728f31a"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "1ad8fcf21515821d60e8ca1e6235a08aac442d90095f42d52b2f95c1f465f75a"
+metafile = true
+
+[[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
 hash = "32eba78bc7ffaa35a09ded5275c809b429712f86dfd6fdd49a760cbf884ddc6b"
 metafile = true
@@ -2800,7 +2846,7 @@ metafile = true
 
 [[files]]
 file = "mods/pult-0.1.0.jar"
-hash = "1cc61da6c00b4b3723d8b8a960cfd9b43f9b3f114059e5e87a08b18b3c39627a"
+hash = "31223ee9e8ac8bbbffcbb0f805e742d35a60348ece8c05c491a7b3f3229eeebb"
 
 [[files]]
 file = "mods/questsvisual.pw.toml"

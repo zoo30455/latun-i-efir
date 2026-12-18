@@ -403,6 +403,18 @@ BlockEvents.rightClicked('kubejs:rift_core', event => {
   if (String(event.hand).toUpperCase() == 'MAIN_HAND') rfCoreClick(event)
   event.cancel()
 })
+const RF_HELD = {}   // разломы, которые сейчас держат руками: не дышат и не плодят тварей
+function rfSeamApi(server, rift, player) {
+  return {
+    close: () => rfClose(server, rift, player),
+    hide: on => { RF_HELD[rift.id] = on; let s = on ? [0.01, 0.01] : rfVisScale(rift); rfCmd(server, `data merge entity @e[type=minecraft:item_display,tag=rift_vis_${rift.id},limit=1] {start_interpolation:0,interpolation_duration:6,${rfTransform(s[0], s[1])}}`) }
+  }
+}
+// отладка: /lclass seam try — как Shift+ПКМ по ближайшему разлому
+global.latun.seamTry = (server, player) => {
+  let rift = rfLoad(server).find(r => !r.closing && rfSq(r.x + 0.5 - player.x) + rfSq(r.z + 0.5 - player.z) < 64)
+  if (rift && global.latun.seamHand) global.latun.seamHand(server, player, rift, rfSeamApi(server, rift, player))
+}
 function rfCoreClick(event) {
   let player = event.player, server = event.server
   let b = event.block
@@ -414,6 +426,8 @@ function rfCoreClick(event) {
     rfVisSpawn(server, rift)
     rfLoad(server).push(rift); rfSave(server)
   }
+  // Зашиватель может свести края руками (classes.js, «Шов руками»): Shift+ПКМ по сердцу
+  if (player.isShiftKeyDown() && global.latun.seamHand && global.latun.seamHand(server, player, rift, rfSeamApi(server, rift, player))) return
   let item = player.mainHandItem
   let id = String(item.id)
   let need = RF.ROMAN[rift.lvl - 1]
@@ -598,6 +612,7 @@ ServerEvents.tick(event => {
     if (!near.length) return
     // частицы и звук
     if (!rift.vis) { rfVisSpawn(server, rift); changed = true }
+    if (RF_HELD[rift.id]) return
     rfVisPulse(server, rift)
     let cx = rift.x + 0.5, cy = rift.y + 0.6, cz = rift.z + 0.5
     rfCmd(server, `particle minecraft:portal ${cx} ${cy} ${cz} 0.9 1.6 0.9 1.2 60 force`)          // пыль, которую тянет внутрь
@@ -636,7 +651,7 @@ ServerEvents.tick(event => {
       }
       let tag = 'rift_' + rift.id
       let close = near.filter(p => rfSq(p.x - rift.x) + rfSq(p.z - rift.z) < rfSq(rift.r + 32))
-      if (close.length && (mobCount[tag] || 0) < Math.min(24, 6 + 2 * rift.lvl + Math.floor(rift.r / 15))) {
+      if (close.length && !RF_HELD[rift.id] && (mobCount[tag] || 0) < Math.min(24, 6 + 2 * rift.lvl + Math.floor(rift.r / 15))) {
         let lv = Math.min(5, rift.lvl), pool = RF.MOBS[lv - 1].concat(lv > 1 ? RF.MOBS[lv - 2] : [])
         let a = Math.random() * Math.PI * 2, d = 2 + Math.random() * Math.max(2, Math.min(rift.r, 48) - 2)
         let mx = rift.x + 0.5 + Math.cos(a) * d, mz = rift.z + 0.5 + Math.sin(a) * d

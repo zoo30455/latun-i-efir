@@ -274,7 +274,7 @@ function siegeTarget(level, players) {
   // приоритет: игрок в деревне (3+ жителя рядом), иначе — у своей точки возрождения
   let villagers = level.getEntities().filter(e => {
     let id = e.getEncodeId()
-    return id && String(id).indexOf('villager') >= 0
+    return !!id && String(id).indexOf('villager') >= 0  // именно true/false: у игрока id пустой, и null ронял всю осаду
   })
   for (let p of players) {
     let n = villagers.filter(v => dist2(v, p.x, p.y, p.z) < 48 * 48).length

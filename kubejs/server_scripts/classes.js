@@ -418,15 +418,94 @@ lcSub('steam_golem', { cls: 'brass', res: 'Котёл',
     lcEnemies(p, p.x, p.y, p.z, 5).forEach(e => { lcHurt(p, e, dmg); lcAway(p, e, 1.4, 0.5) })
     lcBurst(p, 'minecraft:white_stained_glass', p.x, p.y + 1, p.z, 9, 6); lcPart(p, 'minecraft:cloud', p.x, p.y + 1, p.z, 2, 0.6, 2, 0.15, 120); lcSnd(p, 'create:steam', 1.5, 0.7); lcSnd(p, 'minecraft:block.fire.extinguish', 1, 0.6); s.r = 0 },
   oath: (p, s) => { if (p.isSprinting()) { p.setSprinting(false); lcFx(p, p, 'minecraft:slowness', 1, 0) } } })
-lcSub('piston_fist', { cls: 'brass', res: 'Импульс',
-  hud: (p, s) => { let ph = LC.tick % 20; return (ph >= 16 || ph <= 3) ? '§e§l◆ ТАКТ ◆' : '§8◇ такт ◇' },
-  hit: (c) => { if (LC.inner) return; let ph = LC.tick % 20, inBeat = ph >= 16 || ph <= 3
-    if (!lcEmptyHand(c.p) && !lcHeld(c.p, ['knuckle', 'gauntlet', 'fist'])) { c.e.setDamage(c.e.damage * 0.4); return }
-    if (inBeat) { c.e.setDamage(c.e.damage * (lcHas(c.p, 'k') ? 4 : 3) + 2); lcAway(c.p, c.t, 1.2, 0.35); lcBeam(c.p, 'minecraft:piston_head', lcEye(c.p), lcMid(c.t), 0.5, 4); lcSnd(c.p, 'minecraft:block.piston.extend', 1, 0.8); c.s.r = lcClamp(c.s.r + 20, 0, 100)
-      if (lcHas(c.p, 2) && c.s.r >= 100) { c.s.r = 0; lcEnemies(c.p, c.t.x, c.t.y, c.t.z, 3).forEach(e => { lcHurt(c.p, e, 6); lcAway(c.t, e, 1, 0.4) }); lcDisc(c.p, 'minecraft:smooth_stone', c.t.x, c.t.y, c.t.z, 3, 5); lcPart(c.p, 'minecraft:explosion', c.t.x, c.t.y + 1, c.t.z, 0, 0, 0, 0, 1) } }
-    else { c.s.z = Math.max(0, c.s.z - 5); c.s.r = Math.max(0, c.s.r - 10) } },
-  a1: (p, s) => { if (s.z < 15) return lcMsg(p, '§7Нужно 15 завода'); s.z -= 15; let L = p.lookAngle; lcPush(p, L.x() * 2.2, 0.25, L.z() * 2.2); lcSnd(p, 'minecraft:block.piston.extend', 1, 1.3)
-    if (lcHas(p, 1)) lcFx(p, p, 'minecraft:resistance', 2, 1) } })
+// ── Поршневой кулак: бой в такт. Такт — 1 с (20 тиков), окно удара — 8 тиков вокруг щелчка; на экране тикает метроном.
+// Давление (0–100) растёт от ударов в такт и тратится на Пресс; серия — попадания в такт подряд (+6% урона каждое, до +60%).
+// В одном такте засчитывается один удар: молотить кнопку бесполезно, второй удар в том же такте — уже мимо.
+function pfBeat(w) { let ph = LC.tick % 20; return ph >= 20 - w || ph <= w - 1 }
+function pfBid() { return Math.floor((LC.tick + 4) / 20) }
+function pfMetro(p, s) { try { p.sendData('latun_fx', { j: JSON.stringify({ f: 'metro', k: 'metro', o: lcId(p), d: 40, ph: LC.tick % 20, r: Math.round(s.r), c: s.cmb || 0, arm: s.larm > LC.tick ? 1 : 0 }) }) } catch (e) { } }
+function pfPunch(p, t, s, big, left) { lcShow(p, { f: 'punch', t: lcId(t), d: 12, c: s.cmb || 0, big: big ? 1 : 0, left: left ? 1 : 0 }) }
+function pfArmOff(p, s) { s.larm = 0; lcShow(p, { f: 'stop', k: 'larm' + lcShort(p), d: 6 }); lcMsg(p, '§6Бой кончился — левая рука снова твоя'); lcSnd(p, 'minecraft:block.piston.contract', 1, 0.8) }
+lcSub('piston_fist', { cls: 'brass', res: 'Давление', need: LC_NEED6,
+  ico: { a5: 'apprenticecodex:textures/gui/spell_icons/heavenly_fist.png', a6: 'irons_spellbooks:textures/gui/spell_icons/earthquake.png' },
+  hud: (p, s) => `§6Давление ${Math.round(s.r)}` + ((s.cmb || 0) > 1 ? `  §eСерия ×${s.cmb}` : '') + (s.larm > LC.tick ? '  §cРука отдана' : ''),
+  hit: (c) => { if (LC.inner) return; let p = c.p, s = c.s
+    if (!lcEmptyHand(p) && !lcHeld(p, ['knuckle', 'gauntlet', 'fist'])) { c.e.setDamage(c.e.damage * 0.4); return }
+    let bid = pfBid(), inBeat = (pfBeat(4) || s.free > LC.tick) && s.pbid != bid
+    if (inBeat) {
+      s.pbid = bid; s.free = 0; s.lastBeat = LC.tick; s.cmb = Math.min(30, (s.cmb || 0) + (s.larm > LC.tick ? 2 : 1))
+      let dmg = c.e.damage * (lcHas(p, 'k') ? 4 : 3) * (1 + Math.min(10, s.cmb) * 0.06) + 2; c.e.setDamage(dmg)
+      if (!lcBig(c.t)) lcAway(p, c.t, 1.0 + Math.min(10, s.cmb) * 0.04, 0.3)
+      s.r = lcClamp(s.r + 12 + Math.min(10, s.cmb), 0, 100)
+      lcSnd(p, 'minecraft:block.piston.extend', 1, 0.7 + Math.min(0.6, s.cmb * 0.04)); lcSnd(p, 'minecraft:block.anvil.land', 0.3, 1.9)
+      // Пресс: удар в такт рядом с плитой — следующий удар пресса на 50% сильнее
+      if (s.press && lcDist(c.t, s.press) < s.press.r + 2 && !s.press.boost) { s.press.boost = 1; lcMsg(p, '§eПодбил под пресс: +50% к следующему удару') }
+      let big = s.r >= 100 && lcHas(p, 2)
+      if (big) {   // перегрев: полный котёл выпускает пар — ударная волна вокруг цели
+        s.r = 0; let t0 = c.t
+        lcEnemies(p, t0.x, t0.y + 1, t0.z, 3.5).forEach(e => { if (e != t0) lcHit0(p, e, 6 + Math.min(10, s.cmb), 'minecraft:player_attack'); if (!lcBig(e)) lcAway(t0, e, 1.3, 0.45) })
+        lcShow(p, { f: 'steam', p: lcV(t0, 0.1), r: 3.5, d: 26, sh: 0.9 }); lcSnd(p, 'create:steam', 1.6, 0.7); lcSnd(p, 'minecraft:block.fire.extinguish', 1, 0.6)
+      }
+      pfPunch(p, c.t, s, big, false)
+      if (s.larm > LC.tick) { let t2 = c.t, d2 = dmg * 0.6; p.server.scheduleInTicks(5, () => lcCall(() => { if (!t2.isAlive()) return; lcHit0(p, t2, d2, 'minecraft:player_attack'); pfPunch(p, t2, s, false, true); lcSnd(p, 'minecraft:block.piston.extend', 1, 1.15) }, [])) }
+    } else {
+      c.e.setDamage(c.e.damage * 0.7)
+      if ((s.cmb || 0) >= 3) lcMsg(p, `§8Сбился с такта: серия ×${s.cmb} потеряна`)
+      s.cmb = 0; s.z = Math.max(0, s.z - 5); s.r = Math.max(0, s.r - 10); lcSnd(p, 'minecraft:block.chain.hit', 0.8, 0.6)
+    }
+    pfMetro(p, s) },
+  hurt: (c) => { let p = c.p, s = c.s, a = c.t; if (LC.inner || !a || a == p) return
+    if (s.larm > LC.tick) c.e.setDamage(c.e.damage * 1.15)   // без левой руки закрыться нечем
+    if (!(s.guard > LC.tick)) return
+    c.e.setDamage(0); s.guard = 0; s.parried = true; s.r = lcClamp(s.r + 25, 0, 100); s.cmb = (s.cmb || 0) + 1; s.lastBeat = LC.tick; s.cd.parry = LC.tick + 20
+    lcShow(p, { f: 'stop', k: 'guard' + lcShort(p), d: 0 }); lcShow(p, { f: 'clang', p: lcV(p, 1.25), o: lcId(p), d: 12, sh: 0.6 })
+    lcSnd(p, 'minecraft:block.anvil.land', 0.9, 1.4); lcSnd(p, 'minecraft:block.piston.extend', 1.2, 0.6)
+    if (a.isLiving && a.isLiving() && lcDist(a, p) < 6) { let at = a
+      p.server.scheduleInTicks(2, () => lcCall(() => { if (!at.isAlive()) return; lcHit0(p, at, 6 + s.r / 8, 'minecraft:player_attack'); if (!lcBig(at)) lcAway(p, at, 1.6, 0.4); lcFx(p, at, 'minecraft:slowness', 1.5, 100); lcFx(p, at, 'minecraft:weakness', 3, 1); pfPunch(p, at, s, true, false) }, [])) }
+    pfMetro(p, s) },
+  // Поршневой рывок: в такт — таран, который сбивает всех на пути, и следующий удар засчитается в такт.
+  a1: (p, s) => { if (s.z < 15) return lcMsg(p, '§7Нужно 15 завода'); if (!lcCd(p, 'pdash', 30)) return; s.z -= 15
+    let L = p.lookAngle, h = Math.hypot(L.x(), L.z()) || 1, fx = L.x() / h, fz = L.z() / h, beat = pfBeat(4)
+    lcPush(p, fx * 2.2, 0.25, fz * 2.2); lcSnd(p, 'minecraft:block.piston.extend', 1, 1.3); if (lcHas(p, 1)) lcFx(p, p, 'minecraft:resistance', 2, 1)
+    lcShow(p, { f: 'ram', d: 12, n: [fx, 0, fz], b: beat ? 1 : 0 })
+    if (!beat) return
+    s.free = LC.tick + 16; let got = {}; lcSnd(p, 'minecraft:entity.iron_golem.attack', 1, 0.8)
+    for (let k = 1; k <= 7; k++) p.server.scheduleInTicks(k, () => lcCall(() => lcEnemies(p, p.x, p.y + 1, p.z, 1.8).forEach(e => { let u = lcId(e); if (got[u]) return; got[u] = 1
+      lcHit0(p, e, 4 + Math.min(10, s.cmb || 0) * 0.5, 'minecraft:player_attack'); let sd = ((e.x - p.x) * -fz + (e.z - p.z) * fx) >= 0 ? 1 : -1
+      if (!lcBig(e)) lcPush(e, -fz * sd * 1.1 + fx * 0.4, 0.45, fx * sd * 1.1 + fz * 0.4); pfPunch(p, e, s, false, sd < 0) }), [])) },
+  // Отбой: поршень взведён 0.45 с (в такт — 0.8 с). Поймал удар — урон погашен, обидчик получает поршнем, оглушён, +25 давления.
+  // Впустую — 5 с перезарядки и −15 давления.
+  a2: (p, s) => { if (s.guard > LC.tick) return; if (!lcCd(p, 'parry', 25)) return
+    let b = pfBeat(4), w = b ? 16 : 9; s.guard = LC.tick + w; s.parried = false
+    lcShow(p, { f: 'guard', k: 'guard' + lcShort(p), d: w, b: b ? 1 : 0 }); lcSnd(p, 'minecraft:block.piston.contract', 1, 1.4)
+    p.server.scheduleInTicks(w + 1, () => lcCall(() => { if (!s.parried) { s.cd.parry = LC.tick + 100; s.r = Math.max(0, s.r - 15); lcMsg(p, '§8Отбой впустую: −15 давления') } }, [])) },
+  // Жертва «Левая рука»: до конца боя руки нет — щит и левая рука не работают, удары по тебе +15%.
+  // Взамен каждый удар в такт повторяет левый поршень (60% урона), а серия растёт вдвое быстрее.
+  a3: (p, s) => { if (s.larm > LC.tick) return lcMsg(p, '§7Левая рука уже отдана'); if (!lcCd(p, 'larm', 1200)) return
+    s.larm = LC.tick + 2400; s.combat = LC.tick
+    let off = p.offHandItem; if (!off.isEmpty()) { let it = off.copy(); p.offHandItem = Item.empty; p.give(it) }
+    lcShow(p, { f: 'larm', k: 'larm' + lcShort(p), d: 2400 }); lcSnd(p, 'minecraft:block.anvil.use', 1, 0.6); lcSnd(p, 'create:wrench_rotate', 1, 0.6)
+    lcMsg(p, '§6Левая рука — в поршень. §fДо конца боя: двойной удар в такт, но без щита и защиты') },
+  // Пресс: тратит всё давление (от 40). Над точкой встаёт механический пресс и бьёт на три ближайших такта.
+  // Радиус и урон растут с давлением; удар в такт рядом с плитой усиливает следующий удар пресса; третий — разбрасывает.
+  a4: (p, s) => { if (s.r < 40) return lcMsg(p, '§7Нужно 40 давления'); let at = lcLookPos(p, 20); if (!at.hit) return lcMsg(p, '§7Смотри на землю ближе 20 блоков'); if (!lcCd(p, 'press', 800)) return
+    let pr = s.r; s.r = 0; let R = 2.5 + pr / 40, base = 7 + pr / 10, w0 = (20 - LC.tick % 20) % 20 || 20, P = { x: at.x, y: Math.floor(at.y) + 1, z: at.z, r: R, boost: 0 }; s.press = P
+    lcShow(p, { f: 'press', p: [P.x, P.y, P.z], r: R, d: w0 + 40 + 26, b: w0 })
+    lcSnd(p, 'minecraft:block.anvil.place', 1.4, 0.5); lcSnd(p, 'create:mechanical_press_activation', 1.4, 0.7)
+    for (let i = 0; i < 3; i++) { let k = i; p.server.scheduleInTicks(w0 + k * 20, () => lcCall(() => {
+      let mul = (1 + P.boost * 0.5) * (k == 2 ? 1.5 : 1); P.boost = 0
+      lcEnemies(p, P.x, P.y + 1, P.z, R).forEach(e => { lcHit0(p, e, base * mul); lcFx(p, e, 'minecraft:slowness', 1.2, 4); if (k == 2 && !lcBig(e)) lcAway(P, e, 1.5, 0.5); else lcPush(e, 0, -0.6, 0) })
+      lcAt(p, `playsound minecraft:block.anvil.land player @a[distance=..40] ${P.x.toFixed(1)} ${P.y.toFixed(1)} ${P.z.toFixed(1)} 1.6 ${k == 2 ? 0.5 : 0.7}`)
+      lcAt(p, `playsound create:mechanical_press_activation player @a[distance=..40] ${P.x.toFixed(1)} ${P.y.toFixed(1)} ${P.z.toFixed(1)} 1.6 0.8`)
+      if (k == 2 && s.press == P) s.press = null }, [])) } },
+  a5: lcSpell('apprenticecodex:heavenly_fist', 'sp5', 3, 40, 300),
+  a6: lcSpell('irons_spellbooks:earthquake', 'sp6', 3, 60, 500),
+  tick: (p, s, t) => { if (t % 10) return
+    if ((s.cmb || 0) && LC.tick - (s.lastBeat || 0) > 45) s.cmb = 0
+    if (s.larm > LC.tick) { if (!p.offHandItem.isEmpty()) { let it = p.offHandItem.copy(); p.offHandItem = Item.empty; p.give(it); lcMsg(p, '§7Левая рука сейчас — поршень: держать нечем') } if (LC.tick - s.combat > 300) pfArmOff(p, s) }
+    else if (s.larm) pfArmOff(p, s)
+    if (t % 20 == 0 && !lcInCombat(p)) s.r = Math.max(0, s.r - 3)
+    pfMetro(p, s) } })
 lcSub('clockmaker', { cls: 'brass', res: 'Стрелки',
   a1: (p, s) => { if (s.z < 30) return lcMsg(p, '§7Нужно 30 завода'); if (!lcCd(p, 'dial', 300)) return; s.z -= 30
     let dr = lcHas(p, 1) ? 8 : 6, dl = lcHas(p, 'k') ? 240 : 160; lcZone(p, 'dial', p.x, p.y, p.z, dl, { r: dr }); lcDisp(p, 'item', 'minecraft:clock', p.x, p.y + 0.15, p.z, { sc: 0.2, a: 1.5708, ax: [1, 0, 0] }, { sc: dr * 2, a: 1.5708, ax: [1, 0, 0] }, 10, dl, 0, 0); lcSnd(p, 'minecraft:block.bell.use', 1, 1.6) },
@@ -528,27 +607,267 @@ lcSub('bastion', { cls: 'gunner', res: 'Окоп',
   hurt: (c) => { if (!(c.s.dug >= 4)) c.e.setDamage(c.e.damage * 1.15) } })
 
 // ── 5. Зашиватель ──
-lcSub('void_blade', { cls: 'seamer', res: 'Стежки',
-  hit: (c) => { if (LC.inner) return; let n = (c.t.persistentData.getInt('lc_st') || 0) + 1; c.t.persistentData.putInt('lc_st', n); c.t.persistentData.putString('lc_st_o', String(c.p.uuid))
-    if (!c.s.list.includes(String(c.t.uuid))) c.s.list.push(String(c.t.uuid)); lcPart(c.p, 'minecraft:reverse_portal', c.t.x, c.t.y + 1, c.t.z, 0.2, 0.4, 0.2, 0.02, 6) },
-  a1: (p, s) => { let ts = lcLiving(p.level, p.x, p.y, p.z, 32).filter(e => s.list.includes(String(e.uuid))); if (!ts.length) return lcMsg(p, '§7Никто не прошит')
-    if (!lcCd(p, 'pull', lcHas(p, 1) ? 60 : 100)) return
-    ts.sort((a, b) => b.persistentData.getInt('lc_st') - a.persistentData.getInt('lc_st')); let top = ts[0], L = top.lookAngle
-    let vx = top.x - L.x() * 1.5, vz = top.z - L.z() * 1.5, vy = lcSafeY(p, vx, top.y, vz); if (vy == null) { vx = top.x; vz = top.z; vy = top.y } lcTp(p, vx, vy, vz); lcSnd(p, 'minecraft:entity.enderman.teleport', 1, 0.7)
-    ts.forEach(e => { let n = e.persistentData.getInt('lc_st'); lcFly(p, 'minecraft:amethyst_shard', lcMid(e), lcMid(p), 4, 0.7, 6); lcBeam(p, 'minecraft:purple_stained_glass', lcMid(p), lcMid(e), 0.06, 6); lcHurt(p, e, n * (lcHas(p, 'k') ? 4.5 : 3), 'minecraft:magic'); e.persistentData.putInt('lc_st', 0) }); s.list = []
-    p.persistentData.putInt('rift_dose', p.persistentData.getInt('rift_dose') + (lcHas(p, 2) ? 0 : 1)) } })
-lcSub('seal_warden', { cls: 'seamer', res: 'Печати',
-  a1: (p, s) => { let t = lcLook(p, 24, 0.96); if (!t) return lcMsg(p, '§7Нет цели'); if (!lcCd(p, 'seal', lcHas(p, 1) ? 160 : 240)) return
-    let sec = lcHas(p, 'k') ? 5 : 3; lcFx(p, t, 'minecraft:slowness', sec, 255); lcFx(p, t, 'minecraft:weakness', sec, 4); lcFx(p, t, 'minecraft:levitation', 1, 0); lcDisp(p, 'block', 'minecraft:purple_stained_glass', t.x, t.y, t.z, { tr: [-0.2, 0, -0.2], sc: 0.4 }, { tr: [-(t.bbWidth + 0.8) / 2, -0.2, -(t.bbWidth + 0.8) / 2], sc: [t.bbWidth + 0.8, t.bbHeight + 0.6, t.bbWidth + 0.8] }, 4, sec * 20)
-    for (let i = 0; i < sec * 2; i++) p.server.scheduleInTicks(10 * i, () => { try { lcRing(p, 'minecraft:end_rod', t.x, t.y + t.bbHeight / 2, t.z, 1.2, 14) } catch (x) { } }); lcSnd(p, 'minecraft:block.respawn_anchor.charge', 1, 1.4) },
-  a2: (p, s) => { if (!lcCd(p, 'dome', lcHas(p, 2) ? 300 : 500)) return; lcZone(p, 'dome', p.x, p.y, p.z, 200, { r: 4.5 }); lcRing3D(p, 'minecraft:light_blue_stained_glass', p.x, p.y, p.z, 4.5, 16, 3.5, 200); lcSnd(p, 'minecraft:block.beacon.power_select', 1, 1.2) },
-  hit: (c) => { let inDome = LC.zones.some(z => z.type == 'dome' && z.owner == String(c.p.uuid) && z.until > LC.tick && Math.hypot(z.x - c.p.x, z.z - c.p.z) < z.d.r); if (inDome) c.e.setDamage(0) } })
-lcSub('distorted', { cls: 'seamer', res: 'Двойник',
-  hit: (c) => { if (LC.inner) return; let src = String(c.e.source.type().msgId()); if (src.indexOf('magic') < 0 && src.indexOf('irons') < 0 && src.indexOf('spell') < 0 && src.indexOf('indirect') < 0) return
-    let dose = c.p.persistentData.getInt('rift_dose'); c.e.setDamage(c.e.damage * (1 + Math.min(0.6, dose * 0.02)))
-    let echo = c.e.damage * (lcHas(c.p, 'k') ? 0.8 : 0.6), t = c.t, p = c.p
-    p.server.scheduleInTicks(20, () => { try { let L0 = p.lookAngle; lcDisp(p, 'block', 'minecraft:purple_stained_glass', p.x - L0.z() * 1.5, p.y, p.z + L0.x() * 1.5, { tr: [-0.3, 0, -0.15], sc: [0.6, 0.2, 0.3] }, { tr: [-0.3, 0, -0.15], sc: [0.6, 1.8, 0.3] }, 3, 14, p.yaw, 0); lcFly(p, 'minecraft:echo_shard', { x: p.x - L0.z() * 1.5, y: p.y + 1.4, z: p.z + L0.x() * 1.5 }, lcMid(t), 5, 0.6, 4); let L = p.lookAngle; lcPart(p, 'minecraft:reverse_portal', p.x - L.z() * 1.5, p.y + 1, p.z + L.x() * 1.5, 0.3, 0.8, 0.3, 0.02, 30); lcLine(p, 'minecraft:witch', { x: p.x - L.z() * 1.5, y: p.y + 1.5, z: p.z + L.x() * 1.5 }, lcMid(t), 10); lcHurt(p, t, echo, 'minecraft:magic', true) } catch (x) { } }) },
-  cast: (p, s, e) => { let d = p.persistentData.getInt('rift_dose'); if (d > 0) p.persistentData.putInt('rift_dose', d - 1); if (lcHas(p, 1)) lcSetMana(p, lcMana(p) + e.manaCost * 0.2) } })
+// Картинку рисует клиент (мод «Пульт», client/fx/Scenes.java): сервер шлёт короткое описание через lcShow.
+// Ячейки: a1 сразу, a2 — узел I, a3 (жертва) — узел II, a4 (главное) — ключевая вершина, a5/a6 — заклинания модов.
+const LC_SEAM = { sew: [], seal: {}, lock: {}, sharing: false }
+const LC_NEED6 = { a2: 1, a3: 2, a4: 'k', a5: 1, a6: 2 }
+function lcV(o, up) { return [Number(o.x.toFixed(2)), Number((o.y + (up || 0)).toFixed(2)), Number(o.z.toFixed(2))] }
+function lcId(e) { return String(e.uuid) }
+function lcShow(p, o) {
+  if (!o.o) o.o = lcId(p)
+  let j = JSON.stringify(o), dim = String(p.level.dimension)
+  lcPlayers(p.server).forEach(q => { try { if (String(q.level.dimension) == dim && lcDist(q, p) < 72) q.sendData('latun_fx', { j: j }) } catch (e) { } })
+}
+function lcFind(p, u, r) { return lcLiving(p.level, p.x, p.y, p.z, r || 40).find(e => lcId(e) == u) || null }
+function lcHit0(p, e, amt, type, raw) { try { e.invulnerableTime = 0 } catch (x) { } lcHurt(p, e, amt, type || 'minecraft:magic', raw) }  // серия ударов: без паузы неуязвимости между ними
+function lcBig(e) { return lcMaxHp(e) >= 150 }   // босса не таскаем и держим вдвое меньше
+function lcIsMagic(src) { let id = ''; try { id = String(src.type().msgId()) } catch (e) { } return /magic|irons|spell|sonic|fireball|wither_?skull/i.test(id) }
+function lcDose(p, n) { let pd = p.persistentData, d = pd.getInt('rift_dose') + n, over = Math.max(0, d - 40); pd.putInt('rift_dose', lcClamp(d, 0, 40)); if (over > 0) { LC.inner = true; lcCmd(p.server, `damage ${p.uuid} ${over} minecraft:magic`); LC.inner = false; lcMsg(p, '§5Доза через край: разлом рвёт тебя самого') } }
+// Заклинание из Iron's и его дополнений отдельной ячейкой: своя перезарядка и мана.
+function lcSpell(id, name, lvl, mana, cd) {
+  return (p, s) => {
+    if (lcMana(p) < mana) return lcMsg(p, `§7Нужно ${mana} маны`)
+    if (!lcCd(p, name, cd)) return
+    lcSetMana(p, lcMana(p) - mana)
+    lcCmd(p.server, `execute as ${p.uuid} run learnSpell learn ${id}`)  // запретные школы требуют изучения: классу его даёт сам разлом
+    lcCmd(p.server, `cast ${p.username} ${id} ${lvl}`)
+  }
+}
+
+// Пустотный клинок: стежки хранятся у хозяина {uuid: {n, t}}, живут 30 секунд.
+function lcStitch(p, s, t, k) {
+  if (!s.st) s.st = {}; let u = lcId(t), q = s.st[u] || { n: 0, t: 0 }; q.n = Math.min(12, q.n + k); q.t = LC.tick + 600; s.st[u] = q
+  lcShow(p, { f: 'st', k: 'st' + u + lcShort(p), t: u, n: q.n, d: 600 })
+}
+function lcUnstitch(p, s, u) { if (s.st) delete s.st[u]; lcShow(p, { f: 'stop', k: 'st' + u + lcShort(p) }) }
+function lcStitched(p, s, r) { if (!s.st) return []; return lcLiving(p.level, p.x, p.y, p.z, r).filter(e => s.st[lcId(e)]).map(e => ({ e: e, u: lcId(e), n: s.st[lcId(e)].n })).sort((a, b) => b.n - a.n) }
+function lcSolid(p, x, y, z) { // 0 — пусто, 1 — обычный блок, 2 — неразрушимый (сквозь него нельзя)
+  if (lcFree(p, x, y, z)) return 0
+  try { let b = p.level.getBlock(Math.floor(x), Math.floor(y), Math.floor(z)); if (b.blockState.getDestroySpeed(p.level, b.pos) < 0) return 2 } catch (e) { }
+  return 1
+}
+function lcThroughWall(p) {
+  let L = p.lookAngle, d = Math.hypot(L.x(), L.z()); if (d < 0.2) return false; let dx = L.x() / d, dz = L.z() / d
+  if (lcSolid(p, p.x + dx * 0.75, p.y + 0.1, p.z + dz * 0.75) != 1 || lcSolid(p, p.x + dx * 0.75, p.y + 1.1, p.z + dz * 0.75) != 1) return false
+  for (let i = 1.5; i <= 7; i += 0.5) {
+    let x = p.x + dx * i, z = p.z + dz * i, a = lcSolid(p, x, p.y + 0.1, z), b = lcSolid(p, x, p.y + 1.1, z)
+    if (a == 2 || b == 2) return false
+    if (a == 0 && b == 0) {
+      let x2 = Math.floor(x) + 0.5, z2 = Math.floor(z) + 0.5
+      lcShow(p, { f: 'slit', p: lcV({ x: p.x + dx * 0.45, y: p.y, z: p.z + dz * 0.45 }), d: 22 }); lcTp(p, x2, p.y, z2); lcShow(p, { f: 'slit', p: lcV({ x: x2, y: p.y, z: z2 }), d: 22 })
+      lcSnd(p, 'minecraft:entity.illusioner.mirror_move', 1, 0.6); return true }
+  }
+  return false
+}
+lcSub('void_blade', { cls: 'seamer', res: 'Стежки', ico: { a5: 'discerning_the_eldritch:textures/gui/spell_icons/rift_walker.png', a6: 'irons_spellbooks:textures/gui/spell_icons/shadow_slash.png' }, need: LC_NEED6,
+  hit: (c) => { if (LC.inner || lcIsMagic(c.e.source)) return; lcStitch(c.p, c.s, c.t, 1); lcSnd(c.p, 'minecraft:entity.leash_knot.place', 0.6, 1.6) },
+  tick: (p, s, t) => { let n = 0; for (let u in (s.st || {})) { if (s.st[u].t < LC.tick) delete s.st[u]; else n += s.st[u].n } s.r = n },
+  kill: (p, s, v) => { if (s.st && s.st[lcId(v)]) lcUnstitch(p, s, lcId(v)) },
+  // Дёрнуть нитку: ты за спиной у самого прошитого, все стежки рвутся разом.
+  a1: (p, s) => {
+    let ts = lcStitched(p, s, 32).slice(0, 8); if (!ts.length) return lcMsg(p, '§7Никто не прошит: сначала ударь'); if (!lcCd(p, 'pull', 100)) return
+    let top = ts[0].e, L = top.lookAngle, l = Math.hypot(L.x(), L.z()) || 1, back = top.bbWidth / 2 + 1.1, from = { x: p.x, y: p.y, z: p.z }
+    let x = top.x - L.x() / l * back, z = top.z - L.z() / l * back, y = lcSafeY(p, x, top.y, z); if (y == null) { x = top.x; y = top.y; z = top.z }
+    lcCmd(p.server, `execute in ${p.level.dimension} run tp ${p.uuid} ${x.toFixed(2)} ${y.toFixed(2)} ${z.toFixed(2)} facing entity ${top.uuid} eyes`)
+    let o = { f: 'pull', p: lcV(from), q: lcV({ x: x, y: y, z: z }), d: 34, ts: ts.map(q => q.u) }; ts.forEach((q, i) => o['n' + i] = q.n); lcShow(p, o)
+    lcSnd(p, 'minecraft:entity.illusioner.mirror_move', 1, 1.5); ts.forEach(q => lcUnstitch(p, s, q.u)); lcDose(p, 1)
+    p.server.scheduleInTicks(4, () => lcCall(() => { ts.forEach(q => lcHit0(p, q.e, q.n * 3)); lcSnd(p, 'minecraft:entity.player.attack.crit', 1.3, 0.6); lcSnd(p, 'minecraft:block.amethyst_cluster.break', 1.3, 0.7) }, [])) },
+  // Шов: двое врагов сшиты, половина боли одного достаётся другому.
+  a2: (p, s) => {
+    let a = lcLook(p, 20, 0.94); if (!a || lcIsFriend(p, a)) a = (lcStitched(p, s, 20)[0] || {}).e; if (!a) return lcMsg(p, '§7Смотри на врага')
+    let b = lcEnemies(p, a.x, a.y + 1, a.z, 10).filter(e => e != a).sort((x, y) => lcDist(a, x) - lcDist(a, y))[0]; if (!b) return lcMsg(p, '§7Шву нужны двое: рядом нет второго врага')
+    if (!lcCd(p, 'sew', 280)) return
+    LC_SEAM.sew = LC_SEAM.sew.filter(q => q.o != lcId(p)); LC_SEAM.sew.push({ o: lcId(p), a: a, b: b, ua: lcId(a), ub: lcId(b), from: LC.tick + 13, until: LC.tick + 173 })
+    lcShow(p, { f: 'sew', k: 'sew' + lcShort(p), t: lcId(a), u: lcId(b), d: 176 }); lcSnd(p, 'minecraft:item.trident.throw', 1, 1.7)
+    p.server.scheduleInTicks(6, () => lcCall(() => { lcHit0(p, a, 4); lcStitch(p, s, a, 2); lcSnd(p, 'minecraft:item.trident.hit', 1, 1.5) }, [])); p.server.scheduleInTicks(12, () => lcCall(() => { lcHit0(p, b, 4); lcStitch(p, s, b, 2); lcSnd(p, 'minecraft:item.trident.hit', 1, 1.2) }, [])) },
+  // Жертва «Шагнуть за край»: четверть здоровья и +12 дозы за 5 секунд вне мира.
+  a3: (p, s) => {
+    if (!lcCd(p, 'edge', 700)) return; p.setHealth(Math.max(1, lcHp(p) * 0.75)); lcDose(p, 12); s.edge = LC.tick + 100; s.edgeHit = {}; s.wallAt = 0
+    lcFx(p, p, 'minecraft:speed', 5, 2); lcShow(p, { f: 'edge', k: 'edge' + lcShort(p), d: 100, sh: 1 }); lcSnd(p, 'minecraft:block.respawn_anchor.deplete', 1, 0.6); lcMsg(p, '§5Ты за краем: иди сквозь врагов и стены') },
+  // Главное «Распороть»: разрез затягивает всех, потом схлопывается.
+  a4: (p, s) => {
+    if (!lcCd(p, 'rend', 900)) return; let q = lcLookPos(p, 10), e0 = lcLook(p, 12, 0.94); if (e0 && !lcIsFriend(p, e0)) q = { x: e0.x, y: e0.y, z: e0.z }
+    let y = lcSafeY(p, q.x, q.y, q.z); if (y == null) y = q.y; for (let i = 0; i < 6 && lcFree(p, q.x, y - 1, q.z); i++) y--
+    let c = { x: q.x, y: y, z: q.z }, ts = lcStitched(p, s, 24).filter(o => lcDist(o.e, c) < 16).slice(0, 8)
+    lcShow(p, { f: 'rend', p: lcV(c), y: Number(p.yaw), d: 78, sh: 1, ts: ts.map(o => o.u) }); lcSnd(p, 'minecraft:block.respawn_anchor.set_spawn', 1.4, 0.5); lcSnd(p, 'minecraft:item.trident.thunder', 0.5, 1.8)
+    lcSteps(p, 2, 11, 4, () => lcEnemies(p, c.x, c.y + 1, c.z, 9).forEach(e => { let dx = c.x - e.x, dz = c.z - e.z, d = Math.hypot(dx, dz), f = lcBig(e) ? 0.06 : s.st && s.st[lcId(e)] ? 0.5 : 0.3; lcFx(p, e, 'minecraft:slowness', 1, 2); if (d > 0.8) lcPush(e, dx / d * f, 0.04, dz / d * f) }))
+    p.server.scheduleInTicks(46, () => lcCall(() => { lcAt(p, `playsound minecraft:entity.generic.explode player @a[distance=..48] ${c.x.toFixed(1)} ${c.y.toFixed(1)} ${c.z.toFixed(1)} 1.4 0.7`); lcSnd(p, 'minecraft:block.amethyst_cluster.break', 1.5, 0.5)
+      lcEnemies(p, c.x, c.y + 1, c.z, 6).forEach(e => { let u = lcId(e), n = s.st && s.st[u] ? s.st[u].n : 0; if (n) lcUnstitch(p, s, u); lcHit0(p, e, 14 + n * 4); lcAway(c, e, 0.5, 0.35) }) }, [])) },
+  a5: lcSpell('discerning_the_eldritch:rift_walker', 'sp5', 4, 45, 360),
+  a6: lcSpell('irons_spellbooks:shadow_slash', 'sp6', 5, 60, 300) })
+
+// Страж печатей
+function lcZoneOf(type, e, own) { return LC.zones.find(z => z.type == type && z.until > LC.tick && (!own || z.owner == own) && Math.hypot(z.x - e.x, z.z - e.z) < z.d.r && Math.abs(z.y - e.y) < z.d.r + 2) || null }
+const LC_LOCKN = { a1: 'Печать', a2: 'Купол', a4: 'Великая печать' }
+function lcUnlockCell(p, s) { if (!s.lockCell) return; let l = LC_SEAM.lock[s.lockOn]
+  if (l && !l.e.isAlive()) { for (let k in s.cd) if (k != 'trade' && s.cd[k] > LC.tick) s.cd[k] = LC.tick + Math.round((s.cd[k] - LC.tick) * 0.6); lcSeals(p, 2, 'Размен выигран'); lcMsg(p, '§bРазмен выигран: перезарядки −40%, +2 печати') }; delete LC_SEAM.lock[s.lockOn]; lcShow(p, { f: 'stop', k: 'lock' + s.lockOn, d: 3 }); lcMsg(p, `§b«${LC_LOCKN[s.lockCell]}» снова у тебя`); s.lockCell = null; s.lockOn = null; lcSnd(p, 'minecraft:block.chain.break', 1, 1.2) }
+// Печати — общий ресурс Стража (0–5): их дают остановленные снаряды, погашенные заклинания, лопнувшие печати и выигранный Размен.
+// Тратят их Печать (запечатать всех рядом с целью) и Великая печать (шире и дольше).
+function lcSeals(p, n, why) { let s = lcS(p), was = s.seals || 0; s.seals = lcClamp(was + n, 0, 5); if (n > 0 && s.seals > was) { lcSnd(p, 'minecraft:block.amethyst_block.chime', 0.8, 1.6 + s.seals * 0.08); if (why) lcMsg(p, `§b+${s.seals - was} печать §7(${why})`) } }
+function lcSealOn(p, t, len, store) {
+  let u = lcId(t); LC_SEAM.seal[u] = { o: lcId(p), e: t, until: LC.tick + len, store: store, len: len }
+  lcFx(p, t, 'minecraft:slowness', len / 20, lcBig(t) ? 3 : 100); lcFx(p, t, 'minecraft:weakness', len / 20, 3); lcPush(t, 0, 0, 0)
+  lcShow(p, { f: 'seal', k: 'seal' + u, t: u, d: len + 18 })
+}
+// Печать лопается: копилка бьёт цель и всех рядом; полная копилка перепрыгивает на соседа новой печатью.
+function lcSealBurst(p, q, mul, hops) {
+  let e = q.e, dmg = q.store * (mul || 1)
+  lcEnemies(p, e.x, e.y + 1, e.z, 3.2).forEach(x => lcHit0(p, x, x == e ? dmg : dmg * 0.5))
+  lcShow(p, { f: 'stop', k: 'seal' + lcId(e), d: 2 }); lcShow(p, { f: 'null', p: lcV(e, 1.1), d: 22 })
+  lcAt(p, `playsound minecraft:block.glass.break player @a[distance=..40] ${e.x.toFixed(1)} ${e.y.toFixed(1)} ${e.z.toFixed(1)} 1.4 0.8`)
+  lcSeals(p, 1, 'печать лопнула')
+  if ((hops || 0) < 2 && q.store >= 14) {   // осколок печати ищет следующего
+    let nx = lcEnemies(p, e.x, e.y + 1, e.z, 8).filter(x => x != e && !LC_SEAM.seal[lcId(x)])[0]
+    if (nx) { lcShow(p, { f: 'bead', t: lcId(e), u: lcId(nx), d: 12 }); p.server.scheduleInTicks(8, () => lcCall(() => { if (nx.isAlive()) { lcSealOn(p, nx, 30, q.store * 0.35); LC_SEAM.seal[lcId(nx)].hops = (hops || 0) + 1 } }, [])) }
+  }
+}
+lcSub('seal_warden', { cls: 'seamer', res: 'Печати', ico: { a5: 'irons_spellbooks:textures/gui/spell_icons/counterspell.png', a6: 'cataclysm_spellbooks:textures/gui/spell_icons/void_bulwark.png' }, need: LC_NEED6,
+  hud: (p, s) => { let n = 0; for (let u in LC_SEAM.seal) if (LC_SEAM.seal[u].o == lcId(p)) n = Math.max(n, LC_SEAM.seal[u].store); let k = s.seals || 0
+    return '§b' + '◆'.repeat(k) + '§8' + '◇'.repeat(5 - k) + (s.lockCell ? ` §bОтдано: ${LC_LOCKN[s.lockCell]}` : n > 0 ? ` §bВ печати: ${Math.round(n)}` : '') },
+  // Печать: враг заперт, 30% урона по нему копится и лопается наружу. Повторно по той же цели — сорвать досрочно (×1.5).
+  // По союзнику — стазис: 2.5 с неуязвим и неподвижен, потом лечится. С 2+ Печатями — запечатывает всех в 3 блоках от цели.
+  a1: (p, s) => {
+    let t = lcLook(p, 24, 0.95); if (!t) return lcMsg(p, '§7Смотри на врага или союзника')
+    let mine = LC_SEAM.seal[lcId(t)]
+    if (mine && mine.o == lcId(p)) { delete LC_SEAM.seal[lcId(t)]; lcSealBurst(p, mine, 1.5, mine.hops); s.cd.seal = LC.tick + Math.round((s.cd.seal - LC.tick) / 2); lcMsg(p, '§bПечать сорвана досрочно: ×1.5'); return }
+    if (!lcCd(p, 'seal', 220)) return
+    if (lcIsFriend(p, t)) {
+      lcFx(p, t, 'minecraft:resistance', 2.5, 4); lcFx(p, t, 'minecraft:slowness', 2.5, 100); lcPush(t, 0, 0, 0)
+      lcShow(p, { f: 'seal', k: 'seal' + lcId(t), t: lcId(t), d: 68 }); lcSnd(p, 'minecraft:block.respawn_anchor.charge', 1, 1.8)
+      p.server.scheduleInTicks(50, () => lcCall(() => { if (t.isAlive()) { t.heal(6); lcSnd(p, 'minecraft:block.amethyst_block.resonate', 1, 1.6) } }, []))
+      if (t != p) lcMsg(p, '§bСтазис: союзник неуязвим 2.5 с'); return }
+    let hunting = false; try { hunting = t.target != null } catch (e) { } let len = (lcBig(t) ? 40 : 80) + (hunting ? 20 : 0)
+    let group = (s.seals || 0) >= 2 ? lcEnemies(p, t.x, t.y + 1, t.z, 3).filter(x => x != t).slice(0, 4) : []
+    lcSealOn(p, t, len, 6); group.forEach(x => lcSealOn(p, x, Math.round(len * 0.6), 4))
+    if (group.length) { lcSeals(p, -2); lcMsg(p, `§bДве Печати: запечатано ещё ${group.length}`) } else if (hunting) lcMsg(p, '§bПойман на замахе: печать держит на секунду дольше')
+    lcSnd(p, 'minecraft:block.respawn_anchor.charge', 1, 1.4); p.server.scheduleInTicks(9, () => lcCall(() => lcSnd(p, 'minecraft:block.iron_door.close', 1, 1.6), [])) },
+  // Купол: снаряды гаснут и копятся в нём; повторно — раскрыть: каждый заряд летит осколком в ближайшего врага, всех рядом отбрасывает.
+  a2: (p, s) => {
+    let dome = LC.zones.find(z => z.type == 'dome' && z.owner == lcId(p) && z.until > LC.tick)
+    if (dome) { dome.d.open = true; dome.until = LC.tick; s.cd.dome = LC.tick + 300; return }
+    if (!lcCd(p, 'dome', 460)) return; lcZone(p, 'dome', p.x, p.y, p.z, 200, { r: 4.5, ch: 0 }); lcShow(p, { f: 'dome', k: 'dome' + lcShort(p), p: lcV(p), r: 4.5, d: 200 }); lcSnd(p, 'minecraft:block.beacon.power_select', 1, 1.2) },
+  // Жертва «Размен»: твоё последнее умение заперто, пока враг жив; враг теряет быстроту/силу/магию — и это переходит к тебе.
+  // Враг пал — умение возвращается сразу, прочие перезарядки −40% и две Печати.
+  a3: (p, s) => {
+    if (s.lockCell) return lcMsg(p, `§7«${LC_LOCKN[s.lockCell]}» уже отдана`); let last = s.lastCell || 'a1'
+    let t = lcLook(p, 24, 0.95); if (!t || lcIsFriend(p, t)) return lcMsg(p, '§7Смотри на врага'); if (!lcCd(p, 'trade', 400)) return
+    let u = lcId(t); s.combat = LC.tick; s.lockCell = last; s.lockOn = u; LC_SEAM.lock[u] = { o: lcId(p), e: t, kind: last, until: LC.tick + 1800 }
+    lcShow(p, { f: 'lock', k: 'lock' + u, t: u, d: 1800 }); lcSnd(p, 'minecraft:block.chain.place', 1.4, 0.6); p.server.scheduleInTicks(13, () => lcCall(() => lcSnd(p, 'minecraft:block.iron_trapdoor.close', 1.4, 0.7), []))
+    lcMsg(p, `§bОтдана «${LC_LOCKN[last]}». §fВраг теряет ${last == 'a1' ? 'быстроту' : last == 'a2' ? 'треть силы' : 'быстроту, треть силы и магию'} — ты получаешь это` ) },
+  // Великая печать: круг, где чужая магия гаснет и никто не телепортируется. Каждая твоя Печать — +1 блок и +1 с.
+  // Погашенные заклинания кормят круг; в конце он схлопывается: тянет врагов в центр и бьёт 6 + 4 за каждое.
+  a4: (p, s) => { if (!lcCd(p, 'great', 1200)) return; let k = s.seals || 0; s.seals = 0
+    lcZone(p, 'great', p.x, p.y, p.z, 170 + k * 20, { r: 9 + k, fed: 0 }); lcShow(p, { f: 'great', p: lcV(p), r: 9 + k, d: 170 + k * 20, sh: 1 })
+    lcLiving(p.level, p.x, p.y + 1, p.z, 9 + k).forEach(e => { if (!lcIsFriend(p, e)) lcCall(() => { e.removeAllEffects() }, []) })   // чужие благословения слетают при наложении
+    if (k) lcMsg(p, `§bВеликая печать на ${k} Печатях: шире и дольше`)
+    lcSnd(p, 'minecraft:block.beacon.activate', 1.5, 0.7); lcSnd(p, 'minecraft:block.bell.resonate', 1.2, 0.6) },
+  a5: lcSpell('irons_spellbooks:counterspell', 'sp5', 1, 40, 300),
+  a6: lcSpell('cataclysm_spellbooks:void_bulwark', 'sp6', 4, 60, 500),
+  hit: (c) => { if (!LC.inner && lcZoneOf('dome', c.p, lcId(c.p))) { c.e.setDamage(0); lcMsg(c.p, '§7Клятва: изнутри купола ты не бьёшь — раскрой его (ещё раз «Купол»)') } } })
+function lcDomeOpen(p, zn) {
+  let n = zn.d.ch || 0, es = lcEnemies(p, zn.x, zn.y + 1, zn.z, 14)
+  lcShow(p, { f: 'stop', k: 'dome' + lcShort(p), d: 2 }); lcShow(p, { f: 'wave', p: lcV(zn, 1), n: [0, 1, 0], s: 9, d: 14 })
+  lcEnemies(p, zn.x, zn.y + 1, zn.z, zn.d.r + 2).forEach(e => { lcHit0(p, e, 3); lcAway(zn, e, 1.5, 0.45) })
+  lcSnd(p, 'minecraft:block.glass.break', 1.3, 0.6)
+  if (!n || !es.length) return
+  for (let i = 0; i < n; i++) { let e = es[i % es.length]; p.server.scheduleInTicks(2 + i * 2, () => lcCall(() => { if (!e.isAlive()) return
+    lcShow(p, { f: 'orb', p: lcV(zn, 1.6), t: lcId(e), d: 22, i: -1 }); p.server.scheduleInTicks(7, () => lcCall(() => lcHit0(p, e, 4 + Math.min(4, n * 0.4)), [])) }, [])) }
+  lcMsg(p, `§bКупол раскрыт: ${n} осколков`)
+}
+function lcGreatCollapse(p, zn) {
+  let f = zn.d.fed || 0, es = lcEnemies(p, zn.x, zn.y + 1, zn.z, zn.d.r + 1)
+  es.forEach(e => { let dx = zn.x - e.x, dz = zn.z - e.z, d = Math.max(1, Math.hypot(dx, dz)); if (!lcBig(e)) lcPush(e, dx / d * 1.3, 0.25, dz / d * 1.3); lcHit0(p, e, 6 + 4 * f); lcFx(p, e, 'minecraft:weakness', 4, 1) })
+  lcShow(p, { f: 'null', p: lcV(zn, 1.2), d: 22 }); lcShow(p, { f: 'wave', p: lcV(zn, 0.2), n: [0, 1, 0], s: zn.d.r * 2, d: 16 })
+  lcSnd(p, 'minecraft:block.beacon.deactivate', 1.6, 0.6); if (f) lcMsg(p, `§bКруг схлопнулся: погашено ${f}, удар ${6 + 4 * f}`)
+}
+
+// Искажённый
+function lcEcho(p, s) { if (s.echoAt) return s.echoAt; let L = p.lookAngle, l = Math.hypot(L.x(), L.z()) || 1, fx = L.x() / l, fz = L.z() / l; return { x: p.x + fz * 1.5 - fx * 0.5, y: p.y, z: p.z - fx * 1.5 - fz * 0.5 } }
+function lcEchoOn(s) { return !((s.noEcho || 0) > LC.tick) }
+function lcEchoShow(p, s) { let o = { f: 'echo', k: 'echo' + lcShort(p), d: 60 }; if (s.echoAt) o.p = lcV(s.echoAt); lcShow(p, o) }
+function lcOrb(p, s, t, dmg, i, raw) { let o = { f: 'orb', t: lcId(t), d: 22, i: i }; if (i < 0) o.p = lcV(lcEcho(p, s)); lcShow(p, o); p.server.scheduleInTicks(7, () => lcCall(() => lcHit0(p, t, dmg, 'minecraft:magic', raw), [])) }
+lcSub('distorted', { cls: 'seamer', res: 'Двойник', ico: { a5: 'cataclysm_spellbooks:textures/gui/spell_icons/void_beam.png', a6: 'irons_spellbooks:textures/gui/spell_icons/black_hole.png' }, need: LC_NEED6,
+  hud: (p, s) => !lcEchoOn(s) ? `§8Двойник вернётся через ${Math.ceil((s.noEcho - LC.tick) / 20)} с` : s.parade > LC.tick ? '§dПарад двойников' : s.echoAt ? '§dДвойник стоит на месте' : '§dДвойник рядом',
+  hit: (c) => { let p = c.p, s = c.s, t = c.t
+    if (s.body > LC.tick) c.e.setDamage(c.e.damage * 0.5)
+    if (LC.inner || !lcIsMagic(c.e.source)) return; c.e.setDamage(c.e.damage * (1 + Math.min(0.6, p.persistentData.getInt('rift_dose') * 0.02)))
+    let dmg = c.e.damage; if (s.parade > LC.tick) lcSteps(p, 0, 4, 3, i => { if (t.isAlive()) lcOrb(p, s, t, dmg * 0.25, i, true) })
+    else if (lcEchoOn(s)) p.server.scheduleInTicks(13, () => lcCall(() => { if (t.isAlive()) { lcOrb(p, s, t, dmg * 0.6, -1, true); lcSnd(p, 'minecraft:entity.illusioner.cast_spell', 0.7, 1.4) } }, [])) },
+  cast: (p, s, e) => { let d = p.persistentData.getInt('rift_dose'); if (d > 0) p.persistentData.putInt('rift_dose', d - 1); if (lcHas(p, 1)) lcSetMana(p, lcMana(p) + e.manaCost * 0.2) },
+  tick: (p, s, t) => {
+    if (s.echoAt && (lcDist(p, s.echoAt) > 48 || s.echoDim != String(p.level.dimension))) s.echoAt = null
+    if (s.parade > LC.tick) { if (t % 20 == 0) { let es = lcEnemies(p, p.x, p.y + 1, p.z, 14).sort((a, b) => lcDist(p, a) - lcDist(p, b)); if (es.length) { lcSteps(p, 0, 4, 3, i => { let e = es[i % Math.min(3, es.length)]; if (e.isAlive()) lcOrb(p, s, e, 2, i) }); lcSnd(p, 'minecraft:entity.illusioner.cast_spell', 0.5, 1.7) } } return }
+    if (t % 40 == 0 && lcEchoOn(s)) lcEchoShow(p, s) },
+  // Отражение: поставить двойника, куда смотришь, или позвать назад.
+  a1: (p, s) => {
+    if (!lcEchoOn(s)) return lcMsg(p, '§7Двойник ещё не собрался'); if (s.parade > LC.tick) return lcMsg(p, '§7Двойники на параде'); if (!lcCd(p, 'echo', 50)) return
+    if (s.echoAt) { s.echoAt = null; lcEchoShow(p, s); lcSnd(p, 'minecraft:entity.illusioner.mirror_move', 0.8, 1.2); return lcMsg(p, '§dДвойник снова рядом') }
+    let q = lcLookPos(p, 18), y = lcSafeY(p, q.x, q.y, q.z); if (y == null) y = q.y; for (let i = 0; i < 8 && lcFree(p, q.x, y - 1, q.z); i++) y--
+    s.echoAt = { x: q.x, y: y, z: q.z }; s.echoDim = String(p.level.dimension); lcShow(p, { f: 'stop', k: 'echo' + lcShort(p) }); lcEchoShow(p, s); lcSnd(p, 'minecraft:entity.illusioner.prepare_mirror', 1, 1.3)
+    lcEnemies(p, q.x, y + 1, q.z, 2.5).forEach(e => { lcHit0(p, e, 4); lcAway(q, e, 0.6, 0.3) }); lcMsg(p, '§dДвойник стоит: «Обмен» поменяет вас местами') },
+  // Обмен: поменяться местами с двойником, зеркала бьют тех, кто рядом.
+  a2: (p, s) => {
+    if (!s.echoAt || !lcEchoOn(s)) return lcMsg(p, '§7Сначала поставь двойника («Отражение»)'); if (!lcCd(p, 'swap', 160)) return
+    let a = { x: p.x, y: p.y, z: p.z }, b = s.echoAt; lcShow(p, { f: 'swap', p: lcV(a), q: lcV(b), d: 30, sh: 0.7 }); lcSnd(p, 'minecraft:entity.illusioner.mirror_move', 1, 0.8)
+    p.server.scheduleInTicks(4, () => lcCall(() => { lcTp(p, b.x, b.y, b.z); s.echoAt = a; lcShow(p, { f: 'stop', k: 'echo' + lcShort(p) }); lcEchoShow(p, s) }, []))
+    p.server.scheduleInTicks(9, () => lcCall(() => { lcAt(p, `playsound minecraft:block.glass.break player @a[distance=..40] ~ ~ ~ 1.2 0.7`); [a, b].forEach(q => lcEnemies(p, q.x, q.y + 1, q.z, 3.5).forEach(e => { lcHit0(p, e, 8); lcFx(p, e, 'minecraft:slowness', 3, 2); lcAway(q, e, 0.5, 0.3) })) }, [])) },
+  // Жертва «Чужое тело»: 10 секунд бьёшь вполсилы, зато смертельный удар примет двойник.
+  a3: (p, s) => { if (!lcEchoOn(s)) return lcMsg(p, '§7Двойник ещё не собрался'); if (!lcCd(p, 'body', 1800)) return; s.body = LC.tick + 200; lcShow(p, { f: 'body', k: 'body' + lcShort(p), d: 200 }); lcSnd(p, 'minecraft:entity.illusioner.prepare_blindness', 1, 1.2); lcMsg(p, '§dСмерть возьмёт двойника. Твой урон пока вдвое слабее') },
+  a4: (p, s) => { if (!lcEchoOn(s)) return lcMsg(p, '§7Двойник ещё не собрался'); if (!lcCd(p, 'parade', 1200)) return; s.parade = LC.tick + 200; s.echoAt = null; lcShow(p, { f: 'stop', k: 'echo' + lcShort(p) }); lcShow(p, { f: 'parade', k: 'parade' + lcShort(p), d: 200, sh: 0.8 }); lcSnd(p, 'minecraft:entity.illusioner.prepare_mirror', 1.4, 0.7)
+    p.server.scheduleInTicks(202, () => lcCall(() => { if (lcSubKey(p) == 'distorted') lcEchoShow(p, s) }, [])) },
+  a5: lcSpell('cataclysm_spellbooks:void_beam', 'sp5', 4, 60, 360),
+  a6: lcSpell('irons_spellbooks:black_hole', 'sp6', 4, 120, 1200) })
+
+// Общие правила Зашивателя для любого удара в мире. true — удар отменить.
+function lcSeamHurt(v, atk, event) {
+  let vu = lcId(v), me = v.isPlayer(), sv = me ? lcS(v) : null
+  if (me && sv.edge > LC.tick && !/genericKill|outOfWorld|outsideBorder/.test(String(event.source.type().msgId()))) return true
+  if (atk) { let l = LC_SEAM.lock[lcId(atk)]; if (l && l.kind != 'a1') { if (l.kind == 'a4' && lcIsMagic(event.source)) return true; event.setDamage(event.damage * 0.65) } }
+  if (atk && atk != v && lcIsMagic(event.source)) { let z = lcZoneOf('great', v); if (z) { let o = lcOwner(v.server, z); if (o && lcIsFriend(o, v) && !lcIsFriend(o, atk)) { lcShow(o, { f: 'null', p: lcV(v, 1.2), d: 22 }); z.d.fed = (z.d.fed || 0) + 1; lcSeals(o, 1, 'заклинание погашено'); return true } } }
+  let q = LC_SEAM.seal[vu]; if (q) q.store = Math.min(60, q.store + event.damage * 0.3)
+  if (!LC_SEAM.sharing && event.damage > 0.5) LC_SEAM.sew.forEach(w => { if (w.from > LC.tick || w.ua != vu && w.ub != vu) return
+    let o = lcPlayers(v.server).find(x => lcId(x) == w.o), other = w.ua == vu ? w.b : w.a, dmg = event.damage * 0.5; if (!o) return
+    lcShow(o, { f: 'bead', t: vu, u: lcId(other), d: 15 }); o.server.scheduleInTicks(6, () => lcCall(() => { LC_SEAM.sharing = true; try { lcHit0(o, other, dmg, 'minecraft:magic', true) } finally { LC_SEAM.sharing = false } }, [])) })
+  return false
+}
+// Снаряды у купола и чужая магия в Великой печати: проверяем каждый тик, иначе быстрая стрела проскочит.
+function lcSeamShots(server, zn) {
+  let p = lcOwner(server, zn), r = zn.d.r; if (!p) return
+  lcBox(p.level, zn.x, zn.y + 1, zn.z, r + 3).forEach(e => { try {
+    if (e.isLiving() || String(e.type) == 'minecraft:item') return; let own = null; try { own = e.owner } catch (x) { } if (!own || lcIsFriend(p, own)) return
+    let m = e.deltaMovement, sp = Math.sqrt(m.x() * m.x() + m.y() * m.y() + m.z() * m.z()), dx = e.x - zn.x, dy = e.y - zn.y, dz = e.z - zn.z, d = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1
+    if (zn.type == 'dome') { if (sp < 0.05 || d > r + sp || dx * m.x() + dy * m.y() + dz * m.z() > 0) return; lcShow(p, { f: 'wave', p: lcV({ x: zn.x + dx / d * r, y: zn.y + dy / d * r, z: zn.z + dz / d * r }), n: [dx / d, dy / d, dz / d], s: 3.2, d: 10 }); e.discard(); lcSnd(p, 'minecraft:block.amethyst_block.hit', 1, 1.3); zn.d.ch = Math.min(12, (zn.d.ch || 0) + 1); lcSeals(p, 1, 'купол поймал снаряд') }
+    else { if (d > r || !/^(irons_spellbooks|cataclysm_spellbooks|discerning_the_eldritch|ars_nouveau|ars_elemental):|fireball|wither_skull|shulker_bullet/.test(String(e.type))) return; lcShow(p, { f: 'null', p: lcV(e), d: 22 }); e.discard(); lcSnd(p, 'minecraft:block.beacon.deactivate', 0.7, 1.8); zn.d.fed = (zn.d.fed || 0) + 1; lcSeals(p, 1, 'заклинание погашено') }
+  } catch (x) { } })
+}
+ServerEvents.tick(event => {
+  let server = event.server, t = LC.tick
+  LC.zones.forEach(zn => { if ((zn.type == 'dome' || zn.type == 'great') && zn.until > t) lcCall(lcSeamShots, [server, zn]) })
+  lcPlayers(server).forEach(p => { let s = LC.st[lcId(p)]; if (!s) return
+    if (s.edge > t) lcCall(() => {
+      lcEnemies(p, p.x, p.y + 1, p.z, 1.9).forEach(e => { let u = lcId(e); if (s.edgeHit[u]) return; s.edgeHit[u] = true; lcStitch(p, s, e, 3); lcHit0(p, e, 5); lcSnd(p, 'minecraft:entity.player.attack.sweep', 0.8, 1.5) })
+      if (p.isSprinting() && t >= s.wallAt && lcThroughWall(p)) s.wallAt = t + 10 }, [])
+    if (s.lockCell && t % 10 == 0) { let l = LC_SEAM.lock[s.lockOn]; if (!l || l.until < t || !l.e.isAlive() || t - s.combat > 400) lcUnlockCell(p, s) } })
+  for (let u in LC_SEAM.lock) { let l = LC_SEAM.lock[u]; if (l.until + 20 < t) { delete LC_SEAM.lock[u]; continue } if (t % 20 == 0 && l.kind != 'a2' && l.e.isAlive()) lcCmd(server, `effect give ${u} minecraft:slowness 2 1 true`)
+    if (t % 20 == 0 && l.e.isAlive()) { let o = lcPlayers(server).find(x => lcId(x) == l.o); if (o) { if (l.kind != 'a2') lcCmd(server, `effect give ${o.uuid} minecraft:speed 2 0 true`); if (l.kind != 'a1') lcCmd(server, `effect give ${o.uuid} minecraft:strength 2 0 true`); if (l.kind == 'a4') lcCmd(server, `effect give ${o.uuid} minecraft:resistance 2 0 true`) } } }
+  for (let u in LC_SEAM.seal) { let q = LC_SEAM.seal[u]; if (q.until > t) continue; delete LC_SEAM.seal[u]; let p = lcPlayers(server).find(x => lcId(x) == q.o); if (!p || !q.e.isAlive()) continue
+    lcCall(lcSealBurst, [p, q, 1, q.hops]) }
+  if (LC_SEAM.sew.length) LC_SEAM.sew = LC_SEAM.sew.filter(w => { let ok = w.until > t && w.a.isAlive() && w.b.isAlive(); if (!ok) { let p = lcPlayers(server).find(x => lcId(x) == w.o); if (p) lcShow(p, { f: 'stop', k: 'sew' + lcShort(p), d: 8 }); return false }
+    if (t > w.from && t % 3 == 0) { let dx = w.b.x - w.a.x, dz = w.b.z - w.a.z, d = Math.hypot(dx, dz); if (d > 3) { if (!lcBig(w.a) || lcMaxHp(w.a) >= 900) lcPush(w.a, dx / d * 0.28, 0.02, dz / d * 0.28); if (!lcBig(w.b) || lcMaxHp(w.b) >= 900) lcPush(w.b, -dx / d * 0.28, 0.02, -dz / d * 0.28) } }
+    return true })
+})
+// «Чужое тело»: смерть забирает двойника. Ловим раньше могил и прочих модов.
+function lcStolenDeath(p) {
+  let s = LC.st[lcId(p)]; if (!s || !(s.body > LC.tick) || lcSubKey(p) != 'distorted') return false
+  let a = { x: p.x, y: p.y, z: p.z }, b = lcEcho(p, s), y = lcSafeY(p, b.x, b.y, b.z); if (y == null) b = a; else b = { x: b.x, y: y, z: b.z }
+  s.body = 0; s.noEcho = LC.tick + 600; s.echoAt = null; p.setHealth(Math.max(1, lcMaxHp(p) * 0.3)); lcTp(p, b.x, b.y, b.z)
+  lcShow(p, { f: 'stop', k: 'body' + lcShort(p) }); lcShow(p, { f: 'stop', k: 'echo' + lcShort(p) }); lcShow(p, { f: 'saved', p: lcV(a), q: lcV(b), d: 34, sh: 2 }); lcFx(p, p, 'minecraft:weakness', 10, 0)
+  lcAt(p, 'playsound minecraft:block.glass.break player @a[distance=..40] ~ ~ ~ 1.6 0.5'); lcEnemies(p, a.x, a.y + 1, a.z, 4).forEach(e => { lcHit0(p, e, 10); lcAway(a, e, 1, 0.4) }); lcMsg(p, '§dДвойник умер вместо тебя. Он вернётся через 30 секунд')
+  return true
+}
+try {
+  NativeEvents.onEvent('highest', 'net.neoforged.neoforge.event.entity.living.LivingDeathEvent', e => { let p = e.entity; if (!p || !p.isPlayer || !p.isPlayer()) return; let ok = false; try { ok = lcStolenDeath(p) } catch (x) { console.error('[classes] ' + x) } if (ok) e.setCanceled(true) })
+} catch (e) { console.error('[classes] смерть двойника: ' + e) }
 
 // ── 6. Жнец ──
 lcSub('scyther', { cls: 'reaper', res: 'Серп',
@@ -1041,7 +1360,6 @@ const LC_VFX = {
   'smith:a2': p => lcDisp(p, 'block', 'minecraft:smithing_table', p.x + p.lookAngle.x(), p.y + 1.2, p.z + p.lookAngle.z(), { tr: [-0.3, 0.6, -0.3], sc: 0.6 }, { tr: [-0.3, 0, -0.3], sc: 0.6, a: 0.4, ax: [1, 0, 0] }, 3, 16),
   // 1 Латунщик
   'steam_golem:a1': p => { lcDisp(p, 'item', 'create:steam_engine', p.x, p.y + 2.4, p.z, { sc: 0.5 }, { sc: 1.6, a: 3.0, ax: [0, 1, 0] }, 6, 16, 0, 0); lcRing3D(p, 'minecraft:white_stained_glass', p.x, p.y, p.z, 4.5, 14, 2.5, 10) },
-  'piston_fist:a1': p => { let L = p.lookAngle; lcBeam(p, 'minecraft:piston', { x: p.x - L.x() * 2, y: p.y + 0.8, z: p.z - L.z() * 2 }, { x: p.x, y: p.y + 0.8, z: p.z }, 0.7, 6) },
   'clockmaker:a1': p => lcRing3D(p, 'minecraft:yellow_stained_glass', p.x, p.y, p.z, 6, 12, 0.3, 160),
   'clockmaker:a2': p => { let t = lcLook(p, 16, 0.97) || p; lcDisp(p, 'item', 'minecraft:clock', t.x, t.y + t.bbHeight + 0.8, t.z, { sc: 1.2, a: 0, ax: [0, 0, 1] }, { sc: 1.2, a: -3.0, ax: [0, 0, 1] }, 10, 20, p.yaw + 180, 0); lcShell(p, 'minecraft:lime_stained_glass', t, false, 12) },
   // 2 Эфирный инженер — громоотвод и турель уже со своими моделями
@@ -1092,16 +1410,17 @@ const LC_VFX = {
 }
 function lcSnap(s) { return JSON.stringify([s.cd, s.mode, Math.round(s.z), Math.round(s.r), s.loop, s.link, s.decoy, (s.muts || []).length]) }
 function lcUse(p, s, key, fn) {   // вызвать умение и, если оно сработало, сыграть его анимацию
+  if (s.lockCell && key == 'seal_warden:' + s.lockCell) return lcMsg(p, '§7Отдано в «Размене»: вернётся, когда враг падёт или бой кончится')
   let before = lcSnap(s), zl = LC.zones.length
   lcCall(fn, [p, s])
-  if (lcSnap(s) != before || LC.zones.length != zl) { let v = LC_VFX[key]; if (v) lcCall(v, [p, s]) }
+  if (lcSnap(s) != before || LC.zones.length != zl) { if (/:a[124]$/.test(key)) s.lastCell = key.substring(key.length - 2); let v = LC_VFX[key]; if (v) lcCall(v, [p, s]) }
 }
 
 
 // ═══════════════════════════════ СТОЙКА УМЕНИЙ (мод «Пульт», клавиша J) ═══════════════════════════
 // В стойке хотбар заменяется полоской умений; цифра N → «/lclass cast N». Сервер шлёт состав полоски,
 // перезарядки и строку ресурса: sendData('latun_abil') → client_scripts/abilities.js → AbilityBar.update.
-const LC_ABN = {"steam_golem": ["Сброс пара", "Умение II"], "piston_fist": ["Поршневой рывок", "Умение II"], "clockmaker": ["Поставить циферблат", "Перевести стрелки"], "thunder_tech": ["Воткнуть громоотвод", "Умение II"], "turreteer": ["Поставить турель", "Умение II"], "aether_knight": ["Умение I", "Умение II"], "boarder": ["Крюк-кошка", "Притянуть врага"], "storm_pilot": ["Сменить погоду", "Заклинание погоды"], "boatswain": ["Свисток: команда", "Подлатать экипаж"], "demolisher": ["Бросить бомбу / подрыв", "Подорвать раньше"], "sniper": ["Задержать дыхание", "Умение II"], "bastion": ["Умение I", "Умение II"], "void_blade": ["Дёрнуть нитку", "Умение II"], "seal_warden": ["Запечатать цель", "Купол"], "distorted": ["Умение I", "Умение II"], "scyther": ["Умение I", "Умение II"], "dark_shepherd": ["Отдать душу", "Умение II"], "void_witch": ["Сварить заклинание", "Умение II"], "possessed": ["Одержимость", "Умение II"], "legion": ["Призвать духа", "Умение II"], "exorcist": ["Святой круг", "Умение II"], "vampire_duelist": ["Вызвать на дуэль", "Умение II"], "blood_priest": ["Кровная нить", "Переливание"], "necromancer": ["Проклясть", "Умение II"], "grenadier": ["Бросить бомбу", "Умение II"], "mutagen": ["Мутировать", "Умение II"], "apothecary": ["Лечебное облако", "Умение II"], "battle_coder": ["Цикл: запуск/стоп", "Умение II"], "firewall": ["Поставить стену", "Сменить правило"], "hacker": ["Взлом", "Умение II"], "grove_warden": ["Умение I", "Умение II"], "nature_healer": ["Посадить цветок", "Сменить цветок"], "nature_storm": ["Умение I", "Умение II"], "dragon_rider": ["Огненное дыхание", "Умение II"], "pack_leader": ["Вой", "Сменить команду"], "werebeast": ["Обернуться", "Умение II"], "pathfinder": ["Показать следы", "Умение II"], "sky_knight": ["Прыжок ввысь", "Умение II"], "shade": ["Тень и невидимость", "Поменяться с тенью"], "guard_captain": ["Вызов на себя", "Умение II"], "blessed": ["Молитва", "Умение II"], "warlord": ["Набат", "Умение II"], "slayer": ["Умение I", "Умение II"], "trapper": ["Поставить капкан", "Умение II"], "trophy_bearer": ["Приём маски", "Сменить маску"], "reactor_tank": ["Сбросить перегрев", "Умение II"], "irradiator": ["Луч облучения", "Умение II"], "plasma": ["Разряд", "Умение II"], "fire_smith": ["Огненная заточка", "Умение II"], "armorer": ["Починить броню", "Умение II"], "rune_smith": ["Вписать руну", "Умение II"], "gambler": ["Ещё карту", "Вскрыться", "Однорукий бандит", "Рулетка", "Ва-банк"], "spice_master": ["Заклинание", "Сменить основу"], "knife_master": ["Бросить нож", "Сменить нож"]}
+const LC_ABN = {"steam_golem": ["Сброс пара", "Умение II"], "piston_fist": ["Поршневой рывок", "Отбой", "Левая рука", "Пресс", "Небесный кулак", "Землетрясение"], "clockmaker": ["Поставить циферблат", "Перевести стрелки"], "thunder_tech": ["Воткнуть громоотвод", "Умение II"], "turreteer": ["Поставить турель", "Умение II"], "aether_knight": ["Умение I", "Умение II"], "boarder": ["Крюк-кошка", "Притянуть врага"], "storm_pilot": ["Сменить погоду", "Заклинание погоды"], "boatswain": ["Свисток: команда", "Подлатать экипаж"], "demolisher": ["Бросить бомбу / подрыв", "Подорвать раньше"], "sniper": ["Задержать дыхание", "Умение II"], "bastion": ["Умение I", "Умение II"], "void_blade": ["Дёрнуть нитку", "Шов", "Шагнуть за край", "Распороть", "Ходок разлома", "Теневой разрез"], "seal_warden": ["Печать", "Купол", "Размен", "Великая печать", "Контрзаклинание", "Оплот пустоты"], "distorted": ["Отражение", "Обмен", "Чужое тело", "Парад двойников", "Луч пустоты", "Чёрная дыра"], "scyther": ["Умение I", "Умение II"], "dark_shepherd": ["Отдать душу", "Умение II"], "void_witch": ["Сварить заклинание", "Умение II"], "possessed": ["Одержимость", "Умение II"], "legion": ["Призвать духа", "Умение II"], "exorcist": ["Святой круг", "Умение II"], "vampire_duelist": ["Вызвать на дуэль", "Умение II"], "blood_priest": ["Кровная нить", "Переливание"], "necromancer": ["Проклясть", "Умение II"], "grenadier": ["Бросить бомбу", "Умение II"], "mutagen": ["Мутировать", "Умение II"], "apothecary": ["Лечебное облако", "Умение II"], "battle_coder": ["Цикл: запуск/стоп", "Умение II"], "firewall": ["Поставить стену", "Сменить правило"], "hacker": ["Взлом", "Умение II"], "grove_warden": ["Умение I", "Умение II"], "nature_healer": ["Посадить цветок", "Сменить цветок"], "nature_storm": ["Умение I", "Умение II"], "dragon_rider": ["Огненное дыхание", "Умение II"], "pack_leader": ["Вой", "Сменить команду"], "werebeast": ["Обернуться", "Умение II"], "pathfinder": ["Показать следы", "Умение II"], "sky_knight": ["Прыжок ввысь", "Умение II"], "shade": ["Тень и невидимость", "Поменяться с тенью"], "guard_captain": ["Вызов на себя", "Умение II"], "blessed": ["Молитва", "Умение II"], "warlord": ["Набат", "Умение II"], "slayer": ["Умение I", "Умение II"], "trapper": ["Поставить капкан", "Умение II"], "trophy_bearer": ["Приём маски", "Сменить маску"], "reactor_tank": ["Сбросить перегрев", "Умение II"], "irradiator": ["Луч облучения", "Умение II"], "plasma": ["Разряд", "Умение II"], "fire_smith": ["Огненная заточка", "Умение II"], "armorer": ["Починить броню", "Умение II"], "rune_smith": ["Вписать руну", "Умение II"], "gambler": ["Ещё карту", "Вскрыться", "Однорукий бандит", "Рулетка", "Ва-банк"], "spice_master": ["Заклинание", "Сменить основу"], "knife_master": ["Бросить нож", "Сменить нож"]}
 const LC_HEARTN = { brass: 'Завести пружину', gunner: 'Пометить цель', alchemist: 'Сменить начало', coder: 'Откат во времени', smith: 'Подлатать вещь', cook: 'Походная кухня' }
 function lcOpen(p, d, a) { let n = d.need ? d.need[a] : (a == 'a2' ? 1 : null); return n == null || lcHas(p, n) }
 function lcSlots(p) {
@@ -1109,7 +1428,8 @@ function lcSlots(p) {
   if (d && d.a1) out.push({ id: 'a1', name: LC_ABN[k] ? LC_ABN[k][0] : 'Умение I', icon: `latun:textures/gui/drevo/${k}_1.png`, fn: d.a1, key: k + ':a1' })
   if (d && d.a2) out.push({ id: 'a2', name: LC_ABN[k] ? LC_ABN[k][1] : 'Умение II', icon: `latun:textures/gui/drevo/${k}_2.png`, fn: d.a2, key: k + ':a2', locked: !lcOpen(p, d, 'a2') })
   // у некоторых подклассов ячеек больше двух (Лудоман): def.need говорит, какой узел древа открывает ячейку
-  ;['a3', 'a4', 'a5'].forEach((a, i) => { if (d && d[a]) out.push({ id: a, name: LC_ABN[k][i + 2], icon: `latun:textures/gui/drevo/${k}_${i + 3}.png`, fn: d[a], key: k + ':' + a, locked: !lcOpen(p, d, a) }) })
+  ;['a3', 'a4', 'a5', 'a6'].forEach((a, i) => { if (d && d[a]) out.push({ id: a, name: LC_ABN[k][i + 2], icon: d.ico && d.ico[a] ? d.ico[a] : `latun:textures/gui/drevo/${k}_${i + 3}.png`, fn: d[a], key: k + ':' + a, locked: !lcOpen(p, d, a) }) })
+  let lk = lcS(p).lockCell; if (lk && k == 'seal_warden') out.forEach(x => { if (x.id == lk) { x.locked = true; x.name += ' (отдана)' } })
   if (h && h.a2) out.push({ id: 'h2', name: LC_HEARTN[c] || h.name, icon: `latun:textures/gui/drevo/${c}.png`, fn: h.a2, key: c + ':a2' })
   return out
 }
@@ -1129,7 +1449,8 @@ function lcSendBar(p) {
 function lcCast(p, n) {
   let s = lcS(p), sl = lcSlots(p), x = sl[n - 1]
   if (!x) return lcMsg(p, '§7Пустая ячейка')
-  if (x.locked) return lcMsg(p, '§7Откроется в Древе (умение I подкласса)')
+  if (x.locked && x.id == s.lockCell) return lcMsg(p, '§7Отдано в «Размене»: вернётся, когда враг падёт или бой кончится')
+  if (x.locked) return lcMsg(p, '§7Откроется в Древе, в ветке твоего подкласса')
   let before = {}; for (let k in s.cd) before[k] = s.cd[k]
   lcUse(p, s, x.key, x.fn)
   s.slotCd = s.slotCd || {}; s.cdMax = s.cdMax || {}
@@ -1145,6 +1466,8 @@ function lcCall(fn, args) { try { return fn.apply(null, args) } catch (e) { cons
 EntityEvents.beforeHurt(event => {
   let v = event.entity, src = event.source, atk = null
   try { atk = src.player || src.actual } catch (e) { }
+  let stop = false; try { stop = lcSeamHurt(v, atk, event) } catch (e) { console.error('[classes] ' + e) }
+  if (stop) { event.cancel(); return }
   // атакует игрок с классом
   if (atk && atk.isPlayer && atk.isPlayer() && atk != v) {
     let p = atk, s = lcS(p); s.combat = LC.tick
@@ -1261,7 +1584,8 @@ function lcZoneTick(server, p, zn) {
     let tgt = null; try { let look = lcLook(p, 40, 0.97); if (look && !lcIsFriend(p, look)) tgt = look } catch (x) { }
     if (!tgt) tgt = lcEnemies(p, zn.x, zn.y, zn.z, 16)[0]
     if (tgt && lcDist(tgt, zn) < 24) { lcBeam(p, 'minecraft:light_blue_stained_glass', { x: zn.x, y: zn.y + 0.9, z: zn.z }, lcMid(tgt), 0.12, 4); lcHurt(p, tgt, 2.5 + n * (lcHas(p, 2) ? 1.5 : 1), 'minecraft:magic') } }
-  if (zn.type == 'dome') { if (age % 10 == 0) lcRing(p, 'minecraft:end_rod', zn.x, zn.y + 1.5, zn.z, zn.d.r, 28)
+  if (zn.type == 'great' && age % 40 == 10) { lcSnd(p, 'minecraft:block.beacon.ambient', 1, 1.5); lcLiving(p.level, zn.x, zn.y + 1, zn.z, zn.d.r).forEach(e => { if (lcIsFriend(p, e)) lcFx(p, e, 'minecraft:resistance', 3, 0); else { lcHit0(p, e, 5); lcFx(p, e, 'minecraft:slowness', 2, 1) } }) }
+  if (zn.type == 'dome') {
     lcLiving(p.level, zn.x, zn.y, zn.z, zn.d.r).forEach(e => { if (lcIsFriend(p, e)) { if (age % 20 == 0) lcFx(p, e, 'minecraft:resistance', 1, 1) } else lcAway(zn, e, 0.9, 0.2) }) }
   if (zn.type == 'bomb' && age % 5 == 0) lcPart(p, 'minecraft:smoke', zn.x, zn.y + 0.5, zn.z, 0.1, 0.1, 0.1, 0, 4)
   if (zn.type == 'abomb') { /* взрыв в lcZoneEnd */ }
@@ -1294,6 +1618,8 @@ function lcZoneTick(server, p, zn) {
   if (zn.type == 'minion_life') { }
 }
 function lcZoneEnd(server, p, zn) {
+  if (zn.type == 'dome' && p) lcCall(lcDomeOpen, [p, zn])
+  if (zn.type == 'great' && p) lcCall(lcGreatCollapse, [p, zn])
   if (zn.type == 'turret') lcCmd(server, `kill @e[tag=lct${zn.born}]`)
   if (zn.type == 'trap' && zn.d.vis) lcCmd(server, `kill @e[tag=${zn.d.vis}]`)
   if (zn.type == 'wheel' && p) { let z = zn.d, es = lcEnemies(p, zn.x, zn.y + 1, zn.z, z.r + 1.2), k = z.n >= 8 ? 1.25 : 1, isBlack = z.slot && z.slot % 2 == 0
@@ -1351,3 +1677,178 @@ ServerEvents.commandRegistry(event => {
     .executes(ctx => { let p = ctx.source.player; if (!p) return 0; let s = lcS(p)
     p.tell(Text.of(`Класс: ${lcCls(p) || '—'}, подкласс: ${lcSubKey(p) || '—'}, умения: ${['1', '2', 'k'].filter(n => lcHas(p, n)).join(',') || '—'}`)); s.showHud = !s.showHud; return 1 }))
 })
+
+// ── «Шов руками» (Зашиватель, любой подкласс) ────────────────────────────────────────────────
+// Shift+ПКМ по сердцу разлома: игрок хватает края раны и сводит их (сцена и QTE рисует клиент, Ritual.java).
+// Цена огромная: раны (слабость, вялость, усталость рук, меньше здоровья) и на сильных разломах — потерянная левая рука.
+// Всё это держится по времени мира и переживает смерть: запись у сервера, а не у тела игрока.
+// Мастерство растёт медленно: закрытый разлом уровня L даёт L² опыта шва. Ранг L нужен для разлома L,
+// ранги 6–10 («звёзды») укорачивают раны и в конце концов спасают руку.
+const SEAM = {
+  XP: [0, 5, 20, 50, 110, 200, 320, 480, 700, 1000],
+  RANK: ['Ученик шва', 'Подмастерье шва', 'Шовник', 'Мастер шва', 'Великий шовник'],
+  WOUND_MIN: [6, 10, 15, 22, 30],      // минут мира раны после удачного шва
+  ARM_MIN: [0, 20, 30, 45, 60],        // минут без руки
+  rit: {}                              // идущие обряды {uuid: {...}}
+}
+function seamAll(server) { let pd = server.persistentData; if (!SEAM.db) { try { SEAM.db = JSON.parse(String(pd.getString('seam_w') || '{}')) } catch (e) { SEAM.db = {} } } return SEAM.db }
+function seamSave(server) { server.persistentData.putString('seam_w', JSON.stringify(SEAM.db || {})) }
+function seamOf(server, p) { let a = seamAll(server), u = lcId(p); if (!a[u]) a[u] = { xp: 0, until: 0, sev: 0, arm: 0 }; return a[u] }
+function seamNow(server) { return Number(server.overworld().getLevelData().getGameTime()) }  // getGameTime() у самого мира KubeJS прячет
+function seamRank(xp) { let r = 0; SEAM.XP.forEach((t, i) => { if (xp >= t) r = i + 1 }); return r }
+function seamMastery(xp) { return lcClamp(seamRank(xp) - 5, 0, 5) }
+function seamRankName(xp) { let r = seamRank(xp), m = seamMastery(xp); return SEAM.RANK[Math.min(5, r) - 1] + (m > 0 ? ' ' + '✦'.repeat(m) : '') }
+function seamArmShow(server, u, on) { let j = JSON.stringify({ f: 'arm', o: u, on: on ? 1 : 0, d: 1 }); lcPlayers(server).forEach(q => { try { q.sendData('latun_fx', { j: j }) } catch (e) { } }) }
+function seamMin(ticks) { return Math.max(1, Math.ceil(ticks / 1200)) }
+
+global.latun.seamHand = (server, p, rift, api) => {
+  if (lcCls(p) != 'seamer') return false
+  let w = seamOf(server, p), u = lcId(p), L = rift.lvl, rank = seamRank(w.xp), now = seamNow(server)
+  if (SEAM.rit[u]) return true
+  if (w.arm > now) { lcMsg(p, `§5Одной рукой рану не свести.§7 Рука вернётся через ${seamMin(w.arm - now)} мин.`); return true }
+  if (rank < L) {
+    p.tell(Text.of(`§5Разлом ${RF_R(L)} тебе не по силам.§7 Ты — ${seamRankName(w.xp)}: держишь края разломов до ${RF_R(rank)}. Опыт шва ${w.xp} из ${SEAM.XP[L - 1]} — закрывай разломы послабее.`))
+    return true
+  }
+  for (let k in SEAM.rit) if (SEAM.rit[k].rift.id == rift.id) { lcMsg(p, '§7Эту рану уже кто-то держит.'); return true }
+  if (!lcCd(p, 'Шов руками', 20 * 90)) return true
+  let m = seamMastery(w.xp)
+  let need = 6 + 2 * L, miss = 2 + (m >= 3 ? 1 : 0) + (m >= 5 ? 1 : 0)
+  let zone = lcClamp(0.30 - 0.035 * L + 0.025 * m, 0.1, 0.4), spd = 0.75 + 0.16 * L - 0.04 * m
+  // встать лицом к ране на расстоянии вытянутых рук
+  let cx = rift.x + 0.5, cz = rift.z + 0.5, dx = p.x - cx, dz = p.z - cz, d = Math.hypot(dx, dz) || 1
+  let px = cx + dx / d * 0.55, pz = cz + dz / d * 0.55
+  lcCmd(server, `execute in ${p.level.dimension} run tp ${p.uuid} ${px.toFixed(2)} ${rift.y} ${pz.toFixed(2)} facing ${cx} ${rift.y + 1.4} ${cz}`)
+  lcFx(p, p, 'minecraft:resistance', 70, 4); lcFx(p, p, 'minecraft:slowness', 70, 9)
+  api.hide(true)
+  let r = { rift: rift, api: api, L: L, need: need, miss: miss, t0: LC.tick, p: [cx, rift.y + 1.45, cz] }
+  SEAM.rit[u] = r
+  lcShow(p, { f: 'rit', k: 'rit_' + u, p: r.p, d: 1400, need: need, miss: miss, zone: Number(zone.toFixed(3)), spd: Number(spd.toFixed(3)), w: 1.9 + 0.25 * L, h: 2.9 + 0.25 * L })
+  lcSnd(p, 'minecraft:block.respawn_anchor.charge', 1.2, 0.5)
+  lcSnd(p, 'minecraft:entity.warden.heartbeat', 1, 0.6)
+  return true
+}
+
+// Конец обряда: клиент присылает «lclass seam end попал промахнулся».
+function seamEnd(p, hits, misses) {
+  let server = p.server, u = lcId(p), r = SEAM.rit[u]
+  if (!r) return
+  delete SEAM.rit[u]
+  let ok = hits >= r.need && misses <= r.miss && LC.tick - r.t0 >= 30 + r.need * 8   // быстрее нельзя: сцена длиннее
+  let w = seamOf(server, p), m = seamMastery(w.xp), L = r.L, now = seamNow(server)
+  lcShow(p, { f: 'stop', k: 'rit_' + u })
+  lcShow(p, { f: 'snap', k: 'snap_' + u, p: r.p, d: 90, ok: ok ? 1 : 0, need: r.need, w: 1.9 + 0.25 * L, h: 2.9 + 0.25 * L, sh: ok ? 2.2 : 1.4 })
+  lcCmd(server, `effect clear ${p.uuid} minecraft:slowness`)
+  // отброс от раны
+  let dx = p.x - r.p[0], dz = p.z - r.p[2], d = Math.hypot(dx, dz) || 1
+  server.scheduleInTicks(6, () => {
+    try { p.setDeltaMovement(dx / d * 1.1, 0.45, dz / d * 1.1); p.hurtMarked = true } catch (e) { }
+    lcShow(p, { f: 'fall', k: 'fall_' + u, d: 66 })
+    lcSnd(p, 'minecraft:entity.player.big_fall', 1, 0.8)
+  })
+  if (ok) {
+    server.scheduleInTicks(6, () => { if (!r.rift.closing) r.api.close() })
+    let gain = L * L
+    let before = seamRank(w.xp); w.xp += gain
+    let dur = Math.round(SEAM.WOUND_MIN[L - 1] * (1 - 0.15 * m) * 1200)
+    seamWound(server, p, w, L, dur)
+    let armLost = L >= 2 + m
+    if (armLost) {
+      w.arm = Math.max(w.arm, now + Math.round(SEAM.ARM_MIN[L - 1] * (1 - 0.12 * m) * 1200))
+      server.scheduleInTicks(22, () => {
+        seamArmShow(server, u, true)
+        lcAt(p, `particle minecraft:dust{color:[0.55,0.05,0.12],scale:1.6} ~ ~1.3 ~ 0.3 0.3 0.3 0 40 force`)
+        lcSnd(p, 'minecraft:entity.player.hurt_sweet_berry_bush', 1.2, 0.5)
+        lcSnd(p, 'minecraft:block.chain.break', 1, 0.6)
+      })
+    }
+    seamSave(server)
+    server.scheduleInTicks(74, () => {
+      p.tell(Text.of(`§d§lШов лёг.§r§7 Разлом ${RF_R(L)} закрыт твоими руками. Опыт шва +${gain} (${w.xp}).`))
+      p.tell(Text.of(`§5Цена:§7 рана на ${seamMin(dur)} мин.` + (armLost ? ` §cЛевая рука ушла в разлом§7 — вернётся через ${seamMin(w.arm - seamNow(server))} мин.` : m > 0 ? ' §bРука уцелела — мастерство.' : '') + ' Смерть этого не снимет.'))
+      let after = seamRank(w.xp)
+      if (after > before) p.tell(Text.of(`§6✦ Новый ранг: ${seamRankName(w.xp)}.§7 ` + (after <= 5 ? `Теперь по силам разломы до ${RF_R(after)}.` : 'Раны от шва короче.' + (after == 10 ? ' Рука больше не уходит в разлом.' : ''))))
+    })
+  } else {
+    r.api.hide(false)
+    w.xp += 1
+    let dur = Math.round(SEAM.WOUND_MIN[L - 1] * 0.5 * (1 - 0.15 * m) * 1200)
+    seamWound(server, p, w, Math.max(1, L - 1), dur)
+    seamSave(server)
+    server.scheduleInTicks(8, () => { LC.inner = true; lcCmd(server, `damage ${p.uuid} ${4 * L} minecraft:magic`); LC.inner = false })
+    server.scheduleInTicks(70, () => p.tell(Text.of(`§5Края вырвались из рук.§7 Разлом ${RF_R(L)} открыт, а тебе досталась отдача и рана на ${seamMin(dur)} мин. Опыт шва +1: и неудача учит.`)))
+  }
+}
+
+// Рана: тяжесть берём наибольшую, срок — наибольший.
+function seamWound(server, p, w, sev, dur) {
+  let now = seamNow(server)
+  if (w.until < now) w.sev = 0
+  w.sev = Math.max(w.sev, sev); w.until = Math.max(w.until, now + dur)
+  lcCmd(server, `attribute ${p.uuid} minecraft:generic.max_health modifier remove latun:seam_wound`)
+  seamApply(server, p, w)
+}
+function seamApply(server, p, w) {
+  let now = seamNow(server), u = p.uuid
+  if (w.until > now) {
+    let s = Math.ceil((w.until - now) / 20), L = w.sev
+    lcCmd(server, `effect give ${u} minecraft:weakness ${s} ${L >= 3 ? 1 : 0} true`)
+    lcCmd(server, `effect give ${u} minecraft:slowness ${s} ${L >= 4 ? 1 : 0} true`)
+    if (L >= 2) lcCmd(server, `effect give ${u} minecraft:mining_fatigue ${s} ${L >= 4 ? 1 : 0} true`)
+    lcCmd(server, `attribute ${u} minecraft:generic.max_health modifier add latun:seam_wound ${-2 * L} add_value`)
+  } else if (w.sev > 0) {
+    w.sev = 0; seamSave(server)
+    lcCmd(server, `attribute ${u} minecraft:generic.max_health modifier remove latun:seam_wound`)
+    p.tell(Text.of('§bРана от шва затянулась.'))
+  }
+  if (w.arm > 0 && w.arm <= now) {
+    w.arm = 0; seamSave(server); seamArmShow(server, lcId(p), false)
+    lcCmd(server, `attribute ${u} minecraft:generic.attack_speed modifier remove latun:seam_arm`)
+    p.tell(Text.of('§bЛевая рука снова с тобой.§7 Разлом отпустил её.'))
+  } else if (w.arm > now) {
+    lcCmd(server, `attribute ${u} minecraft:generic.attack_speed modifier add latun:seam_arm -0.25 add_multiplied_total`)
+    let off = p.offHandItem
+    if (!off.isEmpty()) { let it = off.copy(); p.offHandItem = Item.empty; p.give(it); lcMsg(p, '§7Левой руки нет — нечем держать.') }
+  }
+}
+function RF_R(l) { return ['I', 'II', 'III', 'IV', 'V'][lcClamp(l, 1, 5) - 1] }
+
+PlayerEvents.tick(event => {
+  let p = event.player
+  if (LC.tick % 40 != 17) return
+  let a = seamAll(p.server), w = a[lcId(p)]
+  if (w && (w.sev > 0 || w.arm > 0)) seamApply(p.server, p, w)
+  let r = SEAM.rit[lcId(p)]
+  if (r && LC.tick - r.t0 > 1300) seamEnd(p, 0, 99)   // клиент молчит — обряд сорван
+})
+PlayerEvents.loggedIn(event => {
+  let p = event.player, server = p.server, a = seamAll(server), now = seamNow(server)
+  for (let k in a) if (a[k].arm > now) { let j = JSON.stringify({ f: 'arm', o: k, on: 1, d: 1 }); try { p.sendData('latun_fx', { j: j }) } catch (e) { } }
+  let w = a[lcId(p)]
+  if (w && w.arm > now) seamArmShow(server, lcId(p), true)
+  if (w && (w.until > now || w.arm > now)) server.scheduleInTicks(40, () => p.tell(Text.of(`§5Шов помнит тебя.§7 Рана: ${w.until > now ? seamMin(w.until - now) + ' мин.' : 'нет'}` + (w.arm > now ? `, рука вернётся через ${seamMin(w.arm - now)} мин.` : '.'))))
+})
+PlayerEvents.loggedOut(event => { let u = lcId(event.player); if (SEAM.rit[u]) { try { SEAM.rit[u].api.hide(false) } catch (e) { } delete SEAM.rit[u] } })
+
+ServerEvents.commandRegistry(event => {
+  const { commands: C } = event
+  const IntArg = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
+  event.register(C.literal('lclass').then(C.literal('seam')
+    .then(C.literal('end').then(C.argument('h', IntArg.integer(0, 99)).then(C.argument('m', IntArg.integer(0, 99)).executes(ctx => {
+      let p = ctx.source.player; if (!p) return 0; seamEnd(p, IntArg.getInteger(ctx, 'h'), IntArg.getInteger(ctx, 'm')); return 1 }))))
+    .then(C.literal('xp').requires(s => s.hasPermission(2)).then(C.argument('n', IntArg.integer(0, 5000)).executes(ctx => {
+      let p = ctx.source.player; if (!p) return 0; seamOf(p.server, p).xp = IntArg.getInteger(ctx, 'n'); seamSave(p.server); return 1 })))
+    .then(C.literal('try').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (p && global.latun.seamTry) global.latun.seamTry(p.server, p); return 1 }))
+    .then(C.literal('heal').requires(s => s.hasPermission(2)).executes(ctx => {
+      let p = ctx.source.player; if (!p) return 0; delete lcS(p).cd['Шов руками']; let w = seamOf(p.server, p); w.until = 1; w.arm = w.arm > 0 ? 1 : 0; seamApply(p.server, p, w); return 1 }))
+    .executes(ctx => {
+      let p = ctx.source.player; if (!p) return 0; let w = seamOf(p.server, p), now = seamNow(p.server), r = seamRank(w.xp)
+      p.tell(Text.of(`§dШов руками:§7 ${seamRankName(w.xp)}, опыт ${w.xp}` + (r < 10 ? ` (следующий ранг — ${SEAM.XP[r]})` : '') + `. Разломы до ${RF_R(Math.min(5, r))}.` +
+        (w.until > now ? ` Рана ещё ${seamMin(w.until - now)} мин.` : '') + (w.arm > now ? ` Рука вернётся через ${seamMin(w.arm - now)} мин.` : '')))
+      return 1 })))
+})
+
+// Великая печать: внутри круга враг не телепортируется (эндермены, жемчуг, хорус).
+;['EnderEntity', 'EnderPearl', 'ChorusFruit'].forEach(k => NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityTeleportEvent$' + k, e => {
+  try { let en = e.entity, z = lcZoneOf('great', en); if (!z) return; let o = lcOwner(en.server, z); if (!o || lcIsFriend(o, en)) return
+    e.setCanceled(true); lcShow(o, { f: 'null', p: lcV(en, 1.2), d: 22 }) } catch (x) { } }))
