@@ -1110,19 +1110,161 @@ lcSub('trapper', { cls: 'hunter', res: 'Капканы',
     let trz = lcZone(p, 'trap', p.x, p.y, p.z, 6000, {}); trz.d.vis = lcDisp(p, 'block', 'minecraft:iron_trapdoor', p.x, p.y, p.z, { tr: [-0.5, 0, -0.5], sc: [1, 0.3, 1] }, null, 0, 6000); lcSnd(p, 'minecraft:block.tripwire.attach', 1, 0.8); lcMsg(p, '§6Капкан поставлен') },
   hit: (c) => { if (c.t.persistentData.getLong('lc_trapped') > LC.tick) c.e.setDamage(c.e.damage * (lcHas(c.p, 'k') ? 1.8 : 1.5))
     else if (!LC.zones.some(z => z.type == 'trap' && z.owner == String(c.p.uuid) && z.until > LC.tick)) c.e.setDamage(c.e.damage * 0.8) } })
-lcSub('trophy_bearer', { cls: 'hunter', res: 'Маска',
-  hud: (p, s) => { let tr = String(p.persistentData.getString('lc_trophies')).split('|').filter(x => x); return tr.length ? '§6Маска: ' + tr[s.mode % tr.length].split(':')[1] : '§7Трофеев нет' },
-  a2: (p, s) => { s.mode = s.mode + 1 },
-  a1: (p, s) => { let tr = String(p.persistentData.getString('lc_trophies')).split('|').filter(x => x); if (!tr.length) return lcMsg(p, '§7Сначала убей босса'); if (!lcCd(p, 'mask', lcHas(p, 1) ? 140 : 220)) return
-    let ty = tr[s.mode % tr.length], kind = /ignis|blaze|dragon|fire|lava|ash/.test(ty) ? 0 : /leviathan|kraken|frost|ice|yeti|snow/.test(ty) ? 2 : /harbinger|lightning|storm|guardian/.test(ty) ? 3 : 1, pow = (lcHas(p, 'k') ? 1.5 : 1) * (1 + tr.length * 0.1)
-    let en = lcEnemies(p, p.x, p.y, p.z, 7)
-    lcDisp(p, 'item', 'minecraft:wither_skeleton_skull', p.x + p.lookAngle.x() * 1.5, p.eyeY, p.z + p.lookAngle.z() * 1.5, { sc: 0.5 }, { sc: 3.5 }, 6, 16, p.yaw + 180, 0)
-    if (kind == 0) { en.forEach(e => { lcHurt(p, e, 7 * pow, 'minecraft:on_fire'); lcFire(e, 5) }); lcPart(p, 'minecraft:flame', p.x, p.y + 1, p.z, 3, 1, 3, 0.05, 120) }
-    if (kind == 1) { en.forEach(e => { lcAway(p, e, 1.8, 0.6); lcHurt(p, e, 5 * pow) }); lcSnd(p, 'minecraft:entity.ravager.roar', 1.5, 0.8) }
-    if (kind == 2) { en.forEach(e => { lcHurt(p, e, 5 * pow, 'minecraft:freeze'); lcFx(p, e, 'minecraft:slowness', 5, 3) }); lcPart(p, 'minecraft:snowflake', p.x, p.y + 1, p.z, 3, 1, 3, 0.05, 120) }
-    if (kind == 3) { en.slice(0, 4).forEach(e => { lcCmd(p.server, `execute in ${p.level.dimension} run summon minecraft:lightning_bolt ${e.x.toFixed(1)} ${e.y.toFixed(1)} ${e.z.toFixed(1)}`); lcHurt(p, e, 5 * pow, 'minecraft:lightning_bolt') }) }
-    lcMsg(p, '§6Маска: ' + ty.split(':')[1]) },
-  hit: (c) => { if (!String(c.p.persistentData.getString('lc_trophies')).length) c.e.setDamage(c.e.damage * 0.8) } })
+// ── Носитель трофеев: маски из голов чудовищ (замысел — modpack/НОСИТЕЛЬ_ТРОФЕЕВ.md) ──
+// Естества: 0 Пламя, 1 Бездна, 2 Мороз, 3 Гроза, 4 Зверь, 5 Тьма. Трофей — первое убийство вида: босс — большой, элита (от 50 здоровья) — клык.
+const TB_N = ['Пламя', 'Бездна', 'Мороз', 'Гроза', 'Зверь', 'Тьма'], TB_C = ['§6', '§3', '§b', '§e', '§2', '§5']
+const TB_RE = [/ignis|blaze|magma|fire_dragon|infernal|lava|ghast|strider|sun_spirit|furacas|demonic|ember|flame|scorch|ash/, /leviathan|scylla|kraken|serpent|drown|guardian|squid|fish|crab|coral|naga|hippocamp|abyss|siren|dolphin|turtle|clawdian/,
+  /ice|frost|snow|yeti|wendigo|stray|polar|frozen|cold/, /harbinger|lightning|storm|valkyrie|slider|golem|construct|automaton|sculptor|umvuthi|watcher|drone|prowler|thunder/,
+  null, /wither|warden|lich|zombie|skelet|phantom|wraith|ghoul|draugr|maledictus|stalker|spirit|soul|vex|bone|revenant|undead|death|reaper|husk|silence|abomination|chaos|ender_dragon|enderman|ender_guardian|void|shade|banshee|pumpkinhead|krampus/]
+function tbNature(ty) { ty = String(ty); for (let i = 0; i < 6; i++) if (TB_RE[i] && TB_RE[i].test(ty)) return i; return 4 }
+const TB_BEATS = [[2, 4], [0], [1, 4], [1], [5], [4]], TB_FEAR = [[0, 1], [1, 3], [0, 2], [3], [0], [5]]
+function tbNow(server) { return Number(server.overworld().getLevelData().getGameTime()) }
+function tbList(p, key) { return String(p.persistentData.getString(key)).split('|').filter(x => x) }
+function tbSilent(p) { try { return JSON.parse(String(p.persistentData.getString('tb_silent')) || '{}') } catch (e) { return {} } }
+// сила каждого естества: только клыки — 0.6; большой трофей — 1, каждый следующий босс того же естества +0.25 (до 2)
+function tbPower(p) { let pw = [0, 0, 0, 0, 0, 0], big = [0, 0, 0, 0, 0, 0], sil = tbSilent(p), now = tbNow(p.server)
+  tbList(p, 'lc_trophies').forEach(t => big[tbNature(t)]++); tbList(p, 'tb_fangs').forEach(t => { let n = tbNature(t); pw[n] = Math.max(pw[n], 0.6) })
+  for (let i = 0; i < 6; i++) { if (big[i]) pw[i] = Math.min(2, 0.75 + 0.25 * big[i]); if ((sil[i] || 0) > now) pw[i] = 0 }
+  return pw }
+function tbOpen(p) { let pw = tbPower(p), o = []; for (let i = 0; i < 6; i++) if (pw[i] > 0) o.push(i); return o }
+function tbMask(p, s) { let o = tbOpen(p); if (!o.length) return -1; if (o.indexOf(s.mask) < 0) s.mask = o[0]; return s.mask }
+function tbShowMask(p, s) { let m = tbMask(p, s); if (m < 0) return lcShow(p, { f: 'stop', k: 'mask' + lcShort(p), d: 0 }); lcShow(p, { f: 'mask', k: 'mask' + lcShort(p), d: 60, n: m, g: Math.round(s.r) }) }
+function tbMul(p, s, t) { let m = s.mask, en = tbNature(t.type); return TB_BEATS[m].indexOf(en) >= 0 ? 1.35 : TB_FEAR[m].indexOf(en) >= 0 ? 0.75 : 1 }
+// главный приём естества: из Рёва, из призрака (×3) и из Пантеона; from — откуда бьёт (голова за спиной или сам игрок)
+function tbStrike(p, n, pow, from, dir) {
+  let L = dir || p.lookAngle, f = from || lcEye(p), D = (b) => lcHit0(p, b[0], b[1], b[2] || 'minecraft:player_attack')
+  let ahead = (r, cone) => lcEnemies(p, f.x, f.y, f.z, r).filter(e => { let dx = e.x - f.x, dy = e.y + e.bbHeight / 2 - f.y, dz = e.z - f.z, d = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1; return (dx * L.x() + dy * L.y() + dz * L.z()) / d > cone })
+  let fx = { f: 'tbhit', n: n, p: [f.x, f.y, f.z], v: [L.x(), L.y(), L.z()], d: 24 }, ids = []
+  if (n == 0) { ahead(7, 0.75).forEach(e => { D([e, 6 * pow, 'minecraft:on_fire']); lcFire(e, 5); ids.push(lcId(e)) }) }
+  if (n == 1) { ahead(16, 0.96).forEach(e => { D([e, 7 * pow, 'minecraft:magic']); if (!lcBig(e)) lcPush(e, -L.x() * 0.9, 0.2, -L.z() * 0.9); lcFx(p, e, 'minecraft:slowness', 3, 2); ids.push(lcId(e)) }) }
+  if (n == 2) { lcEnemies(p, f.x, f.y - 1, f.z, 4.5).forEach(e => { D([e, 5 * pow, 'minecraft:freeze']); tbFrost(p, e, 3); ids.push(lcId(e)) }) }
+  if (n == 3) { let cur = lcLook(p, 20, 0.9) || ahead(20, 0.85)[0], seen = {}
+    for (let k = 0; k < 5 && cur; k++) { seen[lcId(cur)] = 1; D([cur, 6 * pow * (1 - k * 0.12), 'minecraft:lightning_bolt']); ids.push(lcId(cur)); let c0 = cur; cur = lcEnemies(p, c0.x, c0.y + 1, c0.z, 6).filter(e => !seen[lcId(e)])[0] } }
+  if (n == 4) { lcEnemies(p, f.x, f.y - 1, f.z, 6).forEach(e => { D([e, 3 * pow]); if (!lcBig(e)) lcAway(f, e, 1.6, 0.5); lcFx(p, e, 'minecraft:weakness', 4, 1); ids.push(lcId(e)) }) }
+  if (n == 5) { let ts = ahead(18, 0.6).slice(0, 3); if (!ts.length) ts = lcEnemies(p, f.x, f.y, f.z, 14).slice(0, 3)
+    ts.forEach((e, i) => { ids.push(lcId(e)); p.server.scheduleInTicks(8 + i * 3, () => lcCall(() => { if (e.isAlive()) { lcHit0(p, e, 4 * pow, 'minecraft:magic'); lcFx(p, e, 'minecraft:wither', 4, 1) } }, [])) }) }
+  fx.ts = ids; lcShow(p, fx)
+  lcSnd(p, ['minecraft:entity.blaze.shoot', 'minecraft:entity.elder_guardian.curse', 'minecraft:block.glass.break', 'minecraft:entity.lightning_bolt.thunder', 'minecraft:entity.ravager.roar', 'minecraft:entity.wither.shoot'][n], 1.2, n == 3 ? 1.6 : 0.8)
+}
+function tbFrost(p, e, k) { let pd = e.persistentData, st = pd.getInt('tb_frost') + k
+  if (st >= 5) { pd.putInt('tb_frost', 0); pd.putLong('tb_frozen', LC.tick + 30); lcFx(p, e, 'minecraft:slowness', 1.5, 100); lcShow(p, { f: 'tbfreeze', t: lcId(e), d: 30 }); lcSnd(p, 'minecraft:block.glass.place', 1, 0.6) }
+  else { pd.putInt('tb_frost', st); lcFx(p, e, 'minecraft:slowness', 3, Math.min(3, st)) } }
+// Рёв трофея: у каждой маски своя роль. Пламя — зона, Бездна — захват, Мороз — защита, Гроза — рывок, Зверь — ярость, Тьма — свита.
+function tbShellBurst(p, s) { let pw = s.shellPw || 1; s.shellT = 0; s.shell = 0; lcShow(p, { f: 'stop', k: 'shell' + lcShort(p) })
+  lcEnemies(p, p.x, p.y + 1, p.z, 4.5).forEach(e => { lcHit0(p, e, 5 * pw, 'minecraft:freeze'); tbFrost(p, e, 3) }); lcShow(p, { f: 'tbhit', n: 2, o: lcId(p), p: lcV(p, 1), v: [0, 1, 0], d: 24 }); lcSnd(p, 'minecraft:block.glass.break', 1.4, 0.6) }
+function tbFoe(p, r, cone) { let e = lcLook(p, r, cone || 0.9); return e && !lcIsFriend(p, e) ? e : null }
+function tbRoar(p, s, m, pw) {
+  let u = lcShort(p), L = p.lookAngle
+  if (m == 0) {  // Горн: дыхание, а там, куда оно упало, 5 с горит земля. Враги в ней горят, тебя она греет: сила и огнестойкость.
+    tbStrike(p, 0, pw); let c = lcLookPos(p, 6) || { x: p.x + L.x() * 5, y: p.y, z: p.z + L.z() * 5 }, z = { x: c.x, y: Math.floor(p.y) + 0.05, z: c.z }
+    lcShow(p, { f: 'tbforge', k: 'forge' + u, p: [z.x, z.y, z.z], r: 3, d: 100 })
+    for (let k = 1; k <= 5; k++) p.server.scheduleInTicks(k * 20, () => lcCall(() => {
+      lcEnemies(p, z.x, z.y + 1, z.z, 3).forEach(e => { lcHit0(p, e, 2.5 * pw, 'minecraft:in_fire'); lcFire(e, 3) })
+      if (Math.hypot(p.x - z.x, p.z - z.z) < 3.2) { lcFx(p, p, 'minecraft:strength', 2, 1); lcFx(p, p, 'minecraft:fire_resistance', 3, 0) }
+      lcSnd(p, 'minecraft:block.fire.ambient', 1, 0.7) }, []))
+  }
+  if (m == 1) {  // Пасть: хватает врага во взгляде и тащит к тебе (2 с держит, следующие удары ×1.6). Босса не утащить — пасть тащит тебя к нему.
+    let t = tbFoe(p, 16, 0.9); if (!t) return lcMsg(p, '§3Пасти некого хватать — смотри на врага')
+    let from = lcV(t, t.bbHeight / 2); lcHit0(p, t, 5 * pw, 'minecraft:magic'); t.persistentData.putLong('tb_maw', LC.tick + 60); t.persistentData.putString('tb_maw_o', String(p.uuid))
+    if (lcBig(t)) { let dx = t.x - p.x, dz = t.z - p.z, d = Math.hypot(dx, dz) || 1, k = Math.max(0, d - 2) / d; lcTp(p, p.x + dx * k, Math.max(p.y, t.y), p.z + dz * k); s.blink = LC.tick + 10
+      lcShow(p, { f: 'tbmaw', t: lcId(t), o: lcId(p), me: 1, p: from, d: 16 }) }
+    else { lcCmd(p.server, `execute in ${p.level.dimension} run tp ${t.uuid} ${(p.x + L.x() * 1.6).toFixed(2)} ${p.y.toFixed(2)} ${(p.z + L.z() * 1.6).toFixed(2)}`)
+      lcFx(p, t, 'minecraft:slowness', 2, 9); lcFx(p, t, 'minecraft:weakness', 3, 1); lcShow(p, { f: 'tbmaw', t: lcId(t), o: lcId(p), p: from, d: 16 }) }
+    lcSnd(p, 'minecraft:entity.elder_guardian.curse', 1, 0.6); lcSnd(p, 'minecraft:entity.evoker_fangs.attack', 1, 0.5)
+  }
+  if (m == 2) {  // Панцирь: 8 с лёд глотает урон (6 × сила). Кто бьёт — получает иней, кто подошёл — тоже. Когда лёд кончится — взрыв осколков.
+    s.shell = 6 * pw; s.shellT = LC.tick + 160; s.shellPw = pw; lcShow(p, { f: 'tbshell', k: 'shell' + u, o: lcId(p), d: 160 })
+    lcSnd(p, 'minecraft:block.glass.place', 1.2, 0.5); lcSnd(p, 'minecraft:block.amethyst_block.resonate', 1, 0.6)
+  }
+  if (m == 3) {  // Молния-шаг: ты сам становишься молнией и прыгаешь от врага к врагу (до 5), бьёшь каждого. Пока летишь — неуязвим.
+    let cur = tbFoe(p, 20, 0.85), seen = {}, chain = []
+    for (let k = 0; k < 5 && cur; k++) { seen[lcId(cur)] = 1; chain.push(cur); let c0 = cur; cur = lcEnemies(p, c0.x, c0.y + 1, c0.z, 7).filter(e => !seen[lcId(e)])[0] }
+    let pts = [[p.x, p.y + 1, p.z]]
+    if (!chain.length) { let c = lcLookPos(p, 10) || { x: p.x + L.x() * 10, y: p.y, z: p.z + L.z() * 10 }; let x = c.x - L.x() * 0.8, z = c.z - L.z() * 0.8; lcTp(p, x, Math.max(p.y, c.y), z); pts.push([x, Math.max(p.y, c.y) + 1, z]) }
+    s.blink = LC.tick + chain.length * 3 + 12
+    chain.forEach((e, k) => { let dx = e.x - p.x, dz = e.z - p.z, d = Math.hypot(dx, dz) || 1; pts.push([e.x, e.y + e.bbHeight / 2, e.z])
+      p.server.scheduleInTicks(k * 3 + 1, () => lcCall(() => { if (!e.isAlive() || !p.isAlive()) return; let bx = e.x + dx / d * 1.1, bz = e.z + dz / d * 1.1
+        lcCmd(p.server, `execute in ${p.level.dimension} run tp ${p.uuid} ${bx.toFixed(2)} ${e.y.toFixed(2)} ${bz.toFixed(2)} facing entity ${e.uuid} eyes`)
+        lcHit0(p, e, 6 * pw * (1 - k * 0.1), 'minecraft:lightning_bolt'); lcFx(p, e, 'minecraft:slowness', 1, 3); lcSnd(p, 'minecraft:entity.lightning_bolt.impact', 1, 1.4) }, [])) })
+    lcShow(p, { f: 'tbblink', pts: pts, d: chain.length * 3 + 14 }); lcSnd(p, 'minecraft:entity.lightning_bolt.thunder', 0.8, 1.7)
+  }
+  if (m == 4) {  // Гон: 8 с ярости — скорость, прыжок, удары задевают всех рядом и лечат. Мелкие враги вокруг в страхе бегут.
+    s.frenzy = LC.tick + 160; lcFx(p, p, 'minecraft:speed', 8, 1); lcFx(p, p, 'minecraft:jump_boost', 8, 1)
+    lcEnemies(p, p.x, p.y + 1, p.z, 8).forEach(e => { if (lcBig(e)) return lcFx(p, e, 'minecraft:weakness', 4, 0); try { e.setTarget(null) } catch (x) { } lcAway(p, e, 1.5, 0.45); lcFx(p, e, 'minecraft:slowness', 3, 1); lcFx(p, e, 'minecraft:weakness', 6, 1); e.persistentData.putLong('tb_fear', LC.tick + 60) })
+    lcShow(p, { f: 'tbhit', n: 4, o: lcId(p), p: lcV(p, 1), v: [L.x(), 0, L.z()], d: 18 }); lcShow(p, { f: 'tbfrenzy', k: 'frenzy' + u, o: lcId(p), d: 160 })
+    lcSnd(p, 'minecraft:entity.ravager.roar', 1.4, 0.7); lcSnd(p, 'minecraft:entity.wolf.growl', 1, 0.6)
+  }
+  if (m == 5) {  // Свита: три черепа 15 с кружат вокруг и сами стреляют по ближайшим. Каждое убийство — ещё череп (до 6).
+    s.pack = Math.max(s.pack || 0, 3); s.packT = LC.tick + 300; s.packPw = pw; lcShow(p, { f: 'tbpack', k: 'pack' + u, o: lcId(p), c: s.pack, d: 300 })
+    lcSnd(p, 'minecraft:entity.wither.ambient', 0.8, 1.5); lcSnd(p, 'minecraft:particle.soul_escape', 1.5, 0.7)
+  }
+}
+lcSub('trophy_bearer', { cls: 'hunter', res: 'Голод маски', need: LC_NEED6,
+  ico: { a5: 'cataclysm_spellbooks:textures/gui/spell_icons/incineration.png', a6: 'cataclysm_spellbooks:textures/gui/spell_icons/abyssal_blast.png' },
+  hud: (p, s) => { let m = tbMask(p, s); if (m < 0) return '§7Трофеев нет — убей элиту или босса'; let pw = tbPower(p)[m]
+    return `${TB_C[m]}Маска: ${TB_N[m]}${pw < 1 ? ' (клык)' : pw > 1 ? ' ×' + pw.toFixed(2) : ''}  §7Голод ${Math.round(s.r)}${s.r >= 100 ? ' §c§lГОВОРИТ' : ''}` },
+  kill: (p, s, v) => { let ty = String(v.type), m = tbMask(p, s)
+    if (!lcIsBoss(v) && lcMaxHp(v) >= 50) { let f = tbList(p, 'tb_fangs'); if (f.indexOf(ty) < 0) { f.push(ty); p.persistentData.putString('tb_fangs', f.join('|')); let n = tbNature(ty)
+      lcMsg(p, `${TB_C[n]}Клык «${lcCall(() => String(v.displayName.getString()), []) || ty}» в сумке: открыта маска «${TB_N[n]}»`); lcSnd(p, 'minecraft:entity.item.pickup', 1, 0.6); lcShow(p, { f: 'tbtake', t: lcId(v), p: lcV(v, v.bbHeight * 0.8), n: n, d: 30 }) } }
+    if (lcIsBoss(v)) lcShow(p, { f: 'tbtake', t: lcId(v), p: lcV(v, v.bbHeight * 0.8), n: tbNature(ty), big: 1, d: 40 })
+    if (m < 0) return; s.r = lcClamp(s.r + 15, 0, 100)
+    if (m == 0 && lcCall(() => v.isOnFire(), [])) { let pw = tbPower(p)[0]; lcEnemies(p, v.x, v.y + 1, v.z, 2.8).forEach(e => { lcHit0(p, e, 3 * pw, 'minecraft:on_fire'); lcFire(e, 4) }); lcShow(p, { f: 'tbpop', p: lcV(v, 0.6), d: 12 }); lcSnd(p, 'minecraft:entity.blaze.shoot', 1, 0.6) }
+    if (m == 5) { p.heal(4); if (s.packT > LC.tick && s.pack < 6) { s.pack++; lcShow(p, { f: 'tbpack', k: 'pack' + lcShort(p), o: lcId(p), c: s.pack, d: s.packT - LC.tick }) } } },
+  hit: (c) => { if (LC.inner) return; let p = c.p, s = c.s, m = tbMask(p, s)
+    if (m < 0) { c.e.setDamage(c.e.damage * 0.8); return }
+    let pw = tbPower(p)[m], mul = tbMul(p, s, c.t) * (s.swap > LC.tick ? 1.5 : 1); s.swap = 0; s.r = lcClamp(s.r + 6, 0, 100); s.hits = (s.hits || 0) + 1
+    if (mul > 1.3) lcShow(p, { f: 'tbsign', t: lcId(c.t), n: m, d: 14 })
+    if (m == 0) { lcFire(c.t, 3); mul += 2 / Math.max(1, c.e.damage) * pw }
+    if (m == 1) { if (!lcBig(c.t)) { let dx = p.x - c.t.x, dz = p.z - c.t.z, d = Math.hypot(dx, dz) || 1; lcPush(c.t, dx / d * 0.35, 0.05, dz / d * 0.35) } lcFx(p, c.t, 'minecraft:slowness', 2, 0); if (p.isInWater()) mul *= 1.3 }
+    if (m == 2) { if (c.t.persistentData.getLong('tb_frozen') > LC.tick) { mul *= 2; c.t.persistentData.putLong('tb_frozen', 0) } else tbFrost(p, c.t, 1) }
+    if (m == 3 && s.hits % 4 == 0) { let t0 = c.t; p.server.scheduleInTicks(2, () => lcCall(() => { let seen = {}; seen[lcId(t0)] = 1; let ch = [t0]
+      lcEnemies(p, t0.x, t0.y + 1, t0.z, 5).filter(e => e != t0).slice(0, 2).forEach(e => { lcHit0(p, e, 4 * pw, 'minecraft:lightning_bolt'); ch.push(e) })
+      lcShow(p, { f: 'tbhit', n: 3, small: 1, ts: ch.map(lcId), p: lcV(t0, 1), v: [0, 1, 0], d: 14 }); lcSnd(p, 'minecraft:entity.lightning_bolt.impact', 0.8, 1.6) }, [])) }
+    if (c.t.persistentData.getLong('tb_maw') > LC.tick && String(c.t.persistentData.getString('tb_maw_o')) == String(p.uuid)) mul *= 1.6
+    if (m == 4) { mul *= 1.2; if (!lcBig(c.t)) lcAway(p, c.t, 0.6, 0.2); p.heal(c.e.damage * mul * 0.08) }
+    if (s.frenzy > LC.tick) { p.heal(c.e.damage * mul * 0.2); let t0 = c.t, dm = c.e.damage * mul * 0.5; p.server.scheduleInTicks(1, () => lcCall(() => lcEnemies(p, t0.x, t0.y + 1, t0.z, 2.5).filter(e => e != t0).forEach(e => lcHit0(p, e, dm, 'minecraft:player_attack')), []))
+      lcShow(p, { f: 'tbclaw', t: lcId(c.t), d: 8 }) }
+    if (m == 5) lcFx(p, c.t, 'minecraft:wither', 3, 0)
+    c.e.setDamage(c.e.damage * mul * (0.85 + 0.15 * pw)) },
+  // Рёв трофея: главный приём надетой маски. Голод 100 — бесплатно и на 50% сильнее.
+  a1: (p, s) => { let m = tbMask(p, s); if (m < 0) return lcMsg(p, '§7Сначала добудь трофей: элита (от 50 здоровья) или босс'); let full = s.r >= 100
+    if (!full && !lcCd(p, 'roar', lcHas(p, 1) ? 90 : 120)) return
+    let pw = tbPower(p)[m] * (lcHas(p, 'k') ? 1.25 : 1) * (full ? 1.5 : 1); if (full) { s.r = 0; lcMsg(p, `${TB_C[m]}Маска говорит!`) }
+    lcShow(p, { f: 'mask', k: 'mask' + lcShort(p), d: 60, n: m, roar: 1 }); tbRoar(p, s, m, pw) },
+  // Сменить маску: следующая открытая. Первый удар в течение 3 с — ×1.5.
+  a2: (p, s) => { let o = tbOpen(p); if (o.length < 2) return lcMsg(p, o.length ? '§7Маска всего одна — добудь ещё трофей' : '§7Трофеев нет'); if (!lcCd(p, 'mswap', 20)) return
+    let i = o.indexOf(tbMask(p, s)); s.mask = o[(i + 1) % o.length]; s.swap = LC.tick + 60; s.mode = s.mode + 1
+    tbShowMask(p, s); lcShow(p, { f: 'mask', k: 'mask' + lcShort(p), d: 60, n: s.mask, swap: 1 }); lcSnd(p, 'minecraft:item.armor.equip_leather', 1, 0.7); lcMsg(p, `${TB_C[s.mask]}Маска: ${TB_N[s.mask]}`) },
+  // Жертва «Отдать голову»: маска молчит игровые сутки (смерть не снимает); 10 с за спиной призрак бьёт её приёмом ×3.
+  a3: (p, s) => { let m = tbMask(p, s); if (m < 0) return lcMsg(p, '§7Отдавать нечего'); if (!lcCd(p, 'ghost', 6000)) return
+    let pw = tbPower(p)[m], sil = tbSilent(p); sil[m] = tbNow(p.server) + 24000; p.persistentData.putString('tb_silent', JSON.stringify(sil))
+    let u = lcShort(p); lcShow(p, { f: 'tbghost', k: 'ghost' + u, n: m, d: 210 }); lcSnd(p, 'minecraft:entity.wither.spawn', 0.8, 1.3)
+    lcMsg(p, `${TB_C[m]}Ты отдал голову «${TB_N[m]}». §7Она замолчит на игровые сутки — но сейчас бьёт в полную силу`)
+    for (let k = 1; k <= 5; k++) p.server.scheduleInTicks(k * 40, () => lcCall(() => { if (!p.isAlive()) return; let L = p.lookAngle, yaw = Math.atan2(L.z(), L.x())
+      let from = { x: p.x - Math.cos(yaw) * 0.9, y: p.y + 3.0, z: p.z - Math.sin(yaw) * 0.9 }; tbStrike(p, m, pw * 3, from, L) }, []))
+    p.server.scheduleInTicks(211, () => lcCall(() => tbShowMask(p, s), [])) },
+  // Пантеон: от 60 голода. Головы всех открытых естеств встают за спиной, бьют по очереди, в конце — залп всех разом.
+  a4: (p, s) => { let o = tbOpen(p); if (!o.length) return lcMsg(p, '§7Пантеон пуст'); if (s.r < 60) return lcMsg(p, '§7Маске нужно 60 голода'); if (!lcCd(p, 'panth', 1800)) return
+    s.r -= 60; let pw = tbPower(p), n = o.length; lcShow(p, { f: 'tbpanth', k: 'panth' + lcShort(p), ns: o, d: 30 + n * 10 + 40 }); lcSnd(p, 'minecraft:block.end_portal.spawn', 0.8, 1.4)
+    let slot = (i, L) => { let yaw = Math.atan2(L.z(), L.x()) + Math.PI + (i - (n - 1) / 2) * 0.55; return { x: p.x + Math.cos(yaw) * 2.0, y: p.y + 3.0 + Math.abs(i - (n - 1) / 2) * -0.25, z: p.z + Math.sin(yaw) * 2.0 } }
+    o.forEach((m, i) => p.server.scheduleInTicks(30 + i * 10, () => lcCall(() => { if (p.isAlive()) tbStrike(p, m, pw[m], slot(i, p.lookAngle), p.lookAngle) }, [])))
+    p.server.scheduleInTicks(30 + n * 10 + 12, () => lcCall(() => { if (!p.isAlive()) return; lcEnemies(p, p.x, p.y + 1, p.z, 9).forEach(e => lcHit0(p, e, 3 * n, 'minecraft:magic'))
+      lcShow(p, { f: 'tbwave', p: lcV(p, 0.2), d: 14 }); lcSnd(p, 'minecraft:entity.generic.explode', 1, 0.7) }, [])) },
+  hurt: (c) => { let p = c.p, s = c.s
+    if (s.blink > LC.tick) return c.e.setDamage(0)
+    if (s.shellT > LC.tick && s.shell > 0) { let a = Math.min(s.shell, c.e.damage); s.shell -= a; c.e.setDamage(c.e.damage - a); if (c.t && !LC.inner) tbFrost(p, c.t, 2)
+      lcSnd(p, 'minecraft:block.glass.hit', 1, 0.7); if (s.shell <= 0) tbShellBurst(p, s) } },
+  a5: lcSpell('cataclysm_spellbooks:incineration', 'sp5', 3, 40, 300),
+  a6: lcSpell('cataclysm_spellbooks:abyssal_blast', 'sp6', 3, 60, 500),
+  tick: (p, s, t) => {
+    if (s.shellT && s.shellT <= LC.tick) tbShellBurst(p, s)
+    if (s.shellT > LC.tick && t % 10 == 0) lcEnemies(p, p.x, p.y + 1, p.z, 3).forEach(e => tbFrost(p, e, 1))
+    if (s.packT > LC.tick && t % 30 == 0) { let fs = lcEnemies(p, p.x, p.y + 1, p.z, 12).sort((a, b) => Math.hypot(a.x - p.x, a.z - p.z) - Math.hypot(b.x - p.x, b.z - p.z))
+      for (let i = 0; i < s.pack && fs.length; i++) { let e = fs[i % fs.length], k = i; lcShow(p, { f: 'tbbolt', o: lcId(p), t: lcId(e), i: k, c: s.pack, d: 10 })
+        p.server.scheduleInTicks(8, () => lcCall(() => { if (e.isAlive()) { lcHit0(p, e, 4 * s.packPw, 'minecraft:magic'); lcFx(p, e, 'minecraft:wither', 3, 0) } }, [])) }
+      if (fs.length) lcSnd(p, 'minecraft:entity.wither.shoot', 0.5, 1.8) }
+    if (s.packT && s.packT <= LC.tick) { s.pack = 0; s.packT = 0 }
+    if (t % 20) return; if (!lcInCombat(p)) s.r = Math.max(0, s.r - 4); if (t % 40 == 0) tbShowMask(p, s) } })
 
 // ── 16. Атомщик ──
 lcSub('reactor_tank', { cls: 'atom', res: 'Перегрев',
@@ -1400,7 +1542,6 @@ const LC_VFX = {
   'blessed:a1': p => lcAllies(p, 10, true).forEach(a => lcPillar(p, 'minecraft:yellow_stained_glass', a.x, a.y, a.z, 0.9, 6, 6, 20)),
   'warlord:a1': p => lcVillagers(p, 32).slice(0, 12).forEach(v => lcCrown(p, v, 'minecraft:iron_sword', 200, 0.6)),
   // 15 Охотник
-  'trophy_bearer:a2': (p, s) => { let tr = String(p.persistentData.getString('lc_trophies')).split('|').filter(x => x); if (tr.length) lcSpinUp(p, 'minecraft:wither_skeleton_skull', p.x, p.y + 2.4, p.z, 0.8, 24, 1) },
   // 16 Атомщик — свои купола/лучи уже есть
   // 17 Кузнец
   'rune_smith:a1': (p, s) => lcSpinUp(p, ['minecraft:fire_charge', 'minecraft:blue_ice', 'minecraft:lightning_rod', 'minecraft:ender_eye'][s.mode % 4], p.x, p.y + 2.3, p.z, 0.9, 30, 2),
@@ -1420,7 +1561,7 @@ function lcUse(p, s, key, fn) {   // вызвать умение и, если о
 // ═══════════════════════════════ СТОЙКА УМЕНИЙ (мод «Пульт», клавиша J) ═══════════════════════════
 // В стойке хотбар заменяется полоской умений; цифра N → «/lclass cast N». Сервер шлёт состав полоски,
 // перезарядки и строку ресурса: sendData('latun_abil') → client_scripts/abilities.js → AbilityBar.update.
-const LC_ABN = {"steam_golem": ["Сброс пара", "Умение II"], "piston_fist": ["Поршневой рывок", "Отбой", "Левая рука", "Пресс", "Небесный кулак", "Землетрясение"], "clockmaker": ["Поставить циферблат", "Перевести стрелки"], "thunder_tech": ["Воткнуть громоотвод", "Умение II"], "turreteer": ["Поставить турель", "Умение II"], "aether_knight": ["Умение I", "Умение II"], "boarder": ["Крюк-кошка", "Притянуть врага"], "storm_pilot": ["Сменить погоду", "Заклинание погоды"], "boatswain": ["Свисток: команда", "Подлатать экипаж"], "demolisher": ["Бросить бомбу / подрыв", "Подорвать раньше"], "sniper": ["Задержать дыхание", "Умение II"], "bastion": ["Умение I", "Умение II"], "void_blade": ["Дёрнуть нитку", "Шов", "Шагнуть за край", "Распороть", "Ходок разлома", "Теневой разрез"], "seal_warden": ["Печать", "Купол", "Размен", "Великая печать", "Контрзаклинание", "Оплот пустоты"], "distorted": ["Отражение", "Обмен", "Чужое тело", "Парад двойников", "Луч пустоты", "Чёрная дыра"], "scyther": ["Умение I", "Умение II"], "dark_shepherd": ["Отдать душу", "Умение II"], "void_witch": ["Сварить заклинание", "Умение II"], "possessed": ["Одержимость", "Умение II"], "legion": ["Призвать духа", "Умение II"], "exorcist": ["Святой круг", "Умение II"], "vampire_duelist": ["Вызвать на дуэль", "Умение II"], "blood_priest": ["Кровная нить", "Переливание"], "necromancer": ["Проклясть", "Умение II"], "grenadier": ["Бросить бомбу", "Умение II"], "mutagen": ["Мутировать", "Умение II"], "apothecary": ["Лечебное облако", "Умение II"], "battle_coder": ["Цикл: запуск/стоп", "Умение II"], "firewall": ["Поставить стену", "Сменить правило"], "hacker": ["Взлом", "Умение II"], "grove_warden": ["Умение I", "Умение II"], "nature_healer": ["Посадить цветок", "Сменить цветок"], "nature_storm": ["Умение I", "Умение II"], "dragon_rider": ["Огненное дыхание", "Умение II"], "pack_leader": ["Вой", "Сменить команду"], "werebeast": ["Обернуться", "Умение II"], "pathfinder": ["Показать следы", "Умение II"], "sky_knight": ["Прыжок ввысь", "Умение II"], "shade": ["Тень и невидимость", "Поменяться с тенью"], "guard_captain": ["Вызов на себя", "Умение II"], "blessed": ["Молитва", "Умение II"], "warlord": ["Набат", "Умение II"], "slayer": ["Умение I", "Умение II"], "trapper": ["Поставить капкан", "Умение II"], "trophy_bearer": ["Приём маски", "Сменить маску"], "reactor_tank": ["Сбросить перегрев", "Умение II"], "irradiator": ["Луч облучения", "Умение II"], "plasma": ["Разряд", "Умение II"], "fire_smith": ["Огненная заточка", "Умение II"], "armorer": ["Починить броню", "Умение II"], "rune_smith": ["Вписать руну", "Умение II"], "gambler": ["Ещё карту", "Вскрыться", "Однорукий бандит", "Рулетка", "Ва-банк"], "spice_master": ["Заклинание", "Сменить основу"], "knife_master": ["Бросить нож", "Сменить нож"]}
+const LC_ABN = {"steam_golem": ["Сброс пара", "Умение II"], "piston_fist": ["Поршневой рывок", "Отбой", "Левая рука", "Пресс", "Небесный кулак", "Землетрясение"], "clockmaker": ["Поставить циферблат", "Перевести стрелки"], "thunder_tech": ["Воткнуть громоотвод", "Умение II"], "turreteer": ["Поставить турель", "Умение II"], "aether_knight": ["Умение I", "Умение II"], "boarder": ["Крюк-кошка", "Притянуть врага"], "storm_pilot": ["Сменить погоду", "Заклинание погоды"], "boatswain": ["Свисток: команда", "Подлатать экипаж"], "demolisher": ["Бросить бомбу / подрыв", "Подорвать раньше"], "sniper": ["Задержать дыхание", "Умение II"], "bastion": ["Умение I", "Умение II"], "void_blade": ["Дёрнуть нитку", "Шов", "Шагнуть за край", "Распороть", "Ходок разлома", "Теневой разрез"], "seal_warden": ["Печать", "Купол", "Размен", "Великая печать", "Контрзаклинание", "Оплот пустоты"], "distorted": ["Отражение", "Обмен", "Чужое тело", "Парад двойников", "Луч пустоты", "Чёрная дыра"], "scyther": ["Умение I", "Умение II"], "dark_shepherd": ["Отдать душу", "Умение II"], "void_witch": ["Сварить заклинание", "Умение II"], "possessed": ["Одержимость", "Умение II"], "legion": ["Призвать духа", "Умение II"], "exorcist": ["Святой круг", "Умение II"], "vampire_duelist": ["Вызвать на дуэль", "Умение II"], "blood_priest": ["Кровная нить", "Переливание"], "necromancer": ["Проклясть", "Умение II"], "grenadier": ["Бросить бомбу", "Умение II"], "mutagen": ["Мутировать", "Умение II"], "apothecary": ["Лечебное облако", "Умение II"], "battle_coder": ["Цикл: запуск/стоп", "Умение II"], "firewall": ["Поставить стену", "Сменить правило"], "hacker": ["Взлом", "Умение II"], "grove_warden": ["Умение I", "Умение II"], "nature_healer": ["Посадить цветок", "Сменить цветок"], "nature_storm": ["Умение I", "Умение II"], "dragon_rider": ["Огненное дыхание", "Умение II"], "pack_leader": ["Вой", "Сменить команду"], "werebeast": ["Обернуться", "Умение II"], "pathfinder": ["Показать следы", "Умение II"], "sky_knight": ["Прыжок ввысь", "Умение II"], "shade": ["Тень и невидимость", "Поменяться с тенью"], "guard_captain": ["Вызов на себя", "Умение II"], "blessed": ["Молитва", "Умение II"], "warlord": ["Набат", "Умение II"], "slayer": ["Умение I", "Умение II"], "trapper": ["Поставить капкан", "Умение II"], "trophy_bearer": ["Рёв трофея", "Сменить маску", "Отдать голову", "Пантеон", "Испепеление", "Взрыв бездны"], "reactor_tank": ["Сбросить перегрев", "Умение II"], "irradiator": ["Луч облучения", "Умение II"], "plasma": ["Разряд", "Умение II"], "fire_smith": ["Огненная заточка", "Умение II"], "armorer": ["Починить броню", "Умение II"], "rune_smith": ["Вписать руну", "Умение II"], "gambler": ["Ещё карту", "Вскрыться", "Однорукий бандит", "Рулетка", "Ва-банк"], "spice_master": ["Заклинание", "Сменить основу"], "knife_master": ["Бросить нож", "Сменить нож"]}
 const LC_HEARTN = { brass: 'Завести пружину', gunner: 'Пометить цель', alchemist: 'Сменить начало', coder: 'Откат во времени', smith: 'Подлатать вещь', cook: 'Походная кухня' }
 function lcOpen(p, d, a) { let n = d.need ? d.need[a] : (a == 'a2' ? 1 : null); return n == null || lcHas(p, n) }
 function lcSlots(p) {
@@ -1852,3 +1993,18 @@ ServerEvents.commandRegistry(event => {
 ;['EnderEntity', 'EnderPearl', 'ChorusFruit'].forEach(k => NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityTeleportEvent$' + k, e => {
   try { let en = e.entity, z = lcZoneOf('great', en); if (!z) return; let o = lcOwner(en.server, z); if (!o || lcIsFriend(o, en)) return
     e.setCanceled(true); lcShow(o, { f: 'null', p: lcV(en, 1.2), d: 22 }) } catch (x) { } }))
+
+// Носитель трофеев: проверка и отладка. /lclass tb — что в сумке; tb all / tb clear / tb hunger — для операторов.
+ServerEvents.commandRegistry(event => {
+  const C = event.commands
+  event.register(C.literal('lclass').then(C.literal('tb')
+    .then(C.literal('all').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (!p) return 0
+      p.persistentData.putString('lc_trophies', '|cataclysm:ignis|cataclysm:the_leviathan|twilightforest:snow_queen|cataclysm:the_harbinger|cataclysm:netherite_monstrosity|minecraft:wither|'); p.persistentData.putString('tb_silent', '{}'); tbShowMask(p, lcS(p)); return 1 }))
+    .then(C.literal('clear').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (!p) return 0
+      ['lc_trophies', 'tb_fangs', 'tb_silent'].forEach(k => p.persistentData.putString(k, '')); tbShowMask(p, lcS(p)); return 1 }))
+    .then(C.literal('hunger').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (!p) return 0; lcS(p).r = 100; Object.keys(lcS(p).cd).forEach(k => delete lcS(p).cd[k]); return 1 }))
+    .then(C.literal('mask').then(C.argument('n', Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType').integer(0, 5)).requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (!p) return 0
+      lcS(p).mask = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType').getInteger(ctx, 'n'); tbShowMask(p, lcS(p)); return 1 })))
+    .executes(ctx => { let p = ctx.source.player; if (!p) return 0; let pw = tbPower(p), sil = tbSilent(p), now = tbNow(p.server)
+      p.tell(Text.of('§6Сумка трофеев:')); for (let i = 0; i < 6; i++) p.tell(Text.of(`  ${TB_C[i]}${TB_N[i]}§7: ${pw[i] > 0 ? (pw[i] < 1 ? 'клык' : 'сила ×' + pw[i].toFixed(2)) : (sil[i] || 0) > now ? 'молчит ещё ' + Math.ceil((sil[i] - now) / 1200) + ' мин' : '—'}`)); return 1 })))
+})
