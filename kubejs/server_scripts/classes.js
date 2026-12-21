@@ -298,7 +298,9 @@ lcHeart('gunner', { name: 'Метка',
 // Доза наоборот: порча разлома заряжает зашивателя (rift.js его не губит).
 lcHeart('seamer', { name: 'Доза', tick: (p, s, t) => { if (t % 20 == 0) { let d = p.persistentData.getInt('rift_dose'); s.z = d
       if (d >= 18) lcFx(p, p, 'minecraft:strength', 2, 1); else if (d >= 6) lcFx(p, p, 'minecraft:strength', 2, 0)
-      if (d == 0) lcFx(p, p, 'minecraft:weakness', 2, 0) } } })
+} },
+  // вдали от разломов — лишь чуть слабее обычного; после шва рана отнимает ещё немного
+  hit: (c) => { if (LC.inner) return; let k = c.p.persistentData.getInt('rift_dose') > 0 ? 1 : 0.95; if (seamOf(c.p.server, c.p).until > seamNow(c.p.server)) k -= 0.05; if (k < 1) c.e.setDamage(c.e.damage * k) } })
 // Жатва: души с убитых; удар по врагу ниже 15% здоровья добивает его за одну душу.
 lcHeart('reaper', { name: 'Души',
   kill: (p, s, v) => { s.z = lcClamp(s.z + 1, 0, 30); lcPart(p, 'minecraft:soul', v.x, v.y + 1, v.z, 0.3, 0.5, 0.3, 0.02, 8) },
@@ -1826,7 +1828,7 @@ ServerEvents.commandRegistry(event => {
 // ── «Шов руками» (Зашиватель, любой подкласс) ────────────────────────────────────────────────
 // Shift+ПКМ по сердцу разлома: игрок хватает края раны и сводит их (сцена и QTE рисует клиент, Ritual.java).
 // Не чаще одного разлома в час на человека, и КАЖДЫЙ удачный шов отрывает левую руку: она вернётся через тот же час.
-// Сверх того раны: слабость, вялость, усталость рук, меньше здоровья. Отрыв, кровь и культю рисует клиент (Gore.java).
+// Сверх того рана: −1 здоровья за уровень разлома и −5% урона, пока не затянется. Отрыв, кровь и культю рисует клиент (Gore.java).
 // Всё это держится по времени мира и переживает смерть: запись у сервера, а не у тела игрока.
 // Мастерство растёт медленно: закрытый разлом уровня L даёт L² опыта шва. Ранг L нужен для разлома L,
 // ранги 6–10 («звёзды») укорачивают раны. Руку не спасает ничто.
@@ -1936,11 +1938,8 @@ function seamWound(server, p, w, sev, dur) {
 function seamApply(server, p, w) {
   let now = seamNow(server), u = p.uuid
   if (w.until > now) {
-    let s = Math.ceil((w.until - now) / 20), L = w.sev
-    lcCmd(server, `effect give ${u} minecraft:weakness ${s} ${L >= 3 ? 1 : 0} true`)
-    lcCmd(server, `effect give ${u} minecraft:slowness ${s} ${L >= 4 ? 1 : 0} true`)
-    if (L >= 2) lcCmd(server, `effect give ${u} minecraft:mining_fatigue ${s} ${L >= 4 ? 1 : 0} true`)
-    lcCmd(server, `attribute ${u} minecraft:generic.max_health modifier add latun:seam_wound ${-2 * L} add_value`)
+    let L = w.sev
+    lcCmd(server, `attribute ${u} minecraft:generic.max_health modifier add latun:seam_wound ${-L} add_value`)
   } else if (w.sev > 0) {
     w.sev = 0; seamSave(server)
     lcCmd(server, `attribute ${u} minecraft:generic.max_health modifier remove latun:seam_wound`)

@@ -132,6 +132,18 @@
 					type: "item"
 				}
 				{
+					auto: "invisible"
+					command: "/saga step saga/s1"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "3E14214F477A93A9"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -167,6 +179,18 @@
 					id: "6A4EFEC3267DD0AE"
 					type: "xp"
 					xp: 150
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/halves"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "16271BD214F18F21"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -749,6 +773,18 @@
 					xp: 150
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/wheel"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "5778D35C0FDC6999"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -961,6 +997,18 @@
 					id: "5FD6E47B1A5B770D"
 					type: "xp"
 					xp: 200
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/first_spell"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "4B3AB76761D970E9"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -1392,6 +1440,18 @@
 					id: "7E9E46B742D6C34B"
 					type: "xp"
 					xp: 250
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/graves"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "2BFEFA21ECD00414"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -1981,6 +2041,18 @@
 					xp: 250
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/spirits"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "1F154B45EE4E97AD"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -2310,6 +2382,18 @@
 					xp: 300
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/goggles"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "7008A13FF3C44088"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -2357,6 +2441,18 @@
 					id: "32116D98552A35F7"
 					type: "xp"
 					xp: 300
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/souls"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "5BCCA330F474109F"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -2626,6 +2722,18 @@
 						id: "minecraft:golden_apple"
 					}
 					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/saga step saga/seam1"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "6BCD9CB3E1ED104B"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"

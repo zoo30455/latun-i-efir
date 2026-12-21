@@ -137,6 +137,18 @@
 					type: "command"
 				}
 				{
+					auto: "invisible"
+					command: "/saga step saga/s2"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "7AC118A737254A63"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -172,6 +184,18 @@
 					id: "7FF5A0429542287A"
 					type: "xp"
 					xp: 200
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/chamber"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "297F97A23FCA48EB"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -2130,6 +2154,18 @@
 					type: "item"
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/wrought"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "7E4EF4B4B92B3DDC"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -2369,6 +2405,18 @@
 					id: "7EF8945D0368D2FE"
 					type: "xp"
 					xp: 300
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/workshop"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "1D53FB63985AF1AD"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -3011,6 +3059,18 @@
 					xp: 200
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/steel"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "521C55BE801D89AD"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -3307,6 +3367,18 @@
 					id: "4EF2E04A606D9FBC"
 					type: "xp"
 					xp: 400
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/deep"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "140F8AC60BD8E786"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -3855,6 +3927,18 @@
 					xp: 200
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/compass"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "7BD8E89F37EFB16B"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -3894,6 +3978,18 @@
 					id: "1C570CE3472F5438"
 					type: "xp"
 					xp: 300
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/twilight"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "68A8498019C1E0CF"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -4501,6 +4597,18 @@
 					type: "item"
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/naga"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "1AFBA22644B1FA58"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -4545,6 +4653,18 @@
 					xp: 700
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/lich"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "28EEE3352BD16F54"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -4587,6 +4707,18 @@
 					id: "6FCF7142E3E111DD"
 					type: "xp"
 					xp: 1200
+				}
+				{
+					auto: "invisible"
+					command: "/saga step saga/seam2"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "136CE66890187DE0"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -4669,6 +4801,18 @@
 					xp: 700
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/labyrinth"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "25083879A5A45B58"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -4706,6 +4850,18 @@
 					id: "521401E2CAC35C85"
 					type: "xp"
 					xp: 900
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/hydra"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "55CEA1EFC1B42382"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -4755,6 +4911,18 @@
 					type: "item"
 				}
 				{
+					auto: "invisible"
+					command: "/saga step story1/omen"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "341D8611352596DE"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
@@ -4791,6 +4959,18 @@
 					id: "58E7DE0F2FC45E55"
 					type: "xp"
 					xp: 250
+				}
+				{
+					auto: "invisible"
+					command: "/saga step story1/device"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "301F9A807AFC5BD5"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
 				}
 				{
 					auto: "enabled"

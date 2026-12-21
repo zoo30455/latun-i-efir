@@ -34,35 +34,35 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage0.snbt"
-hash = "7b7ec99f116ce22110304d4c0c6e6f05df665db663bfc218a8ddbd44d36ebf27"
+hash = "0f72e7480e5d5069c43d9870d8f20d6f9a024bc1fcc6287a7ede47922628c73d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage1.snbt"
-hash = "62ef49d7e1e5f3c1e0fdcec20fad210eb3ca2f38dfd7f4490f960a49d223a053"
+hash = "8824a3085aabbe94643f765e11bc66d9dde4a9e52fbfa4072c80b17e05ca9801"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage2.snbt"
-hash = "b1cfb5adc4d496a856bf5dcd5f1b52b7af19cfa3916209d3617c70e06274821f"
+hash = "17937a0c2539e20f6fdc825f7e84a780c4a2c2c857718f935a65decbb7e9426c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage3.snbt"
-hash = "4c48cd90ce56b55eeb4f30fea90eff32e4b59a3bc743506e48d17cfd6bb7ac0f"
+hash = "2ca3425f15c6800b43dcb47cfbad5c719873e28529c7f5499833b14c8b1656f6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage4.snbt"
-hash = "04a54dac6db26ceabd24a442c24f781ee2fe091f6767614a054ea64420631f99"
+hash = "fb8e949e64a9355733c843f362f95740a6b0013a7841d76b284f2af9445ac545"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage5.snbt"
-hash = "1a9e683fed19d553a66ae599ccabbec785e6d0421147d0aee8b56baffe082038"
+hash = "f4c8c4649efa593146b45c7e2a367fa964d2946ba81e4c132070d66283bb2aa6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage6.snbt"
-hash = "a8e04ae0b96b4ff9fc2ed8cee7c5976b1bd31e74781b6c240d33de1c5ded8527"
+hash = "b698ba2920cc60901d0b7958d5e0f256051f490cb56db08e269d9ef0833e1f57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage7.snbt"
-hash = "bda47433699ab8816383489944e786e18ecd53b30e93abc43cc49555719269c9"
+hash = "9f512c7009942ea3c8ad8219dcca4846264fde3f51bbbc237906233b26d4b329"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_food.snbt"
@@ -86,11 +86,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6989dd5b345cf9476cb94eb295c897ea564f048e73e5d3deab154b92fa7efcbf"
+hash = "b7fd15ba804500f4391fa51da043a225fed7ab2c9b77388d4c5bdfeecb8fa67d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "6989dd5b345cf9476cb94eb295c897ea564f048e73e5d3deab154b92fa7efcbf"
+hash = "b7fd15ba804500f4391fa51da043a225fed7ab2c9b77388d4c5bdfeecb8fa67d"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -102,7 +102,7 @@ hash = "8ab9ef01310c7b854c7de50c0d727029971499d7adbca400095537e63077ad4f"
 
 [[files]]
 file = "config/mca.json"
-hash = "9be7862144f27939beaf2a53898acd637426cb7c5a5b936d593bb31c53335954"
+hash = "879b22db32d427c1b883e49f5ca36e5fb20a09c00cd63bd9132e19a9be2aa876"
 
 [[files]]
 file = "config/pult/default_options.txt"
@@ -1469,6 +1469,14 @@ file = "kubejs/assets/latun/textures/gui/drevo/werebeast_k.png"
 hash = "7fbac53c680515ad323a3b998002604982bea0cf763ac3205e3d64d465d66ff0"
 
 [[files]]
+file = "kubejs/assets/mca/lang/en_us.json"
+hash = "71ae9949b8ef563f1765e7c224ec8f4ec51e34bc3b14efef58f37befc71313fe"
+
+[[files]]
+file = "kubejs/assets/mca/lang/ru_ru.json"
+hash = "71ae9949b8ef563f1765e7c224ec8f4ec51e34bc3b14efef58f37befc71313fe"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/aether_portal.png"
 hash = "7a5a0145ddc90656fbb66dd6c5649092eaf9bdba3038fe26f0cb0c0ecf1844e7"
 
@@ -1910,7 +1918,7 @@ hash = "b19a7b2485b6a070051ddeb478da73362664373123a2b33707c400e7219b74c2"
 
 [[files]]
 file = "kubejs/client_scripts/abilities.js"
-hash = "15bfe77072fc480c683119702d8b0d894a5cc3654f17a7c7fab353fa75c94d12"
+hash = "0466cf5c5cf889f6010bd490903ee04165ca2ae1361f508e82c33eea9dee4683"
 
 [[files]]
 file = "kubejs/client_scripts/svyazka_tips.js"
@@ -2025,6 +2033,10 @@ file = "kubejs/data/irons_skills/puffish_skills/config.json"
 hash = "d22877ce7d98afb09f22b34892e3e22e6cb444ee1c0f8e8d3d5d82293a39d28f"
 
 [[files]]
+file = "kubejs/data/kubejs/tags/worldgen/structure/plains_village.json"
+hash = "785fe0de082ad1305d37d40b2ebff0ddf8781c0fde6c00aeefd79d31bf683192"
+
+[[files]]
 file = "kubejs/data/kubejs/tags/worldgen/structure/spawn_village.json"
 hash = "aa6598f98cebe0db01ca97ab91137510e2e9bc2ff64ce4042835779d658c4fe3"
 
@@ -2058,7 +2070,7 @@ hash = "cbd416bc1222cabb4eb9319bfef338b87b9dab4cbfe5e11625ef950ff7c871fa"
 
 [[files]]
 file = "kubejs/data/latun/function/ivar_house.mcfunction"
-hash = "e87a60db2aa7008c4630b07b9a8a6e516a3147bf17223e0ef5f7464c7684c708"
+hash = "8e91982d2b782d9f38305c874215a89039cbf0f2b4ea1d1bb943fe5d45b7e7fd"
 
 [[files]]
 file = "kubejs/data/latun/loot_modifiers/svyazka_drakony.json"
@@ -2102,7 +2114,7 @@ hash = "a1f5d3125dc823922c1a612d6993873c3220f06f9d1768785405c8b05d4d24ae"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "e01388dc6d6a3dc4ed76a6d9909927eb319f6a32486795c140083b089d8e4f88"
+hash = "2ff3c7117edf335baa2fd907cc17f5b1f61f4ea6e135f9fde98235570509162d"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
@@ -2166,7 +2178,7 @@ hash = "e5b76a8bca634bbd321bf3ed9a79e3b239a2c0f08e4a891da3ad993979101ca3"
 
 [[files]]
 file = "kubejs/server_scripts/classes.js"
-hash = "3ab29b39e64130830a54593d3360b6d0999164150ba79ad034560e3dc71982c1"
+hash = "de2e72c811a021bb1717cb85ce76623d30341ff5575a803f402b297b765ed9ed"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -2197,8 +2209,12 @@ file = "kubejs/server_scripts/rift.js"
 hash = "8eb899493447093a394ddeff1440373713771582eae656672e5105ee5612b718"
 
 [[files]]
+file = "kubejs/server_scripts/saga.js"
+hash = "672d5f337e16a9b81e5688eaebe2aefc58185d86555617cef28f610dbc786f02"
+
+[[files]]
 file = "kubejs/server_scripts/spawn_village.js"
-hash = "fe92d95dc57db0b58149f8b46087aa0c731c4181f5f4c9f4d29df6d5f55c23ed"
+hash = "99476cef47c8a79fa8a3ed130b0b6579d572ecd928a817cd153a7e1052ff3d32"
 
 [[files]]
 file = "kubejs/server_scripts/svyazka.js"
@@ -3114,7 +3130,7 @@ metafile = true
 
 [[files]]
 file = "mods/pult-0.1.0.jar"
-hash = "562740bc57879fa85b9fffa10847c2868da22089214fb931c20eb7920a352d90"
+hash = "d99cb5c37d35bb1e29796ed155f22f08ea49059cd0a78c3b63d66ad216e84ec3"
 
 [[files]]
 file = "mods/questsvisual.pw.toml"

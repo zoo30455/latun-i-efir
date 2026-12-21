@@ -9,3 +9,8 @@ const LA_FX = Java.loadClass('net.technomagic.pult.client.fx.Fx')
 NetworkEvents.dataReceived('latun_fx', event => {
   try { LA_FX.spawn(String(event.data.getString('j'))) } catch (e) { console.error('[fx] ' + e) }
 })
+// Сюжет: реплики, цель и замки глав (server_scripts/saga.js) рисует мод «Пульт» (client/Story).
+const LA_STORY = Java.loadClass('net.technomagic.pult.client.Story')
+NetworkEvents.dataReceived('latun_story', event => {
+  try { LA_STORY.receive(String(event.data.getString('j'))) } catch (e) { console.error('[story] ' + e) }
+})

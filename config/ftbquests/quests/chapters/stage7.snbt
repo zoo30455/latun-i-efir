@@ -98,6 +98,18 @@
 					xp: 2000
 				}
 				{
+					auto: "invisible"
+					command: "/saga step saga/after"
+					elevate_perms: true
+					icon: {
+						id: "minecraft:writable_book"
+					}
+					id: "186A59B90A06D625"
+					silent: true
+					title: "Дальше по сюжету"
+					type: "command"
+				}
+				{
 					auto: "enabled"
 					command: "/puffish_skills experience add {p} latun:drevo 300"
 					elevate_perms: true
