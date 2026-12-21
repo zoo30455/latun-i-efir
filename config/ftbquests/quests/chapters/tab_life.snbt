@@ -35,12 +35,12 @@
 			y: 20.4d
 		}
 	]
-	order_index: 4
+	order_index: 8
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["7F96B4C378B115C7"]
+			dependencies: ["1EABF1D3332E42B9"]
 			icon: {
 				id: "mca:family_tree"
 			}
@@ -103,6 +103,9 @@
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
+			icon: {
+				id: "minecraft:poppy"
+			}
 			id: "7C9F2519A0582787"
 			rewards: [
 				{
@@ -131,6 +134,9 @@
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
+			icon: {
+				id: "mca:book_romance"
+			}
 			id: "1A2E438E939D5CB3"
 			optional: true
 			rewards: [
@@ -164,6 +170,9 @@
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
+			icon: {
+				id: "mca:rose_gold_ingot"
+			}
 			id: "5890EE4D9EDAD848"
 			rewards: [
 				{
@@ -200,6 +209,9 @@
 				5890EE4D9EDAD848: 0b
 			}
 			dependencies: ["7C9F2519A0582787", "5890EE4D9EDAD848"]
+			icon: {
+				id: "mca:wedding_ring"
+			}
 			id: "5C3DE18F8B98D33A"
 			rewards: [
 				{
@@ -232,6 +244,9 @@
 		}
 		{
 			dependencies: ["5C3DE18F8B98D33A"]
+			icon: {
+				id: "mca:family_tree"
+			}
 			id: "7BB7FE323184C00D"
 			rewards: [
 				{
@@ -272,6 +287,9 @@
 		}
 		{
 			dependencies: ["7C9F2519A0582787"]
+			icon: {
+				id: "mca:blueprint"
+			}
 			id: "5472D0A918C123FC"
 			rewards: [
 				{
@@ -312,6 +330,9 @@
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
+			icon: {
+				id: "mca:staff_of_life"
+			}
 			id: "2DBC5E4BA43BD5F5"
 			optional: true
 			rewards: [
@@ -345,6 +366,9 @@
 		}
 		{
 			dependencies: ["5472D0A918C123FC"]
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
 			id: "1727BBDC5D1410A1"
 			rewards: [
 				{
@@ -373,6 +397,9 @@
 		}
 		{
 			dependencies: ["1727BBDC5D1410A1"]
+			icon: {
+				id: "mcacapitals:red_royal_seal"
+			}
 			id: "3F00CF41C287AE8A"
 			rewards: [
 				{
@@ -413,6 +440,9 @@
 		}
 		{
 			dependencies: ["3F00CF41C287AE8A"]
+			icon: {
+				id: "mcacapitals:capital_chronicle"
+			}
 			id: "43CCD948BD484165"
 			rewards: [
 				{
@@ -461,6 +491,9 @@
 		}
 		{
 			dependencies: ["43CCD948BD484165"]
+			icon: {
+				id: "mcacapitals:betrothal_decree"
+			}
 			id: "15D780C400662830"
 			optional: true
 			rewards: [
@@ -494,6 +527,9 @@
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
+			icon: {
+				id: "mcabloodline:bloodline_book"
+			}
 			id: "1DB13A8C7463C5FA"
 			rewards: [
 				{
@@ -526,6 +562,9 @@
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
+			icon: {
+				id: "minecraft:beacon"
+			}
 			id: "7F947526F841F379"
 			rewards: [
 				{
@@ -554,6 +593,9 @@
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
 			id: "4820333CA4233843"
 			rewards: [
 				{
@@ -582,6 +624,9 @@
 		}
 		{
 			dependencies: ["4820333CA4233843", "2BE0AD5769C5F84E"]
+			icon: {
+				id: "mcabloodline:seal_of_redemption"
+			}
 			id: "27923B1048D591F0"
 			optional: true
 			rewards: [
@@ -615,6 +660,9 @@
 		}
 		{
 			dependencies: ["4820333CA4233843"]
+			icon: {
+				id: "minecraft:netherite_hoe"
+			}
 			id: "26A57220444A422F"
 			optional: true
 			rewards: [
@@ -648,6 +696,9 @@
 				7F947526F841F379: 0b
 			}
 			dependencies: ["7BB7FE323184C00D", "43CCD948BD484165", "7F947526F841F379"]
+			icon: {
+				id: "mca:family_tree"
+			}
 			id: "6B8AD86187A3F4A4"
 			rewards: [
 				{

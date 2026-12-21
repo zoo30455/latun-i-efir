@@ -1116,7 +1116,9 @@ const TB_N = ['Пламя', 'Бездна', 'Мороз', 'Гроза', 'Зве�
 const TB_RE = [/ignis|blaze|magma|fire_dragon|infernal|lava|ghast|strider|sun_spirit|furacas|demonic|ember|flame|scorch|ash/, /leviathan|scylla|kraken|serpent|drown|guardian|squid|fish|crab|coral|naga|hippocamp|abyss|siren|dolphin|turtle|clawdian/,
   /ice|frost|snow|yeti|wendigo|stray|polar|frozen|cold/, /harbinger|lightning|storm|valkyrie|slider|golem|construct|automaton|sculptor|umvuthi|watcher|drone|prowler|thunder/,
   null, /wither|warden|lich|zombie|skelet|phantom|wraith|ghoul|draugr|maledictus|stalker|spirit|soul|vex|bone|revenant|undead|death|reaper|husk|silence|abomination|chaos|ender_dragon|enderman|ender_guardian|void|shade|banshee|pumpkinhead|krampus/]
-function tbNature(ty) { ty = String(ty); for (let i = 0; i < 6; i++) if (TB_RE[i] && TB_RE[i].test(ty)) return i; return 4 }
+// По имени моба без мода: «iceandfire:» иначе ловилось как «ice» → все мобы Ice and Fire были Морозом.
+const TB_FIX = { ender_guardian: 5 }
+function tbNature(ty) { ty = String(ty); ty = ty.substring(ty.indexOf(':') + 1); if (TB_FIX[ty] != null) return TB_FIX[ty]; for (let i = 0; i < 6; i++) if (TB_RE[i] && TB_RE[i].test(ty)) return i; return 4 }
 const TB_BEATS = [[2, 4], [0], [1, 4], [1], [5], [4]], TB_FEAR = [[0, 1], [1, 3], [0, 2], [3], [0], [5]]
 function tbNow(server) { return Number(server.overworld().getLevelData().getGameTime()) }
 function tbList(p, key) { return String(p.persistentData.getString(key)).split('|').filter(x => x) }
@@ -1128,7 +1130,9 @@ function tbPower(p) { let pw = [0, 0, 0, 0, 0, 0], big = [0, 0, 0, 0, 0, 0], sil
   return pw }
 function tbOpen(p) { let pw = tbPower(p), o = []; for (let i = 0; i < 6; i++) if (pw[i] > 0) o.push(i); return o }
 function tbMask(p, s) { let o = tbOpen(p); if (!o.length) return -1; if (o.indexOf(s.mask) < 0) s.mask = o[0]; return s.mask }
-function tbShowMask(p, s) { let m = tbMask(p, s); if (m < 0) return lcShow(p, { f: 'stop', k: 'mask' + lcShort(p), d: 0 }); lcShow(p, { f: 'mask', k: 'mask' + lcShort(p), d: 60, n: m, g: Math.round(s.r) }) }
+// Когда маска на лице: tb_mv 0 — в бою, в стойке и сразу после смены (по умолчанию); 1 — всегда; 2 — никогда (только на миг приёма).
+function tbMaskVis(p, s) { let mv = Number(p.persistentData.getInt('tb_mv')); return mv == 1 || (mv == 0 && (s.stance || lcInCombat(p) || (s.swap || 0) > LC.tick - 40)) }
+function tbShowMask(p, s) { let m = tbMask(p, s); if (m < 0 || !tbMaskVis(p, s)) { if (s.maskOn !== false) lcShow(p, { f: 'stop', k: 'mask' + lcShort(p), d: 0 }); s.maskOn = false; return } s.maskOn = true; lcShow(p, { f: 'mask', k: 'mask' + lcShort(p), d: 60, n: m, g: Math.round(s.r) }) }
 function tbMul(p, s, t) { let m = s.mask, en = tbNature(t.type); return TB_BEATS[m].indexOf(en) >= 0 ? 1.35 : TB_FEAR[m].indexOf(en) >= 0 ? 0.75 : 1 }
 // главный приём естества: из Рёва, из призрака (×3) и из Пантеона; from — откуда бьёт (голова за спиной или сам игрок)
 function tbStrike(p, n, pow, from, dir) {
@@ -1660,7 +1664,7 @@ ItemEvents.rightClicked(event => {   // клятвы, запрещающие е�
   let block = lcCall(d.use, [p, lcS(p), event.item]); if (block) event.cancel()
 })
 
-ItemEvents.foodEaten(event => { let p = event.player, h = LC.hearts[lcCls(p)]; if (h && h.eat) lcCall(h.eat, [p, lcS(p), event.item]) })
+ItemEvents.foodEaten(event => { let p = event.player; if (!p) return; let h = LC.hearts[lcCls(p)]; if (h && h.eat) lcCall(h.eat, [p, lcS(p), event.item]) })
 
 try {
   ISSEvents.spellPreCast(event => {
@@ -1821,15 +1825,16 @@ ServerEvents.commandRegistry(event => {
 
 // ── «Шов руками» (Зашиватель, любой подкласс) ────────────────────────────────────────────────
 // Shift+ПКМ по сердцу разлома: игрок хватает края раны и сводит их (сцена и QTE рисует клиент, Ritual.java).
-// Цена огромная: раны (слабость, вялость, усталость рук, меньше здоровья) и на сильных разломах — потерянная левая рука.
+// Не чаще одного разлома в час на человека, и КАЖДЫЙ удачный шов отрывает левую руку: она вернётся через тот же час.
+// Сверх того раны: слабость, вялость, усталость рук, меньше здоровья. Отрыв, кровь и культю рисует клиент (Gore.java).
 // Всё это держится по времени мира и переживает смерть: запись у сервера, а не у тела игрока.
 // Мастерство растёт медленно: закрытый разлом уровня L даёт L² опыта шва. Ранг L нужен для разлома L,
-// ранги 6–10 («звёзды») укорачивают раны и в конце концов спасают руку.
+// ранги 6–10 («звёзды») укорачивают раны. Руку не спасает ничто.
 const SEAM = {
   XP: [0, 5, 20, 50, 110, 200, 320, 480, 700, 1000],
   RANK: ['Ученик шва', 'Подмастерье шва', 'Шовник', 'Мастер шва', 'Великий шовник'],
   WOUND_MIN: [6, 10, 15, 22, 30],      // минут мира раны после удачного шва
-  ARM_MIN: [0, 20, 30, 45, 60],        // минут без руки
+  HOUR: 72000,                         // тиков мира: час между швами и час без руки
   rit: {}                              // идущие обряды {uuid: {...}}
 }
 function seamAll(server) { let pd = server.persistentData; if (!SEAM.db) { try { SEAM.db = JSON.parse(String(pd.getString('seam_w') || '{}')) } catch (e) { SEAM.db = {} } } return SEAM.db }
@@ -1847,6 +1852,7 @@ global.latun.seamHand = (server, p, rift, api) => {
   let w = seamOf(server, p), u = lcId(p), L = rift.lvl, rank = seamRank(w.xp), now = seamNow(server)
   if (SEAM.rit[u]) return true
   if (w.arm > now) { lcMsg(p, `§5Одной рукой рану не свести.§7 Рука вернётся через ${seamMin(w.arm - now)} мин.`); return true }
+  if ((w.next || 0) > now) { lcMsg(p, `§5Больше одной раны в час не вынести.§7 Следующий шов — через ${seamMin(w.next - now)} мин.`); return true }
   if (rank < L) {
     p.tell(Text.of(`§5Разлом ${RF_R(L)} тебе не по силам.§7 Ты — ${seamRankName(w.xp)}: держишь края разломов до ${RF_R(rank)}. Опыт шва ${w.xp} из ${SEAM.XP[L - 1]} — закрывай разломы послабее.`))
     return true
@@ -1859,7 +1865,7 @@ global.latun.seamHand = (server, p, rift, api) => {
   // встать лицом к ране на расстоянии вытянутых рук
   let cx = rift.x + 0.5, cz = rift.z + 0.5, dx = p.x - cx, dz = p.z - cz, d = Math.hypot(dx, dz) || 1
   let px = cx + dx / d * 0.55, pz = cz + dz / d * 0.55
-  lcCmd(server, `execute in ${p.level.dimension} run tp ${p.uuid} ${px.toFixed(2)} ${rift.y} ${pz.toFixed(2)} facing ${cx} ${rift.y + 1.4} ${cz}`)
+  lcCmd(server, `execute in ${p.level.dimension} run tp ${p.uuid} ${px.toFixed(2)} ${rift.y} ${pz.toFixed(2)} facing ${cx} ${rift.y - 0.1} ${cz}`)   // tp целится от ступней: выше — и после сцены игрок смотрит в небо
   lcFx(p, p, 'minecraft:resistance', 70, 4); lcFx(p, p, 'minecraft:slowness', 70, 9)
   api.hide(true)
   let r = { rift: rift, api: api, L: L, need: need, miss: miss, t0: LC.tick, p: [cx, rift.y + 1.45, cz] }
@@ -1878,7 +1884,7 @@ function seamEnd(p, hits, misses) {
   let ok = hits >= r.need && misses <= r.miss && LC.tick - r.t0 >= 30 + r.need * 8   // быстрее нельзя: сцена длиннее
   let w = seamOf(server, p), m = seamMastery(w.xp), L = r.L, now = seamNow(server)
   lcShow(p, { f: 'stop', k: 'rit_' + u })
-  lcShow(p, { f: 'snap', k: 'snap_' + u, p: r.p, d: 90, ok: ok ? 1 : 0, need: r.need, w: 1.9 + 0.25 * L, h: 2.9 + 0.25 * L, sh: ok ? 2.2 : 1.4 })
+  lcShow(p, { f: 'snap', k: 'snap_' + u, p: r.p, d: 90, ok: ok ? 1 : 0, arm: ok ? 1 : 0, need: r.need, w: 1.9 + 0.25 * L, h: 2.9 + 0.25 * L, sh: ok ? 2.2 : 1.4 })
   lcCmd(server, `effect clear ${p.uuid} minecraft:slowness`)
   // отброс от раны
   let dx = p.x - r.p[0], dz = p.z - r.p[2], d = Math.hypot(dx, dz) || 1
@@ -1893,31 +1899,29 @@ function seamEnd(p, hits, misses) {
     let before = seamRank(w.xp); w.xp += gain
     let dur = Math.round(SEAM.WOUND_MIN[L - 1] * (1 - 0.15 * m) * 1200)
     seamWound(server, p, w, L, dur)
-    let armLost = L >= 2 + m
-    if (armLost) {
-      w.arm = Math.max(w.arm, now + Math.round(SEAM.ARM_MIN[L - 1] * (1 - 0.12 * m) * 1200))
-      server.scheduleInTicks(22, () => {
-        seamArmShow(server, u, true)
-        lcAt(p, `particle minecraft:dust{color:[0.55,0.05,0.12],scale:1.6} ~ ~1.3 ~ 0.3 0.3 0.3 0 40 force`)
-        lcSnd(p, 'minecraft:entity.player.hurt_sweet_berry_bush', 1.2, 0.5)
-        lcSnd(p, 'minecraft:block.chain.break', 1, 0.6)
-      })
-    }
+    w.next = now + SEAM.HOUR; w.arm = now + SEAM.HOUR
+    server.scheduleInTicks(7, () => {   // рана захлопнулась на руке: клиент в этот же миг рисует отрыв (Gore.TEAR)
+      seamArmShow(server, u, true); seamApply(server, p, w)
+      lcCmd(server, `execute at ${p.uuid} run playsound minecraft:entity.player.hurt_sweet_berry_bush player @a[distance=..32] ~ ~1 ~ 1.6 0.5`)
+      lcCmd(server, `execute at ${p.uuid} run playsound minecraft:entity.turtle.egg_break player @a[distance=..32] ~ ~1 ~ 2 0.5`)
+      lcCmd(server, `execute at ${p.uuid} run playsound minecraft:block.honey_block.break player @a[distance=..32] ~ ~1 ~ 2 0.5`)
+      lcCmd(server, `execute at ${p.uuid} run playsound minecraft:entity.ravager.hurt player @a[distance=..32] ~ ~1 ~ 0.5 1.6`)
+    })
     seamSave(server)
     server.scheduleInTicks(74, () => {
       p.tell(Text.of(`§d§lШов лёг.§r§7 Разлом ${RF_R(L)} закрыт твоими руками. Опыт шва +${gain} (${w.xp}).`))
-      p.tell(Text.of(`§5Цена:§7 рана на ${seamMin(dur)} мин.` + (armLost ? ` §cЛевая рука ушла в разлом§7 — вернётся через ${seamMin(w.arm - seamNow(server))} мин.` : m > 0 ? ' §bРука уцелела — мастерство.' : '') + ' Смерть этого не снимет.'))
+      p.tell(Text.of(`§5Цена:§7 рана на ${seamMin(dur)} мин.` + ` §4§lРазлом оторвал тебе левую руку.§r§7 Отрастёт через ${seamMin(w.arm - seamNow(server))} мин., тогда же сможешь зашить следующий.` + ' Смерть этого не снимет.'))
       let after = seamRank(w.xp)
-      if (after > before) p.tell(Text.of(`§6✦ Новый ранг: ${seamRankName(w.xp)}.§7 ` + (after <= 5 ? `Теперь по силам разломы до ${RF_R(after)}.` : 'Раны от шва короче.' + (after == 10 ? ' Рука больше не уходит в разлом.' : ''))))
+      if (after > before) p.tell(Text.of(`§6✦ Новый ранг: ${seamRankName(w.xp)}.§7 ` + (after <= 5 ? `Теперь по силам разломы до ${RF_R(after)}.` : 'Раны от шва короче.')))
     })
   } else {
     r.api.hide(false)
-    w.xp += 1
+    let learn = (w.fail || 0) <= now; if (learn) { w.xp += 1; w.fail = now + SEAM.HOUR }
     let dur = Math.round(SEAM.WOUND_MIN[L - 1] * 0.5 * (1 - 0.15 * m) * 1200)
     seamWound(server, p, w, Math.max(1, L - 1), dur)
     seamSave(server)
     server.scheduleInTicks(8, () => { LC.inner = true; lcCmd(server, `damage ${p.uuid} ${4 * L} minecraft:magic`); LC.inner = false })
-    server.scheduleInTicks(70, () => p.tell(Text.of(`§5Края вырвались из рук.§7 Разлом ${RF_R(L)} открыт, а тебе досталась отдача и рана на ${seamMin(dur)} мин. Опыт шва +1: и неудача учит.`)))
+    server.scheduleInTicks(70, () => p.tell(Text.of(`§5Края вырвались из рук.§7 Разлом ${RF_R(L)} открыт, а тебе досталась отдача и рана на ${seamMin(dur)} мин.` + (learn ? ' Опыт шва +1: и неудача учит.' : ''))))
   }
 }
 
@@ -1981,10 +1985,10 @@ ServerEvents.commandRegistry(event => {
       let p = ctx.source.player; if (!p) return 0; seamOf(p.server, p).xp = IntArg.getInteger(ctx, 'n'); seamSave(p.server); return 1 })))
     .then(C.literal('try').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (p && global.latun.seamTry) global.latun.seamTry(p.server, p); return 1 }))
     .then(C.literal('heal').requires(s => s.hasPermission(2)).executes(ctx => {
-      let p = ctx.source.player; if (!p) return 0; delete lcS(p).cd['Шов руками']; let w = seamOf(p.server, p); w.until = 1; w.arm = w.arm > 0 ? 1 : 0; seamApply(p.server, p, w); return 1 }))
+      let p = ctx.source.player; if (!p) return 0; delete lcS(p).cd['Шов руками']; let w = seamOf(p.server, p); w.until = 1; w.next = 0; w.arm = w.arm > 0 ? 1 : 0; seamApply(p.server, p, w); return 1 }))
     .executes(ctx => {
       let p = ctx.source.player; if (!p) return 0; let w = seamOf(p.server, p), now = seamNow(p.server), r = seamRank(w.xp)
-      p.tell(Text.of(`§dШов руками:§7 ${seamRankName(w.xp)}, опыт ${w.xp}` + (r < 10 ? ` (следующий ранг — ${SEAM.XP[r]})` : '') + `. Разломы до ${RF_R(Math.min(5, r))}.` +
+      p.tell(Text.of(`§dШов руками:§7 ${seamRankName(w.xp)}, опыт ${w.xp}` + (r < 10 ? ` (следующий ранг — ${SEAM.XP[r]})` : '') + `. Разломы до ${RF_R(Math.min(5, r))}, не чаще одного в час.` + ((w.next || 0) > now ? ` Следующий шов через ${seamMin(w.next - now)} мин.` : '') +
         (w.until > now ? ` Рана ещё ${seamMin(w.until - now)} мин.` : '') + (w.arm > now ? ` Рука вернётся через ${seamMin(w.arm - now)} мин.` : '')))
       return 1 })))
 })
@@ -2005,6 +2009,8 @@ ServerEvents.commandRegistry(event => {
     .then(C.literal('hunger').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (!p) return 0; lcS(p).r = 100; Object.keys(lcS(p).cd).forEach(k => delete lcS(p).cd[k]); return 1 }))
     .then(C.literal('mask').then(C.argument('n', Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType').integer(0, 5)).requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (!p) return 0
       lcS(p).mask = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType').getInteger(ctx, 'n'); tbShowMask(p, lcS(p)); return 1 })))
+    .then(C.literal('mask_view').executes(ctx => { let p = ctx.source.player; if (!p) return 0; let mv = (Number(p.persistentData.getInt('tb_mv')) + 1) % 3
+      p.persistentData.putInt('tb_mv', mv); p.tell(Text.of('§6Маска на лице: §f' + ['в бою и в стойке', 'всегда', 'только на миг приёма'][mv])); tbShowMask(p, lcS(p)); return 1 }))
     .executes(ctx => { let p = ctx.source.player; if (!p) return 0; let pw = tbPower(p), sil = tbSilent(p), now = tbNow(p.server)
       p.tell(Text.of('§6Сумка трофеев:')); for (let i = 0; i < 6; i++) p.tell(Text.of(`  ${TB_C[i]}${TB_N[i]}§7: ${pw[i] > 0 ? (pw[i] < 1 ? 'клык' : 'сила ×' + pw[i].toFixed(2)) : (sil[i] || 0) > now ? 'молчит ещё ' + Math.ceil((sil[i] - now) / 1200) + ' мин' : '—'}`)); return 1 })))
 })

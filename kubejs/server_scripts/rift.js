@@ -15,6 +15,7 @@
 // Оператор: /rift list | open [уровень] | close | closeall
 
 let RF = {
+  QUIET: 36000,               // первые 30 минут ИГРЫ (кто-то в мире, не в творческом) разломов нет совсем
   SPAWN_EVERY: 1200,          // попытка открыть новый разлом (2 мин)
   GROW_EVERY: 400,           // рост на 1 блок радиуса (20 с, то есть 3 блока в минуту)
   MOB_EVERY: 60,
@@ -87,6 +88,9 @@ function rfLevelNow(server) {
   let raw = String(server.persistentData.getString('bn_slain') || '')
   let slain = raw ? raw.split(',').length : 0, lvl = 1
   RF.SLAIN_STEPS.forEach((s, i) => { if (slain >= s) lvl = i + 1 })
+  // этап истории (квесты ставят /rift stage N): разломы не отстают от игроков, даже если боссов не бьют
+  let st = server.persistentData.getInt('tm_stage')
+  if (st > 1) lvl = Math.max(lvl, Math.min(5, st))
   return lvl
 }
 
@@ -314,6 +318,7 @@ function rfOpen(server, x, z, lvl, announce) {
     level.getPlayers().forEach(p => {
       let dist = Math.round(Math.sqrt(rfSq(p.x - rift.x) + rfSq(p.z - rift.z)))
       if (dist > 400) return
+      server.runCommandSilent(`advancement grant ${p.username} only latun:rift/seen`)
       p.tell(Text.of(`§5§l✦ Земля стонет.§r§d Где-то на ${rfDir(p.x, p.z, rift.x, rift.z)}, ≈${dist} бл., открылся §5разлом ${RF.ROMAN[lvl - 1]}§d.`))
       p.tell(Text.of('§7  Пока он открыт — растёт и губит землю. Закрыть его можно Печатью разлома.'))
     })
@@ -330,9 +335,11 @@ function rfFindSpot(server, player) {
     let t = String(e.type)
     if (t.indexOf('villager') >= 0) villagers.push(e)
   })
+  let house = server.persistentData.getIntArray('tm_ivar_house')  // стартовый дом: рядом с ним разломы не рождаются
   for (let attempt = 0; attempt < 12; attempt++) {
     let a = Math.random() * Math.PI * 2, d = 48 + Math.random() * 48
     let x = Math.floor(player.x + Math.cos(a) * d), z = Math.floor(player.z + Math.sin(a) * d)
+    if (house.length == 3 && rfSq(house[0] + 4 - x) + rfSq(house[2] + 3 - z) < 96 * 96) continue
     if (!rfLoaded(level, x, z)) continue
     let y = rfSurface(level, x, z, false)
     if (y < level.getSeaLevel() - 2 || y > 200) continue
@@ -352,6 +359,8 @@ function rfTrySpawn(server) {
   let level = server.overworld()
   let players = level.getPlayers().filter(p => !p.isSpectator() && !p.isCreative())
   if (!players.length) return
+  let played = pd.getInt('rift_played')
+  if (played < RF.QUIET) { pd.putInt('rift_played', played + RF.SPAWN_EVERY); return }
   let lvl = rfLevelNow(server)
   let open = rfLoad(server).filter(r => !r.closing).length
   if (open >= RF.MAX_ACTIVE[lvl - 1]) return
@@ -389,6 +398,8 @@ function rfClose(server, rift, closer) {
       let n = rift.lvl * 2 + Math.floor(Math.random() * (rift.lvl + 1))
       p.give(Item.of('kubejs:rift_shard', n))
       p.giveExperiencePoints(150 * rift.lvl)
+      // сюжет: «закрыть разлом N» засчитывается и за любой разлом сильнее
+      for (let k = 1; k <= rift.lvl; k++) server.runCommandSilent(`advancement grant ${p.username} only latun:rift/closed_${k}`)
       p.tell(Text.of(`§b  Осколки разлома ×${n} и опыт.`))
     })
     server.tell(Text.of(`§b§l✦ ${closer.username} закрывает разлом ${RF.ROMAN[rift.lvl - 1]}.§r§b Мёртвая земля отступает.`))
@@ -436,6 +447,10 @@ function rfCoreClick(event) {
     return
   }
   let n = parseInt(id.substring('kubejs:rift_seal_'.length))
+  // Стража ядра: сначала волна тварей, печать ляжет только на пустое сердце
+  let guards = rfGuards(server, rift)
+  if (!rift.wave) { rift.wave = true; rfSave(server); rfWave(server, rift); player.tell(Text.of(`§5Разлом почуял печать.§7 Из трещин лезет стража — перебей её, тогда шов ляжет.`)); return }
+  if (guards > 0) { player.tell(Text.of(`§5Ядро держит стража:§7 ещё §d${guards}§7 тварей рядом. Печать соскальзывает.`)); return }
   let was = rift.st || 0
   rift.st = was + n * n
   if (rift.st < rfStitchNeed(rift)) {  // слабая печать: стежок лёг, но рана ещё открыта
@@ -450,6 +465,41 @@ function rfCoreClick(event) {
   if (!player.isCreative()) item.shrink(1)
   rfClose(server, rift, player)
 }
+
+function rfGuards(server, rift) {
+  let n = 0
+  server.overworld().getEntities().forEach(e => { if (e.tags.contains('rift_guard') && e.tags.contains('rift_' + rift.id) && e.isAlive() && rfSq(e.x - rift.x) + rfSq(e.z - rift.z) < 48 * 48) n++ })
+  return n
+}
+// Волна стражи: 3 + 2·уровень тварей разом вокруг ядра
+function rfWave(server, rift) {
+  let level = server.overworld(), lv = Math.min(5, rift.lvl), pool = RF.MOBS[lv - 1].concat(lv > 1 ? RF.MOBS[lv - 2] : [])
+  for (let i = 0; i < 3 + 2 * lv; i++) {
+    let a = Math.random() * Math.PI * 2, d = 4 + Math.random() * 6
+    let mx = rift.x + 0.5 + Math.cos(a) * d, mz = rift.z + 0.5 + Math.sin(a) * d, my = rfSurface(level, mx, mz, false)
+    rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {Tags:["rift_mob","rift_${rift.id}","rlv_${lv}","rift_guard"],PersistenceRequired:1b}`)
+    rfCmd(server, `particle minecraft:reverse_portal ${mx.toFixed(1)} ${my + 0.5} ${mz.toFixed(1)} 0.4 0.6 0.4 0.05 30`)
+  }
+  rfCmd(server, `playsound minecraft:entity.warden.emerge hostile @a[x=${rift.x},y=${rift.y},z=${rift.z},distance=..48] ${rift.x} ${rift.y} ${rift.z} 2 0.7`)
+}
+// Твари разлома крепче обычных: +35 % здоровья и +20 % урона за каждый уровень выше первого, стража ещё крепче
+const RF_ATTR = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+const RF_MOD = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+const RF_OP = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+const RF_RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+EntityEvents.spawned(event => {
+  let e = event.entity
+  if (!e.tags || !e.tags.contains('rift_mob') || e.tags.contains('rift_buffed')) return
+  let lv = 1; for (let i = 2; i <= 5; i++) if (e.tags.contains('rlv_' + i)) lv = i
+  let k = lv - 1 + (e.tags.contains('rift_guard') ? 1 : 0)
+  e.tags.add('rift_buffed')
+  if (k <= 0) return
+  try {
+    let add = (attr, amt) => { let inst = e.getAttribute(attr); if (inst) inst.addPermanentModifier(new RF_MOD(RF_RL.parse('kubejs:rift_power'), amt, RF_OP.ADD_MULTIPLIED_BASE)) }
+    add(RF_ATTR.MAX_HEALTH, 0.35 * k); add(RF_ATTR.ATTACK_DAMAGE, 0.2 * k); add(RF_ATTR.ARMOR, 0.5 * k)
+    e.setHealth(e.getMaxHealth())
+  } catch (x) { console.error('[rift] усиление твари: ' + x) }
+})
 
 // ── Стрелка разлома ──────────────────────────────────────────────────
 ItemEvents.rightClicked('kubejs:rift_compass', event => {
@@ -593,6 +643,7 @@ ServerEvents.tick(event => {
         if (dose >= 6) server.runCommandSilent(`effect give ${p.username} minecraft:slowness 7 ${dose >= 18 ? 1 : 0} true`)
         if (dose >= 12) server.runCommandSilent(`effect give ${p.username} minecraft:wither 6 ${dose >= 24 ? 1 : 0} true`)
         if (dose >= 6) server.runCommandSilent(`execute at ${p.username} run particle minecraft:reverse_portal ~ ~1 ~ 0.3 0.6 0.3 0.02 ${Math.min(12, dose)} normal ${p.username}`)  // душа уходит из тела
+        server.runCommandSilent(`advancement grant ${p.username} only latun:rift/seen`)
         server.runCommandSilent(`effect give ${p.username} minecraft:weakness 7 0 true`)
         if (rift.lvl >= 3) server.runCommandSilent(`effect give ${p.username} minecraft:hunger 7 0 true`)
         if (Math.random() < 0.25) server.runCommandSilent(`effect give ${p.username} minecraft:darkness 3 0 true`)
@@ -662,7 +713,7 @@ ServerEvents.tick(event => {
           mx = q.x + Math.cos(b) * e2; mz = q.z + Math.sin(b) * e2
         }
         let my = rfSurface(level, mx, mz, false)
-        rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {Tags:["rift_mob","${tag}"]${rift.lvl >= 3 ? ',active_effects:[{id:"minecraft:strength",amplifier:0b,duration:-1,show_particles:0b}]' : ''}}`)
+        rfCmd(server, `summon ${rfPick(pool)} ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} {Tags:["rift_mob","${tag}","rlv_${rift.lvl}"]${rift.lvl >= 3 ? ',active_effects:[{id:"minecraft:strength",amplifier:0b,duration:-1,show_particles:0b}]' : ''}}`)
         rfCmd(server, `particle minecraft:reverse_portal ${mx.toFixed(1)} ${my + 0.2} ${mz.toFixed(1)} 0.4 0.1 0.4 0.05 25`)
         rfCmd(server, `playsound minecraft:entity.enderman.teleport hostile @a[x=${Math.floor(mx)},y=${my},z=${Math.floor(mz)},distance=..24] ${mx.toFixed(1)} ${my} ${mz.toFixed(1)} 0.6 0.6`)
         mobCount[tag] = (mobCount[tag] || 0) + 1
@@ -733,8 +784,9 @@ ServerEvents.commandRegistry(event => {
   let list = ctx => {
     let src = ctx.source, server = src.server
     let open = rfLoad(server).filter(r => !r.closing)
-    src.sendSystemMessage(Text.of(`§5Разломы: §f${open.length}§7 открыто, уровень новых — §d${RF.ROMAN[rfLevelNow(server) - 1]}§7, закрыто всего: ${server.persistentData.getInt('rift_closed')}` +
-      (server.persistentData.getBoolean('rift_off') ? ' §c(появление выключено)' : '')))
+    src.sendSystemMessage(Text.of(`§5Разломы: §f${open.length}§7 открыто, уровень новых — §d${RF.ROMAN[rfLevelNow(server) - 1]}§7 (этап ${server.persistentData.getInt('tm_stage')}), закрыто всего: ${server.persistentData.getInt('rift_closed')}` +
+      (server.persistentData.getBoolean('rift_off') ? ' §c(появление выключено)' : '') +
+      (server.persistentData.getInt('rift_played') < RF.QUIET ? ` §a(тишина ещё ${Math.ceil((RF.QUIET - server.persistentData.getInt('rift_played')) / 1200)} мин игры)` : '')))
     open.forEach(r => src.sendSystemMessage(Text.of(`§7  #${r.id} ${RF.ROMAN[r.lvl - 1]} — ${r.x} ${r.y} ${r.z}, радиус ${r.r}/${r.max}`)))
     return 1
   }
@@ -762,6 +814,12 @@ ServerEvents.commandRegistry(event => {
       try { rfLoad(server).filter(r => !r.closing).forEach(r => { for (let k = 0; k < 30; k++) { r.r++; rfRing(level, r, r.r, rfRotColumn) } rfLevelUp(server, r) }) } catch (e) { console.error('rift grow: ' + e + ' ' + (e.stack || '')) }
       rfSave(server); return list(ctx)
     }))
+    // этап истории: ставят квесты (награда-команда), уровень новых разломов не ниже этапа; только растёт
+    .then(C.literal('stage').then(C.argument('n', IntArg.integer(0, 9)).executes(ctx => {
+      let pd = ctx.source.server.persistentData, n = IntArg.getInteger(ctx, 'n')
+      if (n > pd.getInt('tm_stage')) pd.putInt('tm_stage', n)
+      return list(ctx)
+    })))
     .then(C.literal('closeall').executes(ctx => {
       let server = ctx.source.server
       rfLoad(server).filter(r => !r.closing).forEach(r => rfClose(server, r, null))
@@ -772,19 +830,20 @@ ServerEvents.commandRegistry(event => {
 // ── рецепты: каждая Печать — сплав нескольких ветвей (см. СЮЖЕТ.md) ──
 ServerEvents.recipes(event => {
   const seal = (n, pattern, keys) => event.shaped(Item.of('kubejs:rift_seal_' + n, n == 1 ? 2 : 1), pattern, keys).id('kubejs:rift/seal_' + n)
-  // I: Create + первые заклинания + аметист
-  seal(1, ['ABA', 'CDC', 'ABA'], { A: 'create:andesite_alloy', B: 'irons_spellbooks:arcane_essence', C: 'minecraft:amethyst_shard', D: 'create:brass_ingot' })
-  // II: Mekanism + Ars Nouveau + Сумеречный лес
-  seal(2, ['ABA', 'CSC', 'ABA'], { A: 'mekanism:alloy_infused', B: 'ars_nouveau:source_gem', C: 'twilightforest:naga_scale', S: 'kubejs:rift_shard' })
-  // III: IE + Occultism + Malum + AE2 + рыцарский металл
-  seal(3, ['ABA', 'CSC', 'DED'], { A: 'immersiveengineering:ingot_steel', B: 'occultism:spirit_attuned_gem', C: 'malum:soul_stained_steel_ingot',
-                                   D: 'ae2:fluix_crystal', E: 'twilightforest:knightmetal_ingot', S: 'kubejs:rift_shard' })
-  // IV: Draconic (виверна) + Cataclysm + Aether
-  seal(4, ['ABA', 'CSC', 'ADA'], { A: 'aether:enchanted_gravitite', B: 'draconicevolution:wyvern_core', C: 'cataclysm:ignitium_ingot',
+  // Каждая Печать собирается из того, что даёт её этап сюжета (quests-src/stages.py) — и ни из чего позднее.
+  // I, этап «Трещина»: андезит + первые заклинания + аметист
+  seal(1, ['ABA', 'CDC', 'ABA'], { A: 'create:andesite_alloy', B: 'irons_spellbooks:arcane_essence', C: 'minecraft:amethyst_shard', D: 'create:iron_sheet' })
+  // II, «Сталь и сумерки»: Mekanism + Malum + Сумеречный лес
+  seal(2, ['ABA', 'CSC', 'ABA'], { A: 'mekanism:alloy_infused', B: 'malum:refined_soulstone', C: 'twilightforest:naga_scale', S: 'kubejs:rift_shard' })
+  // III, «Механизм и Дух»: IE + Occultism + Malum + точная механика Create
+  seal(3, ['ABA', 'CSC', 'ADA'], { A: 'immersiveengineering:ingot_steel', B: 'occultism:spirit_attuned_gem', C: 'malum:soul_stained_steel_ingot',
+                                   D: 'create:precision_mechanism', S: 'kubejs:rift_shard' })
+  // IV, «Сердце Стихии»: Ars Nouveau + Cataclysm (Игнис) + огненный слиток
+  seal(4, ['ABA', 'CSC', 'ADA'], { A: 'ars_nouveau:source_gem_block', B: 'mekanism:alloy_reinforced', C: 'cataclysm:ignitium_ingot',
                                    D: 'twilightforest:fiery_ingot', S: 'kubejs:rift_shard' })
-  // V: Draconic (хаос) + драконья сталь + высшая магия
-  seal(5, ['ABA', 'CSC', 'ADA'], { A: 'iceandfire:dragonsteel_fire_ingot', B: 'draconicevolution:chaotic_core', C: 'irons_spellbooks:legendary_ink',
+  // V, «Сердце Раскола»: виверна + драконья сталь + высшая магия. Хаос не нужен: он — для концовки
+  seal(5, ['ABA', 'CSC', 'ADA'], { A: 'iceandfire:dragonsteel_fire_ingot', B: 'draconicevolution:wyvern_core', C: 'irons_spellbooks:legendary_ink',
                                    D: 'minecraft:nether_star', S: 'kubejs:rift_shard' })
-  event.shaped('kubejs:rift_compass', [' A ', 'BCB', ' D '], { A: 'minecraft:amethyst_shard', B: 'create:brass_ingot', C: 'minecraft:compass',
+  event.shaped('kubejs:rift_compass', [' A ', 'BCB', ' D '], { A: 'minecraft:amethyst_shard', B: 'create:andesite_alloy', C: 'minecraft:compass',
                                                                 D: 'irons_spellbooks:arcane_essence' }).id('kubejs:rift/compass')
 })

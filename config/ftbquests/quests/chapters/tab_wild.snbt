@@ -1,0 +1,3941 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_wild"
+	icon: {
+		id: "alexsmobs:animal_dictionary"
+	}
+	id: "261D826FE109800D"
+	images: [
+		{
+			height: 0.7d
+			id: "17F8053E094E29A1"
+			image: "modpack:textures/quests/labels/wilds.png"
+			rotation: -90.0d
+			width: 4.044444444444444d
+			x: 1.0239407959537591e-15d
+			y: -16.72222222222222d
+		}
+		{
+			height: 0.5d
+			id: "55237877EFF3D955"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -15.097850497788427d
+			y: -52.0909353370564d
+		}
+		{
+			height: 0.5d
+			id: "4E0654DAAD28BD76"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 15.097850497788427d
+			y: 52.0909353370564d
+		}
+	]
+	order_index: 11
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1EABF1D3332E42B9"]
+			icon: {
+				id: "alexsmobs:animal_dictionary"
+			}
+			id: "40A2E882D3482C65"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 300"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "30BF245715A8D6B0"
+					silent: true
+					title: "+300 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "1B531FEB4DEAA32E"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40A2E882D3482C65"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "6ACA5ED8C48B1242"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "49711C3A4577C236"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "7A9BFFC90B31E547"
+					type: "checkmark"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6ACA5ED8C48B1242"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "765D8C67968EB422"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1022444E9A9789F1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6945A28505DC54A1"
+					type: "checkmark"
+				}
+			]
+			x: 3.0000000000000004d
+			y: -9.9d
+		}
+		{
+			dependencies: ["6ACA5ED8C48B1242"]
+			icon: {
+				id: "alexsmobs:animal_dictionary"
+			}
+			id: "13A654CA9272BC01"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7201EC9741ED4976"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "26594E45B314AC58"
+					item: {
+						count: 1
+						id: "alexsmobs:animal_dictionary"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["13A654CA9272BC01"]
+			icon: {
+				id: "alexsmobs:crocodile_scute"
+			}
+			id: "19ED9C6474B86541"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3A49281CCA2AFDD8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1BCAF85A3CC80D05"
+					item: {
+						count: 1
+						id: "alexsmobs:crocodile_scute"
+					}
+					type: "item"
+				}
+				{
+					id: "464EDF31A0AD7BDC"
+					item: {
+						count: 1
+						id: "alexsmobs:roadrunner_feather"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["13A654CA9272BC01", "337C21C2523D4AC3"]
+			icon: {
+				id: "amcdelight:moose_roast"
+			}
+			id: "40209DB5C589B740"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5F66DF56603CB1E7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1058BB439DC82AEE"
+					item: {
+						count: 1
+						id: "amcdelight:moose_roast"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -11.8d
+		}
+		{
+			dependencies: ["6ACA5ED8C48B1242"]
+			icon: {
+				id: "born_in_chaos_v1:monster_skin"
+			}
+			id: "63C3DDE3B91A0871"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C5088C81282A49E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "55D78067B4889503"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:monster_skin"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["63C3DDE3B91A0871"]
+			icon: {
+				id: "born_in_chaos_v1:dark_metal_ingot"
+			}
+			id: "7DA6993258AEF488"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "40A35835E874FA3E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "63F178518E952427"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["6ACA5ED8C48B1242"]
+			icon: {
+				id: "friendsandfoes:wildfire_crown"
+			}
+			id: "5C5AE3FEE4660765"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18148D9FA1C4ED5E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "618250DA76F802C8"
+					type: "checkmark"
+				}
+			]
+			x: -1.4999999999999993d
+			y: -9.9d
+		}
+		{
+			dependencies: ["5C5AE3FEE4660765"]
+			icon: {
+				id: "friendsandfoes:wildfire_crown"
+			}
+			id: "2D6A437577EBCF4D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "61A27C98461C05E5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14DCBE2B26007DF9"
+					item: {
+						count: 1
+						id: "friendsandfoes:wildfire_crown"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999993d
+			y: -11.8d
+		}
+		{
+			dep_line_visibility: {
+				13A654CA9272BC01: 0b
+				5C5AE3FEE4660765: 0b
+				765D8C67968EB422: 0b
+			}
+			dependencies: ["765D8C67968EB422", "13A654CA9272BC01", "7DA6993258AEF488", "5C5AE3FEE4660765"]
+			icon: {
+				id: "minecraft:leather_boots"
+			}
+			id: "358CC7D832CDD087"
+			rewards: [
+				{
+					id: "4B634CDBA7DA969D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "485E43C2B5228574"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7D58ADA04C042DAF"
+					type: "checkmark"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["358CC7D832CDD087"]
+			icon: {
+				id: "alexsmobs:spawn_egg_banana_slug"
+			}
+			id: "1F9A4C7FFD5975BB"
+			rewards: [
+				{
+					id: "65BE24CEA2215E17"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6344B9CA86F2B022"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "5C93BE0C61BF3682"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:banana_slug"
+					type: "observation"
+				}
+			]
+			x: -4.142253804929801d
+			y: -20.701486745266074d
+		}
+		{
+			dependencies: ["1F9A4C7FFD5975BB"]
+			icon: {
+				id: "alexsmobs:spawn_egg_bunfungus"
+			}
+			id: "2EFAF975AE4DF6C1"
+			rewards: [
+				{
+					id: "24A57FCA27317498"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6E43378BAA05A338"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "655573F095302F9E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:bunfungus"
+					type: "observation"
+				}
+			]
+			x: -5.779360051559919d
+			y: -21.233414809622126d
+		}
+		{
+			dependencies: ["2EFAF975AE4DF6C1"]
+			icon: {
+				id: "alexsmobs:spawn_egg_flutter"
+			}
+			id: "31B6D5E20CDD1534"
+			rewards: [
+				{
+					id: "532179D2B00DBA43"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6668A97E572D4198"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1963992BA10763CD"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:flutter"
+					type: "observation"
+				}
+			]
+			x: -6.7911473551721d
+			y: -22.62602056167621d
+		}
+		{
+			dependencies: ["31B6D5E20CDD1534"]
+			icon: {
+				id: "alexsmobs:spawn_egg_gelada_monkey"
+			}
+			id: "3939D1CABFD8719F"
+			rewards: [
+				{
+					id: "7F48930C58E7BE28"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1585B887E6610BDC"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6430FF8D51607127"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:gelada_monkey"
+					type: "observation"
+				}
+			]
+			x: -6.7911473551721d
+			y: -24.347375937072275d
+		}
+		{
+			dependencies: ["3939D1CABFD8719F"]
+			icon: {
+				id: "alexsmobs:spawn_egg_mungus"
+			}
+			id: "5DBF52F4BE65CCAB"
+			rewards: [
+				{
+					id: "79AA74CCB7529D0A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F808332BA60280E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7C7B13D9D79D9E3E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:mungus"
+					type: "observation"
+				}
+			]
+			x: -5.7793600515599195d
+			y: -25.73998168912636d
+		}
+		{
+			dependencies: ["5DBF52F4BE65CCAB"]
+			icon: {
+				id: "alexsmobs:spawn_egg_potoo"
+			}
+			id: "5C5EA06519542F71"
+			rewards: [
+				{
+					id: "72E29A528ACDB8FE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "22E517170772BD0F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D405CAA256B6301"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:potoo"
+					type: "observation"
+				}
+			]
+			x: -4.142253804929801d
+			y: -26.27190975348241d
+		}
+		{
+			dependencies: ["5C5EA06519542F71"]
+			icon: {
+				id: "alexsmobs:spawn_egg_rocky_roller"
+			}
+			id: "7ABAB06D8BA575DA"
+			rewards: [
+				{
+					id: "67FE955803D620B8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "34426BE10632852A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6AAADE6AE8EAE284"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:rocky_roller"
+					type: "observation"
+				}
+			]
+			x: -2.5051475582996825d
+			y: -25.73998168912636d
+		}
+		{
+			dependencies: ["7ABAB06D8BA575DA"]
+			icon: {
+				id: "alexsmobs:spawn_egg_skunk"
+			}
+			id: "147D4E50DBC34846"
+			rewards: [
+				{
+					id: "65C28310FB3FCD7E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14905CE2A96CB019"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3B04FD29DDD07944"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:skunk"
+					type: "observation"
+				}
+			]
+			x: -1.4933602546875009d
+			y: -24.347375937072275d
+		}
+		{
+			dependencies: ["147D4E50DBC34846"]
+			icon: {
+				id: "alexsmobs:spawn_egg_sugar_glider"
+			}
+			id: "1B14DE58E4F102C5"
+			rewards: [
+				{
+					id: "191EED91257ABCBF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "773A2B9B13946BD5"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "65F0E6EBFA0AFC24"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:sugar_glider"
+					type: "observation"
+				}
+			]
+			x: -1.4933602546875004d
+			y: -22.62602056167621d
+		}
+		{
+			dependencies: ["1B14DE58E4F102C5"]
+			icon: {
+				id: "alexsmobs:spawn_egg_tasmanian_devil"
+			}
+			id: "68258BA82E4AD42E"
+			rewards: [
+				{
+					id: "2658357A77E5F67A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7B6B734859A4E9A3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "352558C100360C8D"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:tasmanian_devil"
+					type: "observation"
+				}
+			]
+			x: -2.505147558299681d
+			y: -21.233414809622126d
+		}
+		{
+			dependencies: ["68258BA82E4AD42E"]
+			icon: {
+				id: "alexsmobs:spawn_egg_alligator_snapping_turtle"
+			}
+			id: "7F00E2E1F937C37A"
+			rewards: [
+				{
+					id: "2A007AAA7FF81808"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "41A2C30A92D4E83C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "46D3B2E95BFD8937"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:alligator_snapping_turtle"
+					type: "observation"
+				}
+			]
+			x: 1.7682449790451615d
+			y: -22.681975549345733d
+		}
+		{
+			dependencies: ["7F00E2E1F937C37A"]
+			icon: {
+				id: "alexsmobs:spawn_egg_anaconda"
+			}
+			id: "316BC9F9484D39C0"
+			rewards: [
+				{
+					id: "159D4A99B884E9CD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "153E4A3456C7B469"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "135FBD7B48194919"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:anaconda"
+					type: "observation"
+				}
+			]
+			x: 1.8063917551336401d
+			y: -24.396228355330837d
+		}
+		{
+			dependencies: ["316BC9F9484D39C0"]
+			icon: {
+				id: "alexsmobs:spawn_egg_caiman"
+			}
+			id: "5EC6099A2E63C8CA"
+			rewards: [
+				{
+					id: "508F7F078BA6DA93"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "39511DA10DC69B8C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "637419A862965991"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:caiman"
+					type: "observation"
+				}
+			]
+			x: 2.9375143445367313d
+			y: -25.684901916437685d
+		}
+		{
+			dependencies: ["5EC6099A2E63C8CA"]
+			icon: {
+				id: "alexsmobs:spawn_egg_catfish"
+			}
+			id: "464D39DFBB92F112"
+			rewards: [
+				{
+					id: "2AFB5AEFE8D08AFF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F7F799A48F39A03"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "27424A73BA26430F"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:catfish"
+					type: "observation"
+				}
+			]
+			x: 4.63234791664543d
+			y: -25.945011551413067d
+		}
+		{
+			dependencies: ["464D39DFBB92F112"]
+			icon: {
+				id: "alexsmobs:spawn_egg_crocodile"
+			}
+			id: "287910677903B0AA"
+			rewards: [
+				{
+					id: "22E47635779B47B8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EF2C1960FCC85A9"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3CE314B8890C2237"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:crocodile"
+					type: "observation"
+				}
+			]
+			x: 6.09786100709305d
+			y: -25.054849071255415d
+		}
+		{
+			dependencies: ["287910677903B0AA"]
+			icon: {
+				id: "alexsmobs:spawn_egg_mudskipper"
+			}
+			id: "5485E687BD0E0F97"
+			rewards: [
+				{
+					id: "168350F8B39FB31D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3C421920289077C4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2500F889842D7740"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:mudskipper"
+					type: "observation"
+				}
+			]
+			x: 6.648323753495391d
+			y: -23.430931393484478d
+		}
+		{
+			dependencies: ["5485E687BD0E0F97"]
+			icon: {
+				id: "alexsmobs:spawn_egg_platypus"
+			}
+			id: "74A5C60CE0E360B2"
+			rewards: [
+				{
+					id: "2A11EE8055254F86"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2410F459B909E965"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "23ED157B78DA9323"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:platypus"
+					type: "observation"
+				}
+			]
+			x: 6.026168519098821d
+			y: -21.83310764736393d
+		}
+		{
+			dependencies: ["74A5C60CE0E360B2"]
+			icon: {
+				id: "alexsmobs:spawn_egg_shoebill"
+			}
+			id: "2FF87715A0DC0E29"
+			rewards: [
+				{
+					id: "5DE360CFB2716C6B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1D72E1AD8A0EB171"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "68FC9B70D5A845D0"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:shoebill"
+					type: "observation"
+				}
+			]
+			x: 4.522508652562721d
+			y: -21.009017321536476d
+		}
+		{
+			dependencies: ["2FF87715A0DC0E29"]
+			icon: {
+				id: "alexsmobs:spawn_egg_terrapin"
+			}
+			id: "44FB5E2D5E4F8251"
+			rewards: [
+				{
+					id: "22C904FDF010FBCA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5A87C599DF95E25E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2000ADF6F81FC51C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:terrapin"
+					type: "observation"
+				}
+			]
+			x: 2.8409233167572903d
+			y: -21.344261438200565d
+		}
+		{
+			dependencies: ["44FB5E2D5E4F8251"]
+			icon: {
+				id: "alexsmobs:spawn_egg_anteater"
+			}
+			id: "599623B1B5C5B483"
+			rewards: [
+				{
+					id: "73BD10CA7E586B0C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "598B24D1BE85DE26"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "136CE78B3E8CD9C7"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:anteater"
+					type: "observation"
+				}
+			]
+			x: 7.382218619434974d
+			y: -30.042911292951644d
+		}
+		{
+			dependencies: ["599623B1B5C5B483"]
+			icon: {
+				id: "alexsmobs:spawn_egg_capuchin_monkey"
+			}
+			id: "1407AE39A24DE57B"
+			rewards: [
+				{
+					id: "15AF1B76D18F7601"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "69D474AC48545C02"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6E20A31B8850C128"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:capuchin_monkey"
+					type: "observation"
+				}
+			]
+			x: 6.3707045231025825d
+			y: -31.399069761547302d
+		}
+		{
+			dependencies: ["1407AE39A24DE57B"]
+			icon: {
+				id: "alexsmobs:spawn_egg_gorilla"
+			}
+			id: "6F1899793516A654"
+			rewards: [
+				{
+					id: "2F801ADEB099C17B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7FA38A6A70FCAD84"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3FD118E66F42D8E5"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:gorilla"
+					type: "observation"
+				}
+			]
+			x: 6.8003231855666995d
+			y: -33.035454301893914d
+		}
+		{
+			dependencies: ["6F1899793516A654"]
+			icon: {
+				id: "alexsmobs:spawn_egg_hummingbird"
+			}
+			id: "31A02465BC0D8EC8"
+			rewards: [
+				{
+					id: "1BFAEC63108F52A6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6120641B17A03CE5"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "188F5D53A698B14B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:hummingbird"
+					type: "observation"
+				}
+			]
+			x: 8.347562991368223d
+			y: -33.71983397894907d
+		}
+		{
+			dependencies: ["31A02465BC0D8EC8"]
+			icon: {
+				id: "alexsmobs:spawn_egg_komodo_dragon"
+			}
+			id: "37CD5CFBB3D841BB"
+			rewards: [
+				{
+					id: "53CDF8FE93275116"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "332692FE1BE899D9"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5515A33FB6E8914A"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:komodo_dragon"
+					type: "observation"
+				}
+			]
+			x: 9.847320808798383d
+			y: -32.936856937088976d
+		}
+		{
+			dependencies: ["37CD5CFBB3D841BB"]
+			icon: {
+				id: "alexsmobs:spawn_egg_tiger"
+			}
+			id: "609A58A01E76D491"
+			rewards: [
+				{
+					id: "78573E0754DF0471"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2E787AF0DF5E957C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1631C6CD9EBE98BB"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:tiger"
+					type: "observation"
+				}
+			]
+			x: 10.17024841184809d
+			y: -31.276120858655254d
+		}
+		{
+			dependencies: ["609A58A01E76D491"]
+			icon: {
+				id: "alexsmobs:spawn_egg_toucan"
+			}
+			id: "57C36E7F0884AE76"
+			rewards: [
+				{
+					id: "3EE0879566FC0C3C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5FE2F4A6D102E763"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2C88D171185FB029"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:toucan"
+					type: "observation"
+				}
+			]
+			x: 9.07317472889829d
+			y: -29.98819388355076d
+		}
+		{
+			dependencies: ["57C36E7F0884AE76"]
+			icon: {
+				id: "alexsmobs:animal_dictionary"
+			}
+			id: "1BBCC5F0431E1CE0"
+			rewards: [
+				{
+					id: "49D9C98C8F189D08"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5E6BCD46193D9400"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "7CC780C03C9B30D9"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:centipede_tail"
+					type: "observation"
+				}
+			]
+			x: 3.2795291865195555d
+			y: -31.12673024966112d
+		}
+		{
+			dependencies: ["1BBCC5F0431E1CE0"]
+			icon: {
+				id: "alexsmobs:spawn_egg_cockroach"
+			}
+			id: "18313E55B8569B06"
+			rewards: [
+				{
+					id: "74737C47561D174E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "252A13E472B9AAB3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1F5151DF08C2591B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:cockroach"
+					type: "observation"
+				}
+			]
+			x: 2.5179177831920874d
+			y: -29.573309015964625d
+		}
+		{
+			dependencies: ["18313E55B8569B06"]
+			icon: {
+				id: "alexsmobs:spawn_egg_elephant"
+			}
+			id: "45A2F792761D3103"
+			rewards: [
+				{
+					id: "4434FA3C0DD0FF58"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "52E99365D604A53B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "18DB1789114425B5"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:elephant"
+					type: "observation"
+				}
+			]
+			x: 1.0816323432503374d
+			y: -28.608812466469033d
+		}
+		{
+			dependencies: ["45A2F792761D3103"]
+			icon: {
+				id: "alexsmobs:spawn_egg_emu"
+			}
+			id: "1498D2792CBB0CC5"
+			rewards: [
+				{
+					id: "201D72B1601A0AAB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "58E5DBADE2559EB3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "318F10EA15947314"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:emu"
+					type: "observation"
+				}
+			]
+			x: -0.6444756095727232d
+			y: -28.49167667271429d
+		}
+		{
+			dependencies: ["1498D2792CBB0CC5"]
+			icon: {
+				id: "alexsmobs:spawn_egg_gazelle"
+			}
+			id: "5FD88967EFB9A01F"
+			rewards: [
+				{
+					id: "14F2BFB3A2932ED8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6603F95B5671265C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "223549356BD7A9C9"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:gazelle"
+					type: "observation"
+				}
+			]
+			x: -2.197896843269216d
+			y: -29.25328807604176d
+		}
+		{
+			dependencies: ["5FD88967EFB9A01F"]
+			icon: {
+				id: "alexsmobs:spawn_egg_guster"
+			}
+			id: "14FE357F7E4A7022"
+			rewards: [
+				{
+					id: "31345AA5B7D1C1D8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "59D65748B627BD12"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "184A70AF71746EE4"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:guster"
+					type: "observation"
+				}
+			]
+			x: -3.162393392764809d
+			y: -30.68957351598351d
+		}
+		{
+			dependencies: ["14FE357F7E4A7022"]
+			icon: {
+				id: "alexsmobs:spawn_egg_jerboa"
+			}
+			id: "3FFFEA5B900D306C"
+			rewards: [
+				{
+					id: "665BF7FFEEB96C79"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19D2CDE75A0CFE66"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "689FD564646AFD0F"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:jerboa"
+					type: "observation"
+				}
+			]
+			x: -3.279529186519552d
+			y: -32.41568146880657d
+		}
+		{
+			dependencies: ["3FFFEA5B900D306C"]
+			icon: {
+				id: "alexsmobs:spawn_egg_kangaroo"
+			}
+			id: "59DA1894D20B7F90"
+			rewards: [
+				{
+					id: "374598B0B25F7E8D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "544649E87F728BFC"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B66AE604D2AB4E6"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:kangaroo"
+					type: "observation"
+				}
+			]
+			x: -2.5179177831920847d
+			y: -33.969102702503065d
+		}
+		{
+			dependencies: ["59DA1894D20B7F90"]
+			icon: {
+				id: "alexsmobs:spawn_egg_maned_wolf"
+			}
+			id: "1D5E4FFB62DC9449"
+			rewards: [
+				{
+					id: "36A322623CA97F56"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "695E217E72669C86"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1DAD78FB0DF61387"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:maned_wolf"
+					type: "observation"
+				}
+			]
+			x: -1.0816323432503339d
+			y: -34.93359925199866d
+		}
+		{
+			dependencies: ["1D5E4FFB62DC9449"]
+			icon: {
+				id: "alexsmobs:spawn_egg_rain_frog"
+			}
+			id: "76C492784B6AD554"
+			rewards: [
+				{
+					id: "2442E6CC2247AE62"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "350DD0D774BCDB94"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14395AA3805D2646"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:rain_frog"
+					type: "observation"
+				}
+			]
+			x: 0.6444756095727275d
+			y: -35.0507350457534d
+		}
+		{
+			dependencies: ["76C492784B6AD554"]
+			icon: {
+				id: "alexsmobs:spawn_egg_rattlesnake"
+			}
+			id: "5908FEDD0C3EB4DB"
+			rewards: [
+				{
+					id: "5B72423940BBDFED"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "172F9BDEE205AF03"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4436E963FEF988D0"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:rattlesnake"
+					type: "observation"
+				}
+			]
+			x: 2.197896843269221d
+			y: -34.28912364242593d
+		}
+		{
+			dependencies: ["5908FEDD0C3EB4DB"]
+			icon: {
+				id: "alexsmobs:spawn_egg_rhinoceros"
+			}
+			id: "54589EBFD077F09B"
+			rewards: [
+				{
+					id: "34A7D92DA3B24886"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4F75EF2B8ADEA1B3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "68BB47D35D0BF1CE"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:rhinoceros"
+					type: "observation"
+				}
+			]
+			x: 3.162393392764812d
+			y: -32.85283820248418d
+		}
+		{
+			dependencies: ["54589EBFD077F09B"]
+			icon: {
+				id: "alexsmobs:spawn_egg_roadrunner"
+			}
+			id: "1CAB0FDB8A2D9860"
+			rewards: [
+				{
+					id: "324FE728BEF76DF5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7A5B099004E217B7"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "4A7ED56ED156214B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:roadrunner"
+					type: "observation"
+				}
+			]
+			x: -6.890716087461776d
+			y: -31.90290700612312d
+		}
+		{
+			dependencies: ["1CAB0FDB8A2D9860"]
+			icon: {
+				id: "alexsmobs:spawn_egg_tarantula_hawk"
+			}
+			id: "561D9FD9FBA35690"
+			rewards: [
+				{
+					id: "57992B16E3F7365C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7AFEF9067748012B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "793FD48F8C259E5A"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:tarantula_hawk"
+					type: "observation"
+				}
+			]
+			x: -8.867346832144857d
+			y: -30.498296419813304d
+		}
+		{
+			dependencies: ["561D9FD9FBA35690"]
+			icon: {
+				id: "alexsmobs:spawn_egg_triops"
+			}
+			id: "2627B24F2CF25F4C"
+			rewards: [
+				{
+					id: "3F88D92165292BC8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "589346884E63515B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "26F50B14DD8C7F45"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:triops"
+					type: "observation"
+				}
+			]
+			x: -9.095459909972172d
+			y: -32.91241415176511d
+		}
+		{
+			dependencies: ["2627B24F2CF25F4C"]
+			icon: {
+				id: "alexsmobs:spawn_egg_bald_eagle"
+			}
+			id: "63D44A62610E92ED"
+			rewards: [
+				{
+					id: "10FBF6A2BDB5A345"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "67D3BEEAF497F92E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "571368F92D652458"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:bald_eagle"
+					type: "observation"
+				}
+			]
+			x: -8.630101906877828d
+			y: -37.01153503144653d
+		}
+		{
+			dependencies: ["63D44A62610E92ED"]
+			icon: {
+				id: "alexsmobs:spawn_egg_bison"
+			}
+			id: "55DD116ECB3D4318"
+			rewards: [
+				{
+					id: "72753A21A16C1370"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1531B95EC2E75FD6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "18E576BB35453B15"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:bison"
+					type: "observation"
+				}
+			]
+			x: -10.221047152162626d
+			y: -37.6816299871024d
+		}
+		{
+			dependencies: ["55DD116ECB3D4318"]
+			icon: {
+				id: "alexsmobs:spawn_egg_blue_jay"
+			}
+			id: "2B37640965A78A1E"
+			rewards: [
+				{
+					id: "35F753E3E8115066"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6375D2DC51A9C4E5"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48EE99740CAC128E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:blue_jay"
+					type: "observation"
+				}
+			]
+			x: -11.197154775700772d
+			y: -39.105479673818124d
+		}
+		{
+			dependencies: ["2B37640965A78A1E"]
+			icon: {
+				id: "alexsmobs:spawn_egg_crow"
+			}
+			id: "2862E6953311E160"
+			rewards: [
+				{
+					id: "49ED7E308F608841"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4E4789E0B0C11EED"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4FC31C405C20AB18"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:crow"
+					type: "observation"
+				}
+			]
+			x: -11.248517503865802d
+			y: -40.8310218765026d
+		}
+		{
+			dependencies: ["2862E6953311E160"]
+			icon: {
+				id: "alexsmobs:spawn_egg_froststalker"
+			}
+			id: "1DA96FE5DCFD899A"
+			rewards: [
+				{
+					id: "16928735FEB5A6FC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6C5BBBE8112373D0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B1F9B7EADD17B24"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:froststalker"
+					type: "observation"
+				}
+			]
+			x: -10.35882803337701d
+			y: -42.3104091379021d
+		}
+		{
+			dependencies: ["1DA96FE5DCFD899A"]
+			icon: {
+				id: "alexsmobs:spawn_egg_grizzly_bear"
+			}
+			id: "193C0DE31F95552B"
+			rewards: [
+				{
+					id: "2AA8B876B6D0FDFD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C03B9F4D22F2430"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64841C7BFD33C7F1"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:grizzly_bear"
+					type: "observation"
+				}
+			]
+			x: -8.810556484869188d
+			y: -43.07394645537318d
+		}
+		{
+			dependencies: ["193C0DE31F95552B"]
+			icon: {
+				id: "alexsmobs:spawn_egg_moose"
+			}
+			id: "568E871498F86D07"
+			rewards: [
+				{
+					id: "6C971A5E136C922C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "30B1E16BD90EC1E9"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D53FF23B43B3CC8"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:moose"
+					type: "observation"
+				}
+			]
+			x: -7.09526813542956d
+			y: -42.87921612551566d
+		}
+		{
+			dependencies: ["568E871498F86D07"]
+			icon: {
+				id: "alexsmobs:spawn_egg_raccoon"
+			}
+			id: "52B88A868995E239"
+			rewards: [
+				{
+					id: "48463BD5EF1DD502"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2684904BDED59AB3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "439D23DB67C4CB30"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:raccoon"
+					type: "observation"
+				}
+			]
+			x: -5.757554916356874d
+			y: -41.78804365216054d
+		}
+		{
+			dependencies: ["52B88A868995E239"]
+			icon: {
+				id: "alexsmobs:spawn_egg_snow_leopard"
+			}
+			id: "29FD00281199F94E"
+			rewards: [
+				{
+					id: "63DA89DAC541D22B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "35363FDBBDEDEFD6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "601E65E5D10CF834"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:snow_leopard"
+					type: "observation"
+				}
+			]
+			x: -5.222131322876768d
+			y: -40.146868585741785d
+		}
+		{
+			dependencies: ["29FD00281199F94E"]
+			icon: {
+				id: "alexsmobs:spawn_egg_sunbird"
+			}
+			id: "743AE30A3659A12A"
+			rewards: [
+				{
+					id: "2E8923287EB860A9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "70CE7030CBE928DB"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7CFE2E6DBB8E50F1"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:sunbird"
+					type: "observation"
+				}
+			]
+			x: -5.6589905627968395d
+			y: -38.47675241385846d
+		}
+		{
+			dependencies: ["743AE30A3659A12A"]
+			icon: {
+				id: "alexsmobs:spawn_egg_tusklin"
+			}
+			id: "668CA287D5ECC0CA"
+			rewards: [
+				{
+					id: "19F5A2EE25DABA8A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4CCAA64E7DD905D3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48798D52336CF98E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:tusklin"
+					type: "observation"
+				}
+			]
+			x: -6.929432914142359d
+			y: -37.30794522060655d
+		}
+		{
+			dependencies: ["668CA287D5ECC0CA"]
+			icon: {
+				id: "alexsmobs:spawn_egg_blobfish"
+			}
+			id: "3E7B3DE19910C041"
+			rewards: [
+				{
+					id: "1091DCB36336A01B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4509645D2C67DE9A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "63AC523FCCE11EC4"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:blobfish"
+					type: "observation"
+				}
+			]
+			x: -3.1069022336537935d
+			y: -38.823715495440574d
+		}
+		{
+			dependencies: ["3E7B3DE19910C041"]
+			icon: {
+				id: "alexsmobs:spawn_egg_cachalot_whale"
+			}
+			id: "651ABB6E55BA8776"
+			rewards: [
+				{
+					id: "7D148BA0AF9518BD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1BAB75A369613DFD"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1DE0590F39661248"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:cachalot_whale"
+					type: "observation"
+				}
+			]
+			x: -3.3066552482452387d
+			y: -40.542223043326004d
+		}
+		{
+			dependencies: ["651ABB6E55BA8776"]
+			icon: {
+				id: "alexsmobs:spawn_egg_comb_jelly"
+			}
+			id: "7616933719369658"
+			rewards: [
+				{
+					id: "186B5333E6063762"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "26D5CC5BB592AEAB"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2553A9398C43AEF8"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:comb_jelly"
+					type: "observation"
+				}
+			]
+			x: -2.620392659421237d
+			y: -42.130370743685816d
+		}
+		{
+			dependencies: ["7616933719369658"]
+			icon: {
+				id: "alexsmobs:spawn_egg_flying_fish"
+			}
+			id: "2C3FB7B9266F27E1"
+			rewards: [
+				{
+					id: "3E1BBA549C621AA8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6B793E26448F3898"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6D861C97BC541D80"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:flying_fish"
+					type: "observation"
+				}
+			]
+			x: -1.231997973652875d
+			y: -43.162615702747246d
+		}
+		{
+			dependencies: ["2C3FB7B9266F27E1"]
+			icon: {
+				id: "alexsmobs:spawn_egg_frilled_shark"
+			}
+			id: "5031F2A07AAE9A95"
+			rewards: [
+				{
+					id: "514FCC261D5885AF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "72E0157EED266401"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1DB6F0824754370F"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:frilled_shark"
+					type: "observation"
+				}
+			]
+			x: 0.4865095742325579d
+			y: -43.36236871733869d
+		}
+		{
+			dependencies: ["5031F2A07AAE9A95"]
+			icon: {
+				id: "alexsmobs:spawn_egg_giant_squid"
+			}
+			id: "179BCBC333D11DB5"
+			rewards: [
+				{
+					id: "10566367F8AE27B3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1FE3783A0BEAE627"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "74D6BAFA375B62D0"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:giant_squid"
+					type: "observation"
+				}
+			]
+			x: 2.0746572745923686d
+			y: -42.67610612851469d
+		}
+		{
+			dependencies: ["179BCBC333D11DB5"]
+			icon: {
+				id: "alexsmobs:spawn_egg_hammerhead_shark"
+			}
+			id: "707DE1D5FD162E25"
+			rewards: [
+				{
+					id: "303FE3A793592080"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7D0E9B596CD7346E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "49679CAF457C0E7F"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:hammerhead_shark"
+					type: "observation"
+				}
+			]
+			x: 3.1069022336537984d
+			y: -41.28771144274633d
+		}
+		{
+			dependencies: ["707DE1D5FD162E25"]
+			icon: {
+				id: "alexsmobs:spawn_egg_lobster"
+			}
+			id: "6B40EE7A8644223A"
+			rewards: [
+				{
+					id: "44940122AE2CFD94"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65962EAF55561322"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1969AF0C0D12CB4D"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:lobster"
+					type: "observation"
+				}
+			]
+			x: 3.306655248245244d
+			y: -39.56920389486089d
+		}
+		{
+			dependencies: ["6B40EE7A8644223A"]
+			icon: {
+				id: "alexsmobs:spawn_egg_mantis_shrimp"
+			}
+			id: "194E466A550398F9"
+			rewards: [
+				{
+					id: "12E566F2219909E1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2D6953D9C01AC5D6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4A02493F3D8B5402"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:mantis_shrimp"
+					type: "observation"
+				}
+			]
+			x: 2.6203926594212428d
+			y: -37.98105619450108d
+		}
+		{
+			dependencies: ["194E466A550398F9"]
+			icon: {
+				id: "alexsmobs:spawn_egg_mimic_octopus"
+			}
+			id: "6B1D031DE60EEC25"
+			rewards: [
+				{
+					id: "5982FED43C17C163"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6C51F4437042CC24"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48684ED5A6F6323B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:mimic_octopus"
+					type: "observation"
+				}
+			]
+			x: 1.2319979736528803d
+			y: -36.94881123543965d
+		}
+		{
+			dependencies: ["6B1D031DE60EEC25"]
+			icon: {
+				id: "alexsmobs:spawn_egg_orca"
+			}
+			id: "6DAD4C4EBEAF816A"
+			rewards: [
+				{
+					id: "1EFD77644D01D9A8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "46D17AFA062F91DA"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4A25A15B3B7319EE"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:orca"
+					type: "observation"
+				}
+			]
+			x: -0.4865095742325556d
+			y: -36.749058220848205d
+		}
+		{
+			dependencies: ["6DAD4C4EBEAF816A"]
+			icon: {
+				id: "alexsmobs:spawn_egg_seagull"
+			}
+			id: "1B6A6994795BE64A"
+			rewards: [
+				{
+					id: "615326359E4E53D7"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "406AA5C13898EC1F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "12897963BEF67905"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:seagull"
+					type: "observation"
+				}
+			]
+			x: -2.074657274592363d
+			y: -37.435320809672206d
+		}
+		{
+			dependencies: ["1B6A6994795BE64A"]
+			icon: {
+				id: "alexsmobs:spawn_egg_seal"
+			}
+			id: "795E3A3175F707EB"
+			rewards: [
+				{
+					id: "19B5CE3DDEF8EBE6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "139AD73E3076270D"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "42BEB264D68B27BC"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:seal"
+					type: "observation"
+				}
+			]
+			x: 5.584342788539642d
+			y: -39.3726958556144d
+		}
+		{
+			dependencies: ["795E3A3175F707EB"]
+			icon: {
+				id: "alexsmobs:spawn_egg_skelewag"
+			}
+			id: "3D28200A1C32EFFC"
+			rewards: [
+				{
+					id: "522C92F7F6F364BF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "718BA6B1C9CDAED5"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5C4DD4C9934CE650"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:skelewag"
+					type: "observation"
+				}
+			]
+			x: 5.698560701539378d
+			y: -41.0902576730623d
+		}
+		{
+			dependencies: ["3D28200A1C32EFFC"]
+			icon: {
+				id: "alexsmobs:spawn_egg_bone_serpent"
+			}
+			id: "6E3ADFA2EC19AB60"
+			rewards: [
+				{
+					id: "651F6CB617FC7DCD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "23EEEE67C2B278BE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "13F805E1926D8E3D"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:bone_serpent"
+					type: "observation"
+				}
+			]
+			x: 6.800522440414734d
+			y: -42.412658767458296d
+		}
+		{
+			dependencies: ["6E3ADFA2EC19AB60"]
+			icon: {
+				id: "alexsmobs:spawn_egg_crimson_mosquito"
+			}
+			id: "19E79D45CFB5FD6E"
+			rewards: [
+				{
+					id: "6218DE9A5756B89F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "34DA287633DDADE0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B5B32A7E913C429"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:crimson_mosquito"
+					type: "observation"
+				}
+			]
+			x: 8.46931607521726d
+			y: -42.83478686750318d
+		}
+		{
+			dependencies: ["19E79D45CFB5FD6E"]
+			icon: {
+				id: "alexsmobs:spawn_egg_dropbear"
+			}
+			id: "22CB2BDA5100A45C"
+			rewards: [
+				{
+					id: "1754895922DCFE1C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F283F7619D42891"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "20C12FD64686422C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:dropbear"
+					type: "observation"
+				}
+			]
+			x: 10.067519157661868d
+			y: -42.19540338658623d
+		}
+		{
+			dependencies: ["22CB2BDA5100A45C"]
+			icon: {
+				id: "alexsmobs:spawn_egg_laviathan"
+			}
+			id: "5B6543E545F3D3D9"
+			rewards: [
+				{
+					id: "3F84832560682DE8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13E821CB2015C573"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B9CB5CAD4D84A7D"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:laviathan"
+					type: "observation"
+				}
+			]
+			x: 10.98467243117957d
+			y: -40.73873108257249d
+		}
+		{
+			dependencies: ["5B6543E545F3D3D9"]
+			icon: {
+				id: "alexsmobs:spawn_egg_soul_vulture"
+			}
+			id: "3899885EF2060FAE"
+			rewards: [
+				{
+					id: "5F0B6142A663D1D0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3FAB47D5380E9540"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "56A85E9B88919876"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:soul_vulture"
+					type: "observation"
+				}
+			]
+			x: 10.870454518179834d
+			y: -39.0211692651246d
+		}
+		{
+			dependencies: ["3899885EF2060FAE"]
+			icon: {
+				id: "alexsmobs:spawn_egg_straddler"
+			}
+			id: "169DD106F11B5F1D"
+			rewards: [
+				{
+					id: "1C89C50131C7E1A3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "60B69C0FA662A6DC"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "69BAC985598EC180"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:straddler"
+					type: "observation"
+				}
+			]
+			x: 9.768492779304477d
+			y: -37.6987681707286d
+		}
+		{
+			dependencies: ["169DD106F11B5F1D"]
+			icon: {
+				id: "alexsmobs:spawn_egg_stradpole"
+			}
+			id: "416172BA9EFC33D6"
+			rewards: [
+				{
+					id: "33B1C766F67613D4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19315DC5FA538D78"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "294C3B5A1F1213F8"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:stradpole"
+					type: "observation"
+				}
+			]
+			x: 8.099699144501953d
+			y: -37.27664007068371d
+		}
+		{
+			dependencies: ["416172BA9EFC33D6"]
+			icon: {
+				id: "alexsmobs:spawn_egg_warped_toad"
+			}
+			id: "35FB8919226D96A9"
+			rewards: [
+				{
+					id: "486EAFC84CFD2843"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "21117720E498A23A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6531B0EB3A5EEA8B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:warped_toad"
+					type: "observation"
+				}
+			]
+			x: 6.501496062057346d
+			y: -37.91602355160067d
+		}
+		{
+			dependencies: ["35FB8919226D96A9"]
+			icon: {
+				id: "alexsmobs:spawn_egg_cosmaw"
+			}
+			id: "5513159332400A4C"
+			rewards: [
+				{
+					id: "16205487CCA19222"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "62033D58276F81B9"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "432270BE1A42DA99"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:cosmaw"
+					type: "observation"
+				}
+			]
+			x: 11.600953434160223d
+			y: -46.8873940750496d
+		}
+		{
+			dependencies: ["5513159332400A4C"]
+			icon: {
+				id: "alexsmobs:spawn_egg_cosmic_cod"
+			}
+			id: "6A4C7FEF6AE02C2E"
+			rewards: [
+				{
+					id: "10EC1C7104D88E2E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7412EC359B2EA5D4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "76484A7B4724D2D1"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:cosmic_cod"
+					type: "observation"
+				}
+			]
+			x: 10.755672331790395d
+			y: -48.32897826687413d
+		}
+		{
+			dependencies: ["6A4C7FEF6AE02C2E"]
+			icon: {
+				id: "alexsmobs:spawn_egg_endergrade"
+			}
+			id: "69CED14B9F32C9EF"
+			rewards: [
+				{
+					id: "4B189A904678C886"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F39C598F47C1D4E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4FD5288E6EAFC55B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:endergrade"
+					type: "observation"
+				}
+			]
+			x: 11.581480312419583d
+			y: -49.78180527077758d
+		}
+		{
+			dependencies: ["69CED14B9F32C9EF"]
+			icon: {
+				id: "alexsmobs:spawn_egg_enderiophage"
+			}
+			id: "572A18545998D58B"
+			rewards: [
+				{
+					id: "59F24DA355728B80"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3429A0013252AFD5"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54096F37BEFC3BB2"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:enderiophage"
+					type: "observation"
+				}
+			]
+			x: 13.252569395418599d
+			y: -49.7930480828565d
+		}
+		{
+			dependencies: ["572A18545998D58B"]
+			icon: {
+				id: "alexsmobs:spawn_egg_mimicube"
+			}
+			id: "64758283CCEA21B9"
+			rewards: [
+				{
+					id: "38F952F5B522C5CE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16D11F4CDC6239EC"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "340C87B99D273DF2"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:mimicube"
+					type: "observation"
+				}
+			]
+			x: 14.097850497788427d
+			y: -48.35146389103197d
+		}
+		{
+			dependencies: ["64758283CCEA21B9"]
+			icon: {
+				id: "alexsmobs:spawn_egg_spectre"
+			}
+			id: "4F78FA2016B147FF"
+			rewards: [
+				{
+					id: "2EEFCAC88CE4D20E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "71740216C94604E6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "343C5E3A41D8FEE5"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:spectre"
+					type: "observation"
+				}
+			]
+			x: 13.272042517159239d
+			y: -46.89863688712852d
+		}
+		{
+			dependencies: ["4F78FA2016B147FF"]
+			icon: {
+				id: "alexsmobs:spawn_egg_devils_hole_pupfish"
+			}
+			id: "1739617F2DD4EA98"
+			rewards: [
+				{
+					id: "76FC49F0CF8A6BCC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "70FF1CD9473C135A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2BD99EEEF3A8C557"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:devils_hole_pupfish"
+					type: "observation"
+				}
+			]
+			x: 6.89338078712322d
+			y: -47.905820974828025d
+		}
+		{
+			dependencies: ["1739617F2DD4EA98"]
+			icon: {
+				id: "alexsmobs:spawn_egg_farseer"
+			}
+			id: "289A38F8144163D0"
+			rewards: [
+				{
+					id: "79DF41655742F398"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2E405A1A8C1134CD"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1206975E24448809"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:farseer"
+					type: "observation"
+				}
+			]
+			x: 6.112628312408736d
+			y: -46.37171214504047d
+		}
+		{
+			dependencies: ["289A38F8144163D0"]
+			icon: {
+				id: "alexsmobs:spawn_egg_fly"
+			}
+			id: "5D666CA7A5D3E2C4"
+			rewards: [
+				{
+					id: "2627D908BC6428E5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "507442AF088A831B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E9952DD0AA051EC"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:fly"
+					type: "observation"
+				}
+			]
+			x: 4.5792597464036335d
+			y: -45.5895068208497d
+		}
+		{
+			dependencies: ["5D666CA7A5D3E2C4"]
+			icon: {
+				id: "alexsmobs:spawn_egg_leafcutter_ant"
+			}
+			id: "1D5501128E8382E8"
+			rewards: [
+				{
+					id: "7C23A20DFA5A2BAE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "143E59B932FEFA97"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6AD335DBC8C14EDE"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:leafcutter_ant"
+					type: "observation"
+				}
+			]
+			x: 2.8789697640411767d
+			y: -45.857980849915464d
+		}
+		{
+			dependencies: ["1D5501128E8382E8"]
+			icon: {
+				id: "alexsmobs:spawn_egg_murmur"
+			}
+			id: "7B6AA025ECFDDD83"
+			rewards: [
+				{
+					id: "1778784FA89AF7AA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "271A21D87BFF895C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "16887F1784B93D10"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:murmur"
+					type: "observation"
+				}
+			]
+			x: 1.6612113478528627d
+			y: -47.07458627823126d
+		}
+		{
+			dependencies: ["7B6AA025ECFDDD83"]
+			icon: {
+				id: "alexsmobs:animal_dictionary"
+			}
+			id: "6C90FC6AC9768201"
+			rewards: [
+				{
+					id: "1FA4DDA4EFC13296"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "231E02399AE32559"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4911E43A906FEB86"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:sea_bear"
+					type: "observation"
+				}
+			]
+			x: 1.3911268227363887d
+			y: -48.774621183078075d
+		}
+		{
+			dependencies: ["6C90FC6AC9768201"]
+			icon: {
+				id: "alexsmobs:spawn_egg_skreecher"
+			}
+			id: "462AE79CE2A4B22E"
+			rewards: [
+				{
+					id: "2666A7A9FBA4D208"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1043C387C57DA4EC"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6B735C84A5A02711"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:skreecher"
+					type: "observation"
+				}
+			]
+			x: 2.1718792974508725d
+			y: -50.30873001286563d
+		}
+		{
+			dependencies: ["462AE79CE2A4B22E"]
+			icon: {
+				id: "alexsmobs:spawn_egg_underminer"
+			}
+			id: "77D20BDF081F60F1"
+			rewards: [
+				{
+					id: "24C9F12EBD88D27E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14E433C5813BED9A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6C2F73EC89A64DC9"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:underminer"
+					type: "observation"
+				}
+			]
+			x: 3.7052478634559747d
+			y: -51.0909353370564d
+		}
+		{
+			dependencies: ["77D20BDF081F60F1"]
+			icon: {
+				id: "alexsmobs:spawn_egg_void_worm"
+			}
+			id: "445558561D800D41"
+			rewards: [
+				{
+					id: "325526503763EF73"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4540E99BED736E91"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3BC42C93D596CE00"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:void_worm"
+					type: "observation"
+				}
+			]
+			x: 5.405537845818433d
+			y: -50.822461307990636d
+		}
+		{
+			dependencies: ["445558561D800D41"]
+			icon: {
+				id: "alexsmobs:spawn_egg_warped_mosco"
+			}
+			id: "7CA4DE7753689280"
+			rewards: [
+				{
+					id: "70404EB9DB4F533E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "253C670B61341179"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7E6C15A1AE199C1E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexsmobs:warped_mosco"
+					type: "observation"
+				}
+			]
+			x: 6.623296262006747d
+			y: -49.60585587967485d
+		}
+	]
+}

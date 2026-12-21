@@ -33,36 +33,52 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/chapter1.snbt"
-hash = "88f00901196281ec45aa0411b24f1b32bf7d97a614875aa16122cd7315bd1c23"
+file = "config/ftbquests/quests/chapters/stage0.snbt"
+hash = "7b7ec99f116ce22110304d4c0c6e6f05df665db663bfc218a8ddbd44d36ebf27"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/chapter2.snbt"
-hash = "1f48e21241982d21d37dcefc44b51ecbae02373acde2e48110702c9ea77cc97a"
+file = "config/ftbquests/quests/chapters/stage1.snbt"
+hash = "62ef49d7e1e5f3c1e0fdcec20fad210eb3ca2f38dfd7f4490f960a49d223a053"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/chapter3.snbt"
-hash = "2e773ab25ccf34f861b56f93251d1efb5a19a2c9e72aba1a9878bc65b29fe500"
+file = "config/ftbquests/quests/chapters/stage2.snbt"
+hash = "b1cfb5adc4d496a856bf5dcd5f1b52b7af19cfa3916209d3617c70e06274821f"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "95aaac5ce22f095efefb34aaefb6e04e9496029688eed997a9f1b74693c1a961"
+file = "config/ftbquests/quests/chapters/stage3.snbt"
+hash = "4c48cd90ce56b55eeb4f30fea90eff32e4b59a3bc743506e48d17cfd6bb7ac0f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/stage4.snbt"
+hash = "04a54dac6db26ceabd24a442c24f781ee2fe091f6767614a054ea64420631f99"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/stage5.snbt"
+hash = "1a9e683fed19d553a66ae599ccabbec785e6d0421147d0aee8b56baffe082038"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/stage6.snbt"
+hash = "a8e04ae0b96b4ff9fc2ed8cee7c5976b1bd31e74781b6c240d33de1c5ded8527"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/stage7.snbt"
+hash = "bda47433699ab8816383489944e786e18ecd53b30e93abc43cc49555719269c9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_food.snbt"
-hash = "bcf18f2b7bb5c1e2f0b5fc020c24eb724be90a0fd9e755dcfed0825d0b8abf5b"
+hash = "bcb90f84fb69618b75dec23f47c76210d7bd79e8d2cfb6d486e72eb8c0472105"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_home.snbt"
-hash = "492411e2de02735f8da6b24f15f89d1c795af9866ece0fd70eccc95320be21a7"
+hash = "7232baaf4b4450ddc4b637dd65fdcc0ac420f79a4f1b29d6a841e0905be7baf9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_life.snbt"
-hash = "80fc6913d9913e86337e27a1e67ff127bf93162d7fa051a995a07421fda4ad68"
+hash = "a242190be47ce58f8fb787f32a3d651a054fccd7622bbd03ef25b54faa435860"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/tab_side.snbt"
-hash = "bbed0d6d7b4c55baf35b450129260164d259ae533908682bc8c63f5f6834a3dc"
+file = "config/ftbquests/quests/chapters/tab_wild.snbt"
+hash = "e4380b10da9f17ab874f6750dcbe2519fae8fb241d22d782c3a37cf3192d6833"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -70,11 +86,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5339770c7a16079e485524d6ed1f7e1be6097eda9e96b18bed82920025380bbf"
+hash = "6989dd5b345cf9476cb94eb295c897ea564f048e73e5d3deab154b92fa7efcbf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "5339770c7a16079e485524d6ed1f7e1be6097eda9e96b18bed82920025380bbf"
+hash = "6989dd5b345cf9476cb94eb295c897ea564f048e73e5d3deab154b92fa7efcbf"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -1485,12 +1501,40 @@ file = "kubejs/assets/modpack/textures/quests/labels/ars_addons.png"
 hash = "f01e574c4dd07906895f9f3d2491b6076dc74a2db577d24d3c4e02fe0e8904c8"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/ars_addons_sable.png"
+hash = "4372863af76867ac10558e60232ccab6ffb4a6a99ab7d157598bc9d92030c6c1"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/ars_addons_start.png"
+hash = "a8efe74bc483be0ad983f42dfd6fa3e4b5784932d7c83b2c557d5099d44f934a"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/ars_nouveau.png"
 hash = "688af22eb0e63e33085790d1af3b5459707cded8b20bc592f8ed3ae60c8b5e5e"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/bosses.png"
 hash = "a5a274693bf72724c032cdd9de6e4f0d6bab2a2f1b55fd56b797635c8c023a6a"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bosses_cat_eyes.png"
+hash = "fe5b968cdb1e2b07884de0d8de00b5c690d6c77daf82b1e2bc1c5a13fc8b628c"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bosses_cat_guardian.png"
+hash = "041dfca5ea56258b1612c51d19bb875a26ecf81f87ca8cc34c8f355f9220fc9e"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bosses_eh_souls.png"
+hash = "f2e21a607a8f04fcea9ed1eebc14c0b9c306b2cd33985ad525e2770595a83fc3"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bosses_iaf_bestiary.png"
+hash = "982dc006dbea5c3cca29cc007cbb36f12bad1d41b9516dd9963af6d7c57e1806"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bosses_start.png"
+hash = "7a2f64b49d973a3e7b151ed67bf360b60cf360d7aabd38104a28287e7fbd9883"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/create_addition.png"
@@ -1503,6 +1547,14 @@ hash = "498745644cbe05f66be94cfcff72c8cfedb0563865a7afcf629dce04aa957a17"
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/create_basics.png"
 hash = "5d9de6bd2adc370242e17af269f1dab81c38059ee95e14bd9cb64a09e4b3d5f1"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/create_basics_ponder.png"
+hash = "1f831acfac0b4e7976bea1b5d35b0ae305ee5d60ed99dbd20d22c7a42ed3c44e"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/create_basics_zinc.png"
+hash = "b9bb456a2b09559d532dcf6e8a51b6d6d8aa8b408301a60bd11b0b518b65bf79"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/create_big_cannons.png"
@@ -1521,6 +1573,18 @@ file = "kubejs/assets/modpack/textures/quests/labels/create_machines.png"
 hash = "f0321933d15fdd8108e6065677d14672b3bc9a9757289a18f6216efd993f093c"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/create_machines_schematic.png"
+hash = "15135031e456a5f232d284bbd1a6c502be4bbb53d22098e9e6edb5b54a2adeec"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/create_machines_start.png"
+hash = "42bfe88048bb18504832e4152bed9a4dd29bba009cd37e9d8954ce874a20832f"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/create_machines_steam.png"
+hash = "e88fde7d43d7a8069756698b525f4331c2688f307d7a19261e429ae50805b281"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/create_misc.png"
 hash = "b8b0e3a17de626f7cc621e29d8a919b785fb9a14cb4fb78616d9608b336cd6f2"
 
@@ -1530,6 +1594,14 @@ hash = "3a2a185c55b09b30628ec659843d459570045ca5f18bbd03cec5beb0a4d5823a"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/draconic.png"
+hash = "8fbc0b5f8e6724801ee14e35c90873f62c5ee9d1a2a9558c9cd0e45e92e1ccf6"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/draconic_draconic_gear.png"
+hash = "034416cf4ebe5803a54bb055db65efa9dbbc746ceb4c1ff9fba6b7fc8d0d0864"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/draconic_start.png"
 hash = "8fbc0b5f8e6724801ee14e35c90873f62c5ee9d1a2a9558c9cd0e45e92e1ccf6"
 
 [[files]]
@@ -1549,6 +1621,14 @@ file = "kubejs/assets/modpack/textures/quests/labels/gear.png"
 hash = "1f7d1b7fa70f2723e0f48594d3526d8ed36f95a488b96ea297db55bad0544ec3"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/gear_enchanting.png"
+hash = "34861c40a5a35c9c02f71b163ca8f2cafc0bc8bbdf754b60b3e4e8ff32b1b044"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/gear_start.png"
+hash = "0dce187ef41bcf59b06cc8e89a431152d2fe5ea69bfad38c061d73367973c2da"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/home.png"
 hash = "dfee7da78c3da220179b9e2a0874289039639effce8d75b896a350bd559a44d9"
 
@@ -1557,8 +1637,24 @@ file = "kubejs/assets/modpack/textures/quests/labels/immersive_engineering.png"
 hash = "8271ab3e9bfddf7264a2bfa5db73f29808851e0bf79e641091ecb3ac2550d042"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/immersive_engineering_crusher.png"
+hash = "772fe4d56318812dc459f6afe18efdc6efb79d922cb81039c088576674d97f31"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/immersive_engineering_start.png"
+hash = "192831a0b7d1afb2046fba948b94ea38f3fb8b16e02b23ec59cee3262398202b"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/irons_gear.png"
 hash = "67b68f6414643e3e82434bdb438da2e90425b34b76c331b302b04f5092baf851"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/irons_gear_ac_gun.png"
+hash = "474dfd58b3ba716bff08553f29643dcc508877a985c859b5648948a9785b2a26"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/irons_gear_ac_start.png"
+hash = "808cdbd7f7c99c2f5593d8a14f506da91599b1bedbd813c2c137d48068b10664"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/irons_schools.png"
@@ -1569,12 +1665,44 @@ file = "kubejs/assets/modpack/textures/quests/labels/irons_spells.png"
 hash = "3dbd23471bb4f63309fbcdbc493dfa63388aa582d2f89992b92bb59ad1b19e19"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/irons_spells_forge.png"
+hash = "f4b7cbff6917102b8efea4e9af5ee80868097367ea9d0378af2f95366de139f4"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/irons_spells_orbs.png"
+hash = "962ec5e69a46bccdeae3be72725db47e4ecccd3349c6cc5e2cd3d658db6f9657"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/irons_spells_start.png"
+hash = "e60bc8b9f6cc1eea41b1b077f91a99a65eac26c84885a29727c30acf4bb3e4d0"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/irons_spells_structures.png"
+hash = "094676d83ee0b3fce2467716fe2f3c9df98abd14d337bb25d4ed40b3a93e02a9"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/malum.png"
 hash = "d02d86e4d759f3f895b25ef0d3d2e26098f53bb8bf2651d1ba1c0e4c6fc68574"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/malum_metals.png"
+hash = "8fd161c26dd7f1351ac439c50b2f75518e07014814cb7086735d88ef699c5300"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/malum_start.png"
+hash = "1dd49b2b03355a05e85b27b52de566a0ee722fbb77e9d26b6e5dab83d94f9c67"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/mekanism_basics.png"
 hash = "0daabfdecadd7b97ce61d31ee4b1ad6c229c5d9fc2c5d64df7d628933bee6491"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_basics_start.png"
+hash = "b40ebdc972cec4da32f4ed7563b8550c4191aed785d1bdaf61842e800a5baf69"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_basics_upgrades.png"
+hash = "4de8844ec97b09e101e787da982c4fce543dae5b496ba3edd8584f64555b8c5b"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/mekanism_extras.png"
@@ -1585,12 +1713,36 @@ file = "kubejs/assets/modpack/textures/quests/labels/mekanism_generators.png"
 hash = "30d98cd48c5f8d55d46bf18cd8535c9a5647c577cffd25deccc9a94d2b85408a"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_generators_heat.png"
+hash = "a1b124d8433cbd437a357ef868dab321752ebcf7086e882f98078467d4554a8c"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_generators_turbine.png"
+hash = "396f35ca4342faa7123f683ebd6dec596eea30ab9b75b99709bef8c772aa5209"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/mekanism_late.png"
 hash = "daffdb6200fd0ad63e8b78408c5543e8ea856142063af7877510d4352d44b115"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_late_sps.png"
+hash = "200d6bd01233403550e303e530f292a0aee61ee0719e9e362fb345fe57e9b2f7"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_late_start.png"
+hash = "98275d9321213c41ff92781da27e7a293f297579e5b7830c4585e831add0459f"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/mekanism_ores.png"
 hash = "17e0dc5a46683873f27643a898e8b81afd5a6d61b826ea6be32293449bde8fd4"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_ores_hcl.png"
+hash = "e6358d3b2009c765e735b21cda0384dd1352553bbeff30d825c1cd5df6a1269a"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/mekanism_ores_start.png"
+hash = "469d1a37aa3b461c5dc0221e054594141f7f3d89524f1cb1b41e4ab6a1a732fd"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/mystical_agriculture.png"
@@ -1601,16 +1753,72 @@ file = "kubejs/assets/modpack/textures/quests/labels/occultism.png"
 hash = "00d0a0de7e6790e2b127b1cfd4c4fe8d8e0304042cf111f84428cc01440a5df6"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/occultism_jobs.png"
+hash = "b1cd4f45be144791e2799a29a0dee497c52a62ba6ec6d99eca505e1b72de6c33"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/occultism_start.png"
+hash = "660aa01e16bf621515a4160262efc39a1f6279001bf401b952a5682797d0778e"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/psi.png"
 hash = "410b9cf431dbdbe6a450df578f74d9dae7e896bd59ee310582c90a0d7f08e1ff"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/psi_psimetal.png"
+hash = "6611fd3e0a0b420dfe9d3ef474c1b00653f1f0aed543a1605bac7a33ba901312"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/psi_start.png"
+hash = "1b0942ee9389fd1ed3150782f8c1740517039e47fa5e83df0d2c4d098e11d980"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/raids.png"
 hash = "78084ba4274b388deb53f8aac73a662c275012931f856eb60321997b33d85abb"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/raids_seal1.png"
+hash = "5e73995037de7265f0e1d2f8aae74831c3100eaa8430c0fafdfb75e2fbd7032d"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/raids_seal3.png"
+hash = "def4b7647bb9285416b0022fb0cd3ef4aa3a65cc994aa4118ddee9bb606442bb"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/raids_start.png"
+hash = "d206871a43e6f6f1c667debfc44af2b2cb15073f7b11fe8c736ef1d4ac38e13d"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/rifts.png"
 hash = "9c448072002908a46cfaa5a61b01a095979e120318b9b476d8169960120afd2d"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts_collector.png"
+hash = "bc05e3ae9ff3aa2f9de31536a8e40ca587e14c7a5c2fdce6feafd48df78db067"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts_needle.png"
+hash = "7a77003c94e534ece200244a35f17a6d611cb241a1f23f184c8ce4447fe405ea"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts_seal2.png"
+hash = "25aac840a2c71fa76f7b4ad942a016ca5768c1425a6c2bca040ed58a5c5962f3"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts_seal3.png"
+hash = "8977c731531491f39ef2463eb54bf667879a60faca54a29a507a310ff565d8c4"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts_seal4.png"
+hash = "8ff521e8b04c6d1d36a07da9ff850cd36a2326484826f9cec0c0ef6340922cdb"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts_seal5.png"
+hash = "7b3383b2aea072d99ca22c32bba2ced26ba7008ee77abca7b69e13572171f6b2"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/rifts_start.png"
+hash = "4c645804de372343d98e11347659bf159aaa0f3d57830eab2e8a1f0feafcd868"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/rulers.png"
@@ -1618,11 +1826,11 @@ hash = "934a8b87e0b76d38ed5cceff05d6507538f626bab8bea4bbc65c46802506df6a"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_alch.png"
-hash = "4fe31476e836dfb949403dbfda9a5355ea165d7aaddff112f6363e5e5c406ede"
+hash = "1c6cae3c4547886861278745754ae820c1be9466642a9f30080fc2cd4dc88c1a"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_dragon.png"
-hash = "1df555fa651ceaee4c3ccc7521d5b98622ce5e77eae664816a43855b373eb096"
+hash = "dfda23a6f371f6643988bc04732dca9b930fc7a5a78226e5ecba3f0a96c96f2c"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_dragon_x.png"
@@ -1630,31 +1838,31 @@ hash = "3f6ec3cba7c889ca7b9f73878df99849132ffd1a149568f2f084269d42869d43"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_fisher.png"
-hash = "267984c583ec1b3f93b6c1cb4b935b9353597ac727735961920fe21091874a99"
+hash = "228c89be51fe0f3de16993825692d196821e69949849f613d18ddf8d0bcd3e7f"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_garden.png"
-hash = "693460c175cf52aa3ae5d64341e6bbe0bd9a1ebad641380ccd6168cf2528ec31"
+hash = "de1e1c6d0535f96cefc07a2dc9e1da58870a24c895b5df7e978607036076dafd"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_ghost.png"
-hash = "a78a1c63a4c9eb69396d6a7ee6f2cc1d2156f2178a8687e1c0ba741399403aff"
+hash = "41e425e5b81cfed8cb36ee911010d3dd65905e723721f9345d5c678d2cf6c8ca"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_moon.png"
-hash = "013900ac18dab3bd817134ed80dd8c819913f067293abe6426078979ba96b165"
+hash = "2b3321071a08ca2bb9bf3efadc45c3d8ba4d208bbe622e82e17919a22ced1cb9"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_royal.png"
-hash = "71dda09483fc5c11fab6efef6955640a506e38c89912b31c149369384b399d1b"
+hash = "e410268d0e6a2927f23ff4679e599b54ac1054cc0e60c00068880461d6cde5ac"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_smith.png"
-hash = "f0a2ca741d91a22919ddf39e74855164a47d7aa28257b75302b0eeb0a923532f"
+hash = "14a5674bd587a07460a8a0891353cb070530c5d2dcb94d81afd2ad44bcf27e74"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/side_treasure.png"
-hash = "ba344af03048033d24e156e5e67c177469a128d490aeb18d42c520aad027b9b4"
+hash = "02f38cbf6cebbbb0a801604af02f5b676d4a8438484cdd1a18d18b02bb75d72b"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/story1.png"
@@ -1671,6 +1879,18 @@ hash = "7da6e6880c5671618492e575b18df8c974b28c6f40eecda56154d51ffded93ee"
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/twilight.png"
 hash = "f97fd273794bfcded553472b43bb6ca19f170d2fda9d638e8727cee897fd6d86"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/twilight_knights.png"
+hash = "b0060cc31c5c2cc7455e91e938b6b1524c52d438390a562491e02ef14766058f"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/twilight_portal.png"
+hash = "f97fd273794bfcded553472b43bb6ca19f170d2fda9d638e8727cee897fd6d86"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/twilight_ur_ghast.png"
+hash = "adaf7c4e5937152700f5e4ccc8b85d0c2d4c27ecdfc84f7cf20641e37271bd5a"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/villagers.png"
@@ -1809,6 +2029,38 @@ file = "kubejs/data/kubejs/tags/worldgen/structure/spawn_village.json"
 hash = "aa6598f98cebe0db01ca97ab91137510e2e9bc2ff64ce4042835779d658c4fe3"
 
 [[files]]
+file = "kubejs/data/latun/advancement/rift/closed_1.json"
+hash = "2b48969eef115d5c4652a2871502e2b647a2bcc998fa31da8876b08252b7e3d1"
+
+[[files]]
+file = "kubejs/data/latun/advancement/rift/closed_2.json"
+hash = "2b48969eef115d5c4652a2871502e2b647a2bcc998fa31da8876b08252b7e3d1"
+
+[[files]]
+file = "kubejs/data/latun/advancement/rift/closed_3.json"
+hash = "2b48969eef115d5c4652a2871502e2b647a2bcc998fa31da8876b08252b7e3d1"
+
+[[files]]
+file = "kubejs/data/latun/advancement/rift/closed_4.json"
+hash = "2b48969eef115d5c4652a2871502e2b647a2bcc998fa31da8876b08252b7e3d1"
+
+[[files]]
+file = "kubejs/data/latun/advancement/rift/closed_5.json"
+hash = "2b48969eef115d5c4652a2871502e2b647a2bcc998fa31da8876b08252b7e3d1"
+
+[[files]]
+file = "kubejs/data/latun/advancement/rift/seen.json"
+hash = "2b48969eef115d5c4652a2871502e2b647a2bcc998fa31da8876b08252b7e3d1"
+
+[[files]]
+file = "kubejs/data/latun/function/grave_riars.mcfunction"
+hash = "cbd416bc1222cabb4eb9319bfef338b87b9dab4cbfe5e11625ef950ff7c871fa"
+
+[[files]]
+file = "kubejs/data/latun/function/ivar_house.mcfunction"
+hash = "e87a60db2aa7008c4630b07b9a8a6e516a3147bf17223e0ef5f7464c7684c708"
+
+[[files]]
 file = "kubejs/data/latun/loot_modifiers/svyazka_drakony.json"
 hash = "9a8b1a7fa1f3740a62c4977cfa0de2eef4b8c6b33508611bc042a59eab512ece"
 
@@ -1850,7 +2102,7 @@ hash = "a1f5d3125dc823922c1a612d6993873c3220f06f9d1768785405c8b05d4d24ae"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/definitions.json"
-hash = "edbf076f52939881f0c592a4e1dc5a34405f2900ca2b2a85de99b21319a35c50"
+hash = "e01388dc6d6a3dc4ed76a6d9909927eb319f6a32486795c140083b089d8e4f88"
 
 [[files]]
 file = "kubejs/data/latun/puffish_skills/categories/drevo/experience.json"
@@ -1901,6 +2153,10 @@ file = "kubejs/data/wind_spellbooks/irons_spellbooks_spell_config/tornado.json"
 hash = "e463e7f082e2fc8bab9e97e7574dca72dcd27a6e301f64effc99ed67df0182e9"
 
 [[files]]
+file = "kubejs/server_scripts/bloodline_cmd.js"
+hash = "6d0437e7e31c8f4289ec2f5c6aa0fcce40709abc50cc1bfb493795da83e9dbd8"
+
+[[files]]
 file = "kubejs/server_scripts/boss_nights.js"
 hash = "0b9cbf40b0a28f79d6b402f6d0b9e84a29a2bdf4dfbef5f2ba920bf7c6fffe7b"
 
@@ -1910,7 +2166,7 @@ hash = "e5b76a8bca634bbd321bf3ed9a79e3b239a2c0f08e4a891da3ad993979101ca3"
 
 [[files]]
 file = "kubejs/server_scripts/classes.js"
-hash = "7810648529c0485fd117623a987e498feba5ede88326cdd0e833441559233e5e"
+hash = "3ab29b39e64130830a54593d3360b6d0999164150ba79ad034560e3dc71982c1"
 
 [[files]]
 file = "kubejs/server_scripts/de_integration.js"
@@ -1938,11 +2194,11 @@ hash = "9308d5839aa020dfce148f8d31936fd9ef2b6ff9ddb919197f92764d5b4b4a8b"
 
 [[files]]
 file = "kubejs/server_scripts/rift.js"
-hash = "3835458c078aa46b804206c1910749eb6147a4e7cefdee1e418ea4bdf36c8653"
+hash = "8eb899493447093a394ddeff1440373713771582eae656672e5105ee5612b718"
 
 [[files]]
 file = "kubejs/server_scripts/spawn_village.js"
-hash = "d674700636696279ea887be5fe5f2815c1177c2c5e4ae44fe48bfdcf4bf9d93a"
+hash = "fe92d95dc57db0b58149f8b46087aa0c731c4181f5f4c9f4d29df6d5f55c23ed"
 
 [[files]]
 file = "kubejs/server_scripts/svyazka.js"
@@ -2709,7 +2965,7 @@ metafile = true
 
 [[files]]
 file = "mods/mcabloodline-0.1.0.jar"
-hash = "abffe7f2f32342fb07b54f23b6bb83f7b8efeb27dca6c7fcb864a2af6b704e31"
+hash = "9f7aa262e461416b384c7ad36dee74c8c1ad927f151f47b5b4c2883a26024ec2"
 
 [[files]]
 file = "mods/mekanism-additions.pw.toml"
@@ -2858,7 +3114,7 @@ metafile = true
 
 [[files]]
 file = "mods/pult-0.1.0.jar"
-hash = "2de1b01a473eeb45e0159af167d0457191c5b50c1d66ca0d3ba292deb8dade5f"
+hash = "562740bc57879fa85b9fffa10847c2868da22089214fb931c20eb7920a352d90"
 
 [[files]]
 file = "mods/questsvisual.pw.toml"

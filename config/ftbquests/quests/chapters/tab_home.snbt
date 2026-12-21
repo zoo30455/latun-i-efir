@@ -35,12 +35,12 @@
 			y: 14.7d
 		}
 	]
-	order_index: 5
+	order_index: 9
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["19B7476C05882565"]
+			dependencies: ["1EABF1D3332E42B9"]
 			icon: {
 				id: "handcrafted:oak_chair"
 			}
@@ -103,6 +103,9 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
 			id: "771D5B573D2C733B"
 			rewards: [
 				{
@@ -135,6 +138,9 @@
 		}
 		{
 			dependencies: ["771D5B573D2C733B"]
+			icon: {
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
 			id: "509E51F9094A4C70"
 			rewards: [
 				{
@@ -175,6 +181,9 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
+			icon: {
+				id: "waystones:warp_stone"
+			}
 			id: "23340AD6DE10AD2A"
 			rewards: [
 				{
@@ -207,6 +216,9 @@
 		}
 		{
 			dependencies: ["23340AD6DE10AD2A"]
+			icon: {
+				id: "waystones:orange_sharestone"
+			}
 			id: "7C7700518BB40450"
 			optional: true
 			rewards: [
@@ -249,6 +261,9 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
+			icon: {
+				id: "supplementaries:jar"
+			}
 			id: "38444122823E758B"
 			rewards: [
 				{
@@ -297,6 +312,9 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
+			icon: {
+				id: "supplementaries:way_sign_oak"
+			}
 			id: "37A997D37FCB44B7"
 			rewards: [
 				{
@@ -337,6 +355,9 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
+			icon: {
+				id: "supplementaries:slingshot"
+			}
 			id: "108A77F26203C180"
 			optional: true
 			rewards: [
@@ -378,6 +399,9 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
+			icon: {
+				id: "supplementaries:safe"
+			}
 			id: "54934331F60D2328"
 			optional: true
 			rewards: [
@@ -411,6 +435,9 @@
 		}
 		{
 			dependencies: ["38444122823E758B"]
+			icon: {
+				id: "minecraft:cauldron"
+			}
 			id: "102BE7AFB67F0196"
 			optional: true
 			rewards: [
@@ -440,6 +467,9 @@
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
+			icon: {
+				id: "handcrafted:oak_chair"
+			}
 			id: "3F48D5ECC23803CE"
 			rewards: [
 				{
@@ -488,6 +518,9 @@
 		}
 		{
 			dependencies: ["3F48D5ECC23803CE"]
+			icon: {
+				id: "mcwroofs:oak_roof"
+			}
 			id: "3D9AF85B558F2537"
 			rewards: [
 				{
@@ -539,6 +572,9 @@
 		}
 		{
 			dependencies: ["3D9AF85B558F2537"]
+			icon: {
+				id: "mcwpaths:andesite_flagstone_path"
+			}
 			id: "2F297E2B5B79F889"
 			optional: true
 			rewards: [
@@ -603,6 +639,9 @@
 				3D9AF85B558F2537: 0b
 			}
 			dependencies: ["509E51F9094A4C70", "37A997D37FCB44B7", "3D9AF85B558F2537"]
+			icon: {
+				id: "handcrafted:oak_chair"
+			}
 			id: "6F0E0D0A70ADF920"
 			rewards: [
 				{

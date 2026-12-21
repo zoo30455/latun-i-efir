@@ -35,12 +35,12 @@
 			y: 18.5d
 		}
 	]
-	order_index: 6
+	order_index: 10
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["660F60C9C50110A7"]
+			dependencies: ["1EABF1D3332E42B9"]
 			icon: {
 				id: "farmersdelight:cooking_pot"
 			}
@@ -103,6 +103,9 @@
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
+			icon: {
+				id: "farmersdelight:cabbage"
+			}
 			id: "1A8CA70950697686"
 			rewards: [
 				{
@@ -159,6 +162,9 @@
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
 			id: "1B0E5E3F2B754BD6"
 			rewards: [
 				{
@@ -202,6 +208,9 @@
 				1B0E5E3F2B754BD6: 0b
 			}
 			dependencies: ["1A8CA70950697686", "1B0E5E3F2B754BD6"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
 			id: "337C21C2523D4AC3"
 			rewards: [
 				{
@@ -242,6 +251,9 @@
 		}
 		{
 			dependencies: ["337C21C2523D4AC3"]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
 			id: "163DCFB81AE2516F"
 			rewards: [
 				{
@@ -274,6 +286,9 @@
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
 			id: "31EE4175EC4FC636"
 			optional: true
 			rewards: [
@@ -316,6 +331,9 @@
 		}
 		{
 			dependencies: ["163DCFB81AE2516F"]
+			icon: {
+				id: "arsdelight:enchanters_knife"
+			}
 			id: "6013FB04A89C2513"
 			rewards: [
 				{
@@ -348,6 +366,9 @@
 		}
 		{
 			dependencies: ["6013FB04A89C2513", "2DDA09607F9DF746"]
+			icon: {
+				id: "aethersdelight:zanite_knife"
+			}
 			id: "190FB67CBEC2F676"
 			optional: true
 			rewards: [
@@ -389,6 +410,9 @@
 		}
 		{
 			dependencies: ["6013FB04A89C2513", "16F6E4C38EF54708"]
+			icon: {
+				id: "lendersdelight:black_steel_knife"
+			}
 			id: "1C73E7AAC152E2FC"
 			optional: true
 			rewards: [
@@ -430,6 +454,9 @@
 		}
 		{
 			dependencies: ["1B0E5E3F2B754BD6"]
+			icon: {
+				id: "choppersdelight:oak_cutting_board"
+			}
 			id: "1DCB18AA29BBBD27"
 			optional: true
 			rewards: [
@@ -463,6 +490,9 @@
 		}
 		{
 			dependencies: ["337C21C2523D4AC3", "1102387B34DA5072"]
+			icon: {
+				id: "farmers_spell:alchemist_pot"
+			}
 			id: "4EF201F06C62EFAD"
 			rewards: [
 				{
@@ -495,6 +525,9 @@
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
+			icon: {
+				id: "farmers_spell:amethyst_beetroot_seeds"
+			}
 			id: "10F8EF9547EAF689"
 			rewards: [
 				{
@@ -535,6 +568,9 @@
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
+			icon: {
+				id: "farmers_spell:butter_beer"
+			}
 			id: "59081106F88C1A33"
 			rewards: [
 				{
@@ -567,6 +603,9 @@
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
+			icon: {
+				id: "farmers_spell:cinderous_stove"
+			}
 			id: "1FE516B9518F0561"
 			optional: true
 			rewards: [
@@ -600,6 +639,9 @@
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
+			icon: {
+				id: "drinkbeer:beer_barrel"
+			}
 			id: "15A335F2876137B9"
 			rewards: [
 				{
@@ -640,6 +682,9 @@
 		}
 		{
 			dependencies: ["15A335F2876137B9"]
+			icon: {
+				id: "drinkbeer:bartending_table_normal"
+			}
 			id: "4C3AA8030908A6AE"
 			optional: true
 			rewards: [
@@ -677,6 +722,9 @@
 				163DCFB81AE2516F: 0b
 			}
 			dependencies: ["163DCFB81AE2516F", "59081106F88C1A33", "15A335F2876137B9"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
 			id: "5D7DBF01B05D7436"
 			rewards: [
 				{
