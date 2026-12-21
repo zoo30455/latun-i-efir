@@ -1557,6 +1557,7 @@ const LC_VFX = {
 }
 function lcSnap(s) { return JSON.stringify([s.cd, s.mode, Math.round(s.z), Math.round(s.r), s.loop, s.link, s.decoy, (s.muts || []).length]) }
 function lcUse(p, s, key, fn) {   // вызвать умение и, если оно сработало, сыграть его анимацию
+  if (seamLost(p) > 1) return lcMsg(p, '§4Рук нет.§7 Остались только разломы.')
   if (s.lockCell && key == 'seal_warden:' + s.lockCell) return lcMsg(p, '§7Отдано в «Размене»: вернётся, когда враг падёт или бой кончится')
   let before = lcSnap(s), zl = LC.zones.length
   lcCall(fn, [p, s])
@@ -1827,7 +1828,10 @@ ServerEvents.commandRegistry(event => {
 
 // ── «Шов руками» (Зашиватель, любой подкласс) ────────────────────────────────────────────────
 // Shift+ПКМ по сердцу разлома: игрок хватает края раны и сводит их (сцена и QTE рисует клиент, Ritual.java).
-// Не чаще одного разлома в час на человека, и КАЖДЫЙ удачный шов отрывает левую руку: она вернётся через тот же час.
+// Каждый удачный шов отрывает левую руку, она отрастёт через полчаса — и тогда можно шить следующий.
+// Раньше срока тоже можно, но через силу: разлом берёт следующее — правую руку, левую ногу, правую ногу. Тогда всё потерянное
+// отрастает по одному, раз в 15 минут, последнее первым. Без рук нельзя ничего, кроме разломов; без ноги ползёшь; без обеих лежишь.
+// Что калека не может — Limbs.java, скорость и прыжок — seamStats. Оторванное лежит в мире вечно (seam_limbs).
 // Сверх того рана: −1 здоровья за уровень разлома и −5% урона, пока не затянется. Отрыв, кровь и культю рисует клиент (Gore.java).
 // Всё это держится по времени мира и переживает смерть: запись у сервера, а не у тела игрока.
 // Мастерство растёт медленно: закрытый разлом уровня L даёт L² опыта шва. Ранг L нужен для разлома L,
@@ -1836,34 +1840,70 @@ const SEAM = {
   XP: [0, 5, 20, 50, 110, 200, 320, 480, 700, 1000],
   RANK: ['Ученик шва', 'Подмастерье шва', 'Шовник', 'Мастер шва', 'Великий шовник'],
   WOUND_MIN: [6, 10, 15, 22, 30],      // минут мира раны после удачного шва
-  HOUR: 72000,                         // тиков мира: час между швами и час без руки
+  HOUR: 72000,                         // опыт за неудачу — не чаще раза в час
+  ONE: 36000, NEXT: 18000,             // тиков мира: рука после обычного шва; каждая потеря после шва через силу
+  LOST: ['левую руку', 'правую руку', 'левую ногу', 'правую ногу'],
+  BACK: ['Левая рука', 'Правая рука', 'Левая нога', 'Правая нога'],
+  FATE: ['Второй руки для щита и лука нет, бьёшь и копаешь медленнее.', 'Рук больше нет: ни ударить, ни взять, ни поесть, ни колдовать. Остались только разломы.', 'Дальше — только ползком.', 'Теперь ты лежишь камнем, пока нога не отрастёт.'],
+  sure: {},                            // предупреждён, что шов будет через силу {uuid: тик}
   rit: {}                              // идущие обряды {uuid: {...}}
 }
 function seamAll(server) { let pd = server.persistentData; if (!SEAM.db) { try { SEAM.db = JSON.parse(String(pd.getString('seam_w') || '{}')) } catch (e) { SEAM.db = {} } } return SEAM.db }
 function seamSave(server) { server.persistentData.putString('seam_w', JSON.stringify(SEAM.db || {})) }
-function seamOf(server, p) { let a = seamAll(server), u = lcId(p); if (!a[u]) a[u] = { xp: 0, until: 0, sev: 0, arm: 0 }; return a[u] }
+function seamOf(server, p) { let a = seamAll(server), u = lcId(p); if (!a[u]) a[u] = { xp: 0, until: 0, sev: 0, lost: 0, back: 0 }; let w = a[u]
+  if (w.lost == null) { w.lost = w.arm > seamNow(server) ? 1 : 0; w.back = w.arm || 0; delete w.arm; delete w.next }
+  return w }
 function seamNow(server) { return Number(server.overworld().getLevelData().getGameTime()) }  // getGameTime() у самого мира KubeJS прячет
 function seamRank(xp) { let r = 0; SEAM.XP.forEach((t, i) => { if (xp >= t) r = i + 1 }); return r }
 function seamMastery(xp) { return lcClamp(seamRank(xp) - 5, 0, 5) }
 function seamRankName(xp) { let r = seamRank(xp), m = seamMastery(xp); return SEAM.RANK[Math.min(5, r) - 1] + (m > 0 ? ' ' + '✦'.repeat(m) : '') }
-function seamArmShow(server, u, on) { let j = JSON.stringify({ f: 'arm', o: u, on: on ? 1 : 0, d: 1 }); lcPlayers(server).forEach(q => { try { q.sendData('latun_fx', { j: j }) } catch (e) { } }) }
+const SEAM_LIMBS = Java.loadClass('net.technomagic.pult.Limbs')
+function seamSend(q, o) { try { q.sendData('latun_fx', { j: JSON.stringify(o) }) } catch (e) { } }
+function seamArmShow(server, u, n) { SEAM_LIMBS.set(u, n); lcPlayers(server).forEach(q => seamSend(q, { f: 'arm', o: u, n: n, d: 1 })) }
+function seamLost(p) { let w = seamAll(p.server)[lcId(p)]; return w ? w.lost || 0 : 0 }
+// Оторванное: [{id, o: чьё, l: что, x, y, z, w: поворот, d: измерение, t: когда}]
+function seamLying(server) { if (!SEAM.lying) { try { SEAM.lying = JSON.parse(String(server.persistentData.getString('seam_limbs') || '[]')) } catch (e) { SEAM.lying = [] } } return SEAM.lying }
+function seamDrop(server, p, core, l) {
+  let a = seamLying(server), dx = core[0] - p.x, dz = core[2] - p.z, d = Math.hypot(dx, dz) || 1, id = a.length ? a[a.length - 1].id + 1 : 1
+  a.push({ id: id, o: lcId(p), l: l, x: Number((core[0] - dx / d * 0.86).toFixed(2)), y: core[1], z: Number((core[2] - dz / d * 0.86).toFixed(2)), w: Number(Math.atan2(dx, dz).toFixed(3)), d: String(p.level.dimension), t: seamNow(server) })
+  if (a.length > 300) a.shift()
+  server.persistentData.putString('seam_limbs', JSON.stringify(a))
+  return id
+}
+const SEAM_MODS = [['generic.attack_speed', 'seam_arm'], ['generic.movement_speed', 'seam_legs'], ['generic.jump_strength', 'seam_jump'], ['generic.step_height', 'seam_step']]
+function seamStats(server, p, n, changed) {
+  let u = p.uuid
+  if (changed) SEAM_MODS.forEach(m => lcCmd(server, `attribute ${u} minecraft:${m[0]} modifier remove latun:${m[1]}`))
+  let add = (i, v, op) => lcCmd(server, `attribute ${u} minecraft:${SEAM_MODS[i][0]} modifier add latun:${SEAM_MODS[i][1]} ${v} ${op}`)
+  if (n > 0) add(0, -0.35, 'add_multiplied_total')
+  if (n == 3) { add(1, -0.35, 'add_multiplied_total'); add(3, 0.5, 'add_value') }   // ползком выше полублока не залезть без подмоги: шаг в блок
+  if (n > 2) add(2, -1, 'add_multiplied_total')
+  if (n > 3) add(1, -1, 'add_multiplied_total')
+}
 function seamMin(ticks) { return Math.max(1, Math.ceil(ticks / 1200)) }
 
 global.latun.seamHand = (server, p, rift, api) => {
   if (lcCls(p) != 'seamer') return false
   let w = seamOf(server, p), u = lcId(p), L = rift.lvl, rank = seamRank(w.xp), now = seamNow(server)
   if (SEAM.rit[u]) return true
-  if (w.arm > now) { lcMsg(p, `§5Одной рукой рану не свести.§7 Рука вернётся через ${seamMin(w.arm - now)} мин.`); return true }
-  if ((w.next || 0) > now) { lcMsg(p, `§5Больше одной раны в час не вынести.§7 Следующий шов — через ${seamMin(w.next - now)} мин.`); return true }
+  if (w.lost > 3) { lcMsg(p, `§5Отдавать больше нечего.§7 Нога отрастёт через ${seamMin(w.back - now)} мин.`); return true }
   if (rank < L) {
     p.tell(Text.of(`§5Разлом ${RF_R(L)} тебе не по силам.§7 Ты — ${seamRankName(w.xp)}: держишь края разломов до ${RF_R(rank)}. Опыт шва ${w.xp} из ${SEAM.XP[L - 1]} — закрывай разломы послабее.`))
     return true
   }
   for (let k in SEAM.rit) if (SEAM.rit[k].rift.id == rift.id) { lcMsg(p, '§7Эту рану уже кто-то держит.'); return true }
+  if (w.lost > 0 && !(SEAM.sure[u] > LC.tick)) {   // через силу — только со второго раза
+    SEAM.sure[u] = LC.tick + 300
+    p.tell(Text.of(`§4§lЧерез силу.§r§7 ${SEAM.BACK[w.lost - 1]} ещё не отросла (${seamMin(w.back - now)} мин.). Зашьёшь сейчас — разлом заберёт §c${SEAM.LOST[w.lost]}§7. ${SEAM.FATE[w.lost]} Отрастать будет по одному, раз в 15 минут.`))
+    p.tell(Text.of('§7Если решился — §fShift+ПКМ§7 по сердцу ещё раз.'))
+    lcSnd(p, 'minecraft:entity.warden.heartbeat', 1, 0.5)
+    return true
+  }
   if (!lcCd(p, 'Шов руками', 20 * 90)) return true
+  delete SEAM.sure[u]
   let m = seamMastery(w.xp)
   let need = 6 + 2 * L, miss = 2 + (m >= 3 ? 1 : 0) + (m >= 5 ? 1 : 0)
-  let zone = lcClamp(0.30 - 0.035 * L + 0.025 * m, 0.1, 0.4), spd = 0.75 + 0.16 * L - 0.04 * m
+  let zone = lcClamp((0.30 - 0.035 * L + 0.025 * m) * (1 - 0.08 * w.lost), 0.09, 0.4), spd = 0.75 + 0.16 * L - 0.04 * m
   // встать лицом к ране на расстоянии вытянутых рук
   let cx = rift.x + 0.5, cz = rift.z + 0.5, dx = p.x - cx, dz = p.z - cz, d = Math.hypot(dx, dz) || 1
   let px = cx + dx / d * 0.55, pz = cz + dz / d * 0.55
@@ -1885,8 +1925,9 @@ function seamEnd(p, hits, misses) {
   delete SEAM.rit[u]
   let ok = hits >= r.need && misses <= r.miss && LC.tick - r.t0 >= 30 + r.need * 8   // быстрее нельзя: сцена длиннее
   let w = seamOf(server, p), m = seamMastery(w.xp), L = r.L, now = seamNow(server)
+  let limb = w.lost, lid = ok ? seamDrop(server, p, r.p, limb) : 0
   lcShow(p, { f: 'stop', k: 'rit_' + u })
-  lcShow(p, { f: 'snap', k: 'snap_' + u, p: r.p, d: 90, ok: ok ? 1 : 0, arm: ok ? 1 : 0, need: r.need, w: 1.9 + 0.25 * L, h: 2.9 + 0.25 * L, sh: ok ? 2.2 : 1.4 })
+  lcShow(p, { f: 'snap', k: 'snap_' + u, p: r.p, d: 90, ok: ok ? 1 : 0, arm: ok ? 1 : 0, l: limb, lid: lid, need: r.need, w: 1.9 + 0.25 * L, h: 2.9 + 0.25 * L, sh: ok ? 2.2 : 1.4 })
   lcCmd(server, `effect clear ${p.uuid} minecraft:slowness`)
   // отброс от раны
   let dx = p.x - r.p[0], dz = p.z - r.p[2], d = Math.hypot(dx, dz) || 1
@@ -1901,9 +1942,11 @@ function seamEnd(p, hits, misses) {
     let before = seamRank(w.xp); w.xp += gain
     let dur = Math.round(SEAM.WOUND_MIN[L - 1] * (1 - 0.15 * m) * 1200)
     seamWound(server, p, w, L, dur)
-    w.next = now + SEAM.HOUR; w.arm = now + SEAM.HOUR
+    w.lost = limb + 1; w.back = now + (limb ? SEAM.NEXT : SEAM.ONE)
+    delete lcS(p).cd['Шов руками']
+    server.scheduleInTicks(40, () => { let it = seamLying(server).filter(x => x.id == lid); lcPlayers(server).forEach(q => seamSend(q, { f: 'limbs', o: u, a: it, d: 1 })) })
     server.scheduleInTicks(7, () => {   // рана захлопнулась на руке: клиент в этот же миг рисует отрыв (Gore.TEAR)
-      seamArmShow(server, u, true); seamApply(server, p, w)
+      seamArmShow(server, u, w.lost); seamStats(server, p, w.lost, true); seamApply(server, p, w)
       lcCmd(server, `execute at ${p.uuid} run playsound minecraft:entity.player.hurt_sweet_berry_bush player @a[distance=..32] ~ ~1 ~ 1.6 0.5`)
       lcCmd(server, `execute at ${p.uuid} run playsound minecraft:entity.turtle.egg_break player @a[distance=..32] ~ ~1 ~ 2 0.5`)
       lcCmd(server, `execute at ${p.uuid} run playsound minecraft:block.honey_block.break player @a[distance=..32] ~ ~1 ~ 2 0.5`)
@@ -1912,7 +1955,8 @@ function seamEnd(p, hits, misses) {
     seamSave(server)
     server.scheduleInTicks(74, () => {
       p.tell(Text.of(`§d§lШов лёг.§r§7 Разлом ${RF_R(L)} закрыт твоими руками. Опыт шва +${gain} (${w.xp}).`))
-      p.tell(Text.of(`§5Цена:§7 рана на ${seamMin(dur)} мин.` + ` §4§lРазлом оторвал тебе левую руку.§r§7 Отрастёт через ${seamMin(w.arm - seamNow(server))} мин., тогда же сможешь зашить следующий.` + ' Смерть этого не снимет.'))
+      p.tell(Text.of(`§5Цена:§7 рана на ${seamMin(dur)} мин.` + ` §4§lРазлом оторвал тебе ${SEAM.LOST[limb]}.§r§7 ${SEAM.FATE[limb]}`))
+      p.tell(Text.of((limb ? `§7Первой отрастёт ${SEAM.LOST[limb].replace('ую', 'ая').replace('руку', 'рука').replace('ногу', 'нога')} — через ${seamMin(w.back - seamNow(server))} мин., дальше по одной каждые 15.` : `§7Отрастёт через ${seamMin(w.back - seamNow(server))} мин. Зашить следующий можно и раньше, но разлом возьмёт больше.`) + ' Смерть этого не снимет.'))
       let after = seamRank(w.xp)
       if (after > before) p.tell(Text.of(`§6✦ Новый ранг: ${seamRankName(w.xp)}.§7 ` + (after <= 5 ? `Теперь по силам разломы до ${RF_R(after)}.` : 'Раны от шва короче.')))
     })
@@ -1945,12 +1989,13 @@ function seamApply(server, p, w) {
     lcCmd(server, `attribute ${u} minecraft:generic.max_health modifier remove latun:seam_wound`)
     p.tell(Text.of('§bРана от шва затянулась.'))
   }
-  if (w.arm > 0 && w.arm <= now) {
-    w.arm = 0; seamSave(server); seamArmShow(server, lcId(p), false)
-    lcCmd(server, `attribute ${u} minecraft:generic.attack_speed modifier remove latun:seam_arm`)
-    p.tell(Text.of('§bЛевая рука снова с тобой.§7 Разлом отпустил её.'))
-  } else if (w.arm > now) {
-    lcCmd(server, `attribute ${u} minecraft:generic.attack_speed modifier add latun:seam_arm -0.25 add_multiplied_total`)
+  if (w.lost > 0 && w.back <= now) {
+    while (w.lost > 0 && w.back <= now) { w.lost--; w.back += SEAM.NEXT; p.tell(Text.of(`§b${SEAM.BACK[w.lost]} снова с тобой.§7 ` + (w.lost ? `Следующая отрастёт через ${seamMin(Math.max(1, w.back - now))} мин.` : 'Можно шить дальше.'))) }
+    seamSave(server); seamArmShow(server, lcId(p), w.lost); seamStats(server, p, w.lost, true)
+    lcSnd(p, 'minecraft:block.honey_block.slide', 1, 0.6)
+  }
+  if (w.lost > 0) {
+    seamStats(server, p, w.lost, false)
     let off = p.offHandItem
     if (!off.isEmpty()) { let it = off.copy(); p.offHandItem = Item.empty; p.give(it); lcMsg(p, '§7Левой руки нет — нечем держать.') }
   }
@@ -1960,17 +2005,20 @@ function RF_R(l) { return ['I', 'II', 'III', 'IV', 'V'][lcClamp(l, 1, 5) - 1] }
 PlayerEvents.tick(event => {
   let p = event.player
   if (LC.tick % 40 != 17) return
-  let a = seamAll(p.server), w = a[lcId(p)]
-  if (w && (w.sev > 0 || w.arm > 0)) seamApply(p.server, p, w)
+  let a = seamAll(p.server), w = a[lcId(p)] ? seamOf(p.server, p) : null
+  if (w && (w.sev > 0 || w.lost > 0)) seamApply(p.server, p, w)
   let r = SEAM.rit[lcId(p)]
   if (r && LC.tick - r.t0 > 1300) seamEnd(p, 0, 99)   // клиент молчит — обряд сорван
 })
 PlayerEvents.loggedIn(event => {
   let p = event.player, server = p.server, a = seamAll(server), now = seamNow(server)
-  for (let k in a) if (a[k].arm > now) { let j = JSON.stringify({ f: 'arm', o: k, on: 1, d: 1 }); try { p.sendData('latun_fx', { j: j }) } catch (e) { } }
-  let w = a[lcId(p)]
-  if (w && w.arm > now) seamArmShow(server, lcId(p), true)
-  if (w && (w.until > now || w.arm > now)) server.scheduleInTicks(40, () => p.tell(Text.of(`§5Шов помнит тебя.§7 Рана: ${w.until > now ? seamMin(w.until - now) + ' мин.' : 'нет'}` + (w.arm > now ? `, рука вернётся через ${seamMin(w.arm - now)} мин.` : '.'))))
+  let w = a[lcId(p)] ? seamOf(server, p) : null
+  if (w) { seamArmShow(server, lcId(p), w.lost); seamStats(server, p, w.lost, true) }
+  server.scheduleInTicks(20, () => {
+    for (let k in a) if (a[k].lost > 0) seamSend(p, { f: 'arm', o: k, n: a[k].lost, d: 1 })
+    seamSend(p, { f: 'limbs', o: lcId(p), all: 1, a: seamLying(server), d: 1 })
+  })
+  if (w && (w.until > now || w.lost > 0)) server.scheduleInTicks(40, () => p.tell(Text.of(`§5Шов помнит тебя.§7 Рана: ${w.until > now ? seamMin(w.until - now) + ' мин.' : 'нет'}` + (w.lost > 0 ? `. ${SEAM.BACK[w.lost - 1]} отрастёт через ${seamMin(w.back - now)} мин.` : '.'))))
 })
 PlayerEvents.loggedOut(event => { let u = lcId(event.player); if (SEAM.rit[u]) { try { SEAM.rit[u].api.hide(false) } catch (e) { } delete SEAM.rit[u] } })
 
@@ -1984,11 +2032,19 @@ ServerEvents.commandRegistry(event => {
       let p = ctx.source.player; if (!p) return 0; seamOf(p.server, p).xp = IntArg.getInteger(ctx, 'n'); seamSave(p.server); return 1 })))
     .then(C.literal('try').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (p && global.latun.seamTry) global.latun.seamTry(p.server, p); return 1 }))
     .then(C.literal('heal').requires(s => s.hasPermission(2)).executes(ctx => {
-      let p = ctx.source.player; if (!p) return 0; delete lcS(p).cd['Шов руками']; let w = seamOf(p.server, p); w.until = 1; w.next = 0; w.arm = w.arm > 0 ? 1 : 0; seamApply(p.server, p, w); return 1 }))
+      let p = ctx.source.player; if (!p) return 0; delete lcS(p).cd['Шов руками']; let w = seamOf(p.server, p); w.until = 1; w.back = -99999999; seamApply(p.server, p, w); w.back = 0; return 1 }))
+    // проверка: оторвать следующее без разлома
+    .then(C.literal('lose').requires(s => s.hasPermission(2)).executes(ctx => {
+      let p = ctx.source.player; if (!p) return 0; let w = seamOf(p.server, p), l = w.lost, u = lcId(p); if (l > 3) return 0
+      let a = p.yaw * Math.PI / 180, c = [p.x - Math.sin(a) * 1.2, p.y + 1.45, p.z + Math.cos(a) * 1.2], id = seamDrop(p.server, p, c, l)
+      lcShow(p, { f: 'snap', k: 'snap_' + u, p: c, d: 90, ok: 1, arm: 1, l: l, lid: id, need: 6, w: 2, h: 3 })
+      w.lost = l + 1; w.back = seamNow(p.server) + (l ? SEAM.NEXT : SEAM.ONE); seamSave(p.server)
+      p.server.scheduleInTicks(7, () => { seamArmShow(p.server, u, w.lost); seamStats(p.server, p, w.lost, true) }); return 1 }))
+    .then(C.literal('soon').requires(s => s.hasPermission(2)).executes(ctx => { let p = ctx.source.player; if (!p) return 0; seamOf(p.server, p).back = seamNow(p.server) + 60; return 1 }))
     .executes(ctx => {
       let p = ctx.source.player; if (!p) return 0; let w = seamOf(p.server, p), now = seamNow(p.server), r = seamRank(w.xp)
-      p.tell(Text.of(`§dШов руками:§7 ${seamRankName(w.xp)}, опыт ${w.xp}` + (r < 10 ? ` (следующий ранг — ${SEAM.XP[r]})` : '') + `. Разломы до ${RF_R(Math.min(5, r))}, не чаще одного в час.` + ((w.next || 0) > now ? ` Следующий шов через ${seamMin(w.next - now)} мин.` : '') +
-        (w.until > now ? ` Рана ещё ${seamMin(w.until - now)} мин.` : '') + (w.arm > now ? ` Рука вернётся через ${seamMin(w.arm - now)} мин.` : '')))
+      p.tell(Text.of(`§dШов руками:§7 ${seamRankName(w.xp)}, опыт ${w.xp}` + (r < 10 ? ` (следующий ранг — ${SEAM.XP[r]})` : '') + `. Разломы до ${RF_R(Math.min(5, r))}, без лишней цены — раз в полчаса.` +
+        (w.until > now ? ` Рана ещё ${seamMin(w.until - now)} мин.` : '') + (w.lost > 0 ? ` Отдано: ${SEAM.LOST.slice(0, w.lost).join(', ')}. ${SEAM.BACK[w.lost - 1]} отрастёт через ${seamMin(w.back - now)} мин.` : '')))
       return 1 })))
 })
 
