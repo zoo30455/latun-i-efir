@@ -1884,6 +1884,8 @@ function seamDrop(server, p, core, l) {
   server.persistentData.putString('seam_limbs', JSON.stringify(a))
   return id
 }
+// где лежит на самом деле: у клиента падает сама и может уйти в сторону, а клик ищет по записи сервера
+function seamPlace(server, u, id) { [40, 70].forEach(t => server.scheduleInTicks(t, () => { let it = seamLying(server).filter(x => x.id == id); if (it.length) lcPlayers(server).forEach(q => seamSend(q, { f: 'limbs', o: u, a: it, d: 1 })) })) }
 const SEAM_MODS = [['generic.attack_speed', 'seam_arm'], ['generic.movement_speed', 'seam_legs'], ['generic.jump_strength', 'seam_jump'], ['generic.step_height', 'seam_step']]
 const SEWN_MODS = [['generic.attack_speed', 'sewn_arm', -0.5, 'add_multiplied_total'], ['generic.attack_damage', 'sewn_hit', -0.6, 'add_multiplied_total'],
   ['generic.movement_speed', 'sewn_leg', -0.35, 'add_multiplied_total'], ['generic.jump_strength', 'sewn_jump', -0.2, 'add_multiplied_total'], ['generic.max_health', 'sewn_body', -4, 'add_value']]
@@ -1969,7 +1971,7 @@ function seamEnd(p, hits, misses) {
     w.lost = limb + 1; w.back = now + (limb ? SEAM.NEXT : SEAM.ONE)
     if (w.lost > 1) seamUnload(p)
     delete lcS(p).cd['Шов руками']
-    server.scheduleInTicks(40, () => { let it = seamLying(server).filter(x => x.id == lid); lcPlayers(server).forEach(q => seamSend(q, { f: 'limbs', o: u, a: it, d: 1 })) })
+    seamPlace(server, u, lid)
     server.scheduleInTicks(7, () => {   // рана захлопнулась на руке: клиент в этот же миг рисует отрыв (Gore.TEAR)
       seamArmShow(server, u, w.lost); seamStats(server, p, w.lost, true); seamApply(server, p, w)
       lcCmd(server, `execute at ${p.uuid} run playsound minecraft:entity.player.hurt_sweet_berry_bush player @a[distance=..32] ~ ~1 ~ 1.6 0.5`)
@@ -2053,8 +2055,8 @@ PlayerEvents.loggedIn(event => {
 const SEAM_TABLE = Java.loadClass('net.technomagic.pult.Surgery'), SEAM_UUID = Java.loadClass('java.util.UUID')
 SEAM_TABLE.onTake((p, x, y, z) => {
   try {
-    let server = p.server, a = seamLying(server), d = String(p.level.dimension), i = -1, best = 0.8
-    a.forEach((q, j) => { if (q.d != d || Math.abs(q.y - y) > 2.2) return; let r = Math.hypot(q.x - x, q.z - z); if (r < best) { best = r; i = j } })
+    let server = p.server, a = seamLying(server), d = String(p.level.dimension), i = -1, best = 0.45
+    a.forEach((q, j) => { if (q.d != d) return; let r = SEAM_TABLE.miss(p, x, y, z, q.x, q.y, q.z, q.w); if (r < best) { best = r; i = j } })
     if (i < 0) return false
     let q = a.splice(i, 1)[0], who = server.getProfileCache().get(SEAM_UUID.fromString(q.o)), name = who.isPresent() ? String(who.get().getName()) : '?'
     server.persistentData.putString('seam_limbs', JSON.stringify(a))
@@ -2092,7 +2094,7 @@ ServerEvents.commandRegistry(event => {
     .then(C.literal('lose').requires(s => s.hasPermission(2)).executes(ctx => {
       let p = ctx.source.player; if (!p) return 0; let w = seamOf(p.server, p), l = w.lost, u = lcId(p); if (l > 3) return 0
       let a = p.yaw * Math.PI / 180, c = [p.x - Math.sin(a) * 1.2, p.y + 1.45, p.z + Math.cos(a) * 1.2], id = seamDrop(p.server, p, c, l)
-      lcShow(p, { f: 'snap', k: 'snap_' + u, p: c, d: 90, ok: 1, arm: 1, l: l, lid: id, need: 6, w: 2, h: 3 })
+      lcShow(p, { f: 'snap', k: 'snap_' + u, p: c, d: 90, ok: 1, arm: 1, l: l, lid: id, need: 6, w: 2, h: 3 }); seamPlace(p.server, u, id)
       w.lost = l + 1; w.back = seamNow(p.server) + (l ? SEAM.NEXT : SEAM.ONE); seamSave(p.server)
       if (w.lost > 1) seamUnload(p)
       p.server.scheduleInTicks(7, () => { seamArmShow(p.server, u, w.lost); seamStats(p.server, p, w.lost, true) }); return 1 }))
