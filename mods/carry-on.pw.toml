@@ -1,0 +1,13 @@
+name = "Carry On"
+filename = "carryon-neoforge-1.21.1-2.2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1381fbefba79fbefff1ab7616dcbcf3c0a61bb7a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10502373
+project-id = 274259
