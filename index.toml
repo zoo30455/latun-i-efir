@@ -42,7 +42,7 @@ hash = "0f72e7480e5d5069c43d9870d8f20d6f9a024bc1fcc6287a7ede47922628c73d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage1.snbt"
-hash = "8824a3085aabbe94643f765e11bc66d9dde4a9e52fbfa4072c80b17e05ca9801"
+hash = "d249fd6c53eafc88a197e14cba8649cb16efbfd22a5abaf69271268a80c54eef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage2.snbt"
@@ -90,11 +90,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b7fd15ba804500f4391fa51da043a225fed7ab2c9b77388d4c5bdfeecb8fa67d"
+hash = "158e0e1ae410014b8a03b0ea1893b2b6d714d797bed2ad01a213a05b4be867f7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "b7fd15ba804500f4391fa51da043a225fed7ab2c9b77388d4c5bdfeecb8fa67d"
+hash = "158e0e1ae410014b8a03b0ea1893b2b6d714d797bed2ad01a213a05b4be867f7"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"

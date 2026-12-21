@@ -76,8 +76,8 @@
 			image: "modpack:textures/quests/labels/rifts_needle.png"
 			rotation: 407.94148350278704d
 			width: 3.8499999999999996d
-			x: -9.084315207974122d
-			y: -10.06845589498824d
+			x: -10.35710475482214d
+			y: -11.479131892315198d
 		}
 		{
 			height: 0.5d
@@ -2891,6 +2891,89 @@
 			]
 			x: -7.124889195063353d
 			y: -7.896757320155946d
+		}
+		{
+			dependencies: ["269E25E69F1A4310"]
+			hide_until_deps_visible: true
+			icon: {
+				id: "pult:operating_table"
+			}
+			id: "421A4506599E59FE"
+			rewards: [
+				{
+					id: "6B3FF2C5739214C4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2B1F0C624FDD43BA"
+					item: {
+						count: 6
+						id: "pult:bandage"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6E11548A60FD8AC5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "36FE86160AE0D52B"
+					item: {
+						count: 1
+						id: "pult:operating_table"
+					}
+					type: "item"
+				}
+				{
+					id: "13E0189C9DB5FF4D"
+					item: {
+						count: 1
+						id: "pult:scalpel"
+					}
+					type: "item"
+				}
+				{
+					id: "638EA3E59E998BED"
+					item: {
+						count: 1
+						id: "pult:needle"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "60BF1B1EFABD5A2F"
+					item: {
+						count: 1
+						id: "pult:thread"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "52290BFD34EC02FD"
+					item: {
+						count: 1
+						id: "pult:bandage"
+					}
+					type: "item"
+				}
+			]
+			x: -8.397678741911372d
+			y: -9.307433317482905d
 		}
 	]
 }
