@@ -2018,7 +2018,7 @@ PlayerEvents.loggedIn(event => {
     for (let k in a) if (a[k].lost > 0) seamSend(p, { f: 'arm', o: k, n: a[k].lost, d: 1 })
     seamSend(p, { f: 'limbs', o: lcId(p), all: 1, a: seamLying(server), d: 1 })
   })
-  if (w && (w.until > now || w.lost > 0)) server.scheduleInTicks(40, () => p.tell(Text.of(`§5Шов помнит тебя.§7 Рана: ${w.until > now ? seamMin(w.until - now) + ' мин.' : 'нет'}` + (w.lost > 0 ? `. ${SEAM.BACK[w.lost - 1]} отрастёт через ${seamMin(w.back - now)} мин.` : '.'))))
+  if (w && (w.until > now || w.lost > 0)) server.scheduleInTicks(40, () => p.tell(Text.of(`§5Шов помнит тебя.§7 Рана: ${w.until > now ? seamMin(w.until - now) + ' мин.' : 'нет.'}` + (w.lost > 0 ? ` ${SEAM.BACK[w.lost - 1]} отрастёт через ${seamMin(w.back - now)} мин.` : ''))))
 })
 PlayerEvents.loggedOut(event => { let u = lcId(event.player); if (SEAM.rit[u]) { try { SEAM.rit[u].api.hide(false) } catch (e) { } delete SEAM.rit[u] } })
 
