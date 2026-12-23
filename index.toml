@@ -38,35 +38,35 @@ hash = "13b4d6c1be377937d844a8cf55da6d3897c087e08b148a420884196ceb75950e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage0.snbt"
-hash = "a404186f291e170d5e68472b487b6051bbfd2808665391a1a4cd79439f04c1c4"
+hash = "3ee5da9d0ee9c80d16fd401028c2d6890d14431406a297bc465c3198678cd730"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage1.snbt"
-hash = "15baecadfaa3ccdbd10300201fb153abd58d50042d77b6cdc5cee632bd788f2a"
+hash = "c43be81940a23645ba553a6c383517245b7d89621c85f3f476697a66e5c41b12"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage2.snbt"
-hash = "0c0beee92272d9bc5cd8e11c4948d6f30d91f50061ce05151d108174f7d38a21"
+hash = "8337a0cd695a7a049916cf3024102e5ae8b907db7af574ceb4f58851c136ba90"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage3.snbt"
-hash = "eef4105f5a40f8098aa1e0f31f25ced71dc87496d56d84de113b1ab4a0f3b9b1"
+hash = "85a37b8b16bc73cca7a92fe48d8e3a999f65411ac571438ed09dffb32ff689cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage4.snbt"
-hash = "3d183158eb96117bc2314e3ce43946bb285e2f1448d4e1927e6c782eb51e4048"
+hash = "11c8c33a5b5066dae37fb0f485c2fe9b7b8d8d3f8515a437efe3346bcef9fda2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage5.snbt"
-hash = "38111f5d709c9e67f464d54f7d18da1476b77d510adc57195811a7904aced08c"
+hash = "f45ce2cde473bd87fac1cbc941f9cfd64f167ca2d9463e8ce085a5343891c8e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage6.snbt"
-hash = "ba2c04bbf05a21a40749ee0aac25ae0a099c3d0546424966c5055eb1c84db11c"
+hash = "055d0ac197af84c39ea05128c505e1d34e03224967340a93857618f71cb420b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage7.snbt"
-hash = "223d979f1bd23a53860c6f017fcdd7a3b5962ec3ad5bba34f89da385fdba7305"
+hash = "a2da3e6fe698046958ce062e1098a2a7e20652b04f8ef4bd39647ec223f6a6af"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_ae2.snbt"
@@ -78,15 +78,15 @@ hash = "688c2a7f0b66ba4a24a422c5d0206d6aef9f4cd8b860691ddedf819d0e848397"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_alexsmobs.snbt"
-hash = "00172ae27c8f1e66691def9f02c1df63c8539b62bf2b2470ba7580283387d17b"
+hash = "8b5b628a525f123398e856261584087828817735e161b43ebf3cd80160cfb2ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_apocalypse.snbt"
-hash = "6bd7b17e4e91a21faf54027a032485544ac8bb201fc83f1b6cf34b23d06c5a6f"
+hash = "77c0d3c173fa16eeb0b739f17192ddeb1b419f529336c0a6607ee2f2fce06a1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_apotheosis.snbt"
-hash = "18a70da2b5e8c3c42a019f008e1e122c34ec73c36e2ab1b912af8fe317e9788c"
+hash = "c3867dfff46acef994fb61d5c5ab6b3052f75e91e8f543ce44db893b6ab91cac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_ars.snbt"
@@ -94,11 +94,15 @@ hash = "83824c9804ae47631560b394238f74b444a31a4b85eed7b246e7007d19c8303a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_artifacts.snbt"
-hash = "a8a50ebf26012a6f04dcdff1547e6b197145a258439b9258cbdaebd5d74be558"
+hash = "eaffb9a317e493a06b95a1358edef4581cef9432f3fc9ec0acd2e4f8ece84884"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_backpacks.snbt"
-hash = "e9491d5672f2490dc1ad811246ae0346310d86d4ed33548c198fde3f59e77f5e"
+hash = "a9610af45811a897e3b396ffdf2f2e925dfe36ee28da884cd82100273543a119"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tab_borninchaos.snbt"
+hash = "ce06f538fed4ae7e35246fe48dc37b3f685d29f916fd03c7162508c6071d70df"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_bosses.snbt"
@@ -150,15 +154,15 @@ hash = "babcee7d4a6a82c676b83e346919615e4e3e3b8f4425eed2431852c04083ae33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_food.snbt"
-hash = "db04419e169f3ca961c0a2f0a3ab828ad0842f3396bd0900f98123e4f561312e"
+hash = "e78937965526d5dd7cb5710a2f151d7e5a2fc16cc99d55daf4de2abb9d2504a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_gear.snbt"
-hash = "f254dd5bab526f737e9371b721873d9cdb5ac4508d2c7f33a9c5143278f9525f"
+hash = "384f46173c88410bb6f418b5a3cc64fe6edeffe314ff083fd334bc7ea5e3aa22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_home.snbt"
-hash = "65d2272dcbaa5ac1211a0b1834aebfc02ac2fe6e6254ad47a007cd8f4bb31995"
+hash = "f8e84af11eb6b5920682d2cd4a3fa1804c175038c2c783e1d06acda91a6188e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_iceandfire.snbt"
@@ -178,7 +182,7 @@ hash = "accddc3c0cafeb18eeb8a7e453b6ec8bd16d012f1ec33402b93b2a2383668120"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_life.snbt"
-hash = "5842c2c8bf9e88944f73fdbb066f6822e75f29a66e7ed38c65bff21da62e0470"
+hash = "1a7212418d65a424cb4fdbabb84b6bcb4cc2fcc9a453c6cadb42782566d6e01d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_malum.snbt"
@@ -202,15 +206,15 @@ hash = "c2e1898d2abb82745dbb3eb5cd731c7c7204d558b10523e3945d92069b6ed8d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_raids.snbt"
-hash = "1778f25246925b0639c450e3549561a59cd8c9dcab309e151d81d11f7aa96f32"
+hash = "2f9072706612204d4a6f3bcd1a4cf4dff574aacded0f262a218be3f5c8b86182"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_rifts.snbt"
-hash = "f8886930af1af78e56fad3b1d37a2e7f14078f04125d43340570145569c34b6c"
+hash = "5e771057d10028c06ecd3536f16239c69a6ce50a0548cc01bb1026f572542733"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_rulers.snbt"
-hash = "48b768cfd12d3aa513da880db061b08829a79b5f8aa2556eae3efde9dda650a6"
+hash = "2cebb6870adfd27939fdd9f56bb0cb4ecbdec727b3bcf0ca3cc2f6e3befa8aa6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_steam_rails.snbt"
@@ -218,11 +222,11 @@ hash = "84426a0bb93e938059c6153e9523e4d7e1e553a3086fddb0ada95eed51b2f87d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_supplementaries.snbt"
-hash = "ba6f1981b82dae602178fa1f956b9b572be454ae8da1e8b1a575e4916fdd5fa9"
+hash = "c5135d40288645473cca85dceeeae19fd05fac3ac6200fca611ca6ba12b7add6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_swords.snbt"
-hash = "577f0f8884b1f86b7d1021ce2a4d11805aeb46faf1d1a561476278aff1149031"
+hash = "fc2731d158275f7a5eba437db7f83e55c90ac2c7fdbddf761f2af0303e4f9a3f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_technomagic.snbt"
@@ -242,7 +246,7 @@ hash = "c4364ae4158dc1a87dcc916932f04e046313be160e42408284836c6b3a579ee0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tab_wild.snbt"
-hash = "948c908d030551e6bd2abc617d04eb9c463af8eb2039934844a44e8b60f25ea0"
+hash = "1e13cbd5771b571bcc2acca495609ce9a255b0f459c5ffe9e5d1e60fb78867af"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -250,11 +254,11 @@ hash = "19becc3a314ad644a371d07664116893f805dc40ac363ced85a70e27b8fdca88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d391279bf8e6beb99a590dfad4e00734eec8a3b1051d5a3efcae22a2547dccc0"
+hash = "2485cf17a9364fa479dbaf3fc5b5996c58aa0f04eaeac475c50934f3c196da1a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "d391279bf8e6beb99a590dfad4e00734eec8a3b1051d5a3efcae22a2547dccc0"
+hash = "2485cf17a9364fa479dbaf3fc5b5996c58aa0f04eaeac475c50934f3c196da1a"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -1729,8 +1733,36 @@ file = "kubejs/assets/modpack/textures/quests/labels/bc_ammo.png"
 hash = "d199ec1d7a0a8dbc6fb9599c9413b269f013d5a4fa67c6b3a2844aa6162c8319"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bc_boss.png"
+hash = "b5fa0df9e352c8ba0a249646795cb93f57f5e15a127490b256af771e04d66267"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bc_brew.png"
+hash = "cc75017e54a0b450f1e0ca28ec503feb33bcbbf95cb00e9793e11b0476ebd0af"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bc_gear.png"
+hash = "b6859eae8352d6099a45b6661c2a67af622e6226b87ad05f2dbcfd861ce48c58"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bc_life.png"
+hash = "914ade855007a2b628eb7ebfee84099945b241716f02f70018f855deb7d6f2ec"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bc_magic.png"
+hash = "25d5b095df8329f608cb39fecdaf194bb97ed9e654c423e7e62e08598a6e6913"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/bc_metal.png"
 hash = "f5b19cf407218cd3ccaa7da67462b0f4251dcfcfe9f501f3ccf96ef69b12531c"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bc_mobs.png"
+hash = "bd11113351f58ab15113cbda199c6e7a76669b0e35abea91ba5a6ae7dc63d4ba"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/quests/labels/bc_naughty.png"
+hash = "76c88b57b7a651e0db00071be832e3c113edc7787ace5dddb6c4eab9aacc418b"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/quests/labels/bosses.png"

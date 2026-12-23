@@ -1,0 +1,3632 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_borninchaos"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "born_in_chaos_v1:shattered_skull"
+	}
+	id: "1F896B714454149C"
+	images: [
+		{
+			height: 0.7d
+			id: "6FA78CA1B44A0DB8"
+			image: "modpack:textures/quests/labels/bc_mobs.png"
+			rotation: -34.91311413926741d
+			width: 14.155555555555555d
+			x: -22.021820427472893d
+			y: 15.370129365992716d
+		}
+		{
+			height: 0.7d
+			id: "7888C6D9F47F94DF"
+			image: "modpack:textures/quests/labels/bc_boss.png"
+			rotation: 37.53308449270443d
+			width: 11.822222222222221d
+			x: -20.371045662629133d
+			y: -15.649950215791986d
+		}
+		{
+			height: 0.7d
+			id: "65D24279E3253AD2"
+			image: "modpack:textures/quests/labels/bc_gear.png"
+			rotation: 74.01978818780918d
+			width: 13.144444444444444d
+			x: -8.30035678048599d
+			y: -28.984561121088507d
+		}
+		{
+			height: 0.7d
+			id: "731B72ADCA210BF2"
+			image: "modpack:textures/quests/labels/bc_magic.png"
+			rotation: -66.19523869055061d
+			width: 14.38888888888889d
+			x: 11.653298812894029d
+			y: -26.415619859086423d
+		}
+		{
+			height: 0.7d
+			id: "2C4D274CF3C8110F"
+			image: "modpack:textures/quests/labels/bc_brew.png"
+			rotation: -23.35631239619238d
+			width: 14.544444444444444d
+			x: 24.83311493960509d
+			y: -10.72377495618923d
+		}
+		{
+			height: 0.7d
+			id: "1DD546DAE8FE5B4B"
+			image: "modpack:textures/quests/labels/bc_naughty.png"
+			rotation: 6.540281820941942d
+			width: 15.866666666666665d
+			x: 31.305678435978958d
+			y: 3.5891284875253757d
+		}
+		{
+			height: 0.7d
+			id: "29CD053C383FFC9A"
+			image: "modpack:textures/quests/labels/bc_life.png"
+			rotation: 52.12776597074636d
+			width: 10.81111111111111d
+			x: 15.45989524874964d
+			y: 19.878976656725d
+		}
+		{
+			height: 0.5d
+			id: "4FF4CE2CA6C64594"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -23.430483034383276d
+			y: -23.530869578096624d
+		}
+		{
+			height: 0.5d
+			id: "415733746EF1D082"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 23.430483034383276d
+			y: 23.530869578096624d
+		}
+	]
+	order_index: 29
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "born_in_chaos_v1:shattered_skull"
+			}
+			id: "15BE8DC8DB43E48C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4857ACD53C4AE395"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "70E00DB6E1D5CA7D"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:pieceofdarkmetal"
+			}
+			id: "20732615DD21B0E1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1FF7638A1B46F1DD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 9L
+					id: "24234E5D21E17BD3"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:pieceofdarkmetal"
+					}
+					type: "item"
+				}
+			]
+			x: -13.140294786235536d
+			y: 7.3420469534663635d
+		}
+		{
+			dependencies: ["20732615DD21B0E1"]
+			icon: {
+				id: "born_in_chaos_v1:seedof_chaos"
+			}
+			id: "40DC89C49C4D4F69"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1A6C76B2FF9F802E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "587C05F23A2207D6"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:seedof_chaos"
+					}
+					type: "item"
+				}
+			]
+			x: -14.698334494023328d
+			y: 8.42948075327053d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:ethereal_spirit"
+			}
+			id: "3DA8E009D23E11A4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4C800867A900D472"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 4L
+					id: "264BE756D229E53E"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:ethereal_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: -12.281794417969088d
+			y: 8.572078301719884d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:wood_splitter_axe"
+			}
+			id: "64B6952772BC7EE9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C1C904BC25F23FA"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:decaying_zombie"
+					id: "6748CB3ECD121199"
+					type: "kill"
+					value: 5L
+				}
+				{
+					entity: "born_in_chaos_v1:zombie_lumberjack"
+					id: "16D7D6C6931DDD68"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "born_in_chaos_v1:zombie_fisherman"
+					id: "2C0872150D21DC2E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "born_in_chaos_v1:barrel_zombie"
+					id: "321FC2900D544DFF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -13.998795154501984d
+			y: 6.112015605212843d
+		}
+		{
+			dependencies: ["64B6952772BC7EE9"]
+			icon: {
+				id: "born_in_chaos_v1:mesh_door"
+			}
+			id: "6E1A7E6D01EA90B5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16B800100C2CF063"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:zombie_bruiser"
+					id: "5A270FCCBC3A6EF0"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "born_in_chaos_v1:door_knight"
+					id: "265F785A7C7A558F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -15.556834862289776d
+			y: 7.19944940501701d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:bundle_of_bones"
+			}
+			id: "2118766B1DE81CFD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4249004C3738CB2E"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:decrepit_skeleton"
+					id: "31D30E510D80F17C"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "born_in_chaos_v1:baby_skeleton"
+					id: "167465310ADB77D2"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "born_in_chaos_v1:siamese_skeletons"
+					id: "4258251696EB73BD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -15.715795891034878d
+			y: 3.651952908705801d
+		}
+		{
+			dependencies: ["2118766B1DE81CFD"]
+			icon: {
+				id: "born_in_chaos_v1:skullbreaker_hammer"
+			}
+			id: "37A0EBD2E25BD0B8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "73453B832DB55806"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:skeleton_thrasher"
+					id: "2661BF6CFF18153C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -17.27383559882267d
+			y: 4.739386708509968d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:monster_skin"
+			}
+			id: "2E5BBB6E9ABFF12B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6CF5B130D44CDC9F"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:dread_hound"
+					id: "286F66B45BB728C9"
+					type: "kill"
+					value: 3L
+				}
+			]
+			x: -16.574296259301327d
+			y: 2.4219215604522804d
+		}
+		{
+			dependencies: ["2E5BBB6E9ABFF12B"]
+			icon: {
+				id: "born_in_chaos_v1:fangofthe_hound_leader"
+			}
+			id: "69BF00C41C28E03F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16C1E38D809063B5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "380C401F25B133CF"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:fangofthe_hound_leader"
+					}
+					type: "item"
+				}
+			]
+			x: -18.13233596708912d
+			y: 3.509355360256447d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:corpse_maggot"
+			}
+			id: "5E6D7404E01FC733"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5517AFF6E1F0A72F"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:corpse_fly"
+					id: "1AA11AE8833AE923"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "born_in_chaos_v1:swarmer"
+					id: "1CD0CFD8CFBBE9EE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -17.43279662756777d
+			y: 1.191890212198759d
+		}
+		{
+			dependencies: ["5E6D7404E01FC733"]
+			icon: {
+				id: "born_in_chaos_v1:spider_mandible"
+			}
+			id: "2A03969337FF48C4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "185D930B6CE1B107"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:mother_spider"
+					id: "4DB63699B1EE7DE5"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -18.990836335355564d
+			y: 2.2793240120029257d
+		}
+		{
+			dependencies: ["3DA8E009D23E11A4"]
+			icon: {
+				id: "born_in_chaos_v1:spiritual_dust"
+			}
+			id: "10915962056509DD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7B82A37B362D3869"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:restless_spirit"
+					id: "7123476DA177AA8D"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "born_in_chaos_v1:spiritof_chaos"
+					id: "72CFCA91682352EA"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "born_in_chaos_v1:dark_vortex"
+					id: "733BF859387214DE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -13.83983412575688d
+			y: 9.65951210152405d
+		}
+		{
+			dependencies: ["10915962056509DD"]
+			icon: {
+				id: "born_in_chaos_v1:spiritual_guide_sombrero_helmet"
+			}
+			id: "508337DF5A04BE05"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1CB301A30BDEE58A"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:spirit_guide"
+					id: "59585117AAAEDB86"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -15.397873833544676d
+			y: 10.746945901328218d
+		}
+		{
+			dependencies: ["10915962056509DD"]
+			icon: {
+				id: "born_in_chaos_v1:fire_dust"
+			}
+			id: "6FBA62964B1EFCBD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "408F5629CA13518E"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:firelight"
+					id: "2841F447F8F74551"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "born_in_chaos_v1:bone_imp"
+					id: "427563DBA4BB998A"
+					type: "kill"
+					value: 2L
+				}
+			]
+			x: -16.256374201811123d
+			y: 9.516914553074697d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:phantom_powder"
+			}
+			id: "27476DC2CED5D6D0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4E258816EA5CF1D1"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:phantom_creeper"
+					id: "1C6058B4B0E494BB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -19.149797364100667d
+			y: -1.2681724843082822d
+		}
+		{
+			dependencies: ["64B6952772BC7EE9"]
+			icon: {
+				id: "born_in_chaos_v1:intoxicating_decoction"
+			}
+			id: "47D74D51AD93F64D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6FE79781516D1EDD"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:zombie_clown"
+					id: "20A1F0C1B0A30B09"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -16.415335230556224d
+			y: 5.969418056763488d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:spiny_shell"
+			}
+			id: "1F856BCF3CE1E67F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "15AE4317F285F8A9"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:corpse_fish"
+					id: "380A0DBD611A717B"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "born_in_chaos_v1:thornshell_crab"
+					id: "33FA022E85F020EB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -18.29129699583422d
+			y: -0.03814113605476166d
+		}
+		{
+			dependencies: ["1F856BCF3CE1E67F"]
+			icon: {
+				id: "born_in_chaos_v1:sea_terror_stomach"
+			}
+			id: "659E98B2984E337A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "38B78DFA3721F621"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1D2A55D5D8E08907"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:sea_terror_stomach"
+					}
+					type: "item"
+				}
+			]
+			x: -19.84933670362201d
+			y: 1.049292663749405d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:diamond_termite_shard"
+			}
+			id: "39C2A1674777F834"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10AB38489FB77B0D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "7D0AA3B51AA1104A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:diamond_termite_shard"
+					}
+					type: "item"
+				}
+			]
+			x: -20.008297732367115d
+			y: -2.498203832561803d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:magicskull"
+			}
+			id: "52792EA129FCCC98"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65C26F23CC131C18"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "2D36646D485F94DF"
+					type: "checkmark"
+				}
+			]
+			x: -11.877116461430111d
+			y: -9.124533144095613d
+		}
+		{
+			dependencies: ["52792EA129FCCC98"]
+			icon: {
+				id: "born_in_chaos_v1:orbofthe_summoner"
+			}
+			id: "4BE7D7384838CE2D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A8C7F300115FB1D"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:bonescaller"
+					id: "3AF7292C80C683EE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -13.383819670356493d
+			y: -10.28205007278864d
+		}
+		{
+			dependencies: ["4BE7D7384838CE2D"]
+			icon: {
+				id: "born_in_chaos_v1:death_totem"
+			}
+			id: "3F5E24EAA51BE01F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1444E2BADFAB4922"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:supreme_bonescaller_stage_2"
+					id: "4EB80EAC8CC8CCBD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -14.890522879282877d
+			y: -11.439567001481672d
+		}
+		{
+			dependencies: ["52792EA129FCCC98"]
+			icon: {
+				id: "born_in_chaos_v1:dark_upgrade"
+			}
+			id: "4FE0C008B114ADF1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19981E714435A4B6"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:fallen_chaos_knight"
+					id: "224D99FE4F75566D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -11.556161361893816d
+			y: -12.661055139514508d
+		}
+		{
+			dependencies: ["52792EA129FCCC98"]
+			icon: {
+				id: "born_in_chaos_v1:nightmare_claw"
+			}
+			id: "7CD4A28166CD4A46"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "238A18E8D6B1CB24"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "6B4B72EA5A6962A8"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:nightmare_claw"
+					}
+					type: "item"
+				}
+			]
+			x: -12.469990516125154d
+			y: -11.471552606151574d
+		}
+		{
+			dependencies: ["7CD4A28166CD4A46"]
+			icon: {
+				id: "born_in_chaos_v1:lifestealer_skull"
+			}
+			id: "3A24D9441A2EF5D8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4ABB7996737812CA"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:lifestealer_true_form"
+					id: "7FCF2E46580BFB40"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -13.976693725051538d
+			y: -12.629069534844605d
+		}
+		{
+			dependencies: ["52792EA129FCCC98"]
+			icon: {
+				id: "born_in_chaos_v1:charmof_power"
+			}
+			id: "44A2636B3F64421F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6355C3FE8386D360"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4BD9D1CDC01003CC"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:charmof_power"
+					}
+					type: "item"
+				}
+			]
+			x: -15.21147797881917d
+			y: -7.903045006062774d
+		}
+		{
+			dependencies: ["52792EA129FCCC98"]
+			icon: {
+				id: "born_in_chaos_v1:pumpkinstaffa"
+			}
+			id: "4832FBD2ECD531DC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "41DE544567B7A6C5"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:pumpkinhead"
+					id: "5C760E2BA95F78F6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -14.297648824587831d
+			y: -9.092547539425707d
+		}
+		{
+			dependencies: ["4832FBD2ECD531DC"]
+			icon: {
+				id: "born_in_chaos_v1:lord_pumpkinheads_hat_helmet"
+			}
+			id: "6C8C6FCBA182CD8E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4CC4DA8770DD9C77"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:lord_pumpkinhead_head"
+					id: "437CB037509230D2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -15.804352033514215d
+			y: -10.250064468118739d
+		}
+		{
+			dependencies: ["52792EA129FCCC98"]
+			icon: {
+				id: "born_in_chaos_v1:holiday_candy"
+			}
+			id: "1E461094DBABB480"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "747363A504E67586"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:mr_pumpkin"
+					id: "16AF5ADCE6E95B59"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "born_in_chaos_v1:pumpkin_dunce"
+					id: "188D53EAAD2EB51D"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "born_in_chaos_v1:pumpkin_bruiser"
+					id: "67A0BE0BC8B7ADBB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -10.642332207662477d
+			y: -13.850557672877441d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:dark_metal_ingot"
+			}
+			id: "6174290C2EECC7A2"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4E842B15BC8D57E2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 4L
+					id: "5D7ABE8A5C9D1B20"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -4.1233628409558944d
+			y: -14.398641582381918d
+		}
+		{
+			dependencies: ["6174290C2EECC7A2"]
+			icon: {
+				id: "born_in_chaos_v1:dark_metal_block"
+			}
+			id: "6A207A0D1BB49618"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3332FF3DE2147AF5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3A179C60EF3AF06F"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_block"
+					}
+					type: "item"
+				}
+			]
+			x: -1.7623724991095866d
+			y: -17.051135617381515d
+		}
+		{
+			dependencies: ["6174290C2EECC7A2"]
+			icon: {
+				id: "born_in_chaos_v1:bone_handle"
+			}
+			id: "2CB4336E5927BD7D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "20E8A8A7887C4EBD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "1E8D107DAB30956A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:bone_handle"
+					}
+					type: "item"
+				}
+			]
+			x: -4.646443004749117d
+			y: -16.225219569286953d
+		}
+		{
+			dependencies: ["2CB4336E5927BD7D"]
+			icon: {
+				id: "born_in_chaos_v1:sharpened_dark_metal_sword"
+			}
+			id: "18251975262FFD23"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3E3169A678E7062E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1D23702C9F4CCEC0"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:sharpened_dark_metal_sword"
+					}
+					type: "item"
+				}
+			]
+			x: -5.169523168542341d
+			y: -18.05179755619199d
+		}
+		{
+			dependencies: ["2CB4336E5927BD7D"]
+			icon: {
+				id: "born_in_chaos_v1:spiritual_sword"
+			}
+			id: "4C76B0259AC2223A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3400A34BEA6D8504"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "475FC7AD6985783A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spiritual_sword"
+					}
+					type: "item"
+				}
+			]
+			x: -8.053593674181872d
+			y: -17.225881508097427d
+		}
+		{
+			dependencies: ["18251975262FFD23"]
+			icon: {
+				id: "born_in_chaos_v1:great_reaper_axe"
+			}
+			id: "1B1066E7BDF24D91"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1B47AB65465FD917"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "27E426F09DE5F47A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:great_reaper_axe"
+					}
+					type: "item"
+				}
+			]
+			x: -4.2505680795158d
+			y: -20.291333567144306d
+		}
+		{
+			dependencies: ["18251975262FFD23"]
+			icon: {
+				id: "born_in_chaos_v1:skullbreaker_hammer"
+			}
+			id: "344F3F83FDB0021D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "550AA182B1B02099"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7EFC5094DB1F73F0"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:skullbreaker_hammer"
+					}
+					type: "item"
+				}
+			]
+			x: -5.6926033323355645d
+			y: -19.878375543097025d
+		}
+		{
+			dependencies: ["344F3F83FDB0021D"]
+			icon: {
+				id: "born_in_chaos_v1:darkwarblade"
+			}
+			id: "5CC15562400785C2"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "569A6C371DA97E2F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7953A03D4974F11A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:darkwarblade"
+					}
+					type: "item"
+				}
+			]
+			x: -6.215683496128787d
+			y: -21.70495353000206d
+		}
+		{
+			dependencies: ["2CB4336E5927BD7D"]
+			icon: {
+				id: "born_in_chaos_v1:soul_cutlass"
+			}
+			id: "5CEDDC571D4983E7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1473764A071511F4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1F274299E6A7BACF"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:soul_cutlass"
+					}
+					type: "item"
+				}
+			]
+			x: -2.2854526629028102d
+			y: -18.87771360428655d
+		}
+		{
+			dependencies: ["5CEDDC571D4983E7"]
+			icon: {
+				id: "born_in_chaos_v1:nightmare_scythe"
+			}
+			id: "4C990B012B66661B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7B6CB3269EF6B63E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "44BB377A24DABCF4"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:nightmare_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: -2.808532826696034d
+			y: -20.704291591191588d
+		}
+		{
+			dependencies: ["5CEDDC571D4983E7"]
+			icon: {
+				id: "born_in_chaos_v1:dark_ritual_dagger"
+			}
+			id: "698B8041D591A362"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7AF0A587D22C4985"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "41A45E05696E80E6"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_ritual_dagger"
+					}
+					type: "item"
+				}
+			]
+			x: -1.3664975738762681d
+			y: -21.11724961523887d
+		}
+		{
+			dependencies: ["2CB4336E5927BD7D"]
+			icon: {
+				id: "born_in_chaos_v1:frostbitten_blade"
+			}
+			id: "73F0FFD649CDD372"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "554F57D5321AA421"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "337650C7CBE44A4D"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:frostbitten_blade"
+					}
+					type: "item"
+				}
+			]
+			x: -0.8434174100830445d
+			y: -19.290671628333833d
+		}
+		{
+			dependencies: ["2CB4336E5927BD7D"]
+			icon: {
+				id: "born_in_chaos_v1:spider_bite_sword"
+			}
+			id: "75DC1E339414EF27"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1D8FDA343E869D68"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54FFE9F58C94CEFA"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spider_bite_sword"
+					}
+					type: "item"
+				}
+			]
+			x: -9.495628927001636d
+			y: -16.812923484050145d
+		}
+		{
+			dependencies: ["2CB4336E5927BD7D"]
+			icon: {
+				id: "born_in_chaos_v1:intoxicating_dagger"
+			}
+			id: "1DC316C5E9C97805"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "78C07841C928A68C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "262CB7E2CE00BBC0"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:intoxicating_dagger"
+					}
+					type: "item"
+				}
+			]
+			x: 0.5986178427367204d
+			y: -19.703629652381114d
+		}
+		{
+			dependencies: ["2CB4336E5927BD7D"]
+			icon: {
+				id: "born_in_chaos_v1:shell_mace"
+			}
+			id: "35C25100115B5F32"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "371D9431C97802F6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7D27393505C33D83"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:shell_mace"
+					}
+					type: "item"
+				}
+				{
+					id: "370D322925CCD2A5"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spiny_shell_armor_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "292697E84B1DB738"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spiny_shell_armor_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -10.937664179821402d
+			y: -16.399965460002864d
+		}
+		{
+			dependencies: ["6174290C2EECC7A2"]
+			icon: {
+				id: "born_in_chaos_v1:armor_plate_from_dark_metal"
+			}
+			id: "5CF2FEEF783E7830"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4409CC1E9CCE3198"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "74984CC1A3D5CE13"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:armor_plate_from_dark_metal"
+					}
+					type: "item"
+				}
+				{
+					id: "3797B86D87E79D4F"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: -3.204407751929352d
+			y: -16.638177593334234d
+		}
+		{
+			dependencies: ["5CF2FEEF783E7830"]
+			icon: {
+				id: "born_in_chaos_v1:dark_metal_armor_helmet"
+			}
+			id: "1C386AC78439284B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "41D746E231EAA387"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "57F3E261DACDAFC5"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "77649DF0432AADDA"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "39BE597505B0C058"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "3E1F64014A25B394"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_boots"
+					}
+					type: "item"
+				}
+			]
+			x: -3.7274879157225755d
+			y: -18.46475558023927d
+		}
+		{
+			dependencies: ["4C990B012B66661B"]
+			icon: {
+				id: "born_in_chaos_v1:nightmare_mantleofthe_night_helmet"
+			}
+			id: "47F6C2402CD7DB9D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "35813C541F26339F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "54BEA18CC0859702"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "31ABBBD525F1B7AC"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "4EE2F1EC3E8472A0"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "40DD58CE2265ED27"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_boots"
+					}
+					type: "item"
+				}
+			]
+			x: -3.3316129904892566d
+			y: -22.530869578096624d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:cultivated_pumpkin"
+			}
+			id: "7D9F9CFEEA98C95C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "12226F78339FDDD0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "693247037B16E724"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:cultivated_pumpkin"
+					}
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "12FFE54AE17AD9D5"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:pumpkin_bullet"
+					}
+					type: "item"
+				}
+			]
+			x: -2.681327588136129d
+			y: -14.8115996064292d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:soulbane"
+			}
+			id: "293140888F403252"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "511FB6216AC35B93"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "2CEBA22FA5F5CEF3"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:soulbane"
+					}
+					type: "item"
+				}
+			]
+			x: -1.2392923353163638d
+			y: -15.22455763047648d
+		}
+		{
+			dependencies: ["6174290C2EECC7A2"]
+			icon: {
+				id: "born_in_chaos_v1:lord_pumpkinheads_hat_helmet"
+			}
+			id: "424F8C1662700346"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5C35A9F96A405854"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48262E33D2D2B9EB"
+					type: "checkmark"
+				}
+			]
+			x: -6.088478257568882d
+			y: -15.812261545239672d
+		}
+		{
+			dependencies: ["424F8C1662700346"]
+			icon: {
+				id: "born_in_chaos_v1:damned_demomans_hat_helmet"
+			}
+			id: "5FA8B045504D69E0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7B64991A6485C59F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E5CEF9C1603C446"
+					type: "checkmark"
+				}
+			]
+			x: -6.611558421362107d
+			y: -17.638839532144708d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:spiritual_dust"
+			}
+			id: "39B1FB9A2963E86C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6C00AA03A56C5DEC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 6L
+					id: "745C9EEFA2A1A18C"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spiritual_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 6.045204686219423d
+			y: -13.703229576920334d
+		}
+		{
+			dependencies: ["39B1FB9A2963E86C"]
+			icon: {
+				id: "born_in_chaos_v1:staff_of_magic_arrows"
+			}
+			id: "55EBD74757C54E67"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "39DDC97766A0BA5D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1A3D53CA1360E710"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:staff_of_magic_arrows"
+					}
+					type: "item"
+				}
+			]
+			x: 6.81208521053878d
+			y: -15.441589223661957d
+		}
+		{
+			dependencies: ["39B1FB9A2963E86C"]
+			icon: {
+				id: "born_in_chaos_v1:bottle_of_magical_energy"
+			}
+			id: "17A49E0BDBD42401"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "62E92261736AC9A8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "74E92C51477E8A25"
+					type: "checkmark"
+				}
+			]
+			x: 8.1844744053348d
+			y: -14.836157230778253d
+		}
+		{
+			dependencies: ["17A49E0BDBD42401"]
+			icon: {
+				id: "born_in_chaos_v1:death_totem"
+			}
+			id: "5DEDA17FEED3D5C4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "669FBB289F7F73AC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "48B78D5821AE5ACB"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:death_totem"
+					}
+					type: "item"
+				}
+			]
+			x: 8.951354929654158d
+			y: -16.57451687751988d
+		}
+		{
+			dependencies: ["39B1FB9A2963E86C"]
+			icon: {
+				id: "born_in_chaos_v1:bone_heart"
+			}
+			id: "2B2C1F7F470C9D69"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "36AADA388808B03B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1CA30F78B89427E3"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:bone_heart"
+					}
+					type: "item"
+				}
+			]
+			x: 5.4396960157427605d
+			y: -16.047021216545662d
+		}
+		{
+			dependencies: ["2B2C1F7F470C9D69"]
+			icon: {
+				id: "born_in_chaos_v1:dark_atrium"
+			}
+			id: "133E1EDDD0595E28"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6941FB78A850B542"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "27C5DBAE9DED74EA"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_atrium"
+					}
+					type: "item"
+				}
+			]
+			x: 6.2065765400621205d
+			y: -17.78538086328729d
+		}
+		{
+			dependencies: ["39B1FB9A2963E86C"]
+			icon: {
+				id: "born_in_chaos_v1:charmof_fury"
+			}
+			id: "30B940C2C388F537"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5958823D8DF4F0DC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "751E4AFDBF9C9C7D"
+					type: "checkmark"
+				}
+			]
+			x: 9.556863600130818d
+			y: -14.230725237894548d
+		}
+		{
+			dependencies: ["55EBD74757C54E67"]
+			icon: {
+				id: "born_in_chaos_v1:bonescaller_staff"
+			}
+			id: "1979D8D32EF571F7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C513033F97722F0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6AA4E26C74DCA8C5"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:bonescaller_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 7.57896573485814d
+			y: -17.179948870403585d
+		}
+		{
+			dependencies: ["39B1FB9A2963E86C"]
+			icon: {
+				id: "minecraft:dark_oak_log"
+			}
+			id: "4B10844866C4FD62"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "135D3547AC507A74"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "38ADCD5EB42D0E8E"
+					item: {
+						count: 1
+						id: "minecraft:dark_oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "324137C2EBBC3062"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+				{
+					id: "6A3E80A1447AD6EA"
+					item: {
+						count: 1
+						id: "minecraft:carved_pumpkin"
+					}
+					type: "item"
+				}
+			]
+			x: 4.067306820946741d
+			y: -16.652453209429364d
+		}
+		{
+			dependencies: ["1979D8D32EF571F7"]
+			icon: {
+				id: "born_in_chaos_v1:pumpkinstaffa"
+			}
+			id: "32AA549B425EA84B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "68876F5ED9BA9A0C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "743411523FF0119B"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:pumpkinstaffa"
+					}
+					type: "item"
+				}
+			]
+			x: 8.345846259177497d
+			y: -18.918308517145206d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:fel_lamp"
+			}
+			id: "78139A54CD6494A2"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "56CC171087F08062"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "19B3491F997C9911"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:fel_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 7.417593881015442d
+			y: -13.09779758403663d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:phantom_bomb"
+			}
+			id: "490C798EDE13B351"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "45668B30B1B39320"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 2L
+					id: "4A9EFC70F81AFC92"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:phantom_bomb"
+					}
+					type: "item"
+				}
+			]
+			x: 8.789983075811461d
+			y: -12.492365591152925d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:intoxicatind_bomb"
+			}
+			id: "4B4EBC8BA7F897D9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5FDEBE19CC9645C3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "7F6DB022DB3D7E5E"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:intoxicatind_bomb"
+					}
+					type: "item"
+				}
+				{
+					id: "1C87E620E5F4296C"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:stimulating_bomb"
+					}
+					type: "item"
+				}
+			]
+			x: 10.16237227060748d
+			y: -11.886933598269222d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:chaos_component"
+			}
+			id: "5EAD15253DEA100F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6C123F5C7883B21E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 3L
+					id: "3A9302919F04A523"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:chaos_component"
+					}
+					type: "item"
+				}
+			]
+			x: 13.750124635872362d
+			y: -5.937766670563056d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "born_in_chaos_v1:bottle_of_magical_energy"
+			}
+			id: "788369275BF82B8C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2AEE657623475690"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14D3E28BDCEF5D19"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:bottle_of_magical_energy"
+					}
+					type: "item"
+				}
+			]
+			x: 14.899761288775041d
+			y: -8.068103631304881d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "born_in_chaos_v1:elixirof_ice_barrier"
+			}
+			id: "1B8A498E8E1FFE6E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "48FAAA543DD4C7CA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "733A32A5EDE835AE"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:elixirof_ice_barrier"
+					}
+					type: "item"
+				}
+			]
+			x: 16.683777262708407d
+			y: -3.936846316061665d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "born_in_chaos_v1:elixirof_insect_protection"
+			}
+			id: "64FDBC12DE0B18E9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1961912F20CA69D3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "729BBC58557B66FE"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:elixirof_insect_protection"
+					}
+					type: "item"
+				}
+			]
+			x: 14.30508929746392d
+			y: -9.44518940305262d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "born_in_chaos_v1:elixirof_wither_resistance"
+			}
+			id: "36E1F970612A5AA0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1FCEEBFA569DDE9F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "42949FDBEA715D2C"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:elixirof_wither_resistance"
+					}
+					type: "item"
+				}
+			]
+			x: 15.494433280086163d
+			y: -6.691017859557142d
+		}
+		{
+			dependencies: ["36E1F970612A5AA0"]
+			icon: {
+				id: "born_in_chaos_v1:elixir_of_vampirism"
+			}
+			id: "7B0F95888169F788"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "73B5C465F8C2A22A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "68CEA457666439E6"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:elixir_of_vampirism"
+					}
+					type: "item"
+				}
+			]
+			x: 17.23874192429997d
+			y: -7.44426904855123d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "born_in_chaos_v1:potion_of_rampage"
+			}
+			id: "354AF423A6E74BD4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A9E4AA3DFD29003"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "669A345B16C5B3E6"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:potion_of_rampage"
+					}
+					type: "item"
+				}
+			]
+			x: 17.278449254019527d
+			y: -2.559760544313926d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "1A0B1A63CF095495"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5D4DDEFF0989E240"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "21FD0F651029C3A5"
+					type: "checkmark"
+				}
+			]
+			x: 13.710417306152799d
+			y: -10.822275174800358d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "born_in_chaos_v1:transmuting_elixir"
+			}
+			id: "2F1D42BE66844CBF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6DB7C5BB6634EE57"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1B4685E25FE260A5"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:transmuting_elixir"
+					}
+					type: "item"
+				}
+			]
+			x: 16.089105271397283d
+			y: -5.313932087809404d
+		}
+		{
+			dependencies: ["2F1D42BE66844CBF"]
+			icon: {
+				id: "minecraft:ancient_debris"
+			}
+			id: "3A0D0500C5D92192"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1A80E2B83F845625"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3D97A4BDA7570DEE"
+					type: "checkmark"
+				}
+			]
+			x: 17.83341391561109d
+			y: -6.067183276803491d
+		}
+		{
+			dependencies: ["2F1D42BE66844CBF"]
+			icon: {
+				id: "born_in_chaos_v1:transmuting_elixir"
+			}
+			id: "36FE0D67864C2DF0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "62289734780915FA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3D9605B2F97B2956"
+					type: "checkmark"
+				}
+			]
+			x: 18.428085906922213d
+			y: -4.6900975050557525d
+		}
+		{
+			dependencies: ["5EAD15253DEA100F"]
+			icon: {
+				id: "born_in_chaos_v1:transformative_flower"
+			}
+			id: "19829B7B10AD4897"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "32483B869DBA0DE8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6362A2D0B38E5057"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:transformative_flower"
+					}
+					type: "item"
+				}
+			]
+			x: 17.873121245330648d
+			y: -1.1826747725661875d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:krampus_horn"
+			}
+			id: "42EC95990F395239"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C3384FF57634D03"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "37DBAD1708B61F1A"
+					type: "checkmark"
+				}
+			]
+			x: 14.879943662876505d
+			y: 1.7059534359691217d
+		}
+		{
+			dependencies: ["42EC95990F395239"]
+			icon: {
+				id: "born_in_chaos_v1:evilometer"
+			}
+			id: "16865D51C4BE4844"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2AE6B9B402F293B7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2607EDA7739D8B61"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:evilometer"
+					}
+					type: "item"
+				}
+			]
+			x: 16.767578505753196d
+			y: 1.9223666979423202d
+		}
+		{
+			dependencies: ["16865D51C4BE4844"]
+			icon: {
+				id: "born_in_chaos_v1:creepy_gift"
+			}
+			id: "2B68194AB37CD423"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1243A74CE45EFDFC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "762CAD7C3A71F13C"
+					type: "checkmark"
+				}
+			]
+			x: 18.655213348629893d
+			y: 2.138779959915519d
+		}
+		{
+			dependencies: ["2B68194AB37CD423"]
+			icon: {
+				id: "born_in_chaos_v1:creepy_cookies_with_milk"
+			}
+			id: "5429F1D137370DD6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17523B5F9F55F47C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "313777A5F66B0E68"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:creepy_cookies_with_milk"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "64F2837B322433EA"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spiritual_gingerbread"
+					}
+					type: "item"
+				}
+			]
+			x: 20.371995616264588d
+			y: 3.8454312557387387d
+		}
+		{
+			dependencies: ["42EC95990F395239"]
+			icon: {
+				id: "born_in_chaos_v1:permafrost_shard"
+			}
+			id: "584C705E03EB1A1D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "66FA31FD1CDB34C0"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:krampus_henchman"
+					id: "17E41CDB9325F525"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.596725930511198d
+			y: 3.4126047317923414d
+		}
+		{
+			dep_line_visibility: {
+				584C705E03EB1A1D: 0b
+			}
+			dependencies: ["2B68194AB37CD423", "584C705E03EB1A1D"]
+			icon: {
+				id: "born_in_chaos_v1:krampus_horn"
+			}
+			id: "2C85178401079A58"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "47957316A2A8EBC0"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:krampus"
+					id: "3EBDF6ABDBF2496C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.542848191506586d
+			y: 2.3551932218887175d
+		}
+		{
+			dependencies: ["2C85178401079A58"]
+			icon: {
+				id: "born_in_chaos_v1:krampuss_bag"
+			}
+			id: "1E2C8DB70862DB2A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "25AFCBB883E7496B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "69C1F59A75F39520"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:krampuss_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 22.430483034383276d
+			y: 2.571606483861916d
+		}
+		{
+			dependencies: ["2C85178401079A58"]
+			icon: {
+				id: "born_in_chaos_v1:stormcallers_horn"
+			}
+			id: "6DCC8ADB8AA63FD8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "75C94A5B8E3EFE49"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "10D65B65793797A8"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:stormcallers_horn"
+					}
+					type: "item"
+				}
+			]
+			x: 22.259630459141277d
+			y: 4.061844517711937d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:smoked_flesh"
+			}
+			id: "409FA325368BCA60"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "15D759186C95ADDB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 4L
+					id: "19B37B487D75060F"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:smoked_flesh"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6FF97B3A70B58ABA"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:smoked_monster_flesh"
+					}
+					type: "item"
+				}
+				{
+					id: "10444F555FBDCE6F"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:smoked_fish"
+					}
+					type: "item"
+				}
+			]
+			x: 9.194676813340273d
+			y: 11.822898072566485d
+		}
+		{
+			dependencies: ["409FA325368BCA60"]
+			icon: {
+				id: "born_in_chaos_v1:mint_candy"
+			}
+			id: "62F35E359D0B5C68"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "726CEB75BE89BBB4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5497B04928D4E7E1"
+					type: "checkmark"
+				}
+			]
+			x: 10.361092003819316d
+			y: 13.322723263520329d
+		}
+		{
+			dependencies: ["409FA325368BCA60"]
+			icon: {
+				id: "born_in_chaos_v1:mint_candy"
+			}
+			id: "2D71795706A04759"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3CE53C3E38AD24D2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "23DA517709E6DB43"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:mint_candy"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1293D90D83817569"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:mint_ice_cream"
+					}
+					type: "item"
+				}
+			]
+			x: 9.177019484645228d
+			y: 14.243577361266944d
+		}
+		{
+			dependencies: ["62F35E359D0B5C68"]
+			icon: {
+				id: "born_in_chaos_v1:eternal_candy"
+			}
+			id: "521CD974B35E97BC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E8C0BA76B12E205"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "31593C29D30C233A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:eternal_candy"
+					}
+					type: "item"
+				}
+			]
+			x: 11.52750719429836d
+			y: 14.822548454474175d
+		}
+		{
+			dependencies: ["62F35E359D0B5C68"]
+			icon: {
+				id: "born_in_chaos_v1:sweet_sword"
+			}
+			id: "17529524EF659179"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "21C3F14EB0C43D27"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1EAE3F59E0100DB6"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:sweet_sword"
+					}
+					type: "item"
+				}
+				{
+					id: "641B4D1EDCB1483A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:sweet_axe"
+					}
+					type: "item"
+				}
+			]
+			x: 10.343434675124273d
+			y: 15.74340255222079d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:transforming_easter_cake"
+			}
+			id: "19BEF5533009618F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7656814F67364E88"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1BC9619992CDC654"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:transforming_easter_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 5.64245925581801d
+			y: 14.585460365806327d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:smoldering_scorched_log"
+			}
+			id: "5F85096DE3F0C2EC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E553B5D1B5B7037"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "3C3EF74FBD03FAA8"
+					type: "checkmark"
+				}
+			]
+			x: 6.826531774992097d
+			y: 13.664606268059712d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:spiny_shell_trap"
+			}
+			id: "4B817F4B1B262D11"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13D03CFFC5AD9227"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 2L
+					id: "4BC3577DA811D023"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spiny_shell_trap"
+					}
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "1DD236D059501795"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:cobweb_cover"
+					}
+					type: "item"
+				}
+			]
+			x: 4.458386736643922d
+			y: 15.50631446355294d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:black_argillite"
+			}
+			id: "1CFA2FAD71CA8245"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6C388823B8FA98E9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 16L
+					id: "17B04AB59171727B"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:black_argillite"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "627B1520C0BF2DEE"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:fired_black_argillite"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "632DA52B0B5C55E6"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:argillite_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 3.2743142174698345d
+			y: 16.427168561299553d
+		}
+		{
+			dependencies: ["5F85096DE3F0C2EC"]
+			icon: {
+				id: "born_in_chaos_v1:tombstone_orion"
+			}
+			id: "287A0F9F59DC9B0E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "39E12F1B8FE0ABB9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3FBFC67E2024DA34"
+					type: "checkmark"
+				}
+			]
+			x: 7.99294696547114d
+			y: 15.164431459013556d
+		}
+		{
+			dependencies: ["15BE8DC8DB43E48C"]
+			icon: {
+				id: "born_in_chaos_v1:lord_pumpkinheads_hat_helmet"
+			}
+			id: "13040021565E540C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "222EB20B3D686B84"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1193A07E686E0FCB"
+					type: "checkmark"
+				}
+			]
+			x: 2.0902416982957472d
+			y: 17.348022659046165d
+		}
+	]
+}
