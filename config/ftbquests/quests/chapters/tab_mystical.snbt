@@ -12,19 +12,19 @@
 			height: 0.7d
 			id: "1DB2DC0F58F1E6CA"
 			image: "modpack:textures/quests/labels/mystical_agriculture.png"
-			rotation: -90.0d
+			rotation: -28.780036968576695d
 			width: 7.777777777777778d
-			x: 1.4872655016311745e-15d
-			y: -24.288888888888888d
+			x: -21.288591253012065d
+			y: 11.693844787706404d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "1FC6B59D75E8105C"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -12.523619428989845d
-			y: -53.72815862155703d
+			image: "modpack:textures/quests/labels/xm_more.png"
+			rotation: -28.780036968576688d
+			width: 12.677777777777777d
+			x: 23.43595372844169d
+			y: -12.873393175487406d
 		}
 		{
 			height: 0.5d
@@ -32,11 +32,20 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 12.523619428989845d
-			y: 53.72815862155703d
+			x: -45.23886076065598d
+			y: -35.32324327631474d
+		}
+		{
+			height: 0.5d
+			id: "46FE855D39617592"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 45.23886076065598d
+			y: 35.32324327631474d
 		}
 	]
-	order_index: 18
+	order_index: 19
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -116,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -7.011795838137552d
+			y: 3.851586572346117d
 		}
 		{
 			dependencies: ["3FEE6A2E795AEFF9"]
@@ -151,8 +160,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -9.399269832010116d
+			y: 3.4516266636275286d
 		}
 		{
 			dependencies: ["3FEE6A2E795AEFF9"]
@@ -195,8 +204,8 @@
 					type: "item"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -8.67709734969522d
+			y: 4.7663383832783195d
 		}
 		{
 			dep_line_visibility: {
@@ -242,8 +251,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -10.342398861252889d
+			y: 5.6810901942105225d
 		}
 		{
 			dependencies: ["543C38798792643B"]
@@ -277,8 +286,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -12.007700372810556d
+			y: 6.595842005142725d
 		}
 		{
 			dependencies: ["543C38798792643B"]
@@ -320,8 +329,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -12.729872855125453d
+			y: 5.281130285491933d
 		}
 		{
 			dependencies: ["7B7B975F9176A4E7"]
@@ -365,8 +374,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -15.6d
+			x: -14.395174366683122d
+			y: 6.195882096424137d
 		}
 		{
 			dependencies: ["7B7B975F9176A4E7"]
@@ -427,8 +436,8 @@
 					type: "item"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -13.673001884368226d
+			y: 7.510593816074928d
 		}
 		{
 			dependencies: ["4871026FF9A723B5"]
@@ -475,8 +484,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -15.338303395925895d
+			y: 8.42534562700713d
 		}
 		{
 			dependencies: ["40F503D13A5599E0"]
@@ -511,8 +520,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -17.5d
+			x: -16.06047587824079d
+			y: 7.110633907356339d
 		}
 		{
 			dependencies: ["4871026FF9A723B5"]
@@ -547,8 +556,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -17.5d
+			x: -16.78264836055569d
+			y: 5.795922187705549d
 		}
 		{
 			dep_line_visibility: {
@@ -586,8 +595,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.1879073951729326e-15d
-			y: -19.4d
+			x: -17.00360490748356d
+			y: 9.340097437939333d
 		}
 		{
 			dependencies: ["4166735F050ECA72"]
@@ -626,8 +635,8 @@
 					type: "item"
 				}
 			]
-			x: -4.1422538049298d
-			y: -30.41334122901023d
+			x: -24.66223628988924d
+			y: 18.273031835969068d
 		}
 		{
 			dependencies: ["26A54C47B50B7018"]
@@ -666,8 +675,8 @@
 					type: "item"
 				}
 			]
-			x: -5.753523305607227d
-			y: -30.999795366637777d
+			x: -24.400505378418664d
+			y: 19.96761579356295d
 		}
 		{
 			dependencies: ["107C83E9AEE21419"]
@@ -706,8 +715,8 @@
 					type: "item"
 				}
 			]
-			x: -6.610861899651866d
-			y: -32.484749370812764d
+			x: -25.28926543960909d
+			y: 21.43397980464156d
 		}
 		{
 			dependencies: ["15ABD95A3F504C6C"]
@@ -746,8 +755,8 @@
 					type: "item"
 				}
 			]
-			x: -6.313111330653106d
-			y: -34.173376759556255d
+			x: -26.91265576336168d
+			y: 21.985995851600524d
 		}
 		{
 			dependencies: ["100810D5B2D2CECB"]
@@ -786,8 +795,8 @@
 					type: "item"
 				}
 			]
-			x: -4.999592398974439d
-			y: -35.2755500106722d
+			x: -28.511073975218842d
+			y: 21.36536949109276d
 		}
 		{
 			dependencies: ["4437004701733A5E"]
@@ -826,8 +835,8 @@
 					type: "item"
 				}
 			]
-			x: -3.2849152108851603d
-			y: -35.2755500106722d
+			x: -29.336602429412952d
+			y: 19.862498694693535d
 		}
 		{
 			dependencies: ["6CE6AE71CC91239E"]
@@ -866,8 +875,8 @@
 					type: "item"
 				}
 			]
-			x: -1.9713962792064947d
-			y: -34.173376759556255d
+			x: -29.002967187499785d
+			y: 18.18059341058646d
 		}
 		{
 			dependencies: ["4716568E67BB452C"]
@@ -906,8 +915,8 @@
 					type: "item"
 				}
 			]
-			x: -1.673645710207734d
-			y: -32.484749370812764d
+			x: -27.666279887113202d
+			y: 17.106635813500343d
 		}
 		{
 			dependencies: ["535FDD5D593F819A"]
@@ -946,8 +955,8 @@
 					type: "item"
 				}
 			]
-			x: -2.530984304252373d
-			y: -30.999795366637777d
+			x: -25.951991371728667d
+			y: 17.143142598820962d
 		}
 		{
 			dependencies: ["41C5774F653CCD61"]
@@ -986,8 +995,8 @@
 					type: "item"
 				}
 			]
-			x: 1.1979913376026436d
-			y: -32.07281478527346d
+			x: -28.687774572304285d
+			y: 14.391394011147028d
 		}
 		{
 			dependencies: ["3EDD2BB2B3EA0385"]
@@ -1026,8 +1035,8 @@
 					type: "item"
 				}
 			]
-			x: 1.2073426207816835d
-			y: -33.799095925931795d
+			x: -30.205318096585543d
+			y: 15.214313007769272d
 		}
 		{
 			dependencies: ["74B047AAA893443A"]
@@ -1066,8 +1075,8 @@
 					type: "item"
 				}
 			]
-			x: 2.1485074678362617d
-			y: -35.24628034878829d
+			x: -31.926860546645827d
+			y: 15.086150549419756d
 		}
 		{
 			dependencies: ["63875B0D99CA0C34"]
@@ -1106,8 +1115,8 @@
 					type: "item"
 				}
 			]
-			x: 3.7226726897795843d
-			y: -35.95489722490251d
+			x: -33.30582435842868d
+			y: 14.047597311071794d
 		}
 		{
 			dependencies: ["324B1176016F66E5"]
@@ -1146,8 +1155,8 @@
 					type: "item"
 				}
 			]
-			x: 5.430051951164608d
-			y: -35.69996570295578d
+			x: -33.904398264985765d
+			y: 12.428386607834335d
 		}
 		{
 			dependencies: ["6BFBF273AC8F7335"]
@@ -1186,8 +1195,8 @@
 					type: "item"
 				}
 			]
-			x: 6.7285644002669756d
-			y: -34.562424739906135d
+			x: -33.53253928030632d
+			y: 10.742606397189151d
 		}
 		{
 			dependencies: ["1CDD2DF3075EE038"]
@@ -1226,8 +1235,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2059415093472206d
-			y: -32.90343555404146d
+			x: -32.30831000459604d
+			y: 9.525479984862304d
 		}
 		{
 			dependencies: ["34B2B5A972065EAD"]
@@ -1266,8 +1275,8 @@
 					type: "item"
 				}
 			]
-			x: 6.710619419257839d
-			y: -31.249715490016342d
+			x: -30.620394582902218d
+			y: 9.163436406963282d
 		}
 		{
 			dependencies: ["28E6FFD394710F98"]
@@ -1306,8 +1315,8 @@
 					type: "item"
 				}
 			]
-			x: 5.39985939382356d
-			y: -30.126308983531146d
+			x: -29.00469423537218d
+			y: 9.771421941397346d
 		}
 		{
 			dependencies: ["12A5A2E8DFA1A517"]
@@ -1346,8 +1355,8 @@
 					type: "item"
 				}
 			]
-			x: 3.689818479731991d
-			y: -29.889889662783844d
+			x: -27.974182406353584d
+			y: 11.156405476802187d
 		}
 		{
 			dependencies: ["2538E53BB0281EB7"]
@@ -1386,8 +1395,8 @@
 					type: "item"
 				}
 			]
-			x: 2.123422584635474d
-			y: -30.615518991652618d
+			x: -27.856039320311183d
+			y: 12.878664526512807d
 		}
 		{
 			dependencies: ["36FCF838FFF1876C"]
@@ -1426,8 +1435,8 @@
 					type: "item"
 				}
 			]
-			x: 3.777123811314978d
-			y: -39.28938707906682d
+			x: -36.25463501971569d
+			y: 15.605256836141772d
 		}
 		{
 			dependencies: ["1E879DC6182D29BD"]
@@ -1466,8 +1475,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4172727615084453d
-			y: -40.29593150499293d
+			x: -36.482147516313645d
+			y: 17.28173070200268d
 		}
 		{
 			dependencies: ["153792517A456D33"]
@@ -1506,8 +1515,8 @@
 					type: "item"
 				}
 			]
-			x: 2.3563676205989217d
-			y: -41.98667605188156d
+			x: -37.93471928560284d
+			y: 18.14911862795446d
 		}
 		{
 			dependencies: ["58AA34E82B08EBF2"]
@@ -1546,8 +1555,8 @@
 					type: "item"
 				}
 			]
-			x: 3.6402712019297403d
-			y: -43.088455591022104d
+			x: -39.51853415824429d
+			y: 17.55425981426622d
 		}
 		{
 			dependencies: ["74F33080569F162C"]
@@ -1586,8 +1595,8 @@
 					type: "item"
 				}
 			]
-			x: 5.302177921898605d
-			y: -42.77160765723496d
+			x: -40.040947231203376d
+			y: 15.945095080553635d
 		}
 		{
 			dependencies: ["3E77925344F398C1"]
@@ -1626,8 +1635,8 @@
 					type: "item"
 				}
 			]
-			x: 6.090638123649956d
-			y: -41.27472520718183d
+			x: -39.108570805257266d
+			y: 14.533358292280832d
 		}
 		{
 			dependencies: ["4F917C06044F14A0"]
@@ -1666,8 +1675,8 @@
 					type: "item"
 				}
 			]
-			x: 5.411925193607987d
-			y: -39.72499125659008d
+			x: -37.423503346156394d
+			y: 14.382116045199627d
 		}
 		{
 			dependencies: ["33E89E9D63A18D86"]
@@ -1706,8 +1715,8 @@
 					type: "item"
 				}
 			]
-			x: -0.8393689786279404d
-			y: -40.693058674118355d
+			x: -35.26231464561788d
+			y: 20.327290285991513d
 		}
 		{
 			dependencies: ["712B85C4D76133B9"]
@@ -1746,8 +1755,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5376118988026501d
-			y: -39.11014165689873d
+			x: -33.53876039448809d
+			y: 20.17718964512011d
 		}
 		{
 			dependencies: ["1A0794A8C79598D5"]
@@ -1786,8 +1795,8 @@
 					type: "item"
 				}
 			]
-			x: -2.93376651429639d
-			y: -38.088416767991205d
+			x: -31.971068307773326d
+			y: 20.908975802566044d
 		}
 		{
 			dependencies: ["53C25DC6DD53D567"]
@@ -1826,8 +1835,8 @@
 					type: "item"
 				}
 			]
-			x: -4.653734323378627d
-			y: -37.901654366265326d
+			x: -30.97930021408947d
+			y: 22.3265672484094d
 		}
 		{
 			dependencies: ["3339C57E7D05B5DF"]
@@ -1866,8 +1875,8 @@
 					type: "item"
 				}
 			]
-			x: -6.236651340598248d
-			y: -38.59989728644003d
+			x: -30.829199573218066d
+			y: 24.050121499539188d
 		}
 		{
 			dependencies: ["7F8BD889BFA3D61F"]
@@ -1906,8 +1915,8 @@
 					type: "item"
 				}
 			]
-			x: -7.258376229505776d
-			y: -39.996051901933775d
+			x: -31.560985730664d
+			y: 25.617813586253952d
 		}
 		{
 			dependencies: ["2F75058A8E17FE8D"]
@@ -1946,8 +1955,8 @@
 					type: "item"
 				}
 			]
-			x: -7.445138631231659d
-			y: -41.71601971101601d
+			x: -32.97857717650736d
+			y: 26.609581679937808d
 		}
 		{
 			dependencies: ["250EDC275FCDA5A6"]
@@ -1986,8 +1995,8 @@
 					type: "item"
 				}
 			]
-			x: -6.746895711056949d
-			y: -43.29893672823563d
+			x: -34.70213142763715d
+			y: 26.759682320809212d
 		}
 		{
 			dependencies: ["162C2F83EA70662D"]
@@ -2026,8 +2035,8 @@
 					type: "item"
 				}
 			]
-			x: -5.350741095563212d
-			y: -44.32066161714316d
+			x: -36.269823514351906d
+			y: 26.027896163363277d
 		}
 		{
 			dependencies: ["3F0BCBB1A33F2553"]
@@ -2066,8 +2075,8 @@
 					type: "item"
 				}
 			]
-			x: -3.6307732864809736d
-			y: -44.50742401886904d
+			x: -37.261591608035765d
+			y: 24.61030471751992d
 		}
 		{
 			dependencies: ["5693C2342488F26F"]
@@ -2106,8 +2115,8 @@
 					type: "item"
 				}
 			]
-			x: -2.047856269261351d
-			y: -43.80918109869433d
+			x: -37.411692248907165d
+			y: 22.88675046639013d
 		}
 		{
 			dependencies: ["1320258A297F30A7"]
@@ -2146,8 +2155,8 @@
 					type: "item"
 				}
 			]
-			x: -1.026131380353824d
-			y: -42.413026483200596d
+			x: -36.679906091461234d
+			y: 21.31905837967537d
 		}
 		{
 			dependencies: ["1278BEA78AA2D43E"]
@@ -2186,8 +2195,8 @@
 					type: "item"
 				}
 			]
-			x: -5.891305675143721d
-			y: -47.155970507866336d
+			x: -38.49464548980303d
+			y: 27.86674192852705d
 		}
 		{
 			dependencies: ["691D55680CBDCD5F"]
@@ -2226,8 +2235,8 @@
 					type: "item"
 				}
 			]
-			x: -7.378472085289806d
-			y: -46.27194249501223d
+			x: -37.003823725116746d
+			y: 28.744591531201248d
 		}
 		{
 			dependencies: ["6A902D00580D93B7"]
@@ -2266,8 +2275,8 @@
 					type: "item"
 				}
 			]
-			x: -9.108409982558276d
-			y: -46.24993498329654d
+			x: -36.151659005720774d
+			y: 30.25024247016232d
 		}
 		{
 			dependencies: ["198E628513528A91"]
@@ -2306,8 +2315,8 @@
 					type: "item"
 				}
 			]
-			x: -10.61758390442005d
-			y: -47.09584486771091d
+			x: -36.16648817999557d
+			y: 31.98025679223249d
 		}
 		{
 			dependencies: ["301F660347A1EDA4"]
@@ -2346,8 +2355,8 @@
 					type: "item"
 				}
 			]
-			x: -11.501611917274154d
-			y: -48.58301127785699d
+			x: -37.044337782669764d
+			y: 33.47107855691877d
 		}
 		{
 			dependencies: ["29149D0DE397C446"]
@@ -2386,8 +2395,8 @@
 					type: "item"
 				}
 			]
-			x: -11.523619428989845d
-			y: -50.31294917512546d
+			x: -38.54998872163084d
+			y: 34.32324327631474d
 		}
 		{
 			dependencies: ["28C0DCDA92B4F27F"]
@@ -2426,8 +2435,8 @@
 					type: "item"
 				}
 			]
-			x: -10.67770954457548d
-			y: -51.822123096987234d
+			x: -40.28000304370101d
+			y: 34.30841410203995d
 		}
 		{
 			dependencies: ["29C7162426865573"]
@@ -2466,8 +2475,8 @@
 					type: "item"
 				}
 			]
-			x: -9.190543134429397d
-			y: -52.706151109841336d
+			x: -41.77082480838729d
+			y: 33.43056449936575d
 		}
 		{
 			dependencies: ["7BC99E69A89F897B"]
@@ -2506,8 +2515,8 @@
 					type: "item"
 				}
 			]
-			x: -7.460605237160927d
-			y: -52.72815862155703d
+			x: -42.622989527783254d
+			y: 31.924913560404676d
 		}
 		{
 			dependencies: ["19B0E0EAF5E87229"]
@@ -2546,8 +2555,8 @@
 					type: "item"
 				}
 			]
-			x: -5.951431315299152d
-			y: -51.88224873714266d
+			x: -42.60816035350847d
+			y: 30.19489923833451d
 		}
 		{
 			dependencies: ["5B2F58A6A4BE4E46"]
@@ -2586,8 +2595,8 @@
 					type: "item"
 				}
 			]
-			x: -5.067403302445046d
-			y: -50.39508232699658d
+			x: -41.73031075083427d
+			y: 28.704077473648226d
 		}
 		{
 			dependencies: ["120977AE9C1FB6C1"]
@@ -2626,8 +2635,8 @@
 					type: "item"
 				}
 			]
-			x: -5.045395790729357d
-			y: -48.66514442972811d
+			x: -40.224659811873195d
+			y: 27.851912754252258d
 		}
 		{
 			dependencies: ["6090C1D7C4F428C4"]
@@ -2666,8 +2675,8 @@
 					type: "item"
 				}
 			]
-			x: -1.3816988778187314d
-			y: -49.26341832232188d
+			x: -42.51291234000668d
+			y: 24.92881386989667d
 		}
 		{
 			dependencies: ["40023927969AE715"]
@@ -2706,8 +2715,564 @@
 					type: "item"
 				}
 			]
-			x: 1.3816988778187373d
-			y: -49.714675282531694d
+			x: -44.23886076065598d
+			y: 22.724023165712214d
+		}
+		{
+			dependencies: ["11BF134CA78C4538"]
+			icon: {
+				id: "mysticalagriculture:master_infusion_crystal"
+			}
+			id: "37C1E0ED2F543F57"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5489EF572C1F0F8D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "2931462A3B73FFAD"
+					item: {
+						count: 1
+						id: "mysticalagriculture:master_infusion_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 7.011795838137552d
+			y: -3.851586572346118d
+		}
+		{
+			dependencies: ["37C1E0ED2F543F57"]
+			icon: {
+				id: "mysticalagriculture:imperium_farmland"
+			}
+			id: "6239202865196669"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13A9619DF8F9F483"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4FDBFEA2BEAFB500"
+					item: {
+						count: 1
+						id: "mysticalagriculture:imperium_farmland"
+					}
+					type: "item"
+				}
+				{
+					id: "49D801C624DA0F00"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_farmland"
+					}
+					type: "item"
+				}
+			]
+			x: 8.67709734969522d
+			y: -4.766338383278321d
+		}
+		{
+			dependencies: ["6239202865196669"]
+			icon: {
+				id: "mysticalagriculture:prudentium_growth_accelerator"
+			}
+			id: "130636EFD67DAC08"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3BFB1A0C284A8828"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6D89B45EA171D096"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_growth_accelerator"
+					}
+					type: "item"
+				}
+				{
+					id: "78AF8A4DFE9E4FCA"
+					item: {
+						count: 1
+						id: "mysticalagriculture:imperium_growth_accelerator"
+					}
+					type: "item"
+				}
+			]
+			x: 10.342398861252889d
+			y: -5.681090194210524d
+		}
+		{
+			dependencies: ["6239202865196669"]
+			icon: {
+				id: "mysticalagriculture:inferium_watering_can"
+			}
+			id: "12157CEB4E2D05A5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E9B68042663BD3C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6006067D8B045993"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_watering_can"
+					}
+					type: "item"
+				}
+				{
+					id: "1ED80C66B83432D7"
+					item: {
+						count: 1
+						id: "mysticalagriculture:imperium_watering_can"
+					}
+					type: "item"
+				}
+			]
+			x: 12.50891630819758d
+			y: -1.7369550352581515d
+		}
+		{
+			dependencies: ["37C1E0ED2F543F57"]
+			icon: {
+				id: "mysticalagriculture:inferium_pickaxe"
+			}
+			id: "6C3D6A73BE91DEA0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "54915535815ED57A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "467FE9DD4A23090E"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "589220134EAED926"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 9.399269832010118d
+			y: -3.4516266636275303d
+		}
+		{
+			dependencies: ["6C3D6A73BE91DEA0"]
+			icon: {
+				id: "mysticalagriculture:inferium_sickle"
+			}
+			id: "6CDBB88064AD3066"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5DEE561EE7B86679"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "673A1D7F23E78214"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_sickle"
+					}
+					type: "item"
+				}
+				{
+					id: "5102A93C589A16E0"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: 11.064571343567787d
+			y: -4.366378474559733d
+		}
+		{
+			dependencies: ["6CDBB88064AD3066"]
+			icon: {
+				id: "mysticalagriculture:supremium_chestplate"
+			}
+			id: "29793914BED00F4E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1792BE6AF2D842D8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1C696E40220C59C8"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 12.729872855125453d
+			y: -5.281130285491935d
+		}
+		{
+			dependencies: ["6C3D6A73BE91DEA0"]
+			icon: {
+				id: "mysticalagriculture:tinkering_table"
+			}
+			id: "43E51FD79D111201"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10D3C6389DAB2E28"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "101F76E58271E480"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tinkering_table"
+					}
+					type: "item"
+				}
+			]
+			x: 11.786743825882683d
+			y: -3.0516667549089425d
+		}
+		{
+			dependencies: ["130636EFD67DAC08"]
+			icon: {
+				id: "mysticalagriculture:inferium_upgrade"
+			}
+			id: "4AEC7784FA595110"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6BD1F5D72691644E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6111FFA5CA656B05"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "3D65ED9FE4309DFE"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.007700372810556d
+			y: -6.5958420051427264d
+		}
+		{
+			dependencies: ["4AEC7784FA595110"]
+			icon: {
+				id: "mysticalagriculture:seed_reprocessor"
+			}
+			id: "1C0E8A6053DE2F94"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2FC675FA79DA7B5A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1858E277976A9C37"
+					item: {
+						count: 1
+						id: "mysticalagriculture:seed_reprocessor"
+					}
+					type: "item"
+				}
+			]
+			x: 13.673001884368226d
+			y: -7.5105938160749295d
+		}
+		{
+			dependencies: ["1C0E8A6053DE2F94"]
+			icon: {
+				id: "mysticalagriculture:soul_extractor"
+			}
+			id: "13C578CA97F38C38"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D1D2826533EB84E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "127752F47E7CCD61"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soul_extractor"
+					}
+					type: "item"
+				}
+			]
+			x: 15.338303395925895d
+			y: -8.425345627007133d
+		}
+		{
+			dependencies: ["13C578CA97F38C38"]
+			icon: {
+				id: "mysticalagriculture:soulium_spawner"
+			}
+			id: "5B5869D33017A39A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1CF2F2D2FA593699"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "57146DAE7BAD515C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulium_spawner"
+					}
+					type: "item"
+				}
+			]
+			x: 17.00360490748356d
+			y: -9.340097437939335d
+		}
+		{
+			dependencies: ["1C0E8A6053DE2F94"]
+			icon: {
+				id: "mysticalagriculture:nature_agglomeratio"
+			}
+			id: "197A3C80C0AD487A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "47C8012AC075ECB4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7B1E61B96048A5AE"
+					item: {
+						count: 1
+						id: "mysticalagriculture:nature_agglomeratio"
+					}
+					type: "item"
+				}
+				{
+					id: "77A57D3EA6E29DBC"
+					item: {
+						count: 1
+						id: "mysticalagriculture:nether_agglomeratio"
+					}
+					type: "item"
+				}
+			]
+			x: 16.06047587824079d
+			y: -7.110633907356341d
+		}
+		{
+			dependencies: ["29793914BED00F4E"]
+			icon: {
+				id: "mysticalagriculture:awakening_pedestal"
+			}
+			id: "35C88AF3C7E602C9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5B757E87EEB393A9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "3D451DCFDD0B98FC"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakening_pedestal"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "42D7A813E08C3DAF"
+					item: {
+						count: 1
+						id: "mysticalagriculture:essence_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 14.395174366683124d
+			y: -6.195882096424139d
 		}
 	]
 }

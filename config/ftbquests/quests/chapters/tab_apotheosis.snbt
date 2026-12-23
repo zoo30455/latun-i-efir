@@ -1,0 +1,605 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_apotheosis"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "apothic_enchanting:hellshelf"
+	}
+	id: "68BCAA1AE1DEBC06"
+	images: [
+		{
+			height: 0.7d
+			id: "4279E69510041B47"
+			image: "modpack:textures/quests/labels/xg_apo.png"
+			rotation: -90.0d
+			width: 10.5d
+			x: 1.4542680739874819e-15d
+			y: -23.75d
+		}
+		{
+			height: 0.5d
+			id: "7C0A09A4800FD66A"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -5.500000000000001d
+			y: -18.5d
+		}
+		{
+			height: 0.5d
+			id: "41E27A7096C1047B"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 5.500000000000001d
+			y: 18.5d
+		}
+	]
+	order_index: 37
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "apothic_enchanting:hellshelf"
+			}
+			id: "2204CE120554E5EA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "417AD261D991C56E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					count: 4L
+					id: "29C4793547C79D73"
+					item: {
+						count: 1
+						id: "apothic_enchanting:hellshelf"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2204CE120554E5EA"]
+			icon: {
+				id: "apothic_enchanting:infused_hellshelf"
+			}
+			id: "633047F40CEDF662"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EEF2833192AC962"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5072383153C28C5E"
+					item: {
+						count: 1
+						id: "apothic_enchanting:infused_hellshelf"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1A2F4FDC759AD982"
+					item: {
+						count: 1
+						id: "apothic_enchanting:seashelf"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["633047F40CEDF662"]
+			icon: {
+				id: "apothic_enchanting:deepshelf"
+			}
+			id: "16D74D1544148C17"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18AE66ED8290DA22"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1CFD42DC06DCC612"
+					item: {
+						count: 1
+						id: "apothic_enchanting:deepshelf"
+					}
+					type: "item"
+				}
+				{
+					id: "2E725F57DB422616"
+					item: {
+						count: 1
+						id: "apothic_enchanting:endshelf"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["633047F40CEDF662"]
+			icon: {
+				id: "apothic_enchanting:beeshelf"
+			}
+			id: "5F18635676EFE11F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "45D026313D75F1A4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14D0B93451F017DC"
+					item: {
+						count: 1
+						id: "apothic_enchanting:beeshelf"
+					}
+					type: "item"
+				}
+				{
+					id: "7DE8B7D9249F315F"
+					item: {
+						count: 1
+						id: "apothic_enchanting:melonshelf"
+					}
+					type: "item"
+				}
+				{
+					id: "19ED4DBAD8DF3B52"
+					item: {
+						count: 1
+						id: "apothic_enchanting:sightshelf"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["5F18635676EFE11F"]
+			icon: {
+				id: "apothic_enchanting:filtering_shelf"
+			}
+			id: "1B81A3F18B909EAF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4FB6524354B604B7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1725282FFCCF2F7C"
+					item: {
+						count: 1
+						id: "apothic_enchanting:filtering_shelf"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["1B81A3F18B909EAF"]
+			icon: {
+				id: "apothic_enchanting:bow_tome"
+			}
+			id: "5AC9AD8639925B33"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "61C3E60745AB5BB3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "79DFF46DA45BF20A"
+					item: {
+						count: 1
+						id: "apothic_enchanting:bow_tome"
+					}
+					type: "item"
+				}
+				{
+					id: "1F86DFEDA390A0D9"
+					item: {
+						count: 1
+						id: "apothic_enchanting:pickaxe_tome"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["5AC9AD8639925B33"]
+			icon: {
+				id: "apothic_enchanting:scrap_tome"
+			}
+			id: "6707B39079CF8372"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E0505321B09CDE8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6048948B5CF3B44F"
+					item: {
+						count: 1
+						id: "apothic_enchanting:scrap_tome"
+					}
+					type: "item"
+				}
+				{
+					id: "4F416F10F448EB2D"
+					item: {
+						count: 1
+						id: "apothic_enchanting:improved_scrap_tome"
+					}
+					type: "item"
+				}
+				{
+					id: "1254C8D00851F458"
+					item: {
+						count: 1
+						id: "apothic_enchanting:extraction_tome"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -15.6d
+		}
+		{
+			dependencies: ["5AC9AD8639925B33"]
+			icon: {
+				id: "apothic_enchanting:ender_lead"
+			}
+			id: "57BABD31495D5B5C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7B630DDD9D71E71B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7C665DFDA58822CD"
+					item: {
+						count: 1
+						id: "apothic_enchanting:ender_lead"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -15.6d
+		}
+		{
+			dependencies: ["16D74D1544148C17"]
+			icon: {
+				id: "apotheosis:gem_case"
+			}
+			id: "6F1F430A97D5FD8C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C1F3B9E95C63313"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D9A71B0AA818FCB"
+					item: {
+						count: 1
+						id: "apotheosis:gem_case"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["6F1F430A97D5FD8C"]
+			icon: {
+				id: "apotheosis:sigil_of_socketing"
+			}
+			id: "2FE219395B42FE2F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "590D55C30F6E82BC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "73DE46119F469231"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_socketing"
+					}
+					type: "item"
+				}
+				{
+					id: "105A3B38D4B3C4FA"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_withdrawal"
+					}
+					type: "item"
+				}
+				{
+					id: "12C66CDF43E84D5B"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_rebirth"
+					}
+					type: "item"
+				}
+				{
+					id: "25D0FE7034CE64F8"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["2FE219395B42FE2F"]
+			icon: {
+				id: "apotheosis:potion_charm"
+			}
+			id: "227B2A55D413E289"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1AA92C57E265B509"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5B94FEC6CB81FDCB"
+					item: {
+						count: 1
+						id: "apotheosis:potion_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -15.6d
+		}
+		{
+			dependencies: ["2FE219395B42FE2F"]
+			icon: {
+				id: "apotheosis:ignore_light_spawner_rune"
+			}
+			id: "782E92FECC475C6B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F05B5EAA42E5C7F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "69CE17C22EB84DDE"
+					item: {
+						count: 1
+						id: "apotheosis:ignore_light_spawner_rune"
+					}
+					type: "item"
+				}
+				{
+					id: "6144CBBAB5E406AC"
+					item: {
+						count: 1
+						id: "apotheosis:ignore_players_spawner_rune"
+					}
+					type: "item"
+				}
+				{
+					id: "7E6E32BF08DE9536"
+					item: {
+						count: 1
+						id: "apotheosis:redstone_control_spawner_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["782E92FECC475C6B"]
+			icon: {
+				id: "apotheosis:echoing_spawner_rune"
+			}
+			id: "5FF34C340751CC97"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "32511CF1F74B3A70"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "39EB296BD23CA1F3"
+					item: {
+						count: 1
+						id: "apotheosis:echoing_spawner_rune"
+					}
+					type: "item"
+				}
+				{
+					id: "2F24D79D663A8793"
+					item: {
+						count: 1
+						id: "apotheosis:initial_health_spawner_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+	]
+}

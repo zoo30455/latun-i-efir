@@ -1,0 +1,435 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_swords"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "simplyswords:diamond_katana"
+	}
+	id: "3224CED16E4C5BFD"
+	images: [
+		{
+			height: 0.7d
+			id: "15429360FE09C48F"
+			image: "modpack:textures/quests/labels/xg_sword.png"
+			rotation: -90.0d
+			width: 10.966666666666665d
+			x: 1.3522141740585359e-15d
+			y: -22.083333333333336d
+		}
+		{
+			height: 0.5d
+			id: "64E255746BD8B509"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -4.0d
+			y: -16.6d
+		}
+		{
+			height: 0.5d
+			id: "2501C7EBB6621F0C"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 4.0d
+			y: 16.6d
+		}
+	]
+	order_index: 35
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "simplyswords:iron_longsword"
+			}
+			id: "2C45F5C2AB605882"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "22E2D15393FEF862"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "36B6E30C7622650A"
+					item: {
+						count: 1
+						id: "simplyswords:iron_longsword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C45F5C2AB605882"]
+			icon: {
+				id: "simplyswords:iron_katana"
+			}
+			id: "486FD7B82B5DE404"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "230E84ABFD0FF892"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5A2166B888554173"
+					item: {
+						count: 1
+						id: "simplyswords:iron_katana"
+					}
+					type: "item"
+				}
+				{
+					id: "38EE355EE673F9AF"
+					item: {
+						count: 1
+						id: "simplyswords:iron_rapier"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["486FD7B82B5DE404"]
+			icon: {
+				id: "simplyswords:iron_sai"
+			}
+			id: "6045C2F824AEDA65"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3C986B22C2B3F628"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "3EFB6FBD816DC4C5"
+					item: {
+						count: 1
+						id: "simplyswords:iron_sai"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["2C45F5C2AB605882"]
+			icon: {
+				id: "simplyswords:iron_claymore"
+			}
+			id: "171C4326C08794A3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EB87DB28AAAD436"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "32EAC5E036703C6F"
+					item: {
+						count: 1
+						id: "simplyswords:iron_claymore"
+					}
+					type: "item"
+				}
+				{
+					id: "34D60535A7763EE0"
+					item: {
+						count: 1
+						id: "simplyswords:iron_greathammer"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2C45F5C2AB605882"]
+			icon: {
+				id: "simplyswords:iron_spear"
+			}
+			id: "7250A060A8604605"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4150D0F9971E7AC9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1A31EEC81E20D417"
+					item: {
+						count: 1
+						id: "simplyswords:iron_spear"
+					}
+					type: "item"
+				}
+				{
+					id: "1434A5C2CAD09A89"
+					item: {
+						count: 1
+						id: "simplyswords:iron_halberd"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7250A060A8604605"]
+			icon: {
+				id: "simplyswords:iron_chakram"
+			}
+			id: "7C6FF631AF5064C0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4B06FE1D9E97CA6F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "24D79167C909845A"
+					item: {
+						count: 1
+						id: "simplyswords:iron_chakram"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0000000000000004d
+			y: -9.9d
+		}
+		{
+			dependencies: ["171C4326C08794A3"]
+			icon: {
+				id: "simplyswords:diamond_longsword"
+			}
+			id: "1EAB9CC983C92D4D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5F4EC6C57C50268C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "12E348DB2EE9E9C5"
+					item: {
+						count: 1
+						id: "simplyswords:diamond_longsword"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["1EAB9CC983C92D4D"]
+			icon: {
+				id: "simplyswords:runic_tablet"
+			}
+			id: "208D94F707EDE597"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "68F364EA72B12817"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4479325C45FFD609"
+					item: {
+						count: 1
+						id: "simplyswords:runic_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["208D94F707EDE597"]
+			icon: {
+				id: "simplyswords:contained_remnant"
+			}
+			id: "7C364DB67E1D6F6B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "37B35EB5D41DF806"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1333544C9CFC964F"
+					item: {
+						count: 1
+						id: "simplyswords:contained_remnant"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["7C364DB67E1D6F6B"]
+			icon: {
+				id: "simplyswords:emberblade"
+			}
+			id: "100BBEC42BD686A4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1874989489F0DC27"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "517316CC3123DD9C"
+					item: {
+						count: 1
+						id: "simplyswords:emberblade"
+					}
+					type: "item"
+				}
+				{
+					id: "1BD8E7CAA75A9006"
+					item: {
+						count: 1
+						id: "simplyswords:icewhisper"
+					}
+					type: "item"
+				}
+				{
+					id: "5227691194C054CE"
+					item: {
+						count: 1
+						id: "simplyswords:bramblethorn"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+	]
+}

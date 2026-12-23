@@ -1,0 +1,528 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_alexsmobs"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "alexsmobs:animal_dictionary"
+	}
+	id: "1606E180B17FFD57"
+	images: [
+		{
+			height: 0.7d
+			id: "17C7CE4274DB40AE"
+			image: "modpack:textures/quests/labels/xw_alex.png"
+			rotation: -90.0d
+			width: 10.266666666666666d
+			x: 1.4471243009924556e-15d
+			y: -23.633333333333333d
+		}
+		{
+			height: 0.5d
+			id: "421141F7594CFAD3"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -2.500000000000001d
+			y: -18.5d
+		}
+		{
+			height: 0.5d
+			id: "783B186D5A3671DB"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 2.500000000000001d
+			y: 18.5d
+		}
+	]
+	order_index: 29
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "alexsmobs:animal_dictionary"
+			}
+			id: "50B96450F8C299C5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "74EF943396A12635"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "79DE9BA20211A4E2"
+					item: {
+						count: 1
+						id: "alexsmobs:animal_dictionary"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50B96450F8C299C5"]
+			icon: {
+				id: "alexsmobs:kangaroo_hide"
+			}
+			id: "14E9633E0FB59F71"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7A436AA844947FFE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "406980262E14514B"
+					type: "checkmark"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["14E9633E0FB59F71"]
+			icon: {
+				id: "alexsmobs:crocodile_scute"
+			}
+			id: "77919588F18D00E4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "25ABED6BF8DFEA32"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "706B52BAB4594991"
+					item: {
+						count: 1
+						id: "alexsmobs:crocodile_scute"
+					}
+					type: "item"
+				}
+				{
+					id: "172C65053B751082"
+					item: {
+						count: 1
+						id: "alexsmobs:crocodile_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["14E9633E0FB59F71"]
+			icon: {
+				id: "alexsmobs:falconry_glove"
+			}
+			id: "1838E9245AE4D4AB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "733A9D72059FA989"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1918C1046A9F72B2"
+					item: {
+						count: 1
+						id: "alexsmobs:falconry_glove"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["1838E9245AE4D4AB"]
+			icon: {
+				id: "alexsmobs:gongylidia"
+			}
+			id: "27474C0C51AA9970"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "39ECD6F25E37CECE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "721BF0307B594DB2"
+					item: {
+						count: 1
+						id: "alexsmobs:gongylidia"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["27474C0C51AA9970"]
+			icon: {
+				id: "alexsmobs:mimicream"
+			}
+			id: "7ED9D503E561494D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7ED60870E1A7BC15"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4ACC479B74AB46B0"
+					item: {
+						count: 1
+						id: "alexsmobs:mimicream"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["7ED9D503E561494D"]
+			icon: {
+				id: "alexsmobs:dimensional_carver"
+			}
+			id: "5A12B433C9F001D5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "75650396D82ACECF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "35C254E1189F4C9C"
+					item: {
+						count: 1
+						id: "alexsmobs:dimensional_carver"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -15.6d
+		}
+		{
+			dependencies: ["77919588F18D00E4"]
+			icon: {
+				id: "alexsmobs:centipede_leggings"
+			}
+			id: "5488B94A6502CBDD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C4085A7796DE87F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1EFA417FD621B7B6"
+					item: {
+						count: 1
+						id: "alexsmobs:centipede_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["5488B94A6502CBDD"]
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "40B107D415B82845"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4B919CCEDE0F1010"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "18BE60F80CE93CDE"
+					item: {
+						count: 1
+						id: "alexsmobs:echolocator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["5A12B433C9F001D5"]
+			icon: {
+				id: "alexsmobs:blood_sprayer"
+			}
+			id: "4A64E679593BE6B7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "704C6F85AABAE845"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D6A13032A20DBF8"
+					item: {
+						count: 1
+						id: "alexsmobs:blood_sprayer"
+					}
+					type: "item"
+				}
+				{
+					id: "4A9C4B44DBA3210B"
+					item: {
+						count: 1
+						id: "alexsmobs:hemolymph_blaster"
+					}
+					type: "item"
+				}
+			]
+			x: 1.500000000000001d
+			y: -17.5d
+		}
+		{
+			dependencies: ["40B107D415B82845"]
+			icon: {
+				id: "alexsmobs:gustmaker"
+			}
+			id: "16423F85ED12A68D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "136FE388E1CDB891"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "428EC153FEC823DD"
+					item: {
+						count: 1
+						id: "alexsmobs:gustmaker"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["16423F85ED12A68D"]
+			icon: {
+				id: "alexsmobs:shield_of_the_deep"
+			}
+			id: "7A39B037E24DC5A9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3E9E707557F90642"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "157B8E631BA243D7"
+					item: {
+						count: 1
+						id: "alexsmobs:shield_of_the_deep"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["50B96450F8C299C5"]
+			icon: {
+				id: "alexsmobs:pocket_sand"
+			}
+			id: "5ABC72FB84B9D06F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6D15D15D0FC7792C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1BD047B5B7D17D6E"
+					item: {
+						count: 1
+						id: "alexsmobs:pocket_sand"
+					}
+					type: "item"
+				}
+				{
+					id: "1F02CC7A203EDCAE"
+					item: {
+						count: 1
+						id: "alexsmobs:squid_grapple"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1C6096CF39BD5830"
+					item: {
+						count: 1
+						id: "alexsmobs:shark_tooth_arrow"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+	]
+}

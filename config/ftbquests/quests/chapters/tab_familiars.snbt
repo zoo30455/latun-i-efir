@@ -12,19 +12,19 @@
 			height: 0.7d
 			id: "40545161E99957A0"
 			image: "modpack:textures/quests/labels/familiars.png"
-			rotation: -90.0d
+			rotation: 0.0d
 			width: 8.244444444444444d
-			x: 1.3852116017022283e-15d
-			y: -22.62222222222222d
+			x: -22.62222222222222d
+			y: -2.7704232034044566e-15d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "1960DC34259BE2CD"
-			image: "modpack:textures/quests/blank.png"
+			image: "modpack:textures/quests/labels/xa_small.png"
 			rotation: 0.0d
-			width: 0.5d
-			x: -2.500000000000001d
-			y: -18.5d
+			width: 14.622222222222222d
+			x: 22.01111111111111d
+			y: 0.0d
 		}
 		{
 			height: 0.5d
@@ -32,11 +32,20 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 2.500000000000001d
-			y: 18.5d
+			x: -18.5d
+			y: -2.5000000000000018d
+		}
+		{
+			height: 0.5d
+			id: "2671D0927E7EB6B5"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 18.5d
+			y: 2.5000000000000018d
 		}
 	]
-	order_index: 21
+	order_index: 22
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -98,8 +107,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -8.0d
+			y: -9.797174393178826e-16d
 		}
 		{
 			dependencies: ["687F4BC451E3B69F"]
@@ -134,8 +143,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -9.9d
+			y: -1.500000000000001d
 		}
 		{
 			dependencies: ["687F4BC451E3B69F"]
@@ -177,8 +186,8 @@
 					type: "item"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -9.9d
+			y: -1.2124003311558797e-15d
 		}
 		{
 			dependencies: ["60524EE409823E22"]
@@ -228,8 +237,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -11.8d
+			x: -11.8d
+			y: -1.5000000000000016d
 		}
 		{
 			dependencies: ["60524EE409823E22"]
@@ -263,8 +272,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -11.8d
+			y: -1.4450832229938768e-15d
 		}
 		{
 			dependencies: ["10F18F94BCF436C0"]
@@ -296,8 +305,8 @@
 					value: 1L
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -13.7d
+			y: -1.6777661148318738e-15d
 		}
 		{
 			dependencies: ["2900065144EACFF1"]
@@ -340,8 +349,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -15.6d
+			y: -1.910449006669871e-15d
 		}
 		{
 			dependencies: ["687F4BC451E3B69F"]
@@ -376,8 +385,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999993d
-			y: -9.9d
+			x: -9.9d
+			y: 1.499999999999999d
 		}
 		{
 			dep_line_visibility: {
@@ -415,8 +424,171 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -17.5d
+			y: -2.1431318985078682e-15d
+		}
+		{
+			dependencies: ["3BD9E9D92C1CE146"]
+			icon: {
+				id: "irons_spellbooks:scroll"
+			}
+			id: "14216FB455DD22E0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14AACC6606FE2B1E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "4DF9524DFDA641A4"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14216FB455DD22E0"]
+			icon: {
+				id: "alshanex_familiars:familiar_idol"
+			}
+			id: "1521C77F27BDB7F1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C1784D31FB710EE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4ADFFE95BFC3A8F3"
+					type: "checkmark"
+				}
+			]
+			x: 9.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1521C77F27BDB7F1"]
+			icon: {
+				id: "alshanex_familiars:familiar_chestplate"
+			}
+			id: "1F6271CE6573B1FC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "182082BEEACD46AE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "59453F561A797A07"
+					item: {
+						count: 1
+						id: "alshanex_familiars:familiar_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 11.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F6271CE6573B1FC"]
+			icon: {
+				id: "alshanex_familiars:life_fruit_tier_2"
+			}
+			id: "660A52FECA721D05"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6EF022B4D258A15C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "300AEBCF5456D8DF"
+					item: {
+						count: 1
+						id: "alshanex_familiars:life_fruit_tier_2"
+					}
+					type: "item"
+				}
+			]
+			x: 13.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14216FB455DD22E0"]
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "26A525197BA04195"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C0236A8A7F394F2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "136BADAD47EDDBBB"
+					type: "checkmark"
+				}
+			]
+			x: 9.9d
+			y: 1.5d
 		}
 	]
 }

@@ -12,31 +12,49 @@
 			height: 0.7d
 			id: "50EB309F70C79BA8"
 			image: "modpack:textures/quests/labels/theurgy.png"
-			rotation: -90.0d
+			rotation: 8.484581497797365d
 			width: 10.655555555555555d
-			x: 1.5753720352364978e-15d
-			y: -25.727777777777774d
+			x: -25.44620277927978d
+			y: -3.795960155018745d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "25AF218B6162EA2B"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -16.769015219719208d
-			y: -40.140063165415164d
+			image: "modpack:textures/quests/labels/yd_th.png"
+			rotation: -29.25991189427314d
+			width: 10.88888888888889d
+			x: 15.916662503934575d
+			y: -8.917376734346432d
+		}
+		{
+			height: 0.7d
+			id: "7D62FB22D69C277E"
+			image: "modpack:textures/quests/labels/xt_more.png"
+			rotation: 52.25550660792949d
+			width: 11.822222222222221d
+			x: 14.943048930337362d
+			y: 19.30304728131172d
 		}
 		{
 			height: 0.5d
-			id: "7D62FB22D69C277E"
+			id: "108EB9D972622CE2"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 16.769015219719208d
-			y: 40.140063165415164d
+			x: -41.54518366481083d
+			y: -15.75630909133432d
+		}
+		{
+			height: 0.5d
+			id: "2D7793B5C8E38D45"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 41.54518366481083d
+			y: 15.75630909133432d
 		}
 	]
-	order_index: 20
+	order_index: 21
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -108,8 +126,8 @@
 					type: "item"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -7.9124448287978595d
+			y: -1.1803460641820327d
 		}
 		{
 			dependencies: ["5EAF86213579A55D"]
@@ -156,8 +174,8 @@
 					type: "item"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -9.79165047563735d
+			y: -1.4606782544252654d
 		}
 		{
 			dependencies: ["130C236EECBE726E"]
@@ -196,8 +214,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0000000000000004d
-			y: -8.0d
+			x: -7.469815054729597d
+			y: -4.14751287498123d
 		}
 		{
 			dep_line_visibility: {
@@ -239,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -11.670856122476843d
+			y: -1.7410104446684984d
 		}
 		{
 			dependencies: ["13DCD6BF2DA7C78B"]
@@ -279,8 +297,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0000000000000004d
-			y: -9.9d
+			x: -9.349020701569088d
+			y: -4.427845065224463d
 		}
 		{
 			dependencies: ["13DCD6BF2DA7C78B"]
@@ -328,8 +346,8 @@
 					type: "item"
 				}
 			]
-			x: 4.500000000000001d
-			y: -9.9d
+			x: -9.127705814534957d
+			y: -5.911428470624061d
 		}
 		{
 			dep_line_visibility: {
@@ -396,8 +414,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -13.550061769316335d
+			y: -2.021342634911731d
 		}
 		{
 			dependencies: ["5EAF86213579A55D"]
@@ -436,8 +454,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -9.57033558860322d
+			y: -2.944261659824864d
 		}
 		{
 			dependencies: ["61DAFB58443656B6"]
@@ -476,8 +494,8 @@
 					type: "item"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -15.429267416155826d
+			y: -2.3016748251549637d
 		}
 		{
 			dependencies: ["439D8F237FAFF578"]
@@ -540,8 +558,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -17.30847306299532d
+			y: -2.5820070153981964d
 		}
 		{
 			dependencies: ["439D8F237FAFF578"]
@@ -588,8 +606,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -17.5d
+			x: -17.087158175961186d
+			y: -4.065590420797795d
 		}
 		{
 			dependencies: ["61DAFB58443656B6"]
@@ -645,8 +663,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -15.6d
+			x: -15.207952529121695d
+			y: -3.7852582305545623d
 		}
 		{
 			dep_line_visibility: {
@@ -685,8 +703,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.1879073951729326e-15d
-			y: -19.4d
+			x: -19.18767870983481d
+			y: -2.862339205641429d
 		}
 		{
 			dependencies: ["4F2C5C58B09FC4DD"]
@@ -725,8 +743,8 @@
 					type: "item"
 				}
 			]
-			x: -12.426761414789405d
-			y: -32.455555555555556d
+			x: -33.93383395597413d
+			y: 7.502159604289239d
 		}
 		{
 			dependencies: ["4F04AD2CFD0F3BB7"]
@@ -761,8 +779,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -14.097888317254307d
-			y: -32.90333265952095d
+			x: -34.62327391757391d
+			y: 9.088930538711365d
 		}
 		{
 			dependencies: ["7C881314719020F7"]
@@ -801,8 +819,8 @@
 					type: "item"
 				}
 			]
-			x: -15.321238115753815d
-			y: -34.12668245802046d
+			x: -36.01373190591455d
+			y: 10.11839449710781d
 		}
 		{
 			dependencies: ["434DD938015528C0"]
@@ -841,8 +859,8 @@
 					type: "item"
 				}
 			]
-			x: -15.769015219719208d
-			y: -35.79780936048536d
+			x: -37.73263582591077d
+			y: 10.314707443189297d
 		}
 		{
 			dependencies: ["764E5DDF28C8C86D"]
@@ -881,8 +899,8 @@
 					type: "item"
 				}
 			]
-			x: -15.321238115753815d
-			y: -37.46893626295026d
+			x: -39.319406760332896d
+			y: 9.625267481589521d
 		}
 		{
 			dependencies: ["14EA991EC9A04A86"]
@@ -921,8 +939,8 @@
 					type: "item"
 				}
 			]
-			x: -14.097888317254306d
-			y: -38.69228606144977d
+			x: -40.34887071872934d
+			y: 8.234809493248882d
 		}
 		{
 			dependencies: ["33A93B80B63C1C60"]
@@ -961,8 +979,8 @@
 					type: "item"
 				}
 			]
-			x: -12.426761414789405d
-			y: -39.140063165415164d
+			x: -40.54518366481083d
+			y: 6.515905573252661d
 		}
 		{
 			dependencies: ["66F9ACC743EA2611"]
@@ -997,8 +1015,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -10.755634512324503d
-			y: -38.69228606144977d
+			x: -39.85574370321105d
+			y: 4.929134638830535d
 		}
 		{
 			dependencies: ["3A9A57A905E009BA"]
@@ -1037,8 +1055,8 @@
 					type: "item"
 				}
 			]
-			x: -9.532284713824998d
-			y: -37.468936262950265d
+			x: -38.46528571487041d
+			y: 3.899670680434091d
 		}
 		{
 			dependencies: ["23EE7282A98B2343"]
@@ -1077,8 +1095,8 @@
 					type: "item"
 				}
 			]
-			x: -9.084507609859603d
-			y: -35.79780936048536d
+			x: -36.74638179487419d
+			y: 3.703357734352602d
 		}
 		{
 			dependencies: ["78FC0EED781000BF"]
@@ -1117,8 +1135,8 @@
 					type: "item"
 				}
 			]
-			x: -9.532284713824996d
-			y: -34.12668245802046d
+			x: -35.15961086045206d
+			y: 4.392797695952379d
 		}
 		{
 			dependencies: ["278FC7F21455768B"]
@@ -1157,8 +1175,8 @@
 					type: "item"
 				}
 			]
-			x: -10.755634512324503d
-			y: -32.903332659520956d
+			x: -34.13014690205562d
+			y: 5.783255684293016d
 		}
 		{
 			dependencies: ["7553330E5D3B7349"]
@@ -1197,8 +1215,8 @@
 					type: "item"
 				}
 			]
-			x: -6.948939963754952d
-			y: -34.569407722491796d
+			x: -35.2163356631113d
+			y: 1.7724049669365631d
 		}
 		{
 			dependencies: ["4251E88AE62F8F80"]
@@ -1237,8 +1255,8 @@
 					type: "item"
 				}
 			]
-			x: -7.167512517318471d
-			y: -36.28182124203621d
+			x: -36.94225675696376d
+			y: 1.735930306075872d
 		}
 		{
 			dependencies: ["3DB5E2BFF0A51E00"]
@@ -1277,8 +1295,8 @@
 					type: "item"
 				}
 			]
-			x: -6.425586805155208d
-			y: -37.84056440905275d
+			x: -38.374474284090844d
+			y: 0.7721424777237476d
 		}
 		{
 			dependencies: ["28F42531CC104371"]
@@ -1317,8 +1335,8 @@
 					type: "item"
 				}
 			]
-			x: -4.958718998680417d
-			y: -38.75074728156662d
+			x: -39.0582692991952d
+			y: -0.8129626924173943d
 		}
 		{
 			dependencies: ["70F2DE61D48B8055"]
@@ -1357,8 +1375,8 @@
 					type: "item"
 				}
 			]
-			x: -3.232629262057197d
-			y: -38.72339322859951d
+			x: -38.77654171644589d
+			y: -2.5161255126456834d
 		}
 		{
 			dependencies: ["7EA9ADA5119C2E14"]
@@ -1397,8 +1415,8 @@
 					type: "item"
 				}
 			]
-			x: -1.795338890696132d
-			y: -37.767186968693984d
+			x: -37.61873805277384d
+			y: -3.7966038215120728d
 		}
 		{
 			dependencies: ["6DB279AF86CF8E3C"]
@@ -1437,8 +1455,8 @@
 					type: "item"
 				}
 			]
-			x: -1.1031774220958783d
-			y: -36.185717233139464d
+			x: -35.95245279074516d
+			y: -4.2478548033788766d
 		}
 		{
 			dependencies: ["1CA24A7495A940AE"]
@@ -1477,8 +1495,8 @@
 					type: "item"
 				}
 			]
-			x: -1.3759012319577804d
-			y: -34.48108948884332d
+			x: -34.3067197276449d
+			y: -3.7266094598904647d
 		}
 		{
 			dependencies: ["72DA31EAD14CDD97"]
@@ -1517,8 +1535,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5269224376250454d
-			y: -33.194511000295485d
+			x: -33.20404748281321d
+			y: -2.3983595046607995d
 		}
 		{
 			dependencies: ["123F2D0D76153584"]
@@ -1557,8 +1575,8 @@
 					type: "item"
 				}
 			]
-			x: -4.190799939025522d
-			y: -32.734461347080696d
+			x: -32.994526702874396d
+			y: -0.6848149135095873d
 		}
 		{
 			dependencies: ["2545435506E6D199"]
@@ -1597,8 +1615,8 @@
 					type: "item"
 				}
 			]
-			x: -5.839264385861201d
-			y: -33.247003043539124d
+			x: -33.74467875505593d
+			y: 0.8699860132001902d
 		}
 		{
 			dependencies: ["294EA4DFD54FC488"]
@@ -1637,8 +1655,8 @@
 					type: "item"
 				}
 			]
-			x: 2.253311175567621d
-			y: -35.31508451850977d
+			x: -34.59612136244791d
+			y: -7.439152672058909d
 		}
 		{
 			dependencies: ["4EACD521BA3588E0"]
@@ -1677,8 +1695,8 @@
 					type: "item"
 				}
 			]
-			x: 2.587107860400338d
-			y: -36.973670160621005d
+			x: -36.18730533543068d
+			y: -8.014009283002576d
 		}
 		{
 			dependencies: ["4AF57658E61FCF17"]
@@ -1717,8 +1735,8 @@
 					type: "item"
 				}
 			]
-			x: 4.091961160659808d
-			y: -37.746808637041d
+			x: -36.72995131912586d
+			y: -9.61646424193351d
 		}
 		{
 			dependencies: ["736FE62A1906BF73"]
@@ -1757,8 +1775,8 @@
 					type: "item"
 				}
 			]
-			x: 5.6346858478375665d
-			y: -37.0523109058747d
+			x: -35.81543581985019d
+			y: -11.03983628065263d
 		}
 		{
 			dependencies: ["6F62D43A50B52A67"]
@@ -1797,8 +1815,8 @@
 					type: "item"
 				}
 			]
-			x: 6.053578766640172d
-			y: -35.41314792386227d
+			x: -34.13240766127475d
+			y: -11.212297222506185d
 		}
 		{
 			dependencies: ["57E5387909E45466"]
@@ -1837,8 +1855,8 @@
 					type: "item"
 				}
 			]
-			x: 5.033205005350938d
-			y: -34.06364284929037d
+			x: -32.948221374324675d
+			y: -10.003980460716354d
 		}
 		{
 			dependencies: ["17C3DE9A175844BD"]
@@ -1877,8 +1895,494 @@
 					type: "item"
 				}
 			]
-			x: 3.3419268180521846d
-			y: -34.020000528198416d
+			x: -33.15459338607146d
+			y: -8.324773162080943d
+		}
+		{
+			dependencies: ["130C236EECBE726E"]
+			icon: {
+				id: "theurgy:alchemical_sulfur_iron"
+			}
+			id: "5BC154DC74483C79"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7A238C9F3A297722"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "7B0B55C532BFA478"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_sulfur_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 6.979291719143053d
+			y: -3.910177374378459d
+		}
+		{
+			dependencies: ["5BC154DC74483C79"]
+			icon: {
+				id: "theurgy:alchemical_sulfur_diamond"
+			}
+			id: "748785BE50C93C88"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3419659B6655353F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5BC7836AE26412FB"
+					type: "checkmark"
+				}
+			]
+			x: 8.636873502439528d
+			y: -4.838844500793343d
+		}
+		{
+			dependencies: ["5BC154DC74483C79"]
+			icon: {
+				id: "theurgy:divination_rod_t1"
+			}
+			id: "25A55D1D0F156B02"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "530007D9F0AD0995"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "43AE58CC8B82AAC8"
+					item: {
+						count: 1
+						id: "theurgy:divination_rod_t1"
+					}
+					type: "item"
+				}
+			]
+			x: 9.37003176013549d
+			y: -3.53022730345402d
+		}
+		{
+			dependencies: ["748785BE50C93C88"]
+			icon: {
+				id: "theurgy:sal_ammoniac_accumulator"
+			}
+			id: "5F86FC1B857EFF44"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "250F8DBEDBE582CD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "42F3F3BDB6B9AE5B"
+					type: "checkmark"
+				}
+			]
+			x: 10.294455285736003d
+			y: -5.767511627208227d
+		}
+		{
+			dependencies: ["130C236EECBE726E"]
+			icon: {
+				id: "theurgy:alchemical_salt_mineral"
+			}
+			id: "6E30D68C75BE1A14"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4B8DA1A3F2145B00"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "7C162AE2E5FCA20D"
+					type: "checkmark"
+				}
+			]
+			x: 4.8971302821314975d
+			y: 6.32598727471299d
+		}
+		{
+			dependencies: ["6E30D68C75BE1A14"]
+			icon: {
+				id: "theurgy:alchemical_salt_mineral"
+			}
+			id: "5775529D5FC1029A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "50885C7474F5BDE8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "12289B18E069A0FC"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_salt_mineral"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "13E12805D6DF1CE0"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_salt_strata"
+					}
+					type: "item"
+				}
+			]
+			x: 6.060198724137728d
+			y: 7.828409252457325d
+		}
+		{
+			dependencies: ["5775529D5FC1029A"]
+			icon: {
+				id: "theurgy:alchemical_salt_plant"
+			}
+			id: "494E70D4EF697685"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2FAB032B3A2B5BA5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "16614B0E79C4F503"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_salt_plant"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6DC7123F23E5CECD"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_salt_creature"
+					}
+					type: "item"
+				}
+			]
+			x: 6.037144552135273d
+			y: 10.249043158101315d
+		}
+		{
+			dependencies: ["5775529D5FC1029A"]
+			icon: {
+				id: "theurgy:calcination_oven"
+			}
+			id: "296770B9E1216227"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4019756A65DD1832"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3B9CF94E9981C0FA"
+					type: "checkmark"
+				}
+			]
+			x: 7.223267166143959d
+			y: 9.33083123020166d
+		}
+		{
+			dependencies: ["296770B9E1216227"]
+			icon: {
+				id: "theurgy:alchemical_niter_metals_common"
+			}
+			id: "1CA8FE8D743213F0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6AD73C75B1D8DDA9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7DF567D45AC246B4"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_niter_metals_common"
+					}
+					type: "item"
+				}
+			]
+			x: 8.386335608150189d
+			y: 10.833253207945994d
+		}
+		{
+			dependencies: ["1CA8FE8D743213F0"]
+			icon: {
+				id: "theurgy:alchemical_niter_metals_rare"
+			}
+			id: "5B4CB94E4A71F320"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "45AC5588D838A9E4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1D6C23B1AF03ED18"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_niter_metals_rare"
+					}
+					type: "item"
+				}
+			]
+			x: 9.54940405015642d
+			y: 12.335675185690329d
+		}
+		{
+			dependencies: ["5B4CB94E4A71F320"]
+			icon: {
+				id: "theurgy:alchemical_niter_gems_precious"
+			}
+			id: "70DE7CA3C48908F7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "41933D9ADC03D358"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3B88097ECC357D5B"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_niter_gems_precious"
+					}
+					type: "item"
+				}
+			]
+			x: 10.71247249216265d
+			y: 13.838097163434664d
+		}
+		{
+			dependencies: ["5B4CB94E4A71F320"]
+			icon: {
+				id: "theurgy:alchemical_niter_gems_rare"
+			}
+			id: "2E5D90F7ED09BC68"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1D4D59BC19801C6C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "241867E90F40CE7D"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_niter_gems_rare"
+					}
+					type: "item"
+				}
+			]
+			x: 9.526349878153965d
+			y: 14.75630909133432d
+		}
+		{
+			dependencies: ["296770B9E1216227"]
+			icon: {
+				id: "theurgy:caloric_flux_emitter"
+			}
+			id: "17ABEEE4DE9B0839"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1A49187D31345686"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "58A7C2F30FEAAB43"
+					type: "checkmark"
+				}
+			]
+			x: 7.200212994141503d
+			y: 11.751465135845649d
+		}
+		{
+			dependencies: ["17ABEEE4DE9B0839"]
+			icon: {
+				id: "theurgy:mercury_shard"
+			}
+			id: "5DCE24594D257AAE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "142B7081F785C9EA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1B449927FA3801C9"
+					type: "checkmark"
+				}
+			]
+			x: 8.363281436147735d
+			y: 13.253887113589984d
 		}
 	]
 }

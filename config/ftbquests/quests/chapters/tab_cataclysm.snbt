@@ -1,0 +1,672 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_cataclysm"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "cataclysm:black_steel_ingot"
+	}
+	id: "2C2E7719AE1F1972"
+	images: [
+		{
+			height: 0.7d
+			id: "32C4A649506F9E2C"
+			image: "modpack:textures/quests/labels/xw_cat.png"
+			rotation: 28.64507882403069d
+			width: 14.777777777777779d
+			x: -21.052794776459862d
+			y: -11.499853139224053d
+		}
+		{
+			height: 0.7d
+			id: "13B47BFF08D731FA"
+			image: "modpack:textures/quests/labels/yd_ca.png"
+			rotation: 28.645078824030655d
+			width: 10.11111111111111d
+			x: 17.337595698261065d
+			y: 9.470467291125678d
+		}
+		{
+			height: 0.5d
+			id: "38C1E4E6E316B34F"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -14.690654870842817d
+			y: -10.200358272490696d
+		}
+		{
+			height: 0.5d
+			id: "6B5F92C6FFD7ADE6"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 14.690654870842817d
+			y: 10.200358272490696d
+		}
+	]
+	order_index: 27
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cataclysm:black_steel_ingot"
+			}
+			id: "2CAF015654CF9DFF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5F1D47A6C62BD623"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					count: 4L
+					id: "4E9C09199A290D9E"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7E9535886FFC1F70"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_targe"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2CAF015654CF9DFF"]
+			icon: {
+				id: "cataclysm:ancient_metal_ingot"
+			}
+			id: "485420E07F29E8AC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "35805CBA33594504"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 2L
+					id: "38A8D995A8C1C937"
+					item: {
+						count: 1
+						id: "cataclysm:ancient_metal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -5.582701200305978d
+			y: -6.467878114814951d
+		}
+		{
+			dependencies: ["2CAF015654CF9DFF"]
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "58B234C17F87A372"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14EC545CD48CDDFE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "2854A7EFB9135FB0"
+					item: {
+						count: 1
+						id: "cataclysm:witherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -7.020848651714266d
+			y: -3.8350598704221013d
+		}
+		{
+			dependencies: ["58B234C17F87A372"]
+			icon: {
+				id: "cataclysm:laser_gatling"
+			}
+			id: "4B2314279A6FD5F0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D16AE14C96351F7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "514AB1B3F3AE62C8"
+					item: {
+						count: 1
+						id: "cataclysm:laser_gatling"
+					}
+					type: "item"
+				}
+			]
+			x: -7.96922648079226d
+			y: -6.062295711843775d
+		}
+		{
+			dependencies: ["58B234C17F87A372"]
+			icon: {
+				id: "cataclysm:ignitium_chestplate"
+			}
+			id: "4B0C7820630C5B7D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3582E18B25B540F2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2DB3A0B89A9CA65C"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -8.688300206496404d
+			y: -4.74588658964735d
+		}
+		{
+			dependencies: ["4B0C7820630C5B7D"]
+			icon: {
+				id: "cataclysm:cursed_bow"
+			}
+			id: "65713E1AFE275DA5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C39CB5DFDDB8DF9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1858BA53A6B56B7E"
+					item: {
+						count: 1
+						id: "cataclysm:cursed_bow"
+					}
+					type: "item"
+				}
+			]
+			x: -10.355751761278542d
+			y: -5.656713308872599d
+		}
+		{
+			dependencies: ["485420E07F29E8AC"]
+			icon: {
+				id: "cataclysm:void_core"
+			}
+			id: "70897551423AD0AB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3FFA6D6E84A66434"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "16FB0B242EC76D5C"
+					item: {
+						count: 1
+						id: "cataclysm:void_core"
+					}
+					type: "item"
+				}
+			]
+			x: -7.250152755088116d
+			y: -7.3787048340401995d
+		}
+		{
+			dependencies: ["70897551423AD0AB"]
+			icon: {
+				id: "cataclysm:gauntlet_of_guard"
+			}
+			id: "106EBEF5DAB31019"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D23E5FF175372E2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4703658505F8D2DB"
+					item: {
+						count: 1
+						id: "cataclysm:gauntlet_of_guard"
+					}
+					type: "item"
+				}
+			]
+			x: -8.917604309870255d
+			y: -8.289531553265448d
+		}
+		{
+			dependencies: ["106EBEF5DAB31019"]
+			icon: {
+				id: "cataclysm:tidal_claws"
+			}
+			id: "628039D8D7DB7A5D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "110C78DE34595527"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1A72CC23730B5778"
+					item: {
+						count: 1
+						id: "cataclysm:tidal_claws"
+					}
+					type: "item"
+				}
+			]
+			x: -10.585055864652391d
+			y: -9.200358272490696d
+		}
+		{
+			dependencies: ["65713E1AFE275DA5"]
+			icon: {
+				id: "cataclysm:wrath_of_the_desert"
+			}
+			id: "1586C81B5854DD3E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1D9ACB2573E92B53"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "26A6F5B0958933AE"
+					item: {
+						count: 1
+						id: "cataclysm:wrath_of_the_desert"
+					}
+					type: "item"
+				}
+			]
+			x: -12.023203316060679d
+			y: -6.567540028097848d
+		}
+		{
+			dependencies: ["1586C81B5854DD3E"]
+			icon: {
+				id: "cataclysm:ceraunus"
+			}
+			id: "3D8056C39B793D3F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4BB1C723149D4356"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "669C8ED0462EFF53"
+					item: {
+						count: 1
+						id: "cataclysm:ceraunus"
+					}
+					type: "item"
+				}
+				{
+					id: "4AD83348DC906AB6"
+					item: {
+						count: 1
+						id: "cataclysm:astrape"
+					}
+					type: "item"
+				}
+			]
+			x: -13.690654870842817d
+			y: -7.478366747323097d
+		}
+		{
+			dependencies: ["65713E1AFE275DA5"]
+			icon: {
+				id: "cataclysm:infernal_forge"
+			}
+			id: "28C4CCE9543B05B8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7B293DCDBC1E50A9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "65E7824108151BFC"
+					type: "checkmark"
+				}
+			]
+			x: -11.304129590356535d
+			y: -7.8839491502942725d
+		}
+		{
+			dependencies: ["2CAF015654CF9DFF"]
+			icon: {
+				id: "cataclysm:black_steel_targe"
+			}
+			id: "17A75080CEF22C83"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C2E56E6DFB38A33"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "42E642C17B01C5F2"
+					type: "checkmark"
+				}
+			]
+			x: 7.020848651714267d
+			y: 3.8350598704220973d
+		}
+		{
+			dependencies: ["17A75080CEF22C83"]
+			icon: {
+				id: "cataclysm:infernal_forge"
+			}
+			id: "64EE93C557FA12D3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3FAB62E8A7122C4A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4FCDA118F8E42994"
+					type: "checkmark"
+				}
+			]
+			x: 8.688300206496406d
+			y: 4.745886589647346d
+		}
+		{
+			dependencies: ["64EE93C557FA12D3"]
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "59E98BD05880E876"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17DA2B9E42C86AB6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48B27BCA93189BF7"
+					type: "checkmark"
+				}
+			]
+			x: 10.355751761278546d
+			y: 5.656713308872594d
+		}
+		{
+			dependencies: ["17A75080CEF22C83"]
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "1DCB8B2CBFEBB4C6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13C461B1BAD9B9ED"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1EB86735D23E528E"
+					type: "checkmark"
+				}
+			]
+			x: 7.969226480792262d
+			y: 6.06229571184377d
+		}
+		{
+			dependencies: ["1DCB8B2CBFEBB4C6"]
+			icon: {
+				id: "cataclysm:tidal_claws"
+			}
+			id: "741E74EC67A97611"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1CEB44847D3804E4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "120F6A0F9CC37324"
+					type: "checkmark"
+				}
+			]
+			x: 9.636678035574402d
+			y: 6.973122431069019d
+		}
+		{
+			dependencies: ["59E98BD05880E876"]
+			icon: {
+				id: "cataclysm:ancient_metal_ingot"
+			}
+			id: "2291966A3176CB29"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6024A7AE18AB82DB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7C446ABCC53B5FD6"
+					type: "checkmark"
+				}
+			]
+			x: 12.023203316060682d
+			y: 6.5675400280978415d
+		}
+	]
+}

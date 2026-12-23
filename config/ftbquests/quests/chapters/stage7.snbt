@@ -27,7 +27,7 @@
 			y: 1.0d
 		}
 	]
-	order_index: 42
+	order_index: 51
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

@@ -1,0 +1,569 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_iceandfire"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "iceandfire:dragon_horn"
+	}
+	id: "62F6B45DA25E2498"
+	images: [
+		{
+			height: 0.7d
+			id: "422910A6910CA28C"
+			image: "modpack:textures/quests/labels/xw_ice.png"
+			rotation: -90.0d
+			width: 12.055555555555555d
+			x: 1.2692103354496597e-15d
+			y: -20.727777777777778d
+		}
+		{
+			height: 0.5d
+			id: "158E659D44396C26"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -8.5d
+			y: -14.7d
+		}
+		{
+			height: 0.5d
+			id: "7D2ED0874B03E6B8"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.5d
+			y: 14.7d
+		}
+	]
+	order_index: 28
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "iceandfire:lectern"
+			}
+			id: "751509F9B9567BF8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "115540975225A982"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "1BACAAD117893F33"
+					item: {
+						count: 1
+						id: "iceandfire:lectern"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["751509F9B9567BF8"]
+			icon: {
+				id: "iceandfire:blindfold"
+			}
+			id: "1FE355DEE9186C41"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "47076F153795F989"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "6EF3BA25EF8A5A19"
+					item: {
+						count: 1
+						id: "iceandfire:blindfold"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["1FE355DEE9186C41"]
+			icon: {
+				id: "iceandfire:dragon_skull_fire"
+			}
+			id: "7EB8A7E8ECA2CF59"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7B1D4991653C431F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3ECB2333BBBA80CF"
+					type: "checkmark"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["7EB8A7E8ECA2CF59"]
+			icon: {
+				id: "iceandfire:dragon_meal"
+			}
+			id: "336A8468C6BD9874"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "74E30C8396AA26C0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "721D0252A6944B64"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_meal"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["336A8468C6BD9874"]
+			icon: {
+				id: "iceandfire:dragon_horn"
+			}
+			id: "18ADB0ADA5515A5A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E7FD6889939577D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "64CB1CFF94EEC183"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_horn"
+					}
+					type: "item"
+				}
+				{
+					id: "6091674575186901"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_flute"
+					}
+					type: "item"
+				}
+				{
+					id: "1A580E4D010845E3"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["7EB8A7E8ECA2CF59"]
+			icon: {
+				id: "iceandfire:dragonbone_sword"
+			}
+			id: "21DFEAAD464D7D58"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "364206D8A813662D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "74D35D4A022DB6C9"
+					item: {
+						count: 1
+						id: "iceandfire:dragonbone_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -11.8d
+		}
+		{
+			dependencies: ["21DFEAAD464D7D58"]
+			icon: {
+				id: "iceandfire:dragonbone_sword_fire"
+			}
+			id: "2659864BCB8AE7DE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5D7D51A3710BBFD6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1635B6B538B4D267"
+					item: {
+						count: 1
+						id: "iceandfire:dragonbone_sword_fire"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -13.7d
+		}
+		{
+			dependencies: ["21DFEAAD464D7D58"]
+			icon: {
+				id: "iceandfire:dragonscale_red"
+			}
+			id: "345387611B0CBEEA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13883F38475F2A1D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3FEC677833CFACAD"
+					item: {
+						count: 1
+						id: "iceandfire:dragonscale_red"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -13.7d
+		}
+		{
+			dependencies: ["751509F9B9567BF8"]
+			icon: {
+				id: "iceandfire:pixie_wand"
+			}
+			id: "2583EDA9335E8D3B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C9676907153DF30"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "64C8A8FD8BA165C9"
+					type: "checkmark"
+				}
+			]
+			x: 6.000000000000001d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2583EDA9335E8D3B"]
+			icon: {
+				id: "iceandfire:hippogryph_talon"
+			}
+			id: "2DC271124309AF7D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5161986BC0E2A39D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1382B85B003BC962"
+					type: "checkmark"
+				}
+			]
+			x: 6.000000000000001d
+			y: -9.9d
+		}
+		{
+			dependencies: ["2DC271124309AF7D"]
+			icon: {
+				id: "iceandfire:siren_flute"
+			}
+			id: "152F82A924FFD449"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "77C48F4C1557DA54"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54C0BF3F625F3163"
+					item: {
+						count: 1
+						id: "iceandfire:siren_flute"
+					}
+					type: "item"
+				}
+			]
+			x: 6.000000000000001d
+			y: -11.8d
+		}
+		{
+			dependencies: ["152F82A924FFD449"]
+			icon: {
+				id: "iceandfire:sea_serpent_arrow"
+			}
+			id: "1DF9D90E95FBC992"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EF1EF4F511F15EB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2CF8DDD62123B650"
+					type: "checkmark"
+				}
+			]
+			x: 6.000000000000001d
+			y: -13.7d
+		}
+		{
+			dependencies: ["1FE355DEE9186C41"]
+			icon: {
+				id: "iceandfire:cockatrice_scepter"
+			}
+			id: "5550C851BB4160A6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6B9F1E92C404F981"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "233FDAE449CFFA32"
+					item: {
+						count: 1
+						id: "iceandfire:cockatrice_scepter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["5550C851BB4160A6"]
+			icon: {
+				id: "iceandfire:deathworm_tounge"
+			}
+			id: "240F195554B028EF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4B5E7E92BD7B6AF3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "11D7D3B616A81765"
+					item: {
+						count: 1
+						id: "iceandfire:deathworm_tounge"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["2DC271124309AF7D"]
+			icon: {
+				id: "iceandfire:amphithere_feather"
+			}
+			id: "64261B444C94C48C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1014FFDCAD4F29EB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "153EF475C8E11D5A"
+					item: {
+						count: 1
+						id: "iceandfire:amphithere_feather"
+					}
+					type: "item"
+				}
+			]
+			x: 7.500000000000001d
+			y: -11.8d
+		}
+	]
+}

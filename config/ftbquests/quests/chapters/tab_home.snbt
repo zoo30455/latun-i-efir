@@ -12,19 +12,19 @@
 			height: 0.7d
 			id: "473B99FDC6C4FC89"
 			image: "modpack:textures/quests/labels/home.png"
-			rotation: -90.0d
+			rotation: 38.26347305389223d
 			width: 4.044444444444444d
-			x: 1.0239407959537591e-15d
-			y: -16.72222222222222d
+			x: -13.129809458657316d
+			y: -10.355714346617308d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "54123D732DD51464"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -7.000000000000001d
-			y: -14.7d
+			image: "modpack:textures/quests/labels/xh_home.png"
+			rotation: 38.26347305389221d
+			width: 8.011111111111111d
+			x: 16.17889145586711d
+			y: 12.760579571961328d
 		}
 		{
 			height: 0.5d
@@ -32,11 +32,20 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 7.000000000000001d
-			y: 14.7d
+			x: -13.248672744156064d
+			y: -13.018515444373776d
+		}
+		{
+			height: 0.5d
+			id: "76D3956696504EEC"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 13.248672744156064d
+			y: 13.018515444373776d
 		}
 	]
-	order_index: 33
+	order_index: 40
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -98,8 +107,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -6.28137063802875d
+			y: -4.954228790408281d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -133,8 +142,8 @@
 					type: "item"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -7.773196164560578d
+			y: -6.130858128130248d
 		}
 		{
 			dependencies: ["771D5B573D2C733B"]
@@ -176,8 +185,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -9.265021691092407d
+			y: -7.307487465852215d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -211,8 +220,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999993d
-			y: -9.9d
+			x: -8.702114062762131d
+			y: -4.953101133499857d
 		}
 		{
 			dependencies: ["23340AD6DE10AD2A"]
@@ -256,8 +265,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999993d
-			y: -11.8d
+			x: -10.19393958929396d
+			y: -6.129730471221825d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -307,8 +316,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0000000000000004d
-			y: -9.9d
+			x: -5.915360368157472d
+			y: -8.486372117391028d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -350,8 +359,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -11.8d
+			x: -7.407185894689302d
+			y: -9.663001455112996d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -394,8 +403,8 @@
 					type: "item"
 				}
 			]
-			x: 4.500000000000001d
-			y: -11.8d
+			x: -6.47826799648775d
+			y: -10.840758449743387d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -430,8 +439,8 @@
 					type: "item"
 				}
 			]
-			x: -2.999999999999999d
-			y: -11.8d
+			x: -11.122857487495512d
+			y: -4.951973476591434d
 		}
 		{
 			dependencies: ["38444122823E758B"]
@@ -462,8 +471,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.000000000000001d
-			y: -11.8d
+			x: -5.5493500982861965d
+			y: -12.018515444373776d
 		}
 		{
 			dependencies: ["453E372BADF44C00"]
@@ -513,8 +522,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -6.844278266359026d
+			y: -7.308615122760639d
 		}
 		{
 			dependencies: ["3F48D5ECC23803CE"]
@@ -567,8 +576,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -11.8d
+			x: -8.336103792890855d
+			y: -8.485244460482605d
 		}
 		{
 			dependencies: ["3D9AF85B558F2537"]
@@ -630,8 +639,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -9.827929319422681d
+			y: -9.66187379820457d
 		}
 		{
 			dep_line_visibility: {
@@ -670,8 +679,356 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -10.756847217624234d
+			y: -8.48411680357418d
+		}
+		{
+			dependencies: ["13100020C2D05CA8"]
+			icon: {
+				id: "handcrafted:hammer"
+			}
+			id: "119B9DE672C6F21E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4E89E900B51167BD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "7C3C3EDA603B2B4C"
+					item: {
+						count: 1
+						id: "handcrafted:hammer"
+					}
+					type: "item"
+				}
+				{
+					id: "6645449DCC3010B7"
+					item: {
+						count: 1
+						id: "handcrafted:oak_chair"
+					}
+					type: "item"
+				}
+				{
+					id: "49F099BC991EAC9C"
+					item: {
+						count: 1
+						id: "handcrafted:oak_table"
+					}
+					type: "item"
+				}
+			]
+			x: 6.281370638028751d
+			y: 4.95422879040828d
+		}
+		{
+			dependencies: ["119B9DE672C6F21E"]
+			icon: {
+				id: "handcrafted:oak_couch"
+			}
+			id: "7A2679F8949D2D5F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2A15E92C091E78D9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "40529016303E8B87"
+					item: {
+						count: 1
+						id: "handcrafted:oak_couch"
+					}
+					type: "item"
+				}
+				{
+					id: "4AA60799A7AE91AF"
+					item: {
+						count: 1
+						id: "handcrafted:white_cushion"
+					}
+					type: "item"
+				}
+			]
+			x: 6.8442782663590265d
+			y: 7.308615122760638d
+		}
+		{
+			dependencies: ["7A2679F8949D2D5F"]
+			icon: {
+				id: "handcrafted:oak_counter"
+			}
+			id: "59D255CF3560C3BA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4896BBE93BAEF4BB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4E2236F046545F49"
+					item: {
+						count: 1
+						id: "handcrafted:oak_counter"
+					}
+					type: "item"
+				}
+				{
+					id: "178F2CEB617D836C"
+					item: {
+						count: 1
+						id: "handcrafted:oak_cupboard"
+					}
+					type: "item"
+				}
+			]
+			x: 8.336103792890855d
+			y: 8.485244460482603d
+		}
+		{
+			dependencies: ["59D255CF3560C3BA"]
+			icon: {
+				id: "handcrafted:fox_trophy"
+			}
+			id: "3D965553DD0B9CDD"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65E50007321AA2CE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4F8B6BEE7B2BFDDA"
+					item: {
+						count: 1
+						id: "handcrafted:fox_trophy"
+					}
+					type: "item"
+				}
+			]
+			x: 9.827929319422683d
+			y: 9.661873798204569d
+		}
+		{
+			dependencies: ["119B9DE672C6F21E"]
+			icon: {
+				id: "another_furniture:furniture_hammer"
+			}
+			id: "7511296BCD654AC9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EA8C560CB8488BB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "75D473D089B34608"
+					item: {
+						count: 1
+						id: "another_furniture:furniture_hammer"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "12B670A8EC1EAF1F"
+					item: {
+						count: 1
+						id: "another_furniture:white_curtain"
+					}
+					type: "item"
+				}
+				{
+					id: "6BB9486277C0A436"
+					item: {
+						count: 1
+						id: "another_furniture:white_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 7.773196164560579d
+			y: 6.130858128130247d
+		}
+		{
+			dependencies: ["7511296BCD654AC9"]
+			icon: {
+				id: "mcwroofs:oak_roof"
+			}
+			id: "298924C8778DD20B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "31F962A24560A1DC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 8L
+					id: "12CCB3D0D3CF135E"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_roof"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "153DEC1D7B880CBB"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_top_roof"
+					}
+					type: "item"
+				}
+			]
+			x: 9.265021691092407d
+			y: 7.307487465852213d
+		}
+		{
+			dependencies: ["298924C8778DD20B"]
+			icon: {
+				id: "mcwlights:classic_street_lamp"
+			}
+			id: "3034B5F8F5D070AC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "30D9A40A1EEC7ECB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A17B9663CB8F623"
+					item: {
+						count: 1
+						id: "mcwlights:classic_street_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 10.756847217624236d
+			y: 8.484116803574178d
+		}
+		{
+			dependencies: ["3034B5F8F5D070AC"]
+			icon: {
+				id: "mcwfurnitures:oak_wardrobe"
+			}
+			id: "135B11FB0CCBDBE8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "63DE513F40E5218F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5E760AAC6D6E43BD"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_wardrobe"
+					}
+					type: "item"
+				}
+				{
+					id: "1D9D76C1494DABB1"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_desk"
+					}
+					type: "item"
+				}
+			]
+			x: 12.248672744156064d
+			y: 9.660746141296146d
 		}
 	]
 }

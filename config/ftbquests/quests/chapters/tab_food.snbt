@@ -12,31 +12,49 @@
 			height: 0.7d
 			id: "73709D9B91857BDA"
 			image: "modpack:textures/quests/labels/food.png"
-			rotation: -90.0d
+			rotation: -36.31976691516192d
 			width: 6.688888888888888d
-			x: 1.3375864484020535e-15d
-			y: -21.844444444444445d
+			x: -17.600592960577014d
+			y: 12.938271929531647d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "13856DAB7E39AA57"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -4.000000000000001d
-			y: -18.5d
+			image: "modpack:textures/quests/labels/xh_food.png"
+			rotation: -61.012674134187456d
+			width: 13.222222222222221d
+			x: 12.169249682770541d
+			y: -21.965365086721345d
+		}
+		{
+			height: 0.7d
+			id: "5751023FB3C8CCEC"
+			image: "modpack:textures/quests/labels/yd_home.png"
+			rotation: 65.30709278097447d
+			width: 5.677777777777777d
+			x: 7.326951586043073d
+			y: 15.935131123168425d
 		}
 		{
 			height: 0.5d
-			id: "5751023FB3C8CCEC"
+			id: "7D3D191409E53BF6"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 4.000000000000001d
-			y: 18.5d
+			x: -16.877043404823166d
+			y: -16.307721244064652d
+		}
+		{
+			height: 0.5d
+			id: "6FB578728408122A"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 16.877043404823166d
+			y: 16.307721244064652d
 		}
 	]
-	order_index: 32
+	order_index: 39
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -98,8 +116,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -6.44579192859382d
+			y: 4.738329496064489d
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
@@ -157,8 +175,8 @@
 					type: "item"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -7.976667511634853d
+			y: 5.863682751379805d
 		}
 		{
 			dependencies: ["419A4169903F8EE9"]
@@ -200,8 +218,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -8.865104292146944d
+			y: 4.655096764768464d
 		}
 		{
 			dep_line_visibility: {
@@ -246,8 +264,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -9.507543094675885d
+			y: 6.989036006695122d
 		}
 		{
 			dependencies: ["337C21C2523D4AC3"]
@@ -281,8 +299,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -11.038418677716917d
+			y: 8.114389262010437d
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
@@ -326,8 +344,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999993d
-			y: -11.8d
+			x: -8.619106314163794d
+			y: 8.197621993306463d
 		}
 		{
 			dependencies: ["163DCFB81AE2516F"]
@@ -361,8 +379,8 @@
 					type: "item"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -12.56929426075795d
+			y: 9.239742517325753d
 		}
 		{
 			dependencies: ["6013FB04A89C2513"]
@@ -405,8 +423,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -14.100169843798982d
+			y: 10.36509577264107d
 		}
 		{
 			dependencies: ["6013FB04A89C2513"]
@@ -449,8 +467,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -17.5d
+			x: -15.877043404823166d
+			y: 7.947923799418387d
 		}
 		{
 			dependencies: ["1B0E5E3F2B754BD6"]
@@ -485,8 +503,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -11.8d
+			x: -10.395979875187976d
+			y: 5.780450020083781d
 		}
 		{
 			dependencies: ["337C21C2523D4AC3"]
@@ -520,8 +538,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -11.926855458229008d
+			y: 6.905803275399096d
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
@@ -563,8 +581,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -15.6d
+			x: -14.346167821782133d
+			y: 6.822570544103071d
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
@@ -598,8 +616,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -15.6d
+			x: -13.45773104127004d
+			y: 8.031156530714412d
 		}
 		{
 			dependencies: ["4EF201F06C62EFAD"]
@@ -634,8 +652,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999991d
-			y: -15.6d
+			x: -11.680857480245859d
+			y: 10.448328503937095d
 		}
 		{
 			dependencies: ["1A8CA70950697686"]
@@ -677,8 +695,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -11.8d
+			x: -11.284416655700069d
+			y: 4.57186403347244d
 		}
 		{
 			dependencies: ["15A335F2876137B9"]
@@ -713,8 +731,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -13.7d
+			x: -12.815292238741101d
+			y: 5.697217288787755d
 		}
 		{
 			dep_line_visibility: {
@@ -753,8 +771,997 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.500000000000001d
-			y: -17.5d
+			x: -14.988606624311073d
+			y: 9.156509786029728d
+		}
+		{
+			dependencies: ["160E23BAEAD94621"]
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "49EFA341DAB949AB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "70AD8A2AD2D548A6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "6A22DDBBD3484E8C"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+				{
+					id: "2D75B1E55376D5E9"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			x: 3.8769291024755708d
+			y: -6.9978154258581275d
+		}
+		{
+			dependencies: ["49EFA341DAB949AB"]
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "5D83CF03CD7F95BD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7DE24FCE60811EFA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "17EEF3B20CE1833C"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+				{
+					id: "766F6F33A6E156A0"
+					item: {
+						count: 1
+						id: "farmersdelight:iron_knife"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3245DACC43377C18"
+					item: {
+						count: 1
+						id: "farmersdelight:straw"
+					}
+					type: "item"
+				}
+			]
+			x: 6.1097901566619175d
+			y: -7.932872382785263d
+		}
+		{
+			dependencies: ["5D83CF03CD7F95BD"]
+			icon: {
+				id: "farmersdelight:rice"
+			}
+			id: "32EBDBF7001AC52F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6B0BDBEE907A9804"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2A0320CEC931EDCD"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+				{
+					id: "6B73E1D1922D67BD"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+				}
+				{
+					id: "75C0B4E81819FD39"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+			]
+			x: 7.030560818499866d
+			y: -9.594853546426569d
+		}
+		{
+			dependencies: ["32EBDBF7001AC52F"]
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			id: "1FFB2D250DCFB2F3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5A74DF6B62BF7B06"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D9B9A53E07846BA"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					id: "57598C860D963068"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+			]
+			x: 7.951331480337813d
+			y: -11.256834710067873d
+		}
+		{
+			dependencies: ["49EFA341DAB949AB"]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "780BBF43C53A17F0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1374378F842B46C0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3B3B512210D92D36"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+				{
+					id: "7CF12F16BDA55500"
+					item: {
+						count: 1
+						id: "farmersdelight:vegetable_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 4.797699764313519d
+			y: -8.659796589499432d
+		}
+		{
+			dependencies: ["780BBF43C53A17F0"]
+			icon: {
+				id: "farmersdelight:fried_rice"
+			}
+			id: "7B76EDA5B3AD7D91"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "63932F4327D4FC6B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "25DD50C5D176DC9F"
+					item: {
+						count: 1
+						id: "farmersdelight:fried_rice"
+					}
+					type: "item"
+				}
+				{
+					id: "31AD45A584D14351"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					type: "item"
+				}
+			]
+			x: 5.718470426151467d
+			y: -10.321777753140738d
+		}
+		{
+			dependencies: ["7B76EDA5B3AD7D91"]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "5215F02863DD4E70"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "73DE5CB1D32478DA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4C139A9EB0A0ACDC"
+					item: {
+						count: 1
+						id: "farmersdelight:roast_chicken_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.015060303292616d
+			y: -13.437607330210382d
+		}
+		{
+			dependencies: ["7B76EDA5B3AD7D91"]
+			icon: {
+				id: "farmersdelight:apple_pie"
+			}
+			id: "6DF947B3F69C53F4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "652FC7F6BE43C453"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2C88736AFFEE4A52"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_pie"
+					}
+					type: "item"
+				}
+				{
+					id: "22080275C6084615"
+					item: {
+						count: 1
+						id: "farmersdelight:chocolate_pie"
+					}
+					type: "item"
+				}
+				{
+					id: "2B236F2A2781E6B6"
+					item: {
+						count: 1
+						id: "farmersdelight:sweet_berry_cheesecake"
+					}
+					type: "item"
+				}
+			]
+			x: 6.639241087989414d
+			y: -11.983758916782042d
+		}
+		{
+			dependencies: ["1FFB2D250DCFB2F3"]
+			icon: {
+				id: "farmersdelight:dog_food"
+			}
+			id: "459EA14A6067C747"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18F8EE8DF993715A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2A090F37E7DD1966"
+					item: {
+						count: 1
+						id: "farmersdelight:dog_food"
+					}
+					type: "item"
+				}
+				{
+					id: "2E946FA86803FCC3"
+					item: {
+						count: 1
+						id: "farmersdelight:horse_feed"
+					}
+					type: "item"
+				}
+			]
+			x: 8.872102142175763d
+			y: -12.918815873709178d
+		}
+		{
+			dependencies: ["5D83CF03CD7F95BD"]
+			icon: {
+				id: "amcdelight:cooked_moose_cuts"
+			}
+			id: "1F2F9F892904D40E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1DC582FCD61A8A33"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1D2C79791BFDCB54"
+					item: {
+						count: 1
+						id: "amcdelight:cooked_moose_cuts"
+					}
+					type: "item"
+				}
+				{
+					id: "12897BFBD8B072A8"
+					item: {
+						count: 1
+						id: "amcdelight:catfish_gumbo"
+					}
+					type: "item"
+				}
+			]
+			x: 8.342651210848265d
+			y: -8.867929339712399d
+		}
+		{
+			dependencies: ["1F2F9F892904D40E"]
+			icon: {
+				id: "amcdelight:gongylidia_risotto"
+			}
+			id: "526048C8102DABD8"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10B24539CF5959BF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "635E24852E23286B"
+					item: {
+						count: 1
+						id: "amcdelight:gongylidia_risotto"
+					}
+					type: "item"
+				}
+			]
+			x: 9.263421872686212d
+			y: -10.529910503353703d
+		}
+		{
+			dependencies: ["32EBDBF7001AC52F"]
+			icon: {
+				id: "arsdelight:bombegrante_tea"
+			}
+			id: "3B826A0D258D72CD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EC5BDD35C44FBEF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "69F6CCAAE71D23E0"
+					item: {
+						count: 1
+						id: "arsdelight:bombegrante_tea"
+					}
+					type: "item"
+				}
+				{
+					id: "32D9E0D749D54D42"
+					item: {
+						count: 1
+						id: "arsdelight:frostaya_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 10.575512265034611d
+			y: -9.802986296639533d
+		}
+		{
+			dependencies: ["3B826A0D258D72CD"]
+			icon: {
+				id: "arsdelight:arch_soup"
+			}
+			id: "16A93FD504C33688"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2CEC81562F254515"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1F1658F0BC9D9EA7"
+					item: {
+						count: 1
+						id: "arsdelight:arch_soup"
+					}
+					type: "item"
+				}
+				{
+					id: "295B610DA2794401"
+					item: {
+						count: 1
+						id: "arsdelight:arch_sauce"
+					}
+					type: "item"
+				}
+			]
+			x: 11.49628292687256d
+			y: -11.464967460280839d
+		}
+		{
+			dependencies: ["32EBDBF7001AC52F"]
+			icon: {
+				id: "aethersdelight:moa_stew"
+			}
+			id: "2D7918CE54C8A16E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EF65EFBD523CCDE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2650A63A18684A58"
+					item: {
+						count: 1
+						id: "aethersdelight:moa_stew"
+					}
+					type: "item"
+				}
+				{
+					id: "11A5F3F5BCDAD7BC"
+					item: {
+						count: 1
+						id: "aethersdelight:ginger_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 5.3271506956410155d
+			y: -12.710683123496212d
+		}
+		{
+			dependencies: ["2D7918CE54C8A16E"]
+			icon: {
+				id: "aethersdelight:arkenium_ingot"
+			}
+			id: "486E5636EEFA851F"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1D258F46B7BAA6C1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6116841393F37449"
+					item: {
+						count: 1
+						id: "aethersdelight:arkenium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.2479213574789645d
+			y: -14.372664287137518d
+		}
+		{
+			dependencies: ["7B76EDA5B3AD7D91"]
+			icon: {
+				id: "lendersdelight:amethyst_crab_sandwich"
+			}
+			id: "6B99699F29EB22CD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7134BF1E717D62DB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "32A310EFA47F9A92"
+					item: {
+						count: 1
+						id: "lendersdelight:amethyst_crab_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 13.199693049731408d
+			y: -8.349137883211196d
+		}
+		{
+			dependencies: ["7B76EDA5B3AD7D91"]
+			icon: {
+				id: "farmers_spell:cinderous_stove"
+			}
+			id: "7651E9E0D90FD623"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2E169608314F9D5A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4A90AD90E3F18431"
+					item: {
+						count: 1
+						id: "farmers_spell:cinderous_stove"
+					}
+					type: "item"
+				}
+				{
+					id: "181852A241A7EE41"
+					item: {
+						count: 1
+						id: "farmers_spell:gluttony_chef_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 11.88760265738301d
+			y: -9.076062089925365d
+		}
+		{
+			dependencies: ["7651E9E0D90FD623"]
+			icon: {
+				id: "farmers_spell:amethyst_sugar"
+			}
+			id: "3C96B0233FDA5B17"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "186E770811753D84"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "605F077424AD62B5"
+					item: {
+						count: 1
+						id: "farmers_spell:amethyst_sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "1FD0ED00E986190F"
+					item: {
+						count: 1
+						id: "farmers_spell:energized_caramel"
+					}
+					type: "item"
+				}
+			]
+			x: 12.808373319220959d
+			y: -10.73804325356667d
+		}
+		{
+			dependencies: ["6DF947B3F69C53F4"]
+			icon: {
+				id: "drinkbeer:beer_barrel"
+			}
+			id: "1C5FF37E3E9E47CB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "53B9A0B5ED9EFF95"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "36B651B3F253C4DF"
+					item: {
+						count: 1
+						id: "drinkbeer:beer_barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1E3195D0E169CD41"
+					item: {
+						count: 1
+						id: "drinkbeer:empty_beer_mug"
+					}
+					type: "item"
+				}
+			]
+			x: 7.560011749827363d
+			y: -13.645740080423348d
+		}
+		{
+			dependencies: ["1C5FF37E3E9E47CB"]
+			icon: {
+				id: "drinkbeer:bartending_table_normal"
+			}
+			id: "3B15F32249261DE6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C71E233A5A6D6C9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "45AFA30511F387B2"
+					item: {
+						count: 1
+						id: "drinkbeer:bartending_table_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 8.480782411665311d
+			y: -15.307721244064654d
+		}
+		{
+			dependencies: ["160E23BAEAD94621"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "6474C84CC784DA9C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "106C75C9ED66D8C8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5C228B05E29F6E73"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 3.3420368336718487d
+			y: 7.268479194603273d
+		}
+		{
+			dependencies: ["6474C84CC784DA9C"]
+			icon: {
+				id: "farmersdelight:safety_net"
+			}
+			id: "4227091B017E7749"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1CAAF7E99C2F2D7D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "12071FC08470437D"
+					item: {
+						count: 1
+						id: "farmersdelight:safety_net"
+					}
+					type: "item"
+				}
+			]
+			x: 4.135770581668913d
+			y: 8.99474300332155d
+		}
+		{
+			dependencies: ["4227091B017E7749"]
+			icon: {
+				id: "farmersdelight:bamboo_basket"
+			}
+			id: "64515384F6B1B337"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1FF06EE341045868"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "56E89310F691ACA0"
+					item: {
+						count: 1
+						id: "farmersdelight:bamboo_basket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.929504329665977d
+			y: 10.721006812039828d
+		}
+		{
+			dependencies: ["64515384F6B1B337"]
+			icon: {
+				id: "farmersdelight:oak_cabinet"
+			}
+			id: "13EFD4FF71475A92"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3BEFC23E9CE4D13B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1972151EDB6FD1A8"
+					item: {
+						count: 1
+						id: "farmersdelight:oak_cabinet"
+					}
+					type: "item"
+				}
+			]
+			x: 5.723238077663041d
+			y: 12.447270620758104d
 		}
 	]
 }

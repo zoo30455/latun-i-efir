@@ -12,19 +12,19 @@
 			height: 0.7d
 			id: "6A7477F0C87B34FA"
 			image: "modpack:textures/quests/labels/villagers.png"
-			rotation: -90.0d
+			rotation: 16.558627264061016d
 			width: 9.333333333333334d
-			x: 1.5348906549313492e-15d
-			y: -25.066666666666666d
+			x: -24.02711734410291d
+			y: -7.143907187981023d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "3482D3C3B25AA1A5"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -5.500000000000001d
-			y: -20.4d
+			image: "modpack:textures/quests/labels/xh_mca.png"
+			rotation: 16.558627264061027d
+			width: 10.5d
+			x: 22.765054664459207d
+			y: 6.768662063080422d
 		}
 		{
 			height: 0.5d
@@ -32,11 +32,20 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 5.500000000000001d
-			y: 20.4d
+			x: -19.595455178547727d
+			y: -10.842306947950597d
+		}
+		{
+			height: 0.5d
+			id: "26470B25CDF3A0B3"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 19.595455178547727d
+			y: 10.842306947950597d
 		}
 	]
-	order_index: 31
+	order_index: 38
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -98,8 +107,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -7.668228939607311d
+			y: -2.27997037914288d
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
@@ -129,8 +138,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -9.489433312764048d
+			y: -2.821463344189314d
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
@@ -165,8 +174,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -9.061938866674758d
+			y: -4.259256270365685d
 		}
 		{
 			dependencies: ["69192C32EB2E07A2"]
@@ -201,8 +210,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999993d
-			y: -9.9d
+			x: -9.916927758853337d
+			y: -1.383670418012943d
 		}
 		{
 			dep_line_visibility: {
@@ -239,8 +248,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -11.310637685920785d
+			y: -3.3629563092357477d
 		}
 		{
 			dependencies: ["5C3DE18F8B98D33A"]
@@ -282,8 +291,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -13.13184205907752d
+			y: -3.9044492742821815d
 		}
 		{
 			dependencies: ["7C9F2519A0582787"]
@@ -325,8 +334,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -11.8d
+			x: -10.883143239831496d
+			y: -4.800749235412119d
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
@@ -361,8 +370,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -15.6d
+			x: -14.098057540055676d
+			y: -7.3215280916813565d
 		}
 		{
 			dependencies: ["5472D0A918C123FC"]
@@ -392,8 +401,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -12.704347612988231d
+			y: -5.342242200458553d
 		}
 		{
 			dependencies: ["1727BBDC5D1410A1"]
@@ -435,8 +444,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -15.6d
+			x: -14.525551986144967d
+			y: -5.883735165504986d
 		}
 		{
 			dependencies: ["3F00CF41C287AE8A"]
@@ -486,8 +495,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -17.5d
+			x: -16.3467563593017d
+			y: -6.425228130551421d
 		}
 		{
 			dependencies: ["43CCD948BD484165"]
@@ -522,8 +531,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -19.4d
+			x: -18.167960732458436d
+			y: -6.966721095597855d
 		}
 		{
 			dependencies: ["7BB7FE323184C00D"]
@@ -557,8 +566,8 @@
 					type: "item"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -14.953046432234256d
+			y: -4.445942239328615d
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
@@ -588,8 +597,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.000000000000001d
-			y: -17.5d
+			x: -15.919261913212411d
+			y: -7.863021056727792d
 		}
 		{
 			dependencies: ["1DB13A8C7463C5FA"]
@@ -619,8 +628,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -16.77425080539099d
+			y: -4.98743520437505d
 		}
 		{
 			dependencies: ["4820333CA4233843"]
@@ -655,8 +664,8 @@
 					type: "item"
 				}
 			]
-			x: 1.1879073951729326e-15d
-			y: -19.4d
+			x: -18.595455178547727d
+			y: -5.528928169421484d
 		}
 		{
 			dependencies: ["4820333CA4233843"]
@@ -687,8 +696,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.500000000000001d
-			y: -19.4d
+			x: -17.312971840279857d
+			y: -9.842306947950597d
 		}
 		{
 			dep_line_visibility: {
@@ -727,8 +736,382 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.0000000000000013d
-			y: -19.4d
+			x: -17.74046628636915d
+			y: -8.404514021774226d
+		}
+		{
+			dependencies: ["1E240671D009AF29"]
+			icon: {
+				id: "mca:bouquet"
+			}
+			id: "150C177E85167BED"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "57F235E43C794BB9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "712D5D3CD30564AD"
+					type: "checkmark"
+				}
+			]
+			x: 7.668228939607312d
+			y: 2.279970379142879d
+		}
+		{
+			dependencies: ["150C177E85167BED"]
+			icon: {
+				id: "mca:bouquet"
+			}
+			id: "271F7CC92B1BCAD5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C26B77763BF702A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1ED06E75C9A68FCB"
+					item: {
+						count: 1
+						id: "mca:bouquet"
+					}
+					type: "item"
+				}
+			]
+			x: 9.48943331276405d
+			y: 2.8214633441893127d
+		}
+		{
+			dependencies: ["271F7CC92B1BCAD5"]
+			icon: {
+				id: "mca:engagement_ring"
+			}
+			id: "275AC7D6781D6011"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1161355EE62B566C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "182C44D6809B7E0D"
+					item: {
+						count: 1
+						id: "mca:engagement_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "1AA4FDA2D7068A0C"
+					item: {
+						count: 1
+						id: "mca:wedding_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 11.310637685920787d
+			y: 3.3629563092357464d
+		}
+		{
+			dependencies: ["275AC7D6781D6011"]
+			icon: {
+				id: "mca:baby_boy"
+			}
+			id: "350EA463AD708300"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "72BDDB733455B9AD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2DFD4862B4568B4A"
+					type: "checkmark"
+				}
+			]
+			x: 13.13184205907752d
+			y: 3.90444927428218d
+		}
+		{
+			dependencies: ["350EA463AD708300"]
+			icon: {
+				id: "mca:white_oak_crib"
+			}
+			id: "3C8981F45E15BCD6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2183ABE73F16B81C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64BD24DCAA56BD38"
+					item: {
+						count: 1
+						id: "mca:white_oak_crib"
+					}
+					type: "item"
+				}
+			]
+			x: 14.953046432234258d
+			y: 4.445942239328613d
+		}
+		{
+			dependencies: ["271F7CC92B1BCAD5"]
+			icon: {
+				id: "mca:family_tree"
+			}
+			id: "5A5F4CD27550D0CD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7D49F045D5A0199F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4DE10F7082ECC793"
+					item: {
+						count: 1
+						id: "mca:family_tree"
+					}
+					type: "item"
+				}
+				{
+					id: "5BA14EC5E57CAB6D"
+					item: {
+						count: 1
+						id: "mca:villager_tracker"
+					}
+					type: "item"
+				}
+				{
+					id: "7DBC0FB79BBF138D"
+					item: {
+						count: 1
+						id: "mca:civil_registry"
+					}
+					type: "item"
+				}
+			]
+			x: 10.883143239831497d
+			y: 4.800749235412118d
+		}
+		{
+			dependencies: ["5A5F4CD27550D0CD"]
+			icon: {
+				id: "mca:whistle"
+			}
+			id: "55E74ED6E743F75B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10B4D711D7775D75"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2933288F1D9534D9"
+					item: {
+						count: 1
+						id: "mca:whistle"
+					}
+					type: "item"
+				}
+			]
+			x: 12.704347612988231d
+			y: 5.342242200458552d
+		}
+		{
+			dependencies: ["55E74ED6E743F75B"]
+			icon: {
+				id: "mca:blueprint"
+			}
+			id: "771D75A40BAF4DAF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3E7BF8F8553ED5A4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "15A1CB441F5D04B4"
+					item: {
+						count: 1
+						id: "mca:blueprint"
+					}
+					type: "item"
+				}
+			]
+			x: 14.525551986144968d
+			y: 5.8837351655049845d
+		}
+		{
+			dependencies: ["3C8981F45E15BCD6"]
+			icon: {
+				id: "mca:cross_headstone"
+			}
+			id: "3619E64CBC5AFC4D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D0AADD4A7F0BE2D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4C16286500700632"
+					item: {
+						count: 1
+						id: "mca:cross_headstone"
+					}
+					type: "item"
+				}
+			]
+			x: 16.774250805390995d
+			y: 4.987435204375048d
+		}
+		{
+			dependencies: ["771D75A40BAF4DAF"]
+			icon: {
+				id: "mca:comb"
+			}
+			id: "73B791CBC005B25E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "122A043D4B6B9D61"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "57D9E98D60FC7E1A"
+					item: {
+						count: 1
+						id: "mca:comb"
+					}
+					type: "item"
+				}
+				{
+					id: "665EDEB3106AD865"
+					item: {
+						count: 1
+						id: "mca:needle_and_thread"
+					}
+					type: "item"
+				}
+			]
+			x: 16.346756359301704d
+			y: 6.425228130551419d
 		}
 	]
 }

@@ -12,31 +12,49 @@
 			height: 0.7d
 			id: "4E5D22F91D12B3E4"
 			image: "modpack:textures/quests/labels/twilight.png"
-			rotation: -90.0d
+			rotation: -3.681970931993817d
 			width: 6.455555555555555d
-			x: 1.7958084590830215e-15d
-			y: -29.327777777777776d
+			x: -29.267241579334087d
+			y: 1.8833798659892795d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "2E9881D81A960A58"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -4.0d
-			y: -26.099999999999998d
+			image: "modpack:textures/quests/labels/yd_tf.png"
+			rotation: -52.726305629724585d
+			width: 12.755555555555555d
+			x: 12.765189513980678d
+			y: -16.77267577703511d
+		}
+		{
+			height: 0.7d
+			id: "5BAA35DC3A6EB327"
+			image: "modpack:textures/quests/labels/xw_tf.png"
+			rotation: 40.95566530226921d
+			width: 13.611111111111109d
+			x: 20.54609815388599d
+			y: 17.832557408776296d
 		}
 		{
 			height: 0.5d
-			id: "5BAA35DC3A6EB327"
+			id: "6F3A5A86F9C980CF"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 4.0d
-			y: 26.099999999999998d
+			x: -26.144517904763877d
+			y: -14.736460861903977d
+		}
+		{
+			height: 0.5d
+			id: "5A5901D1DF8611A4"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 26.144517904763877d
+			y: 14.736460861903977d
 		}
 	]
-	order_index: 23
+	order_index: 24
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -99,8 +117,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -7.983487000235099d
+			y: 0.5137463548066987d
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
@@ -135,8 +153,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000004d
-			y: -8.0d
+			x: -8.079814441761355d
+			y: -0.9831574577373823d
 		}
 		{
 			dependencies: ["6DE18E99A754A231"]
@@ -180,8 +198,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0000000000000004d
-			y: -8.0d
+			x: -8.176141883287611d
+			y: -2.480061270281463d
 		}
 		{
 			dependencies: ["6094D16A5C99AA51"]
@@ -218,8 +236,8 @@
 					value: 1L
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -9.879565162790936d
+			y: 0.6357611140732897d
 		}
 		{
 			dependencies: ["3002526E88C933DB"]
@@ -255,8 +273,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -11.8d
+			x: -11.871970766873028d
+			y: -0.7391279392042004d
 		}
 		{
 			dependencies: ["3002526E88C933DB"]
@@ -293,8 +311,8 @@
 					value: 1L
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -11.775643325346772d
+			y: 0.7577758733398806d
 		}
 		{
 			dependencies: ["528B3E77711E941F"]
@@ -337,8 +355,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -13.768048929428863d
+			y: -0.6171131799376095d
 		}
 		{
 			dependencies: ["528B3E77711E941F"]
@@ -383,8 +401,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -13.671721487902607d
+			y: 0.8797906326064715d
 		}
 		{
 			dependencies: ["5E07EC07F8EBD70B"]
@@ -419,8 +437,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -15.6d
+			x: -15.6641270919847d
+			y: -0.4950984206710185d
 		}
 		{
 			dependencies: ["5E07EC07F8EBD70B"]
@@ -457,8 +475,8 @@
 					value: 1L
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -15.567799650458443d
+			y: 1.0018053918730625d
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
@@ -493,8 +511,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -17.5d
+			x: -17.560205254540534d
+			y: -0.3730836614044275d
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
@@ -540,8 +558,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -17.463877813014278d
+			y: 1.1238201511396535d
 		}
 		{
 			dependencies: ["72CFD323BE735FDF"]
@@ -577,8 +595,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -19.4d
+			x: -19.45628341709637d
+			y: -0.2510689021378367d
 		}
 		{
 			dependencies: ["72CFD323BE735FDF"]
@@ -623,8 +641,8 @@
 					type: "item"
 				}
 			]
-			x: 1.1879073951729326e-15d
-			y: -19.4d
+			x: -19.359955975570113d
+			y: 1.2458349104062443d
 		}
 		{
 			dependencies: ["4C1D7942C52E0A32"]
@@ -670,8 +688,8 @@
 					type: "item"
 				}
 			]
-			x: 1.304248841091931e-15d
-			y: -21.299999999999997d
+			x: -21.256034138125948d
+			y: 1.3678496696728353d
 		}
 		{
 			dependencies: ["38AD3C812DC54AF2"]
@@ -708,8 +726,8 @@
 					value: 1L
 				}
 			]
-			x: 1.4205902870109297e-15d
-			y: -23.2d
+			x: -23.152112300681786d
+			y: 1.4898644289394263d
 		}
 		{
 			dependencies: ["291F033D60454EA4"]
@@ -744,8 +762,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5369317329299282e-15d
-			y: -25.099999999999998d
+			x: -25.04819046323762d
+			y: 1.611879188206017d
 		}
 		{
 			dependencies: ["2CC9432A1DACBAA8"]
@@ -796,8 +814,8 @@
 					type: "item"
 				}
 			]
-			x: -1.499999999999999d
-			y: -17.5d
+			x: -17.367550371488022d
+			y: 2.6207239636837345d
 		}
 		{
 			dependencies: ["6094D16A5C99AA51"]
@@ -832,8 +850,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -9.975892604317192d
+			y: -0.8611426984707913d
 		}
 		{
 			dependencies: ["291F033D60454EA4"]
@@ -868,8 +886,743 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.5000000000000016d
-			y: -25.099999999999998d
+			x: -25.144517904763877d
+			y: 0.11497537566193605d
+		}
+		{
+			dependencies: ["6DE18E99A754A231"]
+			icon: {
+				id: "twilightforest:naga_scale"
+			}
+			id: "7C1E3EC517D1D760"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2330C72248F3E2F8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "78A0F0CBDE72EA1A"
+					type: "checkmark"
+				}
+			]
+			x: 4.844984949955767d
+			y: -6.366012946476163d
+		}
+		{
+			dependencies: ["7C1E3EC517D1D760"]
+			icon: {
+				id: "twilightforest:lifedrain_scepter"
+			}
+			id: "106B3C05A2BCD046"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4E726EC7451688CC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4839D8FCD2E70CE8"
+					type: "checkmark"
+				}
+			]
+			x: 5.995668875570262d
+			y: -7.8779410212642516d
+		}
+		{
+			dependencies: ["7C1E3EC517D1D760"]
+			icon: {
+				id: "twilightforest:hydra_chop"
+			}
+			id: "7D58A7D2D82B1D2B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "75FA03FD6A0339BC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "72EECA984971655F"
+					type: "checkmark"
+				}
+			]
+			x: 7.189296303034542d
+			y: -6.969506343147545d
+		}
+		{
+			dependencies: ["106B3C05A2BCD046"]
+			icon: {
+				id: "twilightforest:carminite"
+			}
+			id: "6AE58C103A62FA70"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A768444FAEFB45F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5C3EEC02BA0486A8"
+					type: "checkmark"
+				}
+			]
+			x: 7.146352801184756d
+			y: -9.38986909605234d
+		}
+		{
+			dependencies: ["6AE58C103A62FA70"]
+			icon: {
+				id: "twilightforest:arctic_fur"
+			}
+			id: "2EEF1DE7589C436A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "28BEAD90A3BBF2BB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5BB4F96EFD171928"
+					type: "checkmark"
+				}
+			]
+			x: 8.29703672679925d
+			y: -10.901797170840428d
+		}
+		{
+			dependencies: ["7C1E3EC517D1D760"]
+			icon: {
+				id: "twilightforest:magic_map"
+			}
+			id: "21C0F0FA853D2EE6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C07D86F3790CA46"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5C20F8FE681A6927"
+					type: "checkmark"
+				}
+			]
+			x: 4.802041448105982d
+			y: -8.786375699380958d
+		}
+		{
+			dependencies: ["6DE18E99A754A231"]
+			icon: {
+				id: "twilightforest:ironwood_ingot"
+			}
+			id: "6520B348EECF6A3B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4BF521EC2C6B0274"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 3L
+					id: "7DB125920FD5D720"
+					item: {
+						count: 1
+						id: "twilightforest:ironwood_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "549B5C46C62D6199"
+					item: {
+						count: 1
+						id: "twilightforest:ironwood_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 6.041736030548464d
+			y: 5.243798788776367d
+		}
+		{
+			dependencies: ["6520B348EECF6A3B"]
+			icon: {
+				id: "twilightforest:steeleaf_ingot"
+			}
+			id: "3A64339EEB2FBA68"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6640F77F931D4996"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3FF27359CEB1F9D1"
+					item: {
+						count: 1
+						id: "twilightforest:steeleaf_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.493436064908156d
+			y: 7.6220265068385915d
+		}
+		{
+			dependencies: ["6520B348EECF6A3B"]
+			icon: {
+				id: "twilightforest:ironwood_pickaxe"
+			}
+			id: "141B9E226FF8F76E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1FF76E9BA73D112C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6020B6CE1B7861C9"
+					type: "checkmark"
+				}
+			]
+			x: 7.476648337803725d
+			y: 6.489201001110755d
+		}
+		{
+			dependencies: ["141B9E226FF8F76E"]
+			icon: {
+				id: "twilightforest:decorative_mazestone"
+			}
+			id: "1F069126D6BD1D83"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "499967D416E4807B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3B00929B62D0B71B"
+					type: "checkmark"
+				}
+			]
+			x: 8.911560645058985d
+			y: 7.7346032134451415d
+		}
+		{
+			dependencies: ["1F069126D6BD1D83"]
+			icon: {
+				id: "twilightforest:charm_of_keeping_1"
+			}
+			id: "1EE3698461B88479"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6ACBEE91ED098211"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "204CC714E57D9575"
+					item: {
+						count: 1
+						id: "twilightforest:charm_of_keeping_1"
+					}
+					type: "item"
+				}
+			]
+			x: 9.363260679418676d
+			y: 10.112830931507364d
+		}
+		{
+			dependencies: ["1EE3698461B88479"]
+			icon: {
+				id: "twilightforest:charm_of_life_1"
+			}
+			id: "6CF127B0C47936E5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6BC18FF29247CF45"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B82BA5740034BD7"
+					item: {
+						count: 1
+						id: "twilightforest:charm_of_life_1"
+					}
+					type: "item"
+				}
+			]
+			x: 10.798172986673936d
+			y: 11.358233143841751d
+		}
+		{
+			dependencies: ["1F069126D6BD1D83"]
+			icon: {
+				id: "twilightforest:carminite"
+			}
+			id: "1EBB3FFD1A581064"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "27A6E5A4C969C1A3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "6B195DE4916E4B44"
+					item: {
+						count: 1
+						id: "twilightforest:carminite"
+					}
+					type: "item"
+				}
+			]
+			x: 10.346472952314246d
+			y: 8.980005425779527d
+		}
+		{
+			dependencies: ["1EBB3FFD1A581064"]
+			icon: {
+				id: "twilightforest:carminite_builder"
+			}
+			id: "377B7E34B762D717"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "54963BEBD77272C9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "45AA9E2BB961BAE8"
+					item: {
+						count: 1
+						id: "twilightforest:carminite_builder"
+					}
+					type: "item"
+				}
+			]
+			x: 12.764597532465075d
+			y: 9.092582132386077d
+		}
+		{
+			dependencies: ["1EBB3FFD1A581064"]
+			icon: {
+				id: "twilightforest:armor_shard"
+			}
+			id: "5750268D9B225939"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17B1E85E44826202"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "270F5CB78A0D8098"
+					item: {
+						count: 1
+						id: "twilightforest:armor_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "552575D5F71515D3"
+					item: {
+						count: 1
+						id: "twilightforest:armor_shard_cluster"
+					}
+					type: "item"
+				}
+				{
+					id: "7F7F4C7B8E89D201"
+					item: {
+						count: 1
+						id: "twilightforest:knightmetal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 9.814960713778369d
+			y: 12.491058649569588d
+		}
+		{
+			dependencies: ["5750268D9B225939"]
+			icon: {
+				id: "twilightforest:block_and_chain"
+			}
+			id: "2A82B0B3C5E064B6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4B21054AE22205F3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3DA5F4B1AC72E95B"
+					item: {
+						count: 1
+						id: "twilightforest:block_and_chain"
+					}
+					type: "item"
+				}
+			]
+			x: 11.249873021033629d
+			y: 13.736460861903977d
+		}
+		{
+			dependencies: ["1EBB3FFD1A581064"]
+			icon: {
+				id: "twilightforest:arctic_fur"
+			}
+			id: "4F74B8D78695799B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1729247DD66E9E97"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "1675CF35BD55F74C"
+					item: {
+						count: 1
+						id: "twilightforest:arctic_fur"
+					}
+					type: "item"
+				}
+				{
+					id: "1EF945FF86EF3DCD"
+					item: {
+						count: 1
+						id: "twilightforest:arctic_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: 11.781385259569506d
+			y: 10.225407638113914d
+		}
+		{
+			dependencies: ["4F74B8D78695799B"]
+			icon: {
+				id: "twilightforest:fiery_pickaxe"
+			}
+			id: "515BC8B6F75BF3C7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5E1A433998553A2D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "680891577B747B3D"
+					item: {
+						count: 1
+						id: "twilightforest:fiery_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 13.216297566824766d
+			y: 11.470809850448303d
+		}
+		{
+			dependencies: ["515BC8B6F75BF3C7"]
+			icon: {
+				id: "twilightforest:giant_pickaxe"
+			}
+			id: "58D9302C8592C0AE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "160BB6FB4FD0F4A5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5F34309A773B5393"
+					item: {
+						count: 1
+						id: "twilightforest:giant_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 14.651209874080026d
+			y: 12.716212062782688d
+		}
+		{
+			dependencies: ["141B9E226FF8F76E"]
+			icon: {
+				id: "twilightforest:clover_patch"
+			}
+			id: "4F68979292F83D41"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A0D864FA4CB6876"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "394CDCA1738686DF"
+					type: "checkmark"
+				}
+			]
+			x: 7.928348372163416d
+			y: 8.86742871917298d
+		}
+		{
+			dependencies: ["6520B348EECF6A3B"]
+			icon: {
+				id: "twilightforest:firefly_jar"
+			}
+			id: "5FF93B31440F921E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "62B936A22A132B50"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1624A28E2A020555"
+					item: {
+						count: 1
+						id: "twilightforest:firefly_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 8.459860610699295d
+			y: 5.356375495382918d
 		}
 	]
 }
