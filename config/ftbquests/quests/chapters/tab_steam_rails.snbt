@@ -1,0 +1,692 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_steam_rails"
+	group: "2EAA9718BAF5A32A"
+	icon: {
+		id: "railways:conductor_whistle"
+	}
+	id: "79BEF4302CC51AB0"
+	images: [
+		{
+			height: 0.7d
+			id: "6B5299613430641B"
+			image: "modpack:textures/quests/labels/sr_start.png"
+			rotation: -90.0d
+			width: 9.333333333333334d
+			x: 1.3022077630933525e-15d
+			y: -21.26666666666667d
+		}
+		{
+			height: 0.5d
+			id: "1F0C69FF92B68870"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -5.500000000000001d
+			y: -16.6d
+		}
+		{
+			height: 0.5d
+			id: "5E7E6AFDE97B1A60"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 5.500000000000001d
+			y: 16.6d
+		}
+	]
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "railways:smokestack_long"
+			}
+			id: "163D23C742AD03E9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "383D2744156F153C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "76CE42E4F008957F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["163D23C742AD03E9"]
+			icon: {
+				id: "create:railway_casing"
+			}
+			id: "5829418EA3FC92F5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "765A1C77594EDC9C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 2L
+					id: "67C1C5B27EACA3BB"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5829418EA3FC92F5"]
+			icon: {
+				id: "railways:track_monorail"
+			}
+			id: "4291E61BFC2B9A3E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D9BA2833D6A7143"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "2EE0428CAD74FDE3"
+					item: {
+						count: 1
+						id: "railways:track_monorail"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "17B8AF0AB027AEE2"
+					item: {
+						count: 1
+						id: "railways:track_oak_narrow"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["4291E61BFC2B9A3E"]
+			icon: {
+				id: "railways:track_switch_andesite"
+			}
+			id: "5D0905FE855B1514"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "587677A85426A618"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1D6E688169B1A6CA"
+					item: {
+						count: 1
+						id: "railways:track_switch_andesite"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["5D0905FE855B1514"]
+			icon: {
+				id: "railways:semaphore"
+			}
+			id: "18EAAEBAEE5EDF3E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E994D5136A68D6B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3679A9CAC1814868"
+					item: {
+						count: 1
+						id: "railways:semaphore"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -13.7d
+		}
+		{
+			dependencies: ["5D0905FE855B1514"]
+			icon: {
+				id: "railways:track_coupler"
+			}
+			id: "2FE1EBF9E3B4B239"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "24315ADAE7886E80"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "181F3E5A7F5D107E"
+					item: {
+						count: 1
+						id: "railways:track_coupler"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["2FE1EBF9E3B4B239"]
+			icon: {
+				id: "railways:fuel_tank"
+			}
+			id: "18493A4952BFB15F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "36913C29858F602D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "6B7759C6D6E1CFD8"
+					item: {
+						count: 1
+						id: "railways:fuel_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "566A4EC81177EBC9"
+					item: {
+						count: 1
+						id: "railways:portable_fuel_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["163D23C742AD03E9"]
+			icon: {
+				id: "railways:red_conductor_cap"
+			}
+			id: "3D6BA68D1B3BBEBF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "60A900D3A07F2013"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "3818CE15E0300DF0"
+					item: {
+						count: 1
+						id: "railways:red_conductor_cap"
+					}
+					type: "item"
+				}
+				{
+					id: "248F9CCE481EB7C9"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3D6BA68D1B3BBEBF"]
+			icon: {
+				id: "railways:conductor_whistle"
+			}
+			id: "472909E66D819C65"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3564FE5CF0727C64"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "13430213F916AE30"
+					item: {
+						count: 1
+						id: "railways:conductor_whistle"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -9.9d
+		}
+		{
+			dependencies: ["472909E66D819C65"]
+			icon: {
+				id: "railways:remote_lens"
+			}
+			id: "6BAF8CC896E022B1"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5D8EA763E3BD2D91"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "44AFC2D6022B11F3"
+					item: {
+						count: 1
+						id: "railways:remote_lens"
+					}
+					type: "item"
+				}
+				{
+					id: "7346872221EA9F11"
+					item: {
+						count: 1
+						id: "railways:conductor_vent"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -11.8d
+		}
+		{
+			dependencies: ["5829418EA3FC92F5"]
+			icon: {
+				id: "railways:handcar"
+			}
+			id: "7DBEA4EA3410E0A5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "31257E53DFC9B29E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "37ABA85E87F20116"
+					item: {
+						count: 1
+						id: "railways:handcar"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999993d
+			y: -9.9d
+		}
+		{
+			dependencies: ["7DBEA4EA3410E0A5"]
+			icon: {
+				id: "railways:benchcart"
+			}
+			id: "1022EE3A4FF73F3E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1142E7914E48B155"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1942F9F658678E13"
+					item: {
+						count: 1
+						id: "railways:benchcart"
+					}
+					type: "item"
+				}
+				{
+					id: "17E2E8C634139DBC"
+					item: {
+						count: 1
+						id: "railways:jukeboxcart"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999993d
+			y: -11.8d
+		}
+		{
+			dependencies: ["5829418EA3FC92F5"]
+			icon: {
+				id: "railways:smokestack_coalburner"
+			}
+			id: "5DB4F3E01EE78613"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7129B1125FED8328"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "309808D23FF83702"
+					item: {
+						count: 1
+						id: "railways:smokestack_coalburner"
+					}
+					type: "item"
+				}
+				{
+					id: "63AB4D57B593094A"
+					item: {
+						count: 1
+						id: "railways:smokestack_long"
+					}
+					type: "item"
+				}
+				{
+					id: "5277DAD972C7A91F"
+					item: {
+						count: 1
+						id: "railways:smokestack_oilburner"
+					}
+					type: "item"
+				}
+				{
+					id: "59B7AC7734698286"
+					item: {
+						count: 1
+						id: "railways:smokestack_diesel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["5DB4F3E01EE78613"]
+			icon: {
+				id: "railways:paint_brush"
+			}
+			id: "11DDFE5390F9B1DC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6D35AC283E0DB653"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7E3D655D192EC9FB"
+					item: {
+						count: 1
+						id: "railways:paint_brush"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -11.8d
+		}
+		{
+			dependencies: ["5DB4F3E01EE78613"]
+			icon: {
+				id: "railways:buffer"
+			}
+			id: "679CB1D43D33FD52"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3616D02A8D1681CD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "41DB28D2BF283E30"
+					item: {
+						count: 1
+						id: "railways:buffer"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "14BA0DA3EC6E3CD7"
+					item: {
+						count: 1
+						id: "railways:small_buffer"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3134F76D1325E23D"
+					item: {
+						count: 1
+						id: "railways:big_buffer"
+					}
+					type: "item"
+				}
+				{
+					id: "5F355880E23FE657"
+					item: {
+						count: 1
+						id: "railways:link_and_pin"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["679CB1D43D33FD52"]
+			icon: {
+				id: "create:train_door"
+			}
+			id: "3B1582E401082266"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "485E5A5935DDE3F3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6D82637FE2543864"
+					type: "checkmark"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+	]
+}

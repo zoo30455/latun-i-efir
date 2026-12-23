@@ -12,49 +12,76 @@
 			height: 0.7d
 			id: "6B175E9D63D6EB18"
 			image: "modpack:textures/quests/labels/irons_spells.png"
-			rotation: -35.12518409425627d
+			rotation: -58.82974769251763d
 			width: 10.344444444444443d
-			x: -22.469445323180945d
-			y: 15.806549930194834d
+			x: -15.216036643652274d
+			y: 25.15412734563135d
 		}
 		{
 			height: 0.7d
 			id: "7BE59A93BE3F7171"
-			image: "modpack:textures/quests/labels/irons_schools.png"
-			rotation: 59.513991163475694d
-			width: 11.725d
-			x: -10.431930868973906d
-			y: -17.719797532560843d
+			image: "modpack:textures/quests/labels/ir_spells.png"
+			rotation: 13.085932467882799d
+			width: 12.1625d
+			x: -20.266958880309602d
+			y: -4.711023862140011d
 		}
 		{
 			height: 0.7d
 			id: "5F49338F94EEB63D"
-			image: "modpack:textures/quests/labels/irons_gear.png"
-			rotation: 4.639175257731884d
-			width: 14.544444444444444d
-			x: 23.79401229782903d
-			y: 1.9307958457386003d
+			image: "modpack:textures/quests/labels/ir_more.png"
+			rotation: 79.1999308470604d
+			width: 9.566666666666666d
+			x: -4.367768881597498d
+			y: -22.896496178610594d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "18B39FFB24803AF2"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -42.06776793589193d
-			y: -44.780867328516415d
+			image: "modpack:textures/quests/labels/ir_trip.png"
+			rotation: -63.78994781156066d
+			width: 8.477777777777778d
+			x: 9.215273145211333d
+			y: -18.71961670228226d
+		}
+		{
+			height: 0.7d
+			id: "1533176B68004F15"
+			image: "modpack:textures/quests/labels/irons_schools.png"
+			rotation: -29.561257643193144d
+			width: 11.725d
+			x: 19.561179143426074d
+			y: -11.09480765530648d
+		}
+		{
+			height: 0.7d
+			id: "68691D15DA01BA70"
+			image: "modpack:textures/quests/labels/irons_gear.png"
+			rotation: 41.51294085502743d
+			width: 14.544444444444444d
+			x: 19.31789554103876d
+			y: 17.098810154890224d
 		}
 		{
 			height: 0.5d
-			id: "1533176B68004F15"
+			id: "4E3E7314327AB3F0"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 42.06776793589193d
-			y: 44.780867328516415d
+			x: -47.114807483906255d
+			y: -59.70529623473432d
+		}
+		{
+			height: 0.5d
+			id: "3A570C2C74E2CA0C"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 47.114807483906255d
+			y: 59.70529623473432d
 		}
 	]
-	order_index: 13
+	order_index: 14
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -120,8 +147,8 @@
 					type: "item"
 				}
 			]
-			x: -8.269269611261027d
-			y: 2.149227790690162d
+			x: -7.704447898529644d
+			y: 6.940300927337143d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -155,8 +182,8 @@
 					type: "item"
 				}
 			]
-			x: -9.132316826863171d
-			y: 0.9223824444295241d
+			x: -8.987897551509981d
+			y: 6.1639266694790855d
 		}
 		{
 			dep_line_visibility: {
@@ -201,8 +228,8 @@
 					type: "item"
 				}
 			]
-			x: -9.823273716524502d
-			y: 3.2424209304528793d
+			x: -8.687855291816518d
+			y: 8.566003821112238d
 		}
 		{
 			dependencies: ["1AA2F8018F442A14"]
@@ -232,8 +259,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -11.377277821787978d
-			y: 4.335614070215596d
+			x: -9.67126268510339d
+			y: 10.191706714887331d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -268,8 +295,8 @@
 					type: "item"
 				}
 			]
-			x: -6.543175180056737d
-			y: 4.602918483211439d
+			x: -5.137548592568968d
+			y: 8.493049443053259d
 		}
 		{
 			dependencies: ["6B1C17CC6F76555D"]
@@ -312,8 +339,8 @@
 					type: "item"
 				}
 			]
-			x: -8.097179285320212d
-			y: 5.696111622974156d
+			x: -6.120955985855842d
+			y: 10.118752336828354d
 		}
 		{
 			dependencies: ["6B1C17CC6F76555D"]
@@ -348,8 +375,8 @@
 					type: "item"
 				}
 			]
-			x: -8.960226500922357d
-			y: 4.469266276713517d
+			x: -7.40440563883618d
+			y: 9.342378078970297d
 		}
 		{
 			dependencies: ["17CF1C4B1B39A4D0"]
@@ -383,8 +410,8 @@
 					type: "item"
 				}
 			]
-			x: -9.651183390583688d
-			y: 6.789304762736872d
+			x: -7.104363379142714d
+			y: 11.744455230603448d
 		}
 		{
 			dependencies: ["1BF55C844110EF49"]
@@ -426,8 +453,8 @@
 					type: "item"
 				}
 			]
-			x: -11.205187495847161d
-			y: 7.882497902499589d
+			x: -8.087770772429588d
+			y: 13.370158124378543d
 		}
 		{
 			dependencies: ["34C03ED12C342702"]
@@ -469,8 +496,8 @@
 					type: "item"
 				}
 			]
-			x: -12.759191601110638d
-			y: 8.975691042262305d
+			x: -9.07117816571646d
+			y: 14.995861018153638d
 		}
 		{
 			dependencies: ["1AA2F8018F442A14"]
@@ -504,8 +531,8 @@
 					type: "item"
 				}
 			]
-			x: -12.240325037390122d
-			y: 3.1087687239549577d
+			x: -10.954712338083727d
+			y: 9.415332457029274d
 		}
 		{
 			dependencies: ["1E3EA965F77CAEAE"]
@@ -539,8 +566,8 @@
 					type: "item"
 				}
 			]
-			x: -14.313195706374113d
-			y: 10.068884182025021d
+			x: -10.054585559003334d
+			y: 16.62156391192873d
 		}
 		{
 			dep_line_visibility: {
@@ -578,8 +605,8 @@
 					type: "item"
 				}
 			]
-			x: -15.867199811637587d
-			y: 11.162077321787738d
+			x: -11.037992952290207d
+			y: 18.247266805703827d
 		}
 		{
 			dependencies: ["1E3EA965F77CAEAE"]
@@ -613,8 +640,8 @@
 					type: "item"
 				}
 			]
-			x: -15.176242921976257d
-			y: 8.842038835764383d
+			x: -11.338035211983671d
+			y: 15.845189654070674d
 		}
 		{
 			dep_line_visibility: {
@@ -652,8 +679,8 @@
 					type: "item"
 				}
 			]
-			x: -16.73024702723973d
-			y: 9.935231975527099d
+			x: -12.321442605270544d
+			y: 17.470892547845768d
 		}
 		{
 			dependencies: ["1D4FDDF63E84D8FD"]
@@ -688,8 +715,8 @@
 					type: "item"
 				}
 			]
-			x: -12.931281927051451d
-			y: 5.428807209978312d
+			x: -10.654670078390264d
+			y: 11.817409608662427d
 		}
 		{
 			dependencies: ["1102387B34DA5072"]
@@ -724,8 +751,8 @@
 					type: "item"
 				}
 			]
-			x: -10.686320932126646d
-			y: 2.0155755841922414d
+			x: -9.971304944796856d
+			y: 7.789629563254181d
 		}
 		{
 			dep_line_visibility: {
@@ -766,8 +793,8 @@
 					value: 1L
 				}
 			]
-			x: -17.42120391690106d
-			y: 12.255270461550454d
+			x: -12.021400345577081d
+			y: 19.872969699478922d
 		}
 		{
 			dep_line_visibility: {
@@ -807,8 +834,1703 @@
 					type: "checkmark"
 				}
 			]
-			x: -17.593294242841875d
-			y: 8.70838662926646d
+			x: -13.604892258250883d
+			y: 16.694518289987712d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_spellbooks:blank_rune"
+			}
+			id: "2693B1B2EC2A9976"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4B28A71FA94F2CEB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 2L
+					id: "158E31864DCCF367"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blank_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -9.668277680490158d
+			y: -2.2473764873938022d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:fire_rune"
+			}
+			id: "356A5B6906925309"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2B3CF9C882C6887A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "662DEEEBE0DC89C9"
+					item: {
+						count: 1
+						id: "irons_spellbooks:fire_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -11.518937694703318d
+			y: -2.677559601651612d
+		}
+		{
+			dependencies: ["356A5B6906925309"]
+			icon: {
+				id: "irons_spellbooks:fire_upgrade_orb"
+			}
+			id: "7BC63B8767A38B17"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D577BBC992E0199"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "321D890AE58313E0"
+					type: "checkmark"
+				}
+			]
+			x: -13.369597708916476d
+			y: -3.1077427159094224d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:ice_rune"
+			}
+			id: "5BBBA9C22FAEB2A7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "50B0C3BB58A62B72"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "461F5AEBFEB9901B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ice_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -11.179319446605048d
+			y: -4.13860698129358d
+		}
+		{
+			dependencies: ["5BBBA9C22FAEB2A7"]
+			icon: {
+				id: "irons_spellbooks:ice_upgrade_orb"
+			}
+			id: "4D00DADAB1A633F8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EFDB0BB6F76D4DD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "295B13086D30C04C"
+					type: "checkmark"
+				}
+			]
+			x: -13.029979460818206d
+			y: -4.568790095551391d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:lightning_rune"
+			}
+			id: "364A6B263D0EEC01"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E1EE5CFADD2BF2D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "24E1CF176D3B8035"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -11.858555942801589d
+			y: -1.216512222009644d
+		}
+		{
+			dependencies: ["364A6B263D0EEC01"]
+			icon: {
+				id: "irons_spellbooks:lightning_upgrade_orb"
+			}
+			id: "4FC9F9886156F81C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18BEAE0C54829495"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6464AFA07A6801B7"
+					type: "checkmark"
+				}
+			]
+			x: -13.709215957014747d
+			y: -1.6466953362674543d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:holy_rune"
+			}
+			id: "39FE6F993CCFEDFA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17ED7A97D3B26355"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1B70C848F44415D3"
+					item: {
+						count: 1
+						id: "irons_spellbooks:holy_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -10.839701198506775d
+			y: -5.599654360935548d
+		}
+		{
+			dependencies: ["39FE6F993CCFEDFA"]
+			icon: {
+				id: "irons_spellbooks:holy_upgrade_orb"
+			}
+			id: "29A81E3B52A308BD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "516C10CD18D8C903"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "129C630C629D9468"
+					type: "checkmark"
+				}
+			]
+			x: -12.690361212719933d
+			y: -6.029837475193359d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:ender_rune"
+			}
+			id: "1A67D60C0F62C459"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "57ABA6969C274E81"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "47C7E6F0918B90FA"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ender_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -12.198174190899861d
+			y: 0.24453515763232403d
+		}
+		{
+			dependencies: ["1A67D60C0F62C459"]
+			icon: {
+				id: "irons_spellbooks:ender_upgrade_orb"
+			}
+			id: "2E89ADCE595D0454"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "102CCC0306793526"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "17F7B3BC28D643C7"
+					type: "checkmark"
+				}
+			]
+			x: -14.04883420511302d
+			y: -0.18564795662548628d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:blood_rune"
+			}
+			id: "4E269AD3C7F3920E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "43DD8F6731F7BAB9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4C42C2E2484DB9B0"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -10.160464702310232d
+			y: -8.521749120219484d
+		}
+		{
+			dependencies: ["4E269AD3C7F3920E"]
+			icon: {
+				id: "irons_spellbooks:blood_upgrade_orb"
+			}
+			id: "3E19E1A9F6E8C2EF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "68609A9011EC4B2F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "174C3E2372533727"
+					type: "checkmark"
+				}
+			]
+			x: -12.01112471652339d
+			y: -8.951932234477294d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:evocation_rune"
+			}
+			id: "2959DAEFCF183DDA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "45649CCCAB8BD998"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1F59BD28A2297E56"
+					item: {
+						count: 1
+						id: "irons_spellbooks:evocation_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -12.537792438998132d
+			y: 1.7055825372742919d
+		}
+		{
+			dependencies: ["2959DAEFCF183DDA"]
+			icon: {
+				id: "irons_spellbooks:evocation_upgrade_orb"
+			}
+			id: "6C3E56E9B94CDAA4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1940CAC5AEF0B5AE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "15018AF41C7595DD"
+					type: "checkmark"
+				}
+			]
+			x: -14.38845245321129d
+			y: 1.2753994230164816d
+		}
+		{
+			dependencies: ["2693B1B2EC2A9976"]
+			icon: {
+				id: "irons_spellbooks:nature_rune"
+			}
+			id: "43D811D56916C692"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14CC83A0C6EED857"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "74C1ACBEDE3CD9D8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:nature_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -9.820846454211962d
+			y: -9.982796499861452d
+		}
+		{
+			dependencies: ["43D811D56916C692"]
+			icon: {
+				id: "irons_spellbooks:nature_upgrade_orb"
+			}
+			id: "6FE7D07ED66F26FC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "67A91B5C2DE5327A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5539672042650D96"
+					type: "checkmark"
+				}
+			]
+			x: -11.67150646842512d
+			y: -10.412979614119262d
+		}
+		{
+			dep_line_visibility: {
+				4E269AD3C7F3920E: 0b
+			}
+			dependencies: ["1A67D60C0F62C459", "4E269AD3C7F3920E"]
+			icon: {
+				id: "irons_spellbooks:eldritch_manuscript"
+			}
+			id: "58C076BD179A0FF9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3CC076D8D0750A18"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4B27062AE144555C"
+					type: "checkmark"
+				}
+			]
+			x: -12.350742964621663d
+			y: -7.490884854835326d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_spellbooks:magic_cloth"
+			}
+			id: "4FF63F7F8274C75B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "196A35427134818E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 8L
+					id: "5865BCA0540D1BCB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:magic_cloth"
+					}
+					type: "item"
+				}
+			]
+			x: -1.8599664212067308d
+			y: -9.750221499798766d
+		}
+		{
+			dependencies: ["4FF63F7F8274C75B"]
+			icon: {
+				id: "irons_spellbooks:pyromancer_chestplate"
+			}
+			id: "1F6168C6AE9E74AA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5CBF67297268DD84"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7CCA13E2B77E8755"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyromancer_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "7A7E5E60E6A6FE86"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cryomancer_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -0.742562634645688d
+			y: -11.897640596709996d
+		}
+		{
+			dependencies: ["4FF63F7F8274C75B"]
+			icon: {
+				id: "irons_spellbooks:priest_chestplate"
+			}
+			id: "5926C8051E9C504A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1164616E5218B31F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "15B55D37553A22AC"
+					item: {
+						count: 1
+						id: "irons_spellbooks:priest_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "3A68EBD8813C4736"
+					item: {
+						count: 1
+						id: "irons_spellbooks:electromancer_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6894237083519514d
+			y: -11.335493096248802d
+		}
+		{
+			dependencies: ["1F6168C6AE9E74AA"]
+			icon: {
+				id: "irons_spellbooks:cultist_chestplate"
+			}
+			id: "11EA9D99590C3858"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F651AF7319C08F4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "62B4A152F731F721"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cultist_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "686CF0FEA9E2180C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:shadowwalker_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0985893849377768d
+			y: -13.763985943390628d
+		}
+		{
+			dependencies: ["5926C8051E9C504A"]
+			icon: {
+				id: "irons_spellbooks:archevoker_chestplate"
+			}
+			id: "5B432CD28FBB47FB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1BBE97C02053FE11"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7A74406F0CB4D415"
+					item: {
+						count: 1
+						id: "irons_spellbooks:archevoker_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "74F78044E7ED2B9B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:plagued_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -4.045450458644041d
+			y: -13.201838442929434d
+		}
+		{
+			dependencies: ["4FF63F7F8274C75B"]
+			icon: {
+				id: "irons_spellbooks:pumpkin_helmet"
+			}
+			id: "2F3C98B4F2D58403"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "12C5413680D65347"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "55AD8CC5BA8DA6E0"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pumpkin_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "6AA600AA9B6504A4"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pumpkin_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.7308679022074438d
+			y: -12.178714346940593d
+		}
+		{
+			dep_line_visibility: {
+				5B432CD28FBB47FB: 0b
+			}
+			dependencies: ["11EA9D99590C3858", "5B432CD28FBB47FB"]
+			icon: {
+				id: "irons_spellbooks:netherite_mage_helmet"
+			}
+			id: "3127BCE1A4F1BAA2"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5DCC2E3A7A731F34"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1464D0EA1033452D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:netherite_mage_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "3E36CEDCA3FECC19"
+					item: {
+						count: 1
+						id: "irons_spellbooks:netherite_mage_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "65B150F609436573"
+					item: {
+						count: 1
+						id: "irons_spellbooks:netherite_mage_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "24EEE37CD64147F2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:netherite_mage_boots"
+					}
+					type: "item"
+				}
+			]
+			x: -1.454616135229866d
+			y: -15.630331290071261d
+		}
+		{
+			dependencies: ["4FF63F7F8274C75B"]
+			icon: {
+				id: "irons_spellbooks:upgrade_orb"
+			}
+			id: "6720732563BD646F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "495A16F701D1B28D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "690850A71B99ADAE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "49A0BC6099D0DAA4"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mana_upgrade_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "574840A8BC05B36D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cooldown_upgrade_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "561ABC20E2AA089D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:protection_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: -2.2159931714988197d
+			y: -11.6165668464794d
+		}
+		{
+			dependencies: ["6720732563BD646F"]
+			icon: {
+				id: "irons_spellbooks:fireward_ring"
+			}
+			id: "76923AE6B87320E0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3892A4E0DF0C870E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "201176FEAB26148A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:fireward_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "78F9997412FB2A95"
+					item: {
+						count: 1
+						id: "irons_spellbooks:frostward_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "424172F8349C33FE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:poisonward_ring"
+					}
+					type: "item"
+				}
+			]
+			x: -2.5720199217909085d
+			y: -13.48291219316003d
+		}
+		{
+			dependencies: ["76923AE6B87320E0"]
+			icon: {
+				id: "irons_spellbooks:mana_ring"
+			}
+			id: "429DF6E7761BF074"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "356EA66FFDF51B39"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3EF711CF0BD1F76E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mana_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "32B72D3B94235E81"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cooldown_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "261A19502319FADE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cast_time_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "5EA200B9D1E3E500"
+					item: {
+						count: 1
+						id: "irons_spellbooks:concentration_amulet"
+					}
+					type: "item"
+				}
+				{
+					id: "53D4F3D3829795CB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:conjurers_talisman"
+					}
+					type: "item"
+				}
+			]
+			x: -2.928046672082998d
+			y: -15.349257539840664d
+		}
+		{
+			dependencies: ["6720732563BD646F"]
+			icon: {
+				id: "irons_spellbooks:graybeard_staff"
+			}
+			id: "1321EAE110D72A59"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3B2FFE3FE7C1BCAE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "19FDF60E8490286A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:graybeard_staff"
+					}
+					type: "item"
+				}
+				{
+					id: "28124E1D15C547E3"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ice_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 0.37484115191535494d
+			y: -14.045059693621225d
+		}
+		{
+			dependencies: ["1321EAE110D72A59"]
+			icon: {
+				id: "irons_spellbooks:pyrium_ingot"
+			}
+			id: "311322F549B67BBC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "46B65039563BD670"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "1DF41ACBBB0D4E57"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyrium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2ACCC02EC823F7E0"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyrium_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 0.018814401623265642d
+			y: -15.911405040301858d
+		}
+		{
+			dependencies: ["76923AE6B87320E0"]
+			icon: {
+				id: "irons_spellbooks:oakskin_elixir"
+			}
+			id: "5FFBF102FD010730"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19D0BBF4F2BAA05C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "10E6C98C8A7CBA5F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:oakskin_elixir"
+					}
+					type: "item"
+				}
+				{
+					id: "687C630B675EFD37"
+					item: {
+						count: 1
+						id: "irons_spellbooks:evasion_elixir"
+					}
+					type: "item"
+				}
+				{
+					id: "1F5237D2E156E25B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:invisibility_elixir"
+					}
+					type: "item"
+				}
+			]
+			x: 2.965675475329529d
+			y: -16.473552540763052d
+		}
+		{
+			dependencies: ["5FFBF102FD010730"]
+			icon: {
+				id: "irons_spellbooks:greater_oakskin_elixir"
+			}
+			id: "6CF90009768407C4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5B799971D82F3B84"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1732AC6F3B9CF9A2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:greater_oakskin_elixir"
+					}
+					type: "item"
+				}
+				{
+					id: "6C2AD3BF3339AD3F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:greater_evasion_elixir"
+					}
+					type: "item"
+				}
+				{
+					id: "52B1450A775D60A3"
+					item: {
+						count: 1
+						id: "irons_spellbooks:greater_healing_potion"
+					}
+					type: "item"
+				}
+			]
+			x: 2.60964872503744d
+			y: -18.339897887443687d
+		}
+		{
+			dependencies: ["6720732563BD646F"]
+			icon: {
+				id: "irons_spellbooks:common_ink"
+			}
+			id: "1041D06433E6F841"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "68AAB0AD22A7284B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "1B54C44B65E902D0"
+					item: {
+						count: 1
+						id: "irons_spellbooks:common_ink"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "28B6954F97543599"
+					item: {
+						count: 1
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "340049F308161309"
+					item: {
+						count: 1
+						id: "irons_spellbooks:rare_ink"
+					}
+					type: "item"
+				}
+			]
+			x: -5.518880995497172d
+			y: -12.920764692698837d
+		}
+		{
+			dependencies: ["1321EAE110D72A59"]
+			icon: {
+				id: "irons_spellbooks:magehunter"
+			}
+			id: "4A542B57E9115194"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2E5347D5BC1A394B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "18BF14AEA897DDCE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:magehunter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.4922449384763978d
+			y: -16.192478790532455d
+		}
+		{
+			dependencies: ["429DF6E7761BF074"]
+			icon: {
+				id: "irons_spellbooks:hither_thither_wand"
+			}
+			id: "1481A6E8FCC37CC8"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6E27F4C39C6A246D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "40670049664CEC2A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:hither_thither_wand"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3B8194578CCB5976"
+					item: {
+						count: 1
+						id: "irons_spellbooks:portal_frame"
+					}
+					type: "item"
+				}
+			]
+			x: -3.284073422375087d
+			y: -17.2156028865213d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_spellbooks:scroll"
+			}
+			id: "694F2813B56EE371"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "435F7D239633D671"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "31041FD68815BEAB"
+					type: "checkmark"
+				}
+			]
+			x: 4.383967769626886d
+			y: -8.905454563245344d
+		}
+		{
+			dependencies: ["694F2813B56EE371"]
+			icon: {
+				id: "irons_spellbooks:archevoker_logbook_translated"
+			}
+			id: "1EDAB740A5713966"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4BEA9010236C2E12"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6581E2E37B263601"
+					type: "checkmark"
+				}
+			]
+			x: 5.22312797198843d
+			y: -10.610098266419863d
+		}
+		{
+			dependencies: ["694F2813B56EE371"]
+			icon: {
+				id: "irons_spellbooks:pyromancer_helmet"
+			}
+			id: "5EE8427274567577"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C088182746E83CB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "254469675A105DE8"
+					type: "checkmark"
+				}
+			]
+			x: 6.568899316599891d
+			y: -9.947603369818644d
+		}
+		{
+			dependencies: ["694F2813B56EE371"]
+			icon: {
+				id: "irons_spellbooks:priest_helmet"
+			}
+			id: "4C060E1250977935"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3192148CCB5D0E5C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7CF179FAC2B05F82"
+					type: "checkmark"
+				}
+			]
+			x: 3.877356627376969d
+			y: -11.272593163021082d
+		}
+		{
+			dependencies: ["1EDAB740A5713966"]
+			icon: {
+				id: "irons_spellbooks:bone_key"
+			}
+			id: "4E59A14403430987"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2E3BEF410DE8B2AF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1FE56BEE2CE759DA"
+					type: "checkmark"
+				}
+			]
+			x: 6.062288174349974d
+			y: -12.314741969594378d
+		}
+		{
+			dependencies: ["4E59A14403430987"]
+			icon: {
+				id: "irons_spellbooks:blood_staff"
+			}
+			id: "1528B15C80A20FC5"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "751F8CF129A2DEF1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1CF67A712A492938"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 6.901448376711519d
+			y: -14.019385672768896d
+		}
+		{
+			dependencies: ["5EE8427274567577"]
+			icon: {
+				id: "irons_spellbooks:icy_fang"
+			}
+			id: "3EAD4EFEFFBD1C3A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4F61D618388BC5F5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4E79F7C90E66E5CF"
+					type: "checkmark"
+				}
+			]
+			x: 7.408059518961435d
+			y: -11.652247072993159d
+		}
+		{
+			dependencies: ["4E59A14403430987"]
+			icon: {
+				id: "irons_spellbooks:cinderous_soulcaller"
+			}
+			id: "32ADF2E59DCBF2DB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F51E95E076174B3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7320BCF225BA99B3"
+					type: "checkmark"
+				}
+			]
+			x: 8.24721972132298d
+			y: -13.356890776167678d
+		}
+		{
+			dependencies: ["4E59A14403430987"]
+			icon: {
+				id: "irons_spellbooks:eldritch_manuscript"
+			}
+			id: "28D4B3E91A754E50"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "697BC925C7A255BB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "678EC181059FC7E4"
+					type: "checkmark"
+				}
+			]
+			x: 5.555677032100058d
+			y: -14.681880569370115d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -838,8 +2560,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.058623559965532d
-			y: -6.894024571938565d
+			x: 8.63395578375339d
+			y: -4.897050327222099d
 		}
 		{
 			dependencies: ["36E43E834E83F10E"]
@@ -873,8 +2595,8 @@
 					type: "item"
 				}
 			]
-			x: -6.315176262695826d
-			y: -7.770363490280437d
+			x: 9.546599635793312d
+			y: -7.1391656675500075d
 		}
 		{
 			dependencies: ["44CC1296510554A0"]
@@ -909,8 +2631,8 @@
 					type: "item"
 				}
 			]
-			x: -7.27909935818764d
-			y: -9.407694326115847d
+			x: 11.199274213574652d
+			y: -8.076537920155804d
 		}
 		{
 			dependencies: ["36E43E834E83F10E"]
@@ -945,8 +2667,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0225466554573455d
-			y: -8.531355407773974d
+			x: 10.28663036153473d
+			y: -5.834422579827896d
 		}
 		{
 			dependencies: ["50045C843007359C"]
@@ -988,8 +2710,8 @@
 					type: "item"
 				}
 			]
-			x: -5.986469750949159d
-			y: -10.168686243609384d
+			x: 11.93930493931607d
+			y: -6.7717948324336925d
 		}
 		{
 			dependencies: ["1B5532A1327760DC"]
@@ -1024,8 +2746,8 @@
 					type: "item"
 				}
 			]
-			x: -6.950392846440972d
-			y: -11.806017079444791d
+			x: 13.591979517097412d
+			y: -7.709167085039489d
 		}
 		{
 			dependencies: ["36E43E834E83F10E"]
@@ -1059,8 +2781,8 @@
 					type: "item"
 				}
 			]
-			x: -2.4372874409803837d
-			y: -10.053339242761048d
+			x: 11.766691813017566d
+			y: -3.224936404383673d
 		}
 		{
 			dependencies: ["4214DD0947EF5864"]
@@ -1102,8 +2824,8 @@
 					type: "item"
 				}
 			]
-			x: -3.4012105364721976d
-			y: -11.690670078596458d
+			x: 13.419366390798906d
+			y: -4.162308656989469d
 		}
 		{
 			dependencies: ["4214DD0947EF5864"]
@@ -1134,8 +2856,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.1085809292337165d
-			y: -12.451661996089996d
+			x: 14.159397116540326d
+			y: -2.8575655692673583d
 		}
 		{
 			dependencies: ["36E43E834E83F10E"]
@@ -1165,8 +2887,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.729917048218865d
-			y: -9.292347325267512d
+			x: 11.026661087276148d
+			y: -4.529679492105784d
 		}
 		{
 			dependencies: ["4333551537AFB207"]
@@ -1201,8 +2923,8 @@
 					type: "item"
 				}
 			]
-			x: -4.693840143710679d
-			y: -10.929678161102922d
+			x: 12.679335665057488d
+			y: -5.467051744711581d
 		}
 		{
 			dependencies: ["46C24469E7C40435"]
@@ -1237,8 +2959,8 @@
 					type: "item"
 				}
 			]
-			x: -5.657763239202492d
-			y: -12.567008996938329d
+			x: 14.33201024283883d
+			y: -6.4044239973173775d
 		}
 		{
 			dependencies: ["36E43E834E83F10E"]
@@ -1272,8 +2994,8 @@
 					type: "item"
 				}
 			]
-			x: -7.607805869934307d
-			y: -7.0093715727869d
+			x: 8.806568910051894d
+			y: -8.443908755272119d
 		}
 		{
 			dependencies: ["46B5B063E049DF6E"]
@@ -1308,8 +3030,8 @@
 					type: "item"
 				}
 			]
-			x: -8.571728965426122d
-			y: -8.64670240862231d
+			x: 10.459243487833234d
+			y: -9.381281007877917d
 		}
 		{
 			dep_line_visibility: {
@@ -1350,8 +3072,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.36513363196401d
-			y: -13.328000914431865d
+			x: 15.07204096858025d
+			y: -5.099680909595266d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -1381,8 +3103,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.973790483796556d
-			y: 0.6470435228912228d
+			x: 7.4326796415018554d
+			y: 6.578872831265134d
 		}
 		{
 			dependencies: ["535DD305128544FB"]
@@ -1424,8 +3146,8 @@
 					type: "item"
 				}
 			]
-			x: 9.867565723698238d
-			y: 0.8007163595778882d
+			x: 8.85541112125041d
+			y: 7.8381722938761875d
 		}
 		{
 			dependencies: ["407AA66EE7E2C5C3"]
@@ -1467,8 +3189,8 @@
 					type: "item"
 				}
 			]
-			x: 11.76134096359992d
-			y: 0.9543891962645537d
+			x: 10.278142600998963d
+			y: 9.09747175648724d
 		}
 		{
 			dependencies: ["14B7788A761A544C"]
@@ -1512,8 +3234,8 @@
 					type: "item"
 				}
 			]
-			x: 13.533795542959497d
-			y: 2.603147748663073d
+			x: 10.706690294475635d
+			y: 11.479980282057678d
 		}
 		{
 			dependencies: ["14B7788A761A544C"]
@@ -1555,8 +3277,8 @@
 					type: "item"
 				}
 			]
-			x: 13.655116203501601d
-			y: 1.108062032951219d
+			x: 11.70087408074752d
+			y: 10.356771219098293d
 		}
 		{
 			dependencies: ["7C020CBA9565B014"]
@@ -1590,8 +3312,8 @@
 					type: "item"
 				}
 			]
-			x: 15.548891443403283d
-			y: 1.2617348696378845d
+			x: 13.123605560496074d
+			y: 11.616070681709347d
 		}
 		{
 			dependencies: ["407AA66EE7E2C5C3"]
@@ -1634,8 +3356,8 @@
 					type: "item"
 				}
 			]
-			x: 11.640020303057817d
-			y: 2.4494749119764077d
+			x: 9.283958814727079d
+			y: 10.220680819446624d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -1669,8 +3391,8 @@
 					type: "item"
 				}
 			]
-			x: 7.852469823254451d
-			y: 2.142129238603077d
+			x: 6.438495855229971d
+			y: 7.702081894224519d
 		}
 		{
 			dependencies: ["3EA25370425A1732"]
@@ -1704,8 +3426,8 @@
 					type: "item"
 				}
 			]
-			x: 9.746245063156135d
-			y: 2.2958020752897426d
+			x: 7.861227334978526d
+			y: 8.961381356835572d
 		}
 		{
 			dependencies: ["3EA25370425A1732"]
@@ -1740,8 +3462,8 @@
 					type: "item"
 				}
 			]
-			x: 9.62492440261403d
-			y: 3.790887791001597d
+			x: 6.867043548706642d
+			y: 10.084590419794958d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -1775,8 +3497,8 @@
 					type: "item"
 				}
 			]
-			x: 7.609828502170243d
-			y: 5.132300670026786d
+			x: 4.450128282686202d
+			y: 9.948500020143289d
 		}
 		{
 			dependencies: ["1989B53E7830364B"]
@@ -1810,8 +3532,8 @@
 					type: "item"
 				}
 			]
-			x: 9.503603742071926d
-			y: 5.285973506713451d
+			x: 5.872859762434757d
+			y: 11.207799482754343d
 		}
 		{
 			dependencies: ["1989B53E7830364B"]
@@ -1845,8 +3567,8 @@
 					type: "item"
 				}
 			]
-			x: 9.38228308152982d
-			y: 6.781059222425305d
+			x: 4.878675976162873d
+			y: 12.331008545713729d
 		}
 		{
 			dependencies: ["77353353E122995B"]
@@ -1876,8 +3598,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.3671871810860345d
-			y: 8.122472101450494d
+			x: 2.461760710142433d
+			y: 12.19491814606206d
 		}
 		{
 			dependencies: ["3C9342F3A3EE1743"]
@@ -1907,8 +3629,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 9.260962420987717d
-			y: 8.27614493813716d
+			x: 3.884492189890988d
+			y: 13.454217608673114d
 		}
 		{
 			dependencies: ["1FE89503D57C4C48"]
@@ -1947,8 +3669,8 @@
 					type: "item"
 				}
 			]
-			x: 37.05393178445431d
-			y: -30.240164630199118d
+			x: 43.73872560848387d
+			y: 5.523502073100384d
 		}
 		{
 			dependencies: ["4CBE36A93CA27103"]
@@ -1987,8 +3709,8 @@
 					type: "item"
 				}
 			]
-			x: 39.245114108882056d
-			y: -31.278779102039096d
+			x: 46.114807483906255d
+			y: 6.007480297082863d
 		}
 		{
 			dependencies: ["145F77DF2FF8B8BA"]
@@ -2027,8 +3749,8 @@
 					type: "item"
 				}
 			]
-			x: 39.04898946401976d
-			y: -28.861852308841247d
+			x: 44.50762910934776d
+			y: 7.823238450679183d
 		}
 		{
 			dependencies: ["15C561BE2089AA3D"]
@@ -2067,8 +3789,8 @@
 					type: "item"
 				}
 			]
-			x: 38.37643086447381d
-			y: -25.15804346132438d
+			x: 41.747124138711d
+			y: 10.38256401728012d
 		}
 		{
 			dependencies: ["15B2437DC8820E46"]
@@ -2107,8 +3829,8 @@
 					type: "item"
 				}
 			]
-			x: 39.94066794486865d
-			y: -24.41890083956901d
+			x: 42.554924949843794d
+			y: 11.91247489981896d
 		}
 		{
 			dependencies: ["7F4A7374BF7FB95A"]
@@ -2147,8 +3869,8 @@
 					type: "item"
 				}
 			]
-			x: 40.925765683154495d
-			y: -22.996666011911604d
+			x: 42.48954553221305d
+			y: 13.641316995190262d
 		}
 		{
 			dependencies: ["6488A54C3BD460AF"]
@@ -2187,8 +3909,8 @@
 					type: "item"
 				}
 			]
-			x: 41.06776793589193d
-			y: -21.27242565187039d
+			x: 41.568504247974545d
+			y: 15.105848460098358d
 		}
 		{
 			dependencies: ["7F438A563BEE0CE1"]
@@ -2227,8 +3949,8 @@
 					type: "item"
 				}
 			]
-			x: 40.32862531413656d
-			y: -19.70818857147555d
+			x: 40.03859336543571d
+			y: 15.913649271231154d
 		}
 		{
 			dependencies: ["196F433ED099A5BA"]
@@ -2267,8 +3989,8 @@
 					type: "item"
 				}
 			]
-			x: 38.906390486479154d
-			y: -18.723090833189705d
+			x: 38.3097512700644d
+			y: 15.84826985360041d
 		}
 		{
 			dependencies: ["4AEF2C6E920B717D"]
@@ -2307,8 +4029,8 @@
 					type: "item"
 				}
 			]
-			x: 37.18215012643794d
-			y: -18.58108858045227d
+			x: 36.845219805156304d
+			y: 14.927228569361905d
 		}
 		{
 			dependencies: ["59608C701BC863D5"]
@@ -2347,8 +4069,8 @@
 					type: "item"
 				}
 			]
-			x: 35.6179130460431d
-			y: -19.32023120220764d
+			x: 36.03741899402351d
+			y: 13.397317686823067d
 		}
 		{
 			dependencies: ["1F20CF82860F23E9"]
@@ -2387,8 +4109,8 @@
 					type: "item"
 				}
 			]
-			x: 34.632815307757255d
-			y: -20.742466029865042d
+			x: 36.102798411654256d
+			y: 11.668475591451765d
 		}
 		{
 			dependencies: ["7A8710772C6D7315"]
@@ -2427,8 +4149,8 @@
 					type: "item"
 				}
 			]
-			x: 34.49081305501982d
-			y: -22.46670638990626d
+			x: 37.02383969589276d
+			y: 10.203944126543668d
 		}
 		{
 			dependencies: ["55A70D3C2142137C"]
@@ -2467,8 +4189,8 @@
 					type: "item"
 				}
 			]
-			x: 35.22995567677519d
-			y: -24.0309434703011d
+			x: 38.553750578431604d
+			y: 9.396143315410871d
 		}
 		{
 			dependencies: ["3B4249771E858541"]
@@ -2507,8 +4229,8 @@
 					type: "item"
 				}
 			]
-			x: 36.652190504432596d
-			y: -25.016041208586945d
+			x: 40.2825926738029d
+			y: 9.461522733041615d
 		}
 		{
 			dependencies: ["57AA625FDDEE8767"]
@@ -2547,8 +4269,8 @@
 					type: "item"
 				}
 			]
-			x: 37.05317140822168d
-			y: -15.011076997628868d
+			x: 34.5998423054328d
+			y: 17.70569902898198d
 		}
 		{
 			dependencies: ["6EDE56D9E0BE9D73"]
@@ -2587,8 +4309,8 @@
 					type: "item"
 				}
 			]
-			x: 38.34873109597401d
-			y: -12.96131479301315d
+			x: 34.406269555462615d
+			y: 20.12283154303018d
 		}
 		{
 			dependencies: ["4086BD9F47B993CF"]
@@ -2627,8 +4349,8 @@
 					type: "item"
 				}
 			]
-			x: 35.925805111183436d
-			y: -12.864208293608456d
+			x: 32.40975776896862d
+			y: 18.746626367051487d
 		}
 		{
 			dependencies: ["5E2EF76535589ADE"]
@@ -2667,8 +4389,8 @@
 					type: "item"
 				}
 			]
-			x: 36.2112211524298d
-			y: -8.68930471161336d
+			x: 30.132911424010132d
+			y: 22.257645158941582d
 		}
 		{
 			dependencies: ["6B2405C55D1F04F2"]
@@ -2707,8 +4429,8 @@
 					type: "item"
 				}
 			]
-			x: 37.90899735237187d
-			y: -8.356550397008988d
+			x: 31.291393052985974d
+			y: 23.542592540861577d
 		}
 		{
 			dependencies: ["4860EC590E95D4BB"]
@@ -2747,8 +4469,8 @@
 					type: "item"
 				}
 			]
-			x: 39.21293751416013d
-			y: -7.2194886073716855d
+			x: 31.652193882536636d
+			y: 25.234630430618516d
 		}
 		{
 			dependencies: ["1F44C4834A74F2F5"]
@@ -2787,8 +4509,8 @@
 					type: "item"
 				}
 			]
-			x: 39.7736519244649d
-			y: -5.582794130979056d
+			x: 31.11863762175554d
+			y: 26.880378642089173d
 		}
 		{
 			dependencies: ["5A12CBC7D006FF22"]
@@ -2827,8 +4549,8 @@
 					type: "item"
 				}
 			]
-			x: 39.44089760986053d
-			y: -3.885017931036984d
+			x: 29.833690239835544d
+			y: 28.038860271065015d
 		}
 		{
 			dependencies: ["6F564A0BC53AC916"]
@@ -2867,8 +4589,8 @@
 					type: "item"
 				}
 			]
-			x: 38.30383582022322d
-			y: -2.581077769248726d
+			x: 28.1416523500786d
+			y: 28.399661100615678d
 		}
 		{
 			dependencies: ["567CACFC6F6D3EEF"]
@@ -2907,8 +4629,8 @@
 					type: "item"
 				}
 			]
-			x: 36.66714134383059d
-			y: -2.0203633589439565d
+			x: 26.495904138607948d
+			y: 27.86610483983458d
 		}
 		{
 			dependencies: ["1A1C16C0887FEA5F"]
@@ -2947,8 +4669,8 @@
 					type: "item"
 				}
 			]
-			x: 34.969365143888524d
-			y: -2.3531176735483292d
+			x: 25.337422509632106d
+			y: 26.581157457914586d
 		}
 		{
 			dependencies: ["15D9C0401F6C0523"]
@@ -2987,8 +4709,8 @@
 					type: "item"
 				}
 			]
-			x: 33.66542498210027d
-			y: -3.4901794631856298d
+			x: 24.976621680081443d
+			y: 24.889119568157646d
 		}
 		{
 			dependencies: ["11D887CB8E9BF7D6"]
@@ -3027,8 +4749,8 @@
 					type: "item"
 				}
 			]
-			x: 33.10471057179549d
-			y: -5.12687393957826d
+			x: 25.51017794086254d
+			y: 23.24337135668699d
 		}
 		{
 			dependencies: ["6747C23E1228368E"]
@@ -3067,8 +4789,8 @@
 					type: "item"
 				}
 			]
-			x: 33.437464886399866d
-			y: -6.824650139520333d
+			x: 26.795125322782535d
+			y: 22.084889727711143d
 		}
 		{
 			dependencies: ["245599F915CA3895"]
@@ -3107,8 +4829,8 @@
 					type: "item"
 				}
 			]
-			x: 34.574526676037166d
-			y: -8.12859030130859d
+			x: 28.487163212539475d
+			y: 21.724088898160485d
 		}
 		{
 			dependencies: ["253E34A13AF81D30"]
@@ -3147,8 +4869,8 @@
 					type: "item"
 				}
 			]
-			x: 35.52923273668244d
-			y: 0.6873143788043943d
+			x: 23.960870474126303d
+			y: 29.34933073283425d
 		}
 		{
 			dependencies: ["24BC983D14E1335F"]
@@ -3187,8 +4909,8 @@
 					type: "item"
 				}
 			]
-			x: 37.165891401367254d
-			y: 1.1665059909904332d
+			x: 24.982590263621958d
+			y: 30.714748199263582d
 		}
 		{
 			dependencies: ["1F096DBF6D7447FE"]
@@ -3227,8 +4949,8 @@
 					type: "item"
 				}
 			]
-			x: 37.98434420318914d
-			y: 2.662638069741248d
+			x: 24.739559305584095d
+			y: 32.40270914055119d
 		}
 		{
 			dependencies: ["79A0DF6948456443"]
@@ -3267,8 +4989,8 @@
 					type: "item"
 				}
 			]
-			x: 37.5051525910031d
-			y: 4.299296734426064d
+			x: 23.374141839154763d
+			y: 33.424428930046844d
 		}
 		{
 			dependencies: ["7DACE20732680D7F"]
@@ -3307,8 +5029,8 @@
 					type: "item"
 				}
 			]
-			x: 36.009020512252285d
-			y: 5.117749536247954d
+			x: 21.68618089786716d
+			y: 33.18139797200897d
 		}
 		{
 			dependencies: ["5577439CF41E3DB9"]
@@ -3347,8 +5069,8 @@
 					type: "item"
 				}
 			]
-			x: 34.37236184756747d
-			y: 4.6385579240619155d
+			x: 20.664461108371505d
+			y: 31.815980505579645d
 		}
 		{
 			dependencies: ["626B57D226AAC654"]
@@ -3387,8 +5109,8 @@
 					type: "item"
 				}
 			]
-			x: 33.553909045745584d
-			y: 3.1424258453111d
+			x: 20.907492066409368d
+			y: 30.128019564292043d
 		}
 		{
 			dependencies: ["43E7A346B99DF97D"]
@@ -3427,8 +5149,8 @@
 					type: "item"
 				}
 			]
-			x: 34.03310065793162d
-			y: 1.505767180626285d
+			x: 22.2729095328387d
+			y: 29.106299774796387d
 		}
 		{
 			dependencies: ["66CD453465D17C05"]
@@ -3467,8 +5189,8 @@
 					type: "item"
 				}
 			]
-			x: 34.76283010226168d
-			y: 8.114672315992845d
+			x: 18.890963531274593d
+			y: 34.831033252671254d
 		}
 		{
 			dependencies: ["27C7421DE3D7D39A"]
@@ -3507,8 +5229,8 @@
 					type: "item"
 				}
 			]
-			x: 36.46258059205481d
-			y: 8.416305032284926d
+			x: 20.06969915188136d
+			y: 36.09226929711438d
 		}
 		{
 			dependencies: ["6351CDD6BECC88F5"]
@@ -3547,8 +5269,8 @@
 					type: "item"
 				}
 			]
-			x: 37.72942673821732d
-			y: 9.589009114755418d
+			x: 20.37943897091856d
+			y: 37.79056116472505d
 		}
 		{
 			dependencies: ["298DB50A7404F6E1"]
@@ -3587,8 +5309,8 @@
 					type: "item"
 				}
 			]
-			x: 38.16115384044973d
-			y: 11.260459303151038d
+			x: 19.721842784358866d
+			y: 39.38671318709382d
 		}
 		{
 			dependencies: ["1411620F0D85A99C"]
@@ -3627,8 +5349,8 @@
 					type: "item"
 				}
 			]
-			x: 37.62069159423119d
-			y: 12.899981972558864d
+			x: 18.30569273508236d
+			y: 40.37395837498986d
 		}
 		{
 			dependencies: ["4349E879F71F9DD4"]
@@ -3667,8 +5389,8 @@
 					type: "item"
 				}
 			]
-			x: 36.27963294401234d
-			y: 13.987040259755528d
+			x: 16.580606457696224d
+			y: 40.43885335679735d
 		}
 		{
 			dependencies: ["6BDA15128DD4C870"]
@@ -3707,8 +5429,8 @@
 					type: "item"
 				}
 			]
-			x: 34.56375453577003d
-			y: 14.176500839342914d
+			x: 15.094286656393379d
+			y: 39.56079443431845d
 		}
 		{
 			dependencies: ["45B4C3A829642EEE"]
@@ -3747,8 +5469,8 @@
 					type: "item"
 				}
 			]
-			x: 33.01783564030371d
-			y: 13.408211315966515d
+			x: 14.318629366253596d
+			y: 38.01855911137232d
 		}
 		{
 			dependencies: ["101682CA2D354FA3"]
@@ -3787,8 +5509,8 @@
 					type: "item"
 				}
 			]
-			x: 32.13269458398298d
-			y: 11.926098184823969d
+			x: 14.499900296363737d
+			y: 36.30179620608028d
 		}
 		{
 			dependencies: ["27A5CA37C44F95FB"]
@@ -3827,8 +5549,8 @@
 					type: "item"
 				}
 			]
-			x: 32.18935739808182d
-			y: 10.200721892942067d
+			x: 15.58054720721302d
+			y: 34.95556581080552d
 		}
 		{
 			dependencies: ["63D418CED2D04275"]
@@ -3867,8 +5589,8 @@
 					type: "item"
 				}
 			]
-			x: 33.169834039484165d
-			y: 8.779877222066983d
+			x: 17.217472340093003d
+			y: 34.40728656403833d
 		}
 		{
 			dependencies: ["10285F60F321785D"]
@@ -3907,8 +5629,8 @@
 					type: "item"
 				}
 			]
-			x: 34.036126590755494d
-			y: 16.098183147713623d
+			x: 13.519092506673658d
+			y: 40.781457177812335d
 		}
 		{
 			dependencies: ["1D92E41ABD9F37F1"]
@@ -3947,8 +5669,8 @@
 					type: "item"
 				}
 			]
-			x: 35.74830437292951d
-			y: 16.346410263894043d
+			x: 14.739815702052871d
+			y: 42.00742795203199d
 		}
 		{
 			dependencies: ["143C83C651B9CFA7"]
@@ -3987,8 +5709,8 @@
 					type: "item"
 				}
 			]
-			x: 37.106980269997294d
-			y: 17.417470143501447d
+			x: 15.184007613130357d
+			y: 43.67951138449309d
 		}
 		{
 			dependencies: ["4F90A34426E1F300"]
@@ -4027,8 +5749,8 @@
 					type: "item"
 				}
 			]
-			x: 37.7480981725639d
-			y: 19.024373156749654d
+			x: 14.732647376048465d
+			y: 45.34967406979023d
 		}
 		{
 			dependencies: ["4BAF229B90DF4809"]
@@ -4067,8 +5789,8 @@
 					type: "item"
 				}
 			]
-			x: 37.499871056383476d
-			y: 20.736550938923664d
+			x: 13.506676601828813d
+			y: 46.57039726516944d
 		}
 		{
 			dependencies: ["18DB02831EDA9BEF"]
@@ -4107,8 +5829,8 @@
 					type: "item"
 				}
 			]
-			x: 36.42881117677607d
-			y: 22.095226835991447d
+			x: 11.834593169367709d
+			y: 47.01458917624693d
 		}
 		{
 			dependencies: ["4E316E9512EBD7D4"]
@@ -4147,8 +5869,8 @@
 					type: "item"
 				}
 			]
-			x: 34.82190816352787d
-			y: 22.736344738558056d
+			x: 10.16443048407057d
+			y: 46.563228939165036d
 		}
 		{
 			dependencies: ["7E00889E3E4C97A4"]
@@ -4187,8 +5909,8 @@
 					type: "item"
 				}
 			]
-			x: 33.109730381353856d
-			y: 22.488117622377636d
+			x: 8.94370728869136d
+			y: 45.33725816494538d
 		}
 		{
 			dependencies: ["2A6B0E26CC22B62E"]
@@ -4227,8 +5949,8 @@
 					type: "item"
 				}
 			]
-			x: 31.751054484286076d
-			y: 21.417057742770233d
+			x: 8.499515377613873d
+			y: 43.66517473248428d
 		}
 		{
 			dependencies: ["19C7891EF86331C2"]
@@ -4267,8 +5989,8 @@
 					type: "item"
 				}
 			]
-			x: 31.109936581719467d
-			y: 19.810154729522026d
+			x: 8.950875614695764d
+			y: 41.99501204718714d
 		}
 		{
 			dependencies: ["12F3D8D8F91A136D"]
@@ -4307,8 +6029,8 @@
 					type: "item"
 				}
 			]
-			x: 31.358163697899887d
-			y: 18.097976947348013d
+			x: 10.176846388915418d
+			y: 40.77428885180793d
 		}
 		{
 			dependencies: ["68E46886C1CADFDA"]
@@ -4347,8 +6069,8 @@
 					type: "item"
 				}
 			]
-			x: 32.429223577507294d
-			y: 16.739301050280233d
+			x: 11.848929821376519d
+			y: 40.33009694073044d
 		}
 		{
 			dependencies: ["175273D9D8D7E807"]
@@ -4387,8 +6109,8 @@
 					type: "item"
 				}
 			]
-			x: 33.35551558431739d
-			y: 24.356815764190944d
+			x: 12.397740075318891d
+			y: 52.02813277893473d
 		}
 		{
 			dependencies: ["4DEDD53CE4B62596"]
@@ -4427,8 +6149,8 @@
 					type: "item"
 				}
 			]
-			x: 35.06847434177497d
-			y: 24.599594993588653d
+			x: 14.088015203129396d
+			y: 52.39710357897553d
 		}
 		{
 			dependencies: ["178FEC3E7AA1F921"]
@@ -4467,8 +6189,8 @@
 					type: "item"
 				}
 			]
-			x: 36.430550526669414d
-			y: 25.66632735248707d
+			x: 15.367351003177882d
+			y: 53.56177922897079d
 		}
 		{
 			dependencies: ["1C45738C4E893769"]
@@ -4507,8 +6229,8 @@
 					type: "item"
 				}
 			]
-			x: 37.07677692522858d
-			y: 27.271182766779216d
+			x: 15.892950480993132d
+			y: 55.21008582906008d
 		}
 		{
 			dependencies: ["33327D7D18374F78"]
@@ -4547,8 +6269,8 @@
 					type: "item"
 				}
 			]
-			x: 36.83399769583087d
-			y: 28.984141524236797d
+			x: 15.52397968095233d
+			y: 56.900360956870585d
 		}
 		{
 			dependencies: ["340079DCF7558E72"]
@@ -4587,8 +6309,8 @@
 					type: "item"
 				}
 			]
-			x: 35.767265336932454d
-			y: 30.34621770913124d
+			x: 14.359304030957075d
+			y: 58.17969675691907d
 		}
 		{
 			dependencies: ["673D79F7ACB9702B"]
@@ -4627,8 +6349,8 @@
 					type: "item"
 				}
 			]
-			x: 34.16240992264031d
-			y: 30.992444107690407d
+			x: 12.710997430867788d
+			y: 58.70529623473432d
 		}
 		{
 			dependencies: ["66F5753F55BF0CB9"]
@@ -4667,8 +6389,8 @@
 					type: "item"
 				}
 			]
-			x: 32.44945116518272d
-			y: 30.7496648782927d
+			x: 11.020722303057283d
+			y: 58.33632543469352d
 		}
 		{
 			dependencies: ["7AAE20B8A6D2C634"]
@@ -4707,8 +6429,8 @@
 					type: "item"
 				}
 			]
-			x: 31.087374980288285d
-			y: 29.68293251939428d
+			x: 9.741386503008798d
+			y: 57.17164978469826d
 		}
 		{
 			dependencies: ["6DEB0699944F0BBC"]
@@ -4747,8 +6469,8 @@
 					type: "item"
 				}
 			]
-			x: 30.441148581729117d
-			y: 28.078077105102135d
+			x: 9.215787025193546d
+			y: 55.523343184608976d
 		}
 		{
 			dependencies: ["7AAC9FD4817E34DD"]
@@ -4787,8 +6509,8 @@
 					type: "item"
 				}
 			]
-			x: 30.683927811126825d
-			y: 26.36511834764455d
+			x: 9.584757825234348d
+			y: 53.83306805679847d
 		}
 		{
 			dependencies: ["37A4E2ED917402C5"]
@@ -4827,8 +6549,8 @@
 					type: "item"
 				}
 			]
-			x: 31.750660170025238d
-			y: 25.003042162750113d
+			x: 10.749433475229601d
+			y: 52.55373225674998d
 		}
 		{
 			dependencies: ["26F91BBFE39E1225"]
@@ -4867,8 +6589,8 @@
 					type: "item"
 				}
 			]
-			x: 32.682684014784314d
-			y: 32.614520613850985d
+			x: 15.014298813705665d
+			y: 50.571767045231915d
 		}
 		{
 			dependencies: ["3BA6B659D9E699B7"]
@@ -4907,8 +6629,8 @@
 					type: "item"
 				}
 			]
-			x: 34.39584538401596d
-			y: 32.855865972103224d
+			x: 14.716098442987867d
+			y: 48.86758219672477d
 		}
 		{
 			dependencies: ["6890335DAE9976E0"]
@@ -4947,8 +6669,8 @@
 					type: "item"
 				}
 			]
-			x: 35.75881397142659d
-			y: 33.921457868050936d
+			x: 15.309941770781894d
+			y: 47.242614639814136d
 		}
 		{
 			dependencies: ["250A439058B3AF1A"]
@@ -4987,8 +6709,8 @@
 					type: "item"
 				}
 			]
-			x: 36.40638344471053d
-			y: 35.5257718137138d
+			x: 16.636708956974722d
+			y: 46.132273119101015d
 		}
 		{
 			dependencies: ["647589A463FFCED6"]
@@ -5027,8 +6749,8 @@
 					type: "item"
 				}
 			]
-			x: 36.16503808645829d
-			y: 37.23893318294545d
+			x: 18.340893805481873d
+			y: 45.83407274838322d
 		}
 		{
 			dependencies: ["49F14974430D05B9"]
@@ -5067,8 +6789,8 @@
 					type: "item"
 				}
 			]
-			x: 35.09944619051057d
-			y: 38.60190177035608d
+			x: 19.9658613623925d
+			y: 46.42791607617724d
 		}
 		{
 			dependencies: ["6C577B66DABFF20F"]
@@ -5107,8 +6829,8 @@
 					type: "item"
 				}
 			]
-			x: 33.49513224484771d
-			y: 39.249471243640016d
+			x: 21.076202883105623d
+			y: 47.75468326237007d
 		}
 		{
 			dependencies: ["5E3BE4DC0476339C"]
@@ -5147,8 +6869,8 @@
 					type: "item"
 				}
 			]
-			x: 31.78197087561606d
-			y: 39.00812588538778d
+			x: 21.37440325382342d
+			y: 49.45886811087722d
 		}
 		{
 			dependencies: ["41C0C976568AE353"]
@@ -5187,8 +6909,8 @@
 					type: "item"
 				}
 			]
-			x: 30.419002288205434d
-			y: 37.942533989440065d
+			x: 20.780559926029394d
+			y: 51.083835667787845d
 		}
 		{
 			dependencies: ["7A4FA61E46665787"]
@@ -5227,8 +6949,8 @@
 					type: "item"
 				}
 			]
-			x: 29.771432814921496d
-			y: 36.3382200437772d
+			x: 19.453792739836565d
+			y: 52.19417718850097d
 		}
 		{
 			dependencies: ["3283A67C8BBCB8AF"]
@@ -5267,8 +6989,8 @@
 					type: "item"
 				}
 			]
-			x: 30.012778173173736d
-			y: 34.62505867454555d
+			x: 17.749607891329415d
+			y: 52.49237755921877d
 		}
 		{
 			dependencies: ["592CFE226A522712"]
@@ -5307,8 +7029,8 @@
 					type: "item"
 				}
 			]
-			x: 31.07837006912145d
-			y: 33.26209008713492d
+			x: 16.12464033441879d
+			y: 51.89853423142475d
 		}
 		{
 			dependencies: ["3E5FF1C3FB38C988"]
@@ -5347,8 +7069,8 @@
 					type: "item"
 				}
 			]
-			x: 39.783621276260476d
-			y: 43.780867328516415d
+			x: 22.642546277934095d
+			y: 44.037466226585195d
 		}
 	]
 }

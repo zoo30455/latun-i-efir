@@ -12,28 +12,46 @@
 			height: 0.7d
 			id: "7E064D7FF4A25993"
 			image: "modpack:textures/quests/labels/create_big_cannons.png"
-			rotation: -90.0d
+			rotation: -47.64705882352939d
 			width: 7.622222222222222d
-			x: 1.715185878139154e-15d
-			y: -28.01111111111111d
+			x: -18.870963529255235d
+			y: 20.700460892369787d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "3DAAD0D7966E023B"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -2.500000000000001d
-			y: -24.2d
+			image: "modpack:textures/quests/labels/bc_metal.png"
+			rotation: 37.05882352941177d
+			width: 10.0625d
+			x: -20.294575611270588d
+			y: -15.325752096419963d
+		}
+		{
+			height: 0.7d
+			id: "18CE4C1D3D26AB18"
+			image: "modpack:textures/quests/labels/bc_ammo.png"
+			rotation: -5.294117647058758d
+			width: 12.988888888888887d
+			x: 22.995927615880326d
+			y: -2.1308865016052314d
 		}
 		{
 			height: 0.5d
-			id: "18CE4C1D3D26AB18"
+			id: "4F2D1A3C2F1057B2"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 2.500000000000001d
-			y: 24.2d
+			x: -16.67185568939749d
+			y: -18.145006879519286d
+		}
+		{
+			height: 0.5d
+			id: "3242758008DE0356"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 16.67185568939749d
+			y: 18.145006879519286d
 		}
 	]
 	order_index: 7
@@ -110,8 +128,8 @@
 					type: "item"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -5.389565149172459d
+			y: 5.912071337765271d
 		}
 		{
 			dependencies: ["388241CABB5C707B"]
@@ -154,8 +172,8 @@
 					type: "item"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -6.669586872100918d
+			y: 7.316188280484523d
 		}
 		{
 			dependencies: ["47A42962CF46B6CC"]
@@ -206,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -7.949608595029378d
+			y: 8.720305223203775d
 		}
 		{
 			dependencies: ["10D3AFB3AD66DB6A"]
@@ -257,8 +275,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -9.229630317957836d
+			y: 10.124422165923026d
 		}
 		{
 			dependencies: ["3370A76ACD872F4B"]
@@ -309,8 +327,8 @@
 					type: "item"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -10.509652040886296d
+			y: 11.528539108642278d
 		}
 		{
 			dependencies: ["63C79689D96C8EAA"]
@@ -353,8 +371,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -11.789673763814754d
+			y: 12.93265605136153d
 		}
 		{
 			dependencies: ["41837E84A8E56E67"]
@@ -397,8 +415,8 @@
 					type: "item"
 				}
 			]
-			x: 1.1879073951729326e-15d
-			y: -19.4d
+			x: -13.069695486743214d
+			y: 14.33677299408078d
 		}
 		{
 			dependencies: ["41837E84A8E56E67"]
@@ -433,8 +451,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -19.4d
+			x: -14.178208862574202d
+			y: 13.326229528610945d
 		}
 		{
 			dependencies: ["1BC2853F933646C8"]
@@ -476,8 +494,8 @@
 					type: "item"
 				}
 			]
-			x: 1.304248841091931e-15d
-			y: -21.299999999999997d
+			x: -14.349717209671672d
+			y: 15.740889936800032d
 		}
 		{
 			dependencies: ["63C79689D96C8EAA"]
@@ -529,8 +547,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -17.5d
+			x: -12.898187139645742d
+			y: 11.922112585891693d
 		}
 		{
 			dependencies: ["47A42962CF46B6CC"]
@@ -573,8 +591,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -11.8d
+			x: -9.058121970860366d
+			y: 7.709761757733939d
 		}
 		{
 			dependencies: ["10D3AFB3AD66DB6A"]
@@ -618,8 +636,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -10.338143693788824d
+			y: 9.113878700453188d
 		}
 		{
 			dependencies: ["10D3AFB3AD66DB6A"]
@@ -654,8 +672,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999991d
-			y: -13.7d
+			x: -8.121116942126848d
+			y: 11.134965631392863d
 		}
 		{
 			dep_line_visibility: {
@@ -693,8 +711,1243 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.4205902870109297e-15d
-			y: -23.2d
+			x: -15.629738932600132d
+			y: 17.145006879519286d
+		}
+		{
+			dependencies: ["696AD9BC3464EB12"]
+			icon: {
+				id: "createbigcannons:log_cannon_end"
+			}
+			id: "120E056CFF7716DF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "755C18CF40A9CCB3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "6DDF55B824AED1A7"
+					item: {
+						count: 1
+						id: "createbigcannons:log_cannon_end"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "41BC9AA7E5B98EDE"
+					item: {
+						count: 1
+						id: "createbigcannons:log_cannon_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: -6.384137818241916d
+			y: -4.821077091034051d
+		}
+		{
+			dependencies: ["120E056CFF7716DF"]
+			icon: {
+				id: "createbigcannons:cast_iron_ingot"
+			}
+			id: "37490BA6EC1F9757"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F665945CE4AF0CA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 8L
+					id: "6794C7339FEE0D34"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "14F82D9F6548E250"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1AD659AE57671B7E"
+					item: {
+						count: 1
+						id: "createbigcannons:basin_foundry_lid"
+					}
+					type: "item"
+				}
+			]
+			x: -7.9003705500743715d
+			y: -5.966082900154639d
+		}
+		{
+			dependencies: ["37490BA6EC1F9757"]
+			icon: {
+				id: "mekanism:ingot_bronze"
+			}
+			id: "125782407CDE5E95"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "682E507019251D0B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "2FC19C433F529ED2"
+					item: {
+						count: 1
+						id: "mekanism:ingot_bronze"
+					}
+					type: "item"
+				}
+			]
+			x: -8.512651327337942d
+			y: -8.308114550195585d
+		}
+		{
+			dependencies: ["125782407CDE5E95"]
+			icon: {
+				id: "mekanism:ingot_steel"
+			}
+			id: "12D77E38ED40A882"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "603EFC663B314D1F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 8L
+					id: "540EE5A332A31256"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			x: -10.028884059170394d
+			y: -9.453120359316172d
+		}
+		{
+			dependencies: ["12D77E38ED40A882"]
+			icon: {
+				id: "createbigcannons:nethersteel_ingot"
+			}
+			id: "47F7360BC7E51ED9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "54540AED8D171DC3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "3E82AE5593630312"
+					item: {
+						count: 1
+						id: "createbigcannons:nethersteel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1CDB696C0465AF34"
+					item: {
+						count: 1
+						id: "createbigcannons:nethersteel_block"
+					}
+					type: "item"
+				}
+			]
+			x: -11.545116791002851d
+			y: -10.598126168436758d
+		}
+		{
+			dependencies: ["37490BA6EC1F9757"]
+			icon: {
+				id: "createbigcannons:casting_sand"
+			}
+			id: "6AD4BCB5D7001897"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4DE58684C1309F9A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "687936F2CC07ECC6"
+					item: {
+						count: 1
+						id: "createbigcannons:casting_sand"
+					}
+					type: "item"
+				}
+				{
+					id: "573D8FEAA025FC4A"
+					item: {
+						count: 1
+						id: "createbigcannons:very_small_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "764D3D3E1A38C800"
+					item: {
+						count: 1
+						id: "createbigcannons:small_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "2043CA3331648C81"
+					item: {
+						count: 1
+						id: "createbigcannons:medium_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "545FE623A16BD5C0"
+					item: {
+						count: 1
+						id: "createbigcannons:large_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "4FEC877D20891DF3"
+					item: {
+						count: 1
+						id: "createbigcannons:very_large_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "4526274001E0C990"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_end_cast_mould"
+					}
+					type: "item"
+				}
+			]
+			x: -9.416603281906827d
+			y: -7.111088709275226d
+		}
+		{
+			dependencies: ["6AD4BCB5D7001897"]
+			icon: {
+				id: "createbigcannons:large_cast_mould"
+			}
+			id: "55725B58D14DCB62"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "12D2DBB35F83B5A3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1318CDC454035CAC"
+					type: "checkmark"
+				}
+			]
+			x: -10.93283601373928d
+			y: -8.256094518395813d
+		}
+		{
+			dependencies: ["55725B58D14DCB62"]
+			icon: {
+				id: "createbigcannons:cannon_drill"
+			}
+			id: "2C9F420559B9B32E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "21CE95BC19574E9C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "593DDD9F7F71C472"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_drill"
+					}
+					type: "item"
+				}
+			]
+			x: -12.449068745571736d
+			y: -9.4011003275164d
+		}
+		{
+			dependencies: ["2C9F420559B9B32E"]
+			icon: {
+				id: "createbigcannons:sliding_breech_cast_mould"
+			}
+			id: "2F3FAF9E22FA852E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "23CD5965FEE89C87"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14C3CFEAD2BF88B0"
+					item: {
+						count: 1
+						id: "createbigcannons:sliding_breech_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "7492F5251391B5A3"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_sliding_breechblock"
+					}
+					type: "item"
+				}
+			]
+			x: -13.965301477404191d
+			y: -10.546106136636988d
+		}
+		{
+			dependencies: ["2F3FAF9E22FA852E"]
+			icon: {
+				id: "createbigcannons:screw_breech_cast_mould"
+			}
+			id: "1C8D2E30BB39B20F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1B6887EDCBE7B4FB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1662E306022107F9"
+					item: {
+						count: 1
+						id: "createbigcannons:screw_breech_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "3C293F748DA1422E"
+					item: {
+						count: 1
+						id: "createbigcannons:steel_screw_lock"
+					}
+					type: "item"
+				}
+			]
+			x: -15.481534209236646d
+			y: -11.691111945757573d
+		}
+		{
+			dependencies: ["2F3FAF9E22FA852E"]
+			icon: {
+				id: "createbigcannons:quickfiring_mechanism"
+			}
+			id: "6542799C115A941B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3961606E7E622FD9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "16B55C6DBC7A02E4"
+					item: {
+						count: 1
+						id: "createbigcannons:quickfiring_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: -14.57758225466776d
+			y: -12.888137786677932d
+		}
+		{
+			dependencies: ["47F7360BC7E51ED9"]
+			icon: {
+				id: "createbigcannons:block_armor_inspection_tool"
+			}
+			id: "7A944355B141FFA5"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6E501F3FF4F5D168"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7646CC1628EE7E08"
+					item: {
+						count: 1
+						id: "createbigcannons:block_armor_inspection_tool"
+					}
+					type: "item"
+				}
+			]
+			x: -13.061349522835307d
+			y: -11.743131977557347d
+		}
+		{
+			dependencies: ["696AD9BC3464EB12"]
+			icon: {
+				id: "createbigcannons:solid_shot"
+			}
+			id: "23DDEAAEC6347FF5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "79056832971C5DE7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "50B2E576D55C4F7E"
+					item: {
+						count: 1
+						id: "createbigcannons:solid_shot"
+					}
+					type: "item"
+				}
+				{
+					id: "11DFBAB1C380B6C3"
+					item: {
+						count: 1
+						id: "createbigcannons:ap_shot"
+					}
+					type: "item"
+				}
+			]
+			x: 7.965873410360277d
+			y: -0.7381468757064068d
+		}
+		{
+			dependencies: ["23DDEAAEC6347FF5"]
+			icon: {
+				id: "createbigcannons:he_shell"
+			}
+			id: "1A63262D52836D89"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5E600E5C6FE3025F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "14FC7E8D8171FBD1"
+					item: {
+						count: 1
+						id: "createbigcannons:he_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "6397A7EF90F54902"
+					item: {
+						count: 1
+						id: "createbigcannons:ap_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "166814D0C2756453"
+					item: {
+						count: 1
+						id: "createbigcannons:shrapnel_shell"
+					}
+					type: "item"
+				}
+			]
+			x: 9.857768345320842d
+			y: -0.9134567586866784d
+		}
+		{
+			dependencies: ["1A63262D52836D89"]
+			icon: {
+				id: "createbigcannons:impact_fuze"
+			}
+			id: "3D50894DF22967DF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "464B02C5DB396407"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "29C5788E57FB397E"
+					item: {
+						count: 1
+						id: "createbigcannons:impact_fuze"
+					}
+					type: "item"
+				}
+				{
+					id: "542F91247D1584EA"
+					item: {
+						count: 1
+						id: "createbigcannons:delayed_impact_fuze"
+					}
+					type: "item"
+				}
+			]
+			x: 11.749663280281409d
+			y: -1.0887666416669501d
+		}
+		{
+			dependencies: ["3D50894DF22967DF"]
+			icon: {
+				id: "createbigcannons:timed_fuze"
+			}
+			id: "2C38E7D729AB9ECF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "12B259E5A8F4A17B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "709362A199414F6D"
+					item: {
+						count: 1
+						id: "createbigcannons:timed_fuze"
+					}
+					type: "item"
+				}
+				{
+					id: "2ED1477694071D8B"
+					item: {
+						count: 1
+						id: "createbigcannons:proximity_fuze"
+					}
+					type: "item"
+				}
+			]
+			x: 13.641558215241973d
+			y: -1.2640765246472216d
+		}
+		{
+			dependencies: ["2C38E7D729AB9ECF"]
+			icon: {
+				id: "createbigcannons:inertia_fuze"
+			}
+			id: "104CCC838F429F4E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F7B246D196C8F1C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "10CE2294CBDE736B"
+					item: {
+						count: 1
+						id: "createbigcannons:inertia_fuze"
+					}
+					type: "item"
+				}
+				{
+					id: "4DAFE0DE825AE9F1"
+					item: {
+						count: 1
+						id: "createbigcannons:delayed_inertia_fuze"
+					}
+					type: "item"
+				}
+			]
+			x: 15.53345315020254d
+			y: -1.4393864076274931d
+		}
+		{
+			dependencies: ["1A63262D52836D89"]
+			icon: {
+				id: "createbigcannons:smoke_shell"
+			}
+			id: "71E98E340F05115B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "153AA41A80065E83"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1A4A0949E955640B"
+					item: {
+						count: 1
+						id: "createbigcannons:smoke_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "28F5F45459307D9B"
+					item: {
+						count: 1
+						id: "createbigcannons:fluid_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "7620D70134454C38"
+					item: {
+						count: 1
+						id: "createbigcannons:bag_of_grapeshot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.164870897866262d
+			y: 3.3920371516607055d
+		}
+		{
+			dependencies: ["71E98E340F05115B"]
+			icon: {
+				id: "createbigcannons:mortar_stone"
+			}
+			id: "431E368728060381"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1ACDC594B8C0B1DC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "58BC073A0DC27F48"
+					item: {
+						count: 1
+						id: "createbigcannons:mortar_stone"
+					}
+					type: "item"
+				}
+				{
+					id: "18BFFB075ED04CB4"
+					item: {
+						count: 1
+						id: "createbigcannons:drop_mortar_shell"
+					}
+					type: "item"
+				}
+			]
+			x: 14.056765832826827d
+			y: 3.216727268680434d
+		}
+		{
+			dependencies: ["23DDEAAEC6347FF5"]
+			icon: {
+				id: "createbigcannons:powder_charge"
+			}
+			id: "76B1163E9C968243"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18E003CB109CE644"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "3D670A576F7416A7"
+					item: {
+						count: 1
+						id: "createbigcannons:powder_charge"
+					}
+					type: "item"
+				}
+				{
+					id: "758550A0750053A8"
+					item: {
+						count: 1
+						id: "createbigcannons:big_cartridge_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "508D5992DF5946F7"
+					item: {
+						count: 1
+						id: "createbigcannons:big_cartridge"
+					}
+					type: "item"
+				}
+			]
+			x: 9.996170884515793d
+			y: 0.5801445057558734d
+		}
+		{
+			dependencies: ["76B1163E9C968243"]
+			icon: {
+				id: "createbigcannons:guncotton"
+			}
+			id: "194DCCDF3EC0DCB0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "35EE49DF23F7D560"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "13C934CC83130E6F"
+					item: {
+						count: 1
+						id: "createbigcannons:guncotton"
+					}
+					type: "item"
+				}
+				{
+					id: "1393615310193991"
+					item: {
+						count: 1
+						id: "createbigcannons:packed_guncotton"
+					}
+					type: "item"
+				}
+				{
+					id: "73E68869F5625384"
+					item: {
+						count: 1
+						id: "createbigcannons:congealed_nitro"
+					}
+					type: "item"
+				}
+				{
+					id: "497D823634292FCD"
+					item: {
+						count: 1
+						id: "createbigcannons:hardened_nitro"
+					}
+					type: "item"
+				}
+				{
+					id: "3079716207274FAF"
+					item: {
+						count: 1
+						id: "createbigcannons:nitropowder"
+					}
+					type: "item"
+				}
+			]
+			x: 12.02646835867131d
+			y: 1.8984358872181535d
+		}
+		{
+			dependencies: ["76B1163E9C968243"]
+			icon: {
+				id: "createbigcannons:empty_autocannon_cartridge"
+			}
+			id: "120924AB56DEDE63"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A9F567D0B382A8F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "4A0A522028730358"
+					item: {
+						count: 1
+						id: "createbigcannons:empty_autocannon_cartridge"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7CB8EFCC799D574F"
+					item: {
+						count: 1
+						id: "createbigcannons:ap_autocannon_round"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3B0E1C653BCC9EF2"
+					item: {
+						count: 1
+						id: "createbigcannons:flak_autocannon_round"
+					}
+					type: "item"
+				}
+				{
+					id: "45A352EE9555B83F"
+					item: {
+						count: 1
+						id: "createbigcannons:tracer_tip"
+					}
+					type: "item"
+				}
+			]
+			x: 11.88806581947636d
+			y: 0.40483462277560167d
+		}
+		{
+			dependencies: ["120924AB56DEDE63"]
+			icon: {
+				id: "createbigcannons:machine_gun_round"
+			}
+			id: "236D0DB3BE94A5EA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E438C2FD72F08BA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "2616E9F50A1A3C84"
+					item: {
+						count: 1
+						id: "createbigcannons:machine_gun_round"
+					}
+					type: "item"
+				}
+			]
+			x: 13.779960754436924d
+			y: 0.22952473979533017d
+		}
+		{
+			dependencies: ["236D0DB3BE94A5EA"]
+			icon: {
+				id: "createbigcannons:autocannon_ammo_container"
+			}
+			id: "58989661F82CB423"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A0B8E68284C76D5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "23D777704B1A7BAF"
+					item: {
+						count: 1
+						id: "createbigcannons:autocannon_ammo_container"
+					}
+					type: "item"
+				}
+			]
+			x: 15.671855689397491d
+			y: 0.054214856815058665d
+		}
+		{
+			dependencies: ["120924AB56DEDE63"]
+			icon: {
+				id: "createbigcannons:autocannon_breech_cast_mould"
+			}
+			id: "1B31F93FD314A027"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "297193F4C300720B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "10CB07F3B5644560"
+					item: {
+						count: 1
+						id: "createbigcannons:autocannon_breech_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "417047B257D006F9"
+					item: {
+						count: 1
+						id: "createbigcannons:autocannon_recoil_spring_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "1BFE19584E1F21EE"
+					item: {
+						count: 1
+						id: "createbigcannons:autocannon_barrel_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					id: "2C88EA04F16FD0E3"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_autocannon_breech_extractor"
+					}
+					type: "item"
+				}
+			]
+			x: 13.918363293631876d
+			y: 1.723126004237882d
+		}
+		{
+			dependencies: ["23DDEAAEC6347FF5"]
+			icon: {
+				id: "createbigcannons:fixed_cannon_mount"
+			}
+			id: "6056831623C5F1AC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "225874116349C26F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "359C42121423D282"
+					item: {
+						count: 1
+						id: "createbigcannons:fixed_cannon_mount"
+					}
+					type: "item"
+				}
+				{
+					id: "4F9A4B7BFAD6D942"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount_extension"
+					}
+					type: "item"
+				}
+				{
+					id: "62B3B4D689213170"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_carriage"
+					}
+					type: "item"
+				}
+			]
+			x: 9.719365806125891d
+			y: -2.4070580231292302d
+		}
+		{
+			dependencies: ["76B1163E9C968243"]
+			icon: {
+				id: "createbigcannons:ram_rod"
+			}
+			id: "72654CFE85940811"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EB4F6A041FC49B8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "17C506105A3552DC"
+					item: {
+						count: 1
+						id: "createbigcannons:ram_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 11.611260741086458d
+			y: -2.5823679061095017d
 		}
 	]
 }

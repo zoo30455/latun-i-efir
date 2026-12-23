@@ -12,19 +12,19 @@
 			height: 0.7d
 			id: "5847CADE8A79284F"
 			image: "modpack:textures/quests/labels/create_enchantment.png"
-			rotation: -90.0d
+			rotation: 28.64507882403069d
 			width: 11.511111111111111d
-			x: 1.4852244236325957e-15d
-			y: -24.255555555555556d
+			x: -21.28682306485034d
+			y: -11.627688468238121d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "33023F04F969ACCA"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -14.2d
-			y: -35.211111111111116d
+			image: "modpack:textures/quests/labels/en_more.png"
+			rotation: 28.645078824030655d
+			width: 13.999999999999998d
+			x: 22.378955077339228d
+			y: 12.224253336970435d
 		}
 		{
 			height: 0.5d
@@ -32,8 +32,17 @@
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 14.2d
-			y: 35.211111111111116d
+			x: -37.351727950957894d
+			y: -10.705602588744764d
+		}
+		{
+			height: 0.5d
+			id: "5AC8AE61FFEB2EBB"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 37.351727950957894d
+			y: 10.705602588744764d
 		}
 	]
 	order_index: 5
@@ -114,8 +123,8 @@
 					type: "item"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -7.020848651714266d
+			y: -3.8350598704221013d
 		}
 		{
 			dependencies: ["57BC797657676289"]
@@ -149,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -8.688300206496404d
+			y: -4.74588658964735d
 		}
 		{
 			dependencies: ["4FD70DC23ECE8118"]
@@ -184,8 +193,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000004d
-			y: -8.0d
+			x: -6.301774926010122d
+			y: -5.1514689926185255d
 		}
 		{
 			dep_line_visibility: {
@@ -231,8 +240,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -10.355751761278542d
+			y: -5.656713308872599d
 		}
 		{
 			dependencies: ["15F3045D3DF923C9"]
@@ -266,8 +275,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -12.023203316060679d
+			y: -6.567540028097848d
 		}
 		{
 			dependencies: ["7E3E11DB0B028338"]
@@ -301,8 +310,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -15.6d
+			x: -12.971581145138673d
+			y: -8.794775869519523d
 		}
 		{
 			dependencies: ["15F3045D3DF923C9"]
@@ -336,8 +345,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -11.304129590356535d
+			y: -7.8839491502942725d
 		}
 		{
 			dependencies: ["7E3E11DB0B028338"]
@@ -392,8 +401,8 @@
 					type: "item"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -13.690654870842817d
+			y: -7.478366747323097d
 		}
 		{
 			dependencies: ["15F3045D3DF923C9"]
@@ -436,8 +445,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4999999999999991d
-			y: -13.7d
+			x: -12.742277041764822d
+			y: -5.251130905901423d
 		}
 		{
 			dependencies: ["4FD70DC23ECE8118"]
@@ -472,8 +481,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0000000000000004d
-			y: -8.0d
+			x: -5.582701200305978d
+			y: -6.467878114814951d
 		}
 		{
 			dep_line_visibility: {
@@ -511,8 +520,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -15.358106425624957d
+			y: -8.389193466548347d
 		}
 		{
 			dependencies: ["5A75A1596206CEB8"]
@@ -547,8 +556,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -13.2d
-			y: -31.41111111111112d
+			x: -33.89443092285791d
+			y: -3.473536188120464d
 		}
 		{
 			dependencies: ["6CF256D66B4ED38A"]
@@ -587,8 +596,353 @@
 					type: "item"
 				}
 			]
-			x: -13.2d
-			y: -34.211111111111116d
+			x: -36.351727950957894d
+			y: -4.8158071427681985d
+		}
+		{
+			dependencies: ["4FD70DC23ECE8118"]
+			icon: {
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			id: "316BB9C743EBD7A1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7E6471B70C1FB0BD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1EA547FF4834FDB9"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					type: "item"
+				}
+				{
+					id: "2043DB4B1F9E12FC"
+					item: {
+						count: 1
+						id: "create:item_drain"
+					}
+					type: "item"
+				}
+			]
+			x: 7.020848651714267d
+			y: 3.8350598704220973d
+		}
+		{
+			dependencies: ["316BB9C743EBD7A1"]
+			icon: {
+				id: "create_enchantment_industry:experience_cake_base"
+			}
+			id: "793F34352315DD77"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3353E279BACF722B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "462B07287E025F33"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake_base"
+					}
+					type: "item"
+				}
+				{
+					id: "185C8E9F14E11C8C"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "18B70D76A11FD02F"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake_slice"
+					}
+					type: "item"
+				}
+			]
+			x: 8.688300206496406d
+			y: 4.745886589647346d
+		}
+		{
+			dependencies: ["793F34352315DD77"]
+			icon: {
+				id: "create_enchantment_industry:super_experience_nugget"
+			}
+			id: "5F982F293DE0558F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5C35A153B8EFCB7D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "56410637B9FD5F81"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_nugget"
+					}
+					type: "item"
+				}
+			]
+			x: 10.355751761278546d
+			y: 5.656713308872594d
+		}
+		{
+			dependencies: ["316BB9C743EBD7A1"]
+			icon: {
+				id: "create_enchantment_industry:printer"
+			}
+			id: "25ABA391F329CD7D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F93C9A0CB3D9269"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "61FF516A90C20192"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					type: "item"
+				}
+			]
+			x: 7.969226480792262d
+			y: 6.06229571184377d
+		}
+		{
+			dependencies: ["25ABA391F329CD7D"]
+			icon: {
+				id: "create_enchantment_industry:brass_bookshelf"
+			}
+			id: "1ED410AE73A38CAB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D2B459D45C9FC44"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "44ED5E283E2DF1D8"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:brass_bookshelf"
+					}
+					type: "item"
+				}
+			]
+			x: 9.636678035574402d
+			y: 6.973122431069019d
+		}
+		{
+			dependencies: ["5F982F293DE0558F"]
+			icon: {
+				id: "create_enchantment_industry:apotheotic_essence_bucket"
+			}
+			id: "4DAB05DBFD901596"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "67AB085333DD8AAE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "522B44FB299C594D"
+					type: "checkmark"
+				}
+			]
+			x: 12.023203316060682d
+			y: 6.5675400280978415d
+		}
+		{
+			dependencies: ["4DAB05DBFD901596"]
+			icon: {
+				id: "create_enchantment_industry:affix_augmentor"
+			}
+			id: "13B1C4E3F648F902"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "66E15E3EA4037974"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "791A02495BFDDE46"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:affix_augmentor"
+					}
+					type: "item"
+				}
+			]
+			x: 13.69065487084282d
+			y: 7.47836674732309d
+		}
+		{
+			dependencies: ["13B1C4E3F648F902"]
+			icon: {
+				id: "create_enchantment_industry:gem_cutter"
+			}
+			id: "66C8FA431FECCF76"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7631792084E475FB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "688333D8A4427449"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:gem_cutter"
+					}
+					type: "item"
+				}
+			]
+			x: 15.35810642562496d
+			y: 8.389193466548338d
+		}
+		{
+			dependencies: ["13B1C4E3F648F902"]
+			icon: {
+				id: "create_enchantment_industry:brass_affix_template"
+			}
+			id: "7E555925FDD7B40A"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2444BF16EC4617D4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1611994A9DC38985"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:brass_affix_template"
+					}
+					type: "item"
+				}
+				{
+					id: "45B868EEC60E8D39"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:crystal_affix_template"
+					}
+					type: "item"
+				}
+			]
+			x: 14.639032699920817d
+			y: 9.705602588744764d
 		}
 	]
 }

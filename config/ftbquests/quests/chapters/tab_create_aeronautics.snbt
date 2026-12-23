@@ -12,28 +12,46 @@
 			height: 0.7d
 			id: "4D93F614FD12F9DC"
 			image: "modpack:textures/quests/labels/create_aeronautics.png"
-			rotation: -90.0d
+			rotation: -24.083316744103968d
 			width: 8.575d
-			x: 1.6280148386165126e-15d
-			y: -26.5875d
+			x: -24.27313882542949d
+			y: 10.849418777585617d
 		}
 		{
-			height: 0.5d
+			height: 0.7d
 			id: "192B09A771496972"
-			image: "modpack:textures/quests/blank.png"
-			rotation: 0.0d
-			width: 0.5d
-			x: -5.500000000000001d
-			y: -22.299999999999997d
+			image: "modpack:textures/quests/labels/ae_parts.png"
+			rotation: -77.45110559388817d
+			width: 8.011111111111111d
+			x: 4.889842261560108d
+			y: -21.967919189610523d
+		}
+		{
+			height: 0.7d
+			id: "67533716DF9A31BF"
+			image: "modpack:textures/quests/labels/ae_sens.png"
+			rotation: 36.63221115021574d
+			width: 13.688888888888888d
+			x: 18.813748331123595d
+			y: 13.988740080571453d
 		}
 		{
 			height: 0.5d
-			id: "67533716DF9A31BF"
+			id: "5E38C232E3D889E3"
 			image: "modpack:textures/quests/blank.png"
 			rotation: 0.0d
 			width: 0.5d
-			x: 5.500000000000001d
-			y: 22.299999999999997d
+			x: -20.445899651401906d
+			y: -18.081941606337484d
+		}
+		{
+			height: 0.5d
+			id: "72E1DD60B88F2488"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 20.445899651401906d
+			y: 18.081941606337484d
 		}
 	]
 	order_index: 6
@@ -110,8 +128,8 @@
 					type: "item"
 				}
 			]
-			x: 4.898587196589413e-16d
-			y: -8.0d
+			x: -7.303624282216679d
+			y: 3.264517168620026d
 		}
 		{
 			dependencies: ["142BA0FE211DC017"]
@@ -141,8 +159,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.062001655779399e-16d
-			y: -9.9d
+			x: -9.03823504924314d
+			y: 4.039839996167283d
 		}
 		{
 			dependencies: ["41A095E4F8D60D24"]
@@ -185,8 +203,8 @@
 					type: "item"
 				}
 			]
-			x: 7.225416114969384e-16d
-			y: -11.8d
+			x: -10.772845816269601d
+			y: 4.815162823714538d
 		}
 		{
 			dependencies: ["47AA95B95C480765"]
@@ -220,8 +238,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -13.7d
+			x: -13.119553552412317d
+			y: 4.221056098346167d
 		}
 		{
 			dependencies: ["47AA95B95C480765"]
@@ -263,8 +281,8 @@
 					type: "item"
 				}
 			]
-			x: 8.388830574159369e-16d
-			y: -13.7d
+			x: -12.507456583296062d
+			y: 5.590485651261794d
 		}
 		{
 			dependencies: ["1E01BA0C97F28871"]
@@ -298,8 +316,8 @@
 					type: "item"
 				}
 			]
-			x: 9.552245033349355e-16d
-			y: -15.6d
+			x: -14.242067350322523d
+			y: 6.3658084788090505d
 		}
 		{
 			dependencies: ["22617C909FA80FE8"]
@@ -349,8 +367,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0715659492539341e-15d
-			y: -17.5d
+			x: -15.976678117348984d
+			y: 7.141131306356307d
 		}
 		{
 			dependencies: ["162AA4ABDE07451C"]
@@ -385,8 +403,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000009d
-			y: -15.6d
+			x: -14.854164319438778d
+			y: 4.996378925893423d
 		}
 		{
 			dependencies: ["6D557F8E08C69F6C"]
@@ -421,8 +439,8 @@
 					type: "item"
 				}
 			]
-			x: 1.500000000000001d
-			y: -19.4d
+			x: -18.3233858534917d
+			y: 6.5470245809879355d
 		}
 		{
 			dependencies: ["162AA4ABDE07451C"]
@@ -457,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: 3.000000000000001d
-			y: -15.6d
+			x: -15.466261288555033d
+			y: 3.626949372977796d
 		}
 		{
 			dependencies: ["6D557F8E08C69F6C"]
@@ -502,8 +520,8 @@
 					type: "item"
 				}
 			]
-			x: 1.1879073951729326e-15d
-			y: -19.4d
+			x: -17.711288884375445d
+			y: 7.916454133903563d
 		}
 		{
 			dependencies: ["72C4A875C2BCF88B"]
@@ -547,8 +565,8 @@
 					type: "item"
 				}
 			]
-			x: 1.304248841091931e-15d
-			y: -21.299999999999997d
+			x: -19.445899651401906d
+			y: 8.691776961450818d
 		}
 		{
 			dependencies: ["142BA0FE211DC017"]
@@ -599,8 +617,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5000000000000007d
-			y: -9.9d
+			x: -9.650332018359395d
+			y: 2.6704104432516553d
 		}
 		{
 			dependencies: ["6D557F8E08C69F6C"]
@@ -636,8 +654,8 @@
 					type: "item"
 				}
 			]
-			x: -1.499999999999999d
-			y: -19.4d
+			x: -17.09919191525919d
+			y: 9.28588368681919d
 		}
 		{
 			dependencies: ["6D557F8E08C69F6C"]
@@ -672,8 +690,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0000000000000013d
-			y: -19.4d
+			x: -18.935482822607955d
+			y: 5.177595028072308d
 		}
 		{
 			dependencies: ["1E01BA0C97F28871"]
@@ -708,8 +726,8 @@
 					type: "item"
 				}
 			]
-			x: 4.500000000000001d
-			y: -15.6d
+			x: -16.078358257671287d
+			y: 2.2575198200621687d
 		}
 		{
 			dep_line_visibility: {
@@ -755,8 +773,1101 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.9999999999999987d
-			y: -19.4d
+			x: -16.487094946142935d
+			y: 10.655313239734816d
+		}
+		{
+			dependencies: ["1B397EEE8C1458B9"]
+			icon: {
+				id: "simulated:honey_glue"
+			}
+			id: "7F5C8E93A4AEA8FA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1154AB915C0877EA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5D512642A1241AAA"
+					item: {
+						count: 1
+						id: "simulated:honey_glue"
+					}
+					type: "item"
+				}
+			]
+			x: 1.7381814012951258d
+			y: -7.808887591468564d
+		}
+		{
+			dependencies: ["7F5C8E93A4AEA8FA"]
+			icon: {
+				id: "simulated:swivel_bearing"
+			}
+			id: "1244F73E9BCD3276"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "27C230B0C50F43A3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3C23D33E1822DE90"
+					item: {
+						count: 1
+						id: "simulated:swivel_bearing"
+					}
+					type: "item"
+				}
+				{
+					id: "127A3907A437CDD4"
+					item: {
+						count: 1
+						id: "simulated:torsion_spring"
+					}
+					type: "item"
+				}
+				{
+					id: "53261F47FF4FA748"
+					item: {
+						count: 1
+						id: "simulated:spring"
+					}
+					type: "item"
+				}
+			]
+			x: 2.150999484102718d
+			y: -9.663498394442348d
+		}
+		{
+			dependencies: ["1244F73E9BCD3276"]
+			icon: {
+				id: "simulated:analog_transmission"
+			}
+			id: "3DDD1106D4977C3E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5329C3FC74B2B36F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E83238CFA36A88A"
+					item: {
+						count: 1
+						id: "simulated:analog_transmission"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5638175669103105d
+			y: -11.518109197416132d
+		}
+		{
+			dependencies: ["3DDD1106D4977C3E"]
+			icon: {
+				id: "simulated:directional_gearshift"
+			}
+			id: "478DA76891B25340"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "364BE8B47DF51409"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6D91AE640EAB8C1D"
+					item: {
+						count: 1
+						id: "simulated:directional_gearshift"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9766356497179025d
+			y: -13.372720000389915d
+		}
+		{
+			dependencies: ["478DA76891B25340"]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "75F960B2608E4052"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "367B394259BE1B43"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "52326B07E280D3C9"
+					item: {
+						count: 1
+						id: "simulated:steering_wheel"
+					}
+					type: "item"
+				}
+				{
+					id: "12BD71B7D7808163"
+					item: {
+						count: 1
+						id: "simulated:throttle_lever"
+					}
+					type: "item"
+				}
+			]
+			x: 3.389453732525495d
+			y: -15.2273308033637d
+		}
+		{
+			dependencies: ["75F960B2608E4052"]
+			icon: {
+				id: "simulated:engine_assembly"
+			}
+			id: "1696E4ECE081F223"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "29820C71F78E46BC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3A836D62734B2604"
+					item: {
+						count: 1
+						id: "simulated:engine_assembly"
+					}
+					type: "item"
+				}
+			]
+			x: 3.8022718153330874d
+			y: -17.081941606337484d
+		}
+		{
+			dependencies: ["3DDD1106D4977C3E"]
+			icon: {
+				id: "simulated:auger_shaft"
+			}
+			id: "4B8C58750C5C1995"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "27345ABED06668B5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "4A8E9C4848760EE0"
+					item: {
+						count: 1
+						id: "simulated:auger_shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "7BC7C120A7DB0F40"
+					item: {
+						count: 1
+						id: "simulated:auger_cog"
+					}
+					type: "item"
+				}
+			]
+			x: 5.904968496518614d
+			y: -12.720901974904242d
+		}
+		{
+			dependencies: ["7F5C8E93A4AEA8FA"]
+			icon: {
+				id: "simulated:iron_handle"
+			}
+			id: "2FE13C112D6541D9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5C6CE801CABEA343"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "3E6BBE126DA27EFE"
+					item: {
+						count: 1
+						id: "simulated:iron_handle"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1273FCC56729E149"
+					item: {
+						count: 1
+						id: "simulated:copper_handle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6151659075030738d
+			y: -9.337589381699512d
+		}
+		{
+			dependencies: ["2FE13C112D6541D9"]
+			icon: {
+				id: "simulated:plunger_launcher"
+			}
+			id: "4402B0E703FA3E77"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5B0CCEA88EEC69AD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B387A36125D0B7D"
+					item: {
+						count: 1
+						id: "simulated:plunger_launcher"
+					}
+					type: "item"
+				}
+			]
+			x: 5.4921504137110215d
+			y: -10.86629117193046d
+		}
+		{
+			dependencies: ["2FE13C112D6541D9"]
+			icon: {
+				id: "simulated:redstone_magnet"
+			}
+			id: "4075A58A1F33D673"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1206ED6E7037AF57"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "1409C4AB3FBD6AAA"
+					item: {
+						count: 1
+						id: "simulated:redstone_magnet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.027983990310666d
+			y: -11.192200184673297d
+		}
+		{
+			dependencies: ["4075A58A1F33D673"]
+			icon: {
+				id: "simulated:white_nameplate"
+			}
+			id: "47E652C4BB7E17A0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "270A4427A8EE3A8D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "73BD43FE0F954E65"
+					item: {
+						count: 1
+						id: "simulated:white_nameplate"
+					}
+					type: "item"
+				}
+			]
+			x: 4.440802073118258d
+			y: -13.04681098764708d
+		}
+		{
+			dependencies: ["7F5C8E93A4AEA8FA"]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "7A9B29D04268DEF0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10F0EEA316A2C54C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "3B0309898E59F58F"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4C099E379851E93B"
+					item: {
+						count: 1
+						id: "aeronautics:red_envelope"
+					}
+					type: "item"
+				}
+			]
+			x: 0.6868330607023623d
+			y: -9.989407407185183d
+		}
+		{
+			dependencies: ["7A9B29D04268DEF0"]
+			icon: {
+				id: "simulated:white_symmetric_sail"
+			}
+			id: "4E8A4BC377D851CF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "256067A8642D6184"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "13724BCF936FF377"
+					item: {
+						count: 1
+						id: "simulated:white_symmetric_sail"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0996511435099547d
+			y: -11.844018210158968d
+		}
+		{
+			dependencies: ["4E8A4BC377D851CF"]
+			icon: {
+				id: "aeronautics:end_stone_powder"
+			}
+			id: "102C70B0E294F614"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1A8A83D85D440B4E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "6F6C201BA3F119BA"
+					item: {
+						count: 1
+						id: "aeronautics:end_stone_powder"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5124692263175468d
+			y: -13.69862901313275d
+		}
+		{
+			dependencies: ["478DA76891B25340"]
+			icon: {
+				id: "offroad:wheel_mount"
+			}
+			id: "41FF0C023F56B66C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2A04F4630CA82FFE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "724E2F6F5D5F14C9"
+					item: {
+						count: 1
+						id: "offroad:wheel_mount"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3C885D8881BF872E"
+					item: {
+						count: 1
+						id: "offroad:small_tire"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5EC485D0256DE264"
+					item: {
+						count: 1
+						id: "offroad:large_tire"
+					}
+					type: "item"
+				}
+			]
+			x: 4.853620155925851d
+			y: -14.901421790620864d
+		}
+		{
+			dependencies: ["41FF0C023F56B66C"]
+			icon: {
+				id: "offroad:monstrous_tire"
+			}
+			id: "29A9382F2DA2416D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5ABE3F63A04A3524"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "73E15F21EF4BAF97"
+					item: {
+						count: 1
+						id: "offroad:monstrous_tire"
+					}
+					type: "item"
+				}
+			]
+			x: 5.266438238733443d
+			y: -16.756032593594647d
+		}
+		{
+			dependencies: ["4B8C58750C5C1995"]
+			icon: {
+				id: "offroad:borehead_bearing"
+			}
+			id: "7B8F032CCE74BBD0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "11A999051B66A8FF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5EB25DA886E54871"
+					item: {
+						count: 1
+						id: "offroad:borehead_bearing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5FED34C03429F726"
+					item: {
+						count: 1
+						id: "offroad:rockcutting_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.3177865793262065d
+			y: -14.575512777878027d
+		}
+		{
+			dependencies: ["1B397EEE8C1458B9"]
+			icon: {
+				id: "simulated:gyroscopic_mechanism"
+			}
+			id: "69E2252FA4560B50"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2B152C5F9F51883F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 2L
+					id: "113898CB3B9605EE"
+					item: {
+						count: 1
+						id: "simulated:gyroscopic_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 6.419857250430799d
+			y: 4.773408937446183d
+		}
+		{
+			dependencies: ["69E2252FA4560B50"]
+			icon: {
+				id: "simulated:altitude_sensor"
+			}
+			id: "7C5060BC441BAF83"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3817E9A4208D19ED"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "57BED1EC6375C39A"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 7.944573347408114d
+			y: 5.907093560089652d
+		}
+		{
+			dependencies: ["7C5060BC441BAF83"]
+			icon: {
+				id: "simulated:velocity_sensor"
+			}
+			id: "41D469388B20677C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "54BFC145A8579219"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3B23CAD3DE733520"
+					item: {
+						count: 1
+						id: "simulated:velocity_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 9.46928944438543d
+			y: 7.04077818273312d
+		}
+		{
+			dependencies: ["41D469388B20677C"]
+			icon: {
+				id: "simulated:gimbal_sensor"
+			}
+			id: "1257DF51C267D4E4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6FDAC7B1B77592DA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "26F0B24B723EB73A"
+					item: {
+						count: 1
+						id: "simulated:gimbal_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 10.994005541362743d
+			y: 8.174462805376587d
+		}
+		{
+			dependencies: ["69E2252FA4560B50"]
+			icon: {
+				id: "simulated:optical_sensor"
+			}
+			id: "52E958072B2035EE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D6E030A6C70E68D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "71B192D5A3B064C0"
+					item: {
+						count: 1
+						id: "simulated:optical_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 7.049559171636955d
+			y: 7.110816794545427d
+		}
+		{
+			dependencies: ["52E958072B2035EE"]
+			icon: {
+				id: "simulated:laser_pointer"
+			}
+			id: "7B63EE2FEF26B905"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4AACBA5EFCAC277D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "472EBDE83CBC068B"
+					item: {
+						count: 1
+						id: "simulated:laser_pointer"
+					}
+					type: "item"
+				}
+				{
+					id: "7399D4B7CD1E5101"
+					item: {
+						count: 1
+						id: "simulated:laser_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 8.57427526861427d
+			y: 8.244501417188895d
+		}
+		{
+			dependencies: ["1257DF51C267D4E4"]
+			icon: {
+				id: "simulated:navigation_table"
+			}
+			id: "6ADBE436D7F5B47F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "37DAF5F9F18F89DE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1317616AA7823E9D"
+					item: {
+						count: 1
+						id: "simulated:navigation_table"
+					}
+					type: "item"
+				}
+			]
+			x: 12.518721638340057d
+			y: 9.308147428020057d
+		}
+		{
+			dependencies: ["7B63EE2FEF26B905"]
+			icon: {
+				id: "simulated:modulating_linked_receiver"
+			}
+			id: "54C948CA0F56A827"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "467AAC8067B1D0BA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4241ACF9B90AE783"
+					item: {
+						count: 1
+						id: "simulated:modulating_linked_receiver"
+					}
+					type: "item"
+				}
+				{
+					id: "3FCE2D97A85757CF"
+					item: {
+						count: 1
+						id: "simulated:directional_linked_receiver"
+					}
+					type: "item"
+				}
+			]
+			x: 10.098991365591584d
+			y: 9.37818603983236d
+		}
+		{
+			dependencies: ["54C948CA0F56A827"]
+			icon: {
+				id: "simulated:linked_typewriter"
+			}
+			id: "10A8E10739948B9C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "53D03D04643C2930"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "32C1BD50A6F94EA9"
+					item: {
+						count: 1
+						id: "simulated:linked_typewriter"
+					}
+					type: "item"
+				}
+			]
+			x: 11.623707462568898d
+			y: 10.511870662475832d
+		}
+		{
+			dependencies: ["41D469388B20677C"]
+			icon: {
+				id: "simulated:redstone_accumulator"
+			}
+			id: "2185CD1A2E9ABD3E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3120CD7BBAD529DB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "53C185E6BE074995"
+					item: {
+						count: 1
+						id: "simulated:redstone_accumulator"
+					}
+					type: "item"
+				}
+				{
+					id: "2C91A3B64ACA3929"
+					item: {
+						count: 1
+						id: "simulated:redstone_inductor"
+					}
+					type: "item"
+				}
+			]
+			x: 9.203977189820424d
+			y: 10.581909274288137d
+		}
+		{
+			dependencies: ["1257DF51C267D4E4"]
+			icon: {
+				id: "simulated:contraption_diagram"
+			}
+			id: "7D45D472FF5B4BA3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5885B581CE71BE49"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "46A2234BE43BD558"
+					item: {
+						count: 1
+						id: "simulated:contraption_diagram"
+					}
+					type: "item"
+				}
+			]
+			x: 10.72869328679774d
+			y: 11.715593896931606d
 		}
 	]
 }
