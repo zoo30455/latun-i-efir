@@ -1,0 +1,875 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_twilight"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "twilightforest:naga_trophy"
+	}
+	id: "56E4E6A07B2EAEA6"
+	images: [
+		{
+			height: 0.7d
+			id: "4E5D22F91D12B3E4"
+			image: "modpack:textures/quests/labels/twilight.png"
+			rotation: -90.0d
+			width: 6.455555555555555d
+			x: 1.7958084590830215e-15d
+			y: -29.327777777777776d
+		}
+		{
+			height: 0.5d
+			id: "2E9881D81A960A58"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -4.0d
+			y: -26.099999999999998d
+		}
+		{
+			height: 0.5d
+			id: "5BAA35DC3A6EB327"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 4.0d
+			y: 26.099999999999998d
+		}
+	]
+	order_index: 22
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "twilightforest:twilight_portal_miniature_structure"
+			}
+			id: "6DE18E99A754A231"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "215C840F8DA09796"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					dimension: "twilightforest:twilight_forest"
+					id: "15CC47E04BC21709"
+					type: "dimension"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DE18E99A754A231"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "6094D16A5C99AA51"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "41612C993006E738"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5BB81D1396197011"
+					type: "checkmark"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6DE18E99A754A231"]
+			icon: {
+				id: "twilightforest:magic_map_focus"
+			}
+			id: "3F0AF89D5FF4173A"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1BE4A766CD2D95CA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5ACBAAC377F6A271"
+					item: {
+						count: 1
+						id: "twilightforest:magic_map_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6DE18E99A754A231"]
+			icon: {
+				id: "twilightforest:ironwood_ingot"
+			}
+			id: "721EA3C25EBF5CEC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "69EF8E47C55D6EE5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 4L
+					id: "466594D347A31563"
+					item: {
+						count: 1
+						id: "twilightforest:ironwood_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1FF48EE574D58C44"
+					item: {
+						count: 1
+						id: "twilightforest:steeleaf_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6094D16A5C99AA51"]
+			icon: {
+				id: "twilightforest:naga_trophy"
+			}
+			id: "3002526E88C933DB"
+			rewards: [
+				{
+					id: "191118A9E9750B0A"
+					type: "xp"
+					xp: 200
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7026C1CAF1DCF960"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:naga"
+					id: "7C665592672DA11E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["3002526E88C933DB"]
+			icon: {
+				id: "twilightforest:naga_scale"
+			}
+			id: "1864CAD7F92785B9"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4185C3405BDBE706"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 6L
+					id: "70EA70D25818E0EF"
+					item: {
+						count: 1
+						id: "twilightforest:naga_scale"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["3002526E88C933DB"]
+			icon: {
+				id: "twilightforest:lich_trophy"
+			}
+			id: "528B3E77711E941F"
+			rewards: [
+				{
+					id: "198BF402BC6B79F4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "35E2F9F68779BE2D"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:lich"
+					id: "506424B61BEE6763"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["528B3E77711E941F"]
+			icon: {
+				id: "twilightforest:lifedrain_scepter"
+			}
+			id: "1744B5BB2B4CB7DB"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1BC5BC46DA98041A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "35A7DD3D95A99A0E"
+					item: {
+						count: 1
+						id: "twilightforest:lifedrain_scepter"
+					}
+					type: "item"
+				}
+				{
+					id: "3A49549487AB23C7"
+					item: {
+						count: 1
+						id: "twilightforest:fortification_scepter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["528B3E77711E941F"]
+			icon: {
+				id: "twilightforest:meef_stroganoff"
+			}
+			id: "5E07EC07F8EBD70B"
+			rewards: [
+				{
+					id: "1DE05190728B33E9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F0EB412EBAF0FAE"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:minoshroom"
+					id: "5961D7BE874CC60F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1F4A65699EB264F1"
+					item: {
+						count: 1
+						id: "twilightforest:meef_stroganoff"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["5E07EC07F8EBD70B"]
+			icon: {
+				id: "twilightforest:uncrafting_table"
+			}
+			id: "40D228147AE39E3C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7F9A1336129C68B2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "294456F22B106A0C"
+					item: {
+						count: 1
+						id: "twilightforest:uncrafting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -15.6d
+		}
+		{
+			dependencies: ["5E07EC07F8EBD70B"]
+			icon: {
+				id: "twilightforest:hydra_trophy"
+			}
+			id: "2CC9432A1DACBAA8"
+			rewards: [
+				{
+					id: "4830F3D99B04A2F0"
+					type: "xp"
+					xp: 400
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "665BFDCEEBD768BA"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:hydra"
+					id: "450145A387CA2A9B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["2CC9432A1DACBAA8"]
+			icon: {
+				id: "twilightforest:fiery_ingot"
+			}
+			id: "6D24FE3EA5B73247"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "591E7DA6C7FC1D82"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "162F1DC747A9F401"
+					item: {
+						count: 1
+						id: "twilightforest:fiery_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.500000000000001d
+			y: -17.5d
+		}
+		{
+			dependencies: ["2CC9432A1DACBAA8"]
+			icon: {
+				id: "twilightforest:knightmetal_ingot"
+			}
+			id: "72CFD323BE735FDF"
+			rewards: [
+				{
+					id: "5EF4901A74AF0FCC"
+					type: "xp"
+					xp: 400
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "340243173AD113FB"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:knight_phantom"
+					id: "7ACA986D0F94E543"
+					type: "kill"
+					value: 6L
+				}
+				{
+					count: 4L
+					id: "37CA7DD4B9BFCFC6"
+					item: {
+						count: 1
+						id: "twilightforest:knightmetal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["72CFD323BE735FDF"]
+			icon: {
+				id: "twilightforest:armor_shard_cluster"
+			}
+			id: "1CC6CB18CF6FF52A"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E53B9E2D4F352F0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "3293F1CAE72BEC91"
+					item: {
+						count: 1
+						id: "twilightforest:armor_shard_cluster"
+					}
+					type: "item"
+				}
+			]
+			x: 1.500000000000001d
+			y: -19.4d
+		}
+		{
+			dependencies: ["72CFD323BE735FDF"]
+			icon: {
+				id: "twilightforest:fiery_tears"
+			}
+			id: "4C1D7942C52E0A32"
+			rewards: [
+				{
+					id: "7AD4087123257A81"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1D4E8565F0A1E7CB"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:ur_ghast"
+					id: "5706ED59A933F504"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "722F6F759D5E122E"
+					item: {
+						count: 1
+						id: "twilightforest:fiery_tears"
+					}
+					type: "item"
+				}
+			]
+			x: 1.1879073951729326e-15d
+			y: -19.4d
+		}
+		{
+			dependencies: ["4C1D7942C52E0A32"]
+			icon: {
+				id: "twilightforest:alpha_yeti_fur"
+			}
+			id: "38AD3C812DC54AF2"
+			rewards: [
+				{
+					id: "6EE10ADCF77427B5"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1277FE07931DB971"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:alpha_yeti"
+					id: "39F8BF086D3C6519"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "35FA70BD0532C907"
+					item: {
+						count: 1
+						id: "twilightforest:alpha_yeti_fur"
+					}
+					type: "item"
+				}
+			]
+			x: 1.304248841091931e-15d
+			y: -21.299999999999997d
+		}
+		{
+			dependencies: ["38AD3C812DC54AF2"]
+			icon: {
+				id: "twilightforest:snow_queen_trophy"
+			}
+			id: "291F033D60454EA4"
+			rewards: [
+				{
+					id: "564BE0F1598EA9C0"
+					type: "xp"
+					xp: 800
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "212B069FFB4DEA69"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "twilightforest:snow_queen"
+					id: "2B438E5FDEF5C868"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.4205902870109297e-15d
+			y: -23.2d
+		}
+		{
+			dependencies: ["291F033D60454EA4"]
+			icon: {
+				id: "twilightforest:lamp_of_cinders"
+			}
+			id: "3761F987E519B948"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2BF20801AB311F09"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "351C82BFD24D4140"
+					item: {
+						count: 1
+						id: "twilightforest:lamp_of_cinders"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5369317329299282e-15d
+			y: -25.099999999999998d
+		}
+		{
+			dependencies: ["2CC9432A1DACBAA8"]
+			icon: {
+				id: "twilightforest:naga_trophy"
+			}
+			id: "49691CB683FF63D7"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10958F7DDA3FE31C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4CD1CBF2122F48B1"
+					item: {
+						count: 1
+						id: "twilightforest:naga_trophy"
+					}
+					type: "item"
+				}
+				{
+					id: "326E2135ED70BB82"
+					item: {
+						count: 1
+						id: "twilightforest:lich_trophy"
+					}
+					type: "item"
+				}
+				{
+					id: "10A02615EFA525FD"
+					item: {
+						count: 1
+						id: "twilightforest:hydra_trophy"
+					}
+					type: "item"
+				}
+			]
+			x: -1.499999999999999d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6094D16A5C99AA51"]
+			icon: {
+				id: "twilightforest:charm_of_life_1"
+			}
+			id: "5BF29C935FF9841E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2ACD7117F3CD7F12"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B47F07E219F8115"
+					item: {
+						count: 1
+						id: "twilightforest:charm_of_life_1"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["291F033D60454EA4"]
+			icon: {
+				id: "twilightforest:lamp_of_cinders"
+			}
+			id: "2B85F2BABD229BC8"
+			rewards: [
+				{
+					id: "28BA1D4CF01EED39"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "382F22E83D8A6748"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "49262D0CF491CE58"
+					type: "checkmark"
+				}
+			]
+			x: 1.5000000000000016d
+			y: -25.099999999999998d
+		}
+	]
+}

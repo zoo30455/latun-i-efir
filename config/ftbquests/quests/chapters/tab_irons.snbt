@@ -1,0 +1,5354 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_irons"
+	group: "13203A1312E25E36"
+	icon: {
+		id: "irons_spellbooks:gold_spell_book"
+	}
+	id: "1355B71FBE6E0D71"
+	images: [
+		{
+			height: 0.7d
+			id: "6B175E9D63D6EB18"
+			image: "modpack:textures/quests/labels/irons_spells.png"
+			rotation: -35.12518409425627d
+			width: 10.344444444444443d
+			x: -22.469445323180945d
+			y: 15.806549930194834d
+		}
+		{
+			height: 0.7d
+			id: "7BE59A93BE3F7171"
+			image: "modpack:textures/quests/labels/irons_schools.png"
+			rotation: 59.513991163475694d
+			width: 11.725d
+			x: -10.431930868973906d
+			y: -17.719797532560843d
+		}
+		{
+			height: 0.7d
+			id: "5F49338F94EEB63D"
+			image: "modpack:textures/quests/labels/irons_gear.png"
+			rotation: 4.639175257731884d
+			width: 14.544444444444444d
+			x: 23.79401229782903d
+			y: 1.9307958457386003d
+		}
+		{
+			height: 0.5d
+			id: "18B39FFB24803AF2"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -42.06776793589193d
+			y: -44.780867328516415d
+		}
+		{
+			height: 0.5d
+			id: "1533176B68004F15"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 42.06776793589193d
+			y: 44.780867328516415d
+		}
+	]
+	order_index: 13
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "irons_spellbooks:scroll"
+			}
+			id: "77353353E122995B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7053C3BCE738D2E4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "7B6BAEE13348918C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_spellbooks:scroll"
+			}
+			id: "1102387B34DA5072"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "57E26EA2A9BB5496"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "41737187F82A8AC5"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll"
+					}
+					type: "item"
+				}
+			]
+			x: -8.269269611261027d
+			y: 2.149227790690162d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_spellbooks:copper_spell_book"
+			}
+			id: "738BC850DF265764"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4C43C8F85CB28C8C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "2923BCA3CCB36678"
+					item: {
+						count: 1
+						id: "irons_spellbooks:copper_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -9.132316826863171d
+			y: 0.9223824444295241d
+		}
+		{
+			dep_line_visibility: {
+				738BC850DF265764: 0b
+			}
+			dependencies: ["1102387B34DA5072", "738BC850DF265764"]
+			icon: {
+				id: "irons_spellbooks:inscription_table"
+			}
+			id: "1AA2F8018F442A14"
+			rewards: [
+				{
+					id: "3CABD6D469C00F62"
+					item: {
+						count: 4
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4E0CFC8633F92518"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "54A7A408808E4605"
+					item: {
+						count: 1
+						id: "irons_spellbooks:inscription_table"
+					}
+					type: "item"
+				}
+			]
+			x: -9.823273716524502d
+			y: 3.2424209304528793d
+		}
+		{
+			dependencies: ["1AA2F8018F442A14"]
+			icon: {
+				id: "irons_spellbooks:mana_ring"
+			}
+			id: "1D4FDDF63E84D8FD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "653FEF693EF01934"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1CF27984CEF93126"
+					type: "checkmark"
+				}
+			]
+			x: -11.377277821787978d
+			y: 4.335614070215596d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+			}
+			id: "6B1C17CC6F76555D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2674B7FF88466E69"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 16L
+					id: "5205D7C9F8120014"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			x: -6.543175180056737d
+			y: 4.602918483211439d
+		}
+		{
+			dependencies: ["6B1C17CC6F76555D"]
+			icon: {
+				id: "irons_spellbooks:magic_cloth"
+			}
+			id: "17CF1C4B1B39A4D0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "320F67586414241D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "3542957E79EE9089"
+					item: {
+						count: 1
+						id: "irons_spellbooks:magic_cloth"
+					}
+					type: "item"
+				}
+				{
+					id: "59A894C2CD968FC7"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -8.097179285320212d
+			y: 5.696111622974156d
+		}
+		{
+			dependencies: ["6B1C17CC6F76555D"]
+			icon: {
+				id: "irons_spellbooks:raw_mithril"
+			}
+			id: "735D36E49E8E0CAA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "76609C4B8DDAD3BD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "2DF7A081D18F13DE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:raw_mithril"
+					}
+					type: "item"
+				}
+			]
+			x: -8.960226500922357d
+			y: 4.469266276713517d
+		}
+		{
+			dependencies: ["17CF1C4B1B39A4D0"]
+			icon: {
+				id: "irons_spellbooks:alchemist_cauldron"
+			}
+			id: "1BF55C844110EF49"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E294E7B52952EDE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "12A588CE3ECA2F76"
+					item: {
+						count: 1
+						id: "irons_spellbooks:alchemist_cauldron"
+					}
+					type: "item"
+				}
+			]
+			x: -9.651183390583688d
+			y: 6.789304762736872d
+		}
+		{
+			dependencies: ["1BF55C844110EF49"]
+			icon: {
+				id: "irons_spellbooks:common_ink"
+			}
+			id: "34C03ED12C342702"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17FB8B3CABCF626E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E46DAE3EDFE93CA"
+					item: {
+						count: 1
+						id: "irons_spellbooks:common_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "1FC26E01E081BE19"
+					item: {
+						count: 1
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					type: "item"
+				}
+			]
+			x: -11.205187495847161d
+			y: 7.882497902499589d
+		}
+		{
+			dependencies: ["34C03ED12C342702"]
+			icon: {
+				id: "irons_spellbooks:scroll_forge"
+			}
+			id: "1E3EA965F77CAEAE"
+			rewards: [
+				{
+					id: "23D72EFC246AEA76"
+					item: {
+						count: 2
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4C1477B38E2AC1CC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "43C3C54C399D10DB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll_forge"
+					}
+					type: "item"
+				}
+			]
+			x: -12.759191601110638d
+			y: 8.975691042262305d
+		}
+		{
+			dependencies: ["1AA2F8018F442A14"]
+			icon: {
+				id: "irons_spellbooks:iron_spell_book"
+			}
+			id: "40D68AE2ED7173F1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D0C23616B9FA76F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "70546D872D74C222"
+					item: {
+						count: 1
+						id: "irons_spellbooks:iron_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -12.240325037390122d
+			y: 3.1087687239549577d
+		}
+		{
+			dependencies: ["1E3EA965F77CAEAE"]
+			icon: {
+				id: "irons_spellbooks:fire_rune"
+			}
+			id: "24A1DF76092DDEDE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "40E42C2FCD03E8FA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "42B1D599842EB14F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:fire_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -14.313195706374113d
+			y: 10.068884182025021d
+		}
+		{
+			dep_line_visibility: {
+				17CF1C4B1B39A4D0: 0b
+			}
+			dependencies: ["24A1DF76092DDEDE", "17CF1C4B1B39A4D0"]
+			icon: {
+				id: "irons_spellbooks:magic_cloth"
+			}
+			id: "611E2DBEE2EC84A7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7FB2E9C7C7153CEF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "66436244341CD473"
+					item: {
+						count: 1
+						id: "irons_spellbooks:magic_cloth"
+					}
+					type: "item"
+				}
+			]
+			x: -15.867199811637587d
+			y: 11.162077321787738d
+		}
+		{
+			dependencies: ["1E3EA965F77CAEAE"]
+			icon: {
+				id: "irons_spellbooks:arcane_anvil"
+			}
+			id: "695ADCC0BB0D868B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C441CECE582C7F9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6D701B7465FD0B1B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: -15.176242921976257d
+			y: 8.842038835764383d
+		}
+		{
+			dep_line_visibility: {
+				24A1DF76092DDEDE: 0b
+				735D36E49E8E0CAA: 0b
+			}
+			dependencies: ["695ADCC0BB0D868B", "24A1DF76092DDEDE", "735D36E49E8E0CAA"]
+			icon: {
+				id: "irons_spellbooks:upgrade_orb"
+			}
+			id: "7E84FAA0F6E84DE0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5768B6B6A26D1098"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3FB4DC4625FF208A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: -16.73024702723973d
+			y: 9.935231975527099d
+		}
+		{
+			dependencies: ["1D4FDDF63E84D8FD"]
+			icon: {
+				id: "irons_spellbooks:mana_ring"
+			}
+			id: "3ECF1BA088DA8689"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4C4267B8A2495167"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "55B1C33CC3B48E2D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mana_ring"
+					}
+					type: "item"
+				}
+			]
+			x: -12.931281927051451d
+			y: 5.428807209978312d
+		}
+		{
+			dependencies: ["1102387B34DA5072"]
+			icon: {
+				id: "irons_spellbooks:furled_map"
+			}
+			id: "2A1686C9766026C8"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "53F2F9CDCA6B11F8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "596CAACE77667930"
+					item: {
+						count: 1
+						id: "irons_spellbooks:furled_map"
+					}
+					type: "item"
+				}
+			]
+			x: -10.686320932126646d
+			y: 2.0155755841922414d
+		}
+		{
+			dep_line_visibility: {
+				2A1686C9766026C8: 0b
+			}
+			dependencies: ["2A1686C9766026C8", "611E2DBEE2EC84A7"]
+			icon: {
+				id: "irons_spellbooks:necronomicon_spell_book"
+			}
+			id: "543B11C0E766D30A"
+			optional: true
+			rewards: [
+				{
+					id: "6E973B36D8DEECCE"
+					type: "xp"
+					xp: 800
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1BED3BDF802FAFEA"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "irons_spellbooks:dead_king"
+					id: "193A2B35642A9B7A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -17.42120391690106d
+			y: 12.255270461550454d
+		}
+		{
+			dep_line_visibility: {
+				24A1DF76092DDEDE: 0b
+				40D68AE2ED7173F1: 0b
+				735D36E49E8E0CAA: 0b
+			}
+			dependencies: ["695ADCC0BB0D868B", "24A1DF76092DDEDE", "735D36E49E8E0CAA", "40D68AE2ED7173F1"]
+			icon: {
+				id: "irons_spellbooks:arcane_anvil"
+			}
+			id: "1DD049ED85F2AC28"
+			rewards: [
+				{
+					id: "1404BBAF2E08445C"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65CFB0E6C4DA98B5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "47FBFF2A736A5DBE"
+					type: "checkmark"
+				}
+			]
+			x: -17.593294242841875d
+			y: 8.70838662926646d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_spellbooks:blank_rune"
+			}
+			id: "36E43E834E83F10E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "351A7627750A90D5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "20EC2576E5FA9986"
+					type: "checkmark"
+				}
+			]
+			x: -4.058623559965532d
+			y: -6.894024571938565d
+		}
+		{
+			dependencies: ["36E43E834E83F10E"]
+			icon: {
+				id: "wind_spellbooks:wind_rune"
+			}
+			id: "44CC1296510554A0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "31B62ADDD2DD524E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14AE7161ABDD3776"
+					item: {
+						count: 1
+						id: "wind_spellbooks:wind_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -6.315176262695826d
+			y: -7.770363490280437d
+		}
+		{
+			dependencies: ["44CC1296510554A0"]
+			icon: {
+				id: "wind_spellbooks:wind_spell_book"
+			}
+			id: "2C058E4C106A8AE3"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3182C5BE9271403B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "349A4DB49E1049B5"
+					item: {
+						count: 1
+						id: "wind_spellbooks:wind_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -7.27909935818764d
+			y: -9.407694326115847d
+		}
+		{
+			dependencies: ["36E43E834E83F10E"]
+			icon: {
+				id: "iss_magicfromtheeast:jade"
+			}
+			id: "50045C843007359C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "27148550031DA942"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "13A6114E8C834BDE"
+					item: {
+						count: 1
+						id: "iss_magicfromtheeast:jade"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0225466554573455d
+			y: -8.531355407773974d
+		}
+		{
+			dependencies: ["50045C843007359C"]
+			icon: {
+				id: "iss_magicfromtheeast:bottle_of_souls"
+			}
+			id: "1B5532A1327760DC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "752615EE26C7D3AE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4655583FA35D060F"
+					item: {
+						count: 1
+						id: "iss_magicfromtheeast:bottle_of_souls"
+					}
+					type: "item"
+				}
+				{
+					id: "79A817D3E875AFED"
+					item: {
+						count: 1
+						id: "iss_magicfromtheeast:spirit_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -5.986469750949159d
+			y: -10.168686243609384d
+		}
+		{
+			dependencies: ["1B5532A1327760DC"]
+			icon: {
+				id: "iss_magicfromtheeast:taiji_sword"
+			}
+			id: "45FBDA064E001121"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "30299F7FEF5D9E78"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "12B80C6F01A82E8E"
+					item: {
+						count: 1
+						id: "iss_magicfromtheeast:taiji_sword"
+					}
+					type: "item"
+				}
+			]
+			x: -6.950392846440972d
+			y: -11.806017079444791d
+		}
+		{
+			dependencies: ["36E43E834E83F10E"]
+			icon: {
+				id: "somakespells:aqua_rune"
+			}
+			id: "4214DD0947EF5864"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "74F3C2C797E47C57"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2786EE7169ACE670"
+					item: {
+						count: 1
+						id: "somakespells:aqua_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -2.4372874409803837d
+			y: -10.053339242761048d
+		}
+		{
+			dependencies: ["4214DD0947EF5864"]
+			icon: {
+				id: "somakespells:burning_magma_spell_book"
+			}
+			id: "4F749D914465A50E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2FD98021ED362538"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4DF8F1C6CD3C082D"
+					item: {
+						count: 1
+						id: "somakespells:burning_magma_spell_book"
+					}
+					type: "item"
+				}
+				{
+					id: "1348B94F49BB11C4"
+					item: {
+						count: 1
+						id: "somakespells:upgrade_forge"
+					}
+					type: "item"
+				}
+			]
+			x: -3.4012105364721976d
+			y: -11.690670078596458d
+		}
+		{
+			dependencies: ["4214DD0947EF5864"]
+			icon: {
+				id: "somakespells:flare_light_saber"
+			}
+			id: "3549B9E31B0DC77A"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3B89F044316B964D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "68C238678EA30154"
+					type: "checkmark"
+				}
+			]
+			x: -2.1085809292337165d
+			y: -12.451661996089996d
+		}
+		{
+			dependencies: ["36E43E834E83F10E"]
+			icon: {
+				id: "discerning_the_eldritch:starmetal_ingot"
+			}
+			id: "4333551537AFB207"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1DCAD2FAC23555F0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "112820B0BECBACD0"
+					type: "checkmark"
+				}
+			]
+			x: -3.729917048218865d
+			y: -9.292347325267512d
+		}
+		{
+			dependencies: ["4333551537AFB207"]
+			icon: {
+				id: "discerning_the_eldritch:starmetal_ingot"
+			}
+			id: "46C24469E7C40435"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "57550ACB168751B6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "57A62EE516BB9193"
+					item: {
+						count: 1
+						id: "discerning_the_eldritch:starmetal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -4.693840143710679d
+			y: -10.929678161102922d
+		}
+		{
+			dependencies: ["46C24469E7C40435"]
+			icon: {
+				id: "discerning_the_eldritch:black_book_spellbook"
+			}
+			id: "13F1228A9DABA40F"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "22E0ABC0D80F8805"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "76C522B754FFF6B7"
+					item: {
+						count: 1
+						id: "discerning_the_eldritch:black_book_spellbook"
+					}
+					type: "item"
+				}
+			]
+			x: -5.657763239202492d
+			y: -12.567008996938329d
+		}
+		{
+			dependencies: ["36E43E834E83F10E"]
+			icon: {
+				id: "cataclysm_spellbooks:abyssal_rune"
+			}
+			id: "46B5B063E049DF6E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D6FCB8C3164E3F0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "65924B52EA701178"
+					item: {
+						count: 1
+						id: "cataclysm_spellbooks:abyssal_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -7.607805869934307d
+			y: -7.0093715727869d
+		}
+		{
+			dependencies: ["46B5B063E049DF6E"]
+			icon: {
+				id: "cataclysm_spellbooks:hellfire_forge"
+			}
+			id: "1AB190E4F163A84D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EE4246BC26E9B2C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7613592C4D9083DC"
+					item: {
+						count: 1
+						id: "cataclysm_spellbooks:hellfire_forge"
+					}
+					type: "item"
+				}
+			]
+			x: -8.571728965426122d
+			y: -8.64670240862231d
+		}
+		{
+			dep_line_visibility: {
+				44CC1296510554A0: 0b
+				46B5B063E049DF6E: 0b
+				46C24469E7C40435: 0b
+				4F749D914465A50E: 0b
+			}
+			dependencies: ["44CC1296510554A0", "1B5532A1327760DC", "4F749D914465A50E", "46C24469E7C40435", "46B5B063E049DF6E"]
+			icon: {
+				id: "irons_spellbooks:upgrade_orb"
+			}
+			id: "563AF54FE1A57C86"
+			rewards: [
+				{
+					id: "331910C9F2DCF429"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F317D3A05170A55"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "531257E332F6CBC1"
+					type: "checkmark"
+				}
+			]
+			x: -4.36513363196401d
+			y: -13.328000914431865d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "apprenticecodex:apprentice_desk"
+			}
+			id: "535DD305128544FB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65EA4000B94A8B50"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "6308D601F1787330"
+					type: "checkmark"
+				}
+			]
+			x: 7.973790483796556d
+			y: 0.6470435228912228d
+		}
+		{
+			dependencies: ["535DD305128544FB"]
+			icon: {
+				id: "apprenticecodex:apprentice_desk"
+			}
+			id: "407AA66EE7E2C5C3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2E36BC5F7536F858"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2DE437C2754D4390"
+					item: {
+						count: 1
+						id: "apprenticecodex:apprentice_desk"
+					}
+					type: "item"
+				}
+				{
+					id: "56F7533AF2725DC0"
+					item: {
+						count: 1
+						id: "apprenticecodex:crude_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 9.867565723698238d
+			y: 0.8007163595778882d
+		}
+		{
+			dependencies: ["407AA66EE7E2C5C3"]
+			icon: {
+				id: "apprenticecodex:spellcaster_workbench"
+			}
+			id: "14B7788A761A544C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F218C2DC6806499"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "568C6FD064AF004A"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellcaster_workbench"
+					}
+					type: "item"
+				}
+				{
+					id: "22DC6386BFA9B225"
+					item: {
+						count: 1
+						id: "apprenticecodex:spell_calibration_bench"
+					}
+					type: "item"
+				}
+			]
+			x: 11.76134096359992d
+			y: 0.9543891962645537d
+		}
+		{
+			dependencies: ["14B7788A761A544C"]
+			icon: {
+				id: "apprenticecodex:copper_spellcaster_gun"
+			}
+			id: "1723D98F2D2C94FF"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "783D7040A1625644"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "33A5D1C6C0A1D622"
+					item: {
+						count: 1
+						id: "apprenticecodex:copper_spellcaster_gun"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "16E9D8A4FFD13C17"
+					item: {
+						count: 1
+						id: "apprenticecodex:basic_spellcaster_round"
+					}
+					type: "item"
+				}
+			]
+			x: 13.533795542959497d
+			y: 2.603147748663073d
+		}
+		{
+			dependencies: ["14B7788A761A544C"]
+			icon: {
+				id: "apprenticecodex:atelier_station"
+			}
+			id: "7C020CBA9565B014"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F9420E70AB810A6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5F5A783C7C193E77"
+					item: {
+						count: 1
+						id: "apprenticecodex:atelier_station"
+					}
+					type: "item"
+				}
+				{
+					id: "14330417BDD59CAF"
+					item: {
+						count: 1
+						id: "apprenticecodex:alchemy_brewer"
+					}
+					type: "item"
+				}
+			]
+			x: 13.655116203501601d
+			y: 1.108062032951219d
+		}
+		{
+			dependencies: ["7C020CBA9565B014"]
+			icon: {
+				id: "apprenticecodex:spell_dispenser"
+			}
+			id: "1FE89503D57C4C48"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F7F631A52BB5D93"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2C25E3A1A55E4084"
+					item: {
+						count: 1
+						id: "apprenticecodex:spell_dispenser"
+					}
+					type: "item"
+				}
+			]
+			x: 15.548891443403283d
+			y: 1.2617348696378845d
+		}
+		{
+			dependencies: ["407AA66EE7E2C5C3"]
+			icon: {
+				id: "apprenticecodex:essence_smoker"
+			}
+			id: "2DAD5401DC8B1D99"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "769DD6BBA4F493DD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6212C7FBB93F9BBC"
+					item: {
+						count: 1
+						id: "apprenticecodex:essence_smoker"
+					}
+					type: "item"
+				}
+				{
+					id: "41B2C13EC4F7D908"
+					item: {
+						count: 1
+						id: "apprenticecodex:arcanum_in_a_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 11.640020303057817d
+			y: 2.4494749119764077d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "hazennstuff:chlorophyte_ingot"
+			}
+			id: "3EA25370425A1732"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "60D6D89ECA692723"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1B014D61A4B93730"
+					item: {
+						count: 1
+						id: "hazennstuff:chlorophyte_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 7.852469823254451d
+			y: 2.142129238603077d
+		}
+		{
+			dependencies: ["3EA25370425A1732"]
+			icon: {
+				id: "hazennstuff:archery_rune"
+			}
+			id: "1B6B6F5268199D9D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "23429FCD848DEF8E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B21A72AC55D18F6"
+					item: {
+						count: 1
+						id: "hazennstuff:archery_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 9.746245063156135d
+			y: 2.2958020752897426d
+		}
+		{
+			dependencies: ["3EA25370425A1732"]
+			icon: {
+				id: "hazennstuff:excalibur_fragment"
+			}
+			id: "14FA91F2EF38861E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7894805825F07A11"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E074F88884E99FA"
+					item: {
+						count: 1
+						id: "hazennstuff:excalibur_fragment"
+					}
+					type: "item"
+				}
+			]
+			x: 9.62492440261403d
+			y: 3.790887791001597d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "irons_jewelry:jewelcrafting_station"
+			}
+			id: "1989B53E7830364B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65096D5065DFBD7B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "7E437602D9C0D1F4"
+					item: {
+						count: 1
+						id: "irons_jewelry:jewelcrafting_station"
+					}
+					type: "item"
+				}
+			]
+			x: 7.609828502170243d
+			y: 5.132300670026786d
+		}
+		{
+			dependencies: ["1989B53E7830364B"]
+			icon: {
+				id: "irons_jewelry:recipe"
+			}
+			id: "7D667F05754D8C9C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3103B6D43A776DA0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "766A6EDE8A2FE7F9"
+					item: {
+						count: 1
+						id: "irons_jewelry:recipe"
+					}
+					type: "item"
+				}
+			]
+			x: 9.503603742071926d
+			y: 5.285973506713451d
+		}
+		{
+			dependencies: ["1989B53E7830364B"]
+			icon: {
+				id: "irons_jewelry:ring"
+			}
+			id: "385D1C3EEB2805B9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14E60EF395B38988"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4E31CB4E151A5A60"
+					item: {
+						count: 1
+						id: "irons_jewelry:ring"
+					}
+					type: "item"
+				}
+			]
+			x: 9.38228308152982d
+			y: 6.781059222425305d
+		}
+		{
+			dependencies: ["77353353E122995B"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "3C9342F3A3EE1743"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "72E6CD6622E90F9A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "4634377CD04F5634"
+					type: "checkmark"
+				}
+			]
+			x: 7.3671871810860345d
+			y: 8.122472101450494d
+		}
+		{
+			dependencies: ["3C9342F3A3EE1743"]
+			icon: {
+				id: "minecraft:ominous_bottle"
+			}
+			id: "2ED83C1E5981291E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5F1D068F2F6484E7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "624421AD3F99DEC7"
+					type: "checkmark"
+				}
+			]
+			x: 9.260962420987717d
+			y: 8.27614493813716d
+		}
+		{
+			dependencies: ["1FE89503D57C4C48"]
+			icon: {
+				id: "apprenticecodex:essence_smoker"
+			}
+			id: "4CBE36A93CA27103"
+			rewards: [
+				{
+					id: "6B6E7F741A6B6E3A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1993AF90ADF521D0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2FB1166F5B2BB5BE"
+					item: {
+						count: 1
+						id: "apprenticecodex:essence_smoker"
+					}
+					type: "item"
+				}
+			]
+			x: 37.05393178445431d
+			y: -30.240164630199118d
+		}
+		{
+			dependencies: ["4CBE36A93CA27103"]
+			icon: {
+				id: "apprenticecodex:magnetic_stability_anchor"
+			}
+			id: "145F77DF2FF8B8BA"
+			rewards: [
+				{
+					id: "5D76B7C7CA6EB282"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2B03E6611072E3F0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "69E95D9A58776C65"
+					item: {
+						count: 1
+						id: "apprenticecodex:magnetic_stability_anchor"
+					}
+					type: "item"
+				}
+			]
+			x: 39.245114108882056d
+			y: -31.278779102039096d
+		}
+		{
+			dependencies: ["145F77DF2FF8B8BA"]
+			icon: {
+				id: "apprenticecodex:spellcasters_flask"
+			}
+			id: "15C561BE2089AA3D"
+			rewards: [
+				{
+					id: "774B2623AC91B12C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1B0F28A42E77FC82"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "772F3C9205AA40A6"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellcasters_flask"
+					}
+					type: "item"
+				}
+			]
+			x: 39.04898946401976d
+			y: -28.861852308841247d
+		}
+		{
+			dependencies: ["15C561BE2089AA3D"]
+			icon: {
+				id: "apprenticecodex:alchemists_flask"
+			}
+			id: "15B2437DC8820E46"
+			rewards: [
+				{
+					id: "561955CC1F26164D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3C8F891DB05FD69F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "29C575154226B179"
+					item: {
+						count: 1
+						id: "apprenticecodex:alchemists_flask"
+					}
+					type: "item"
+				}
+			]
+			x: 38.37643086447381d
+			y: -25.15804346132438d
+		}
+		{
+			dependencies: ["15B2437DC8820E46"]
+			icon: {
+				id: "apprenticecodex:arcane_cinder"
+			}
+			id: "7F4A7374BF7FB95A"
+			rewards: [
+				{
+					id: "6FA9149ED4805A82"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6EE55E3E5390010B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3E61E331042F18A4"
+					item: {
+						count: 1
+						id: "apprenticecodex:arcane_cinder"
+					}
+					type: "item"
+				}
+			]
+			x: 39.94066794486865d
+			y: -24.41890083956901d
+		}
+		{
+			dependencies: ["7F4A7374BF7FB95A"]
+			icon: {
+				id: "apprenticecodex:spellstained_arcane_ingot"
+			}
+			id: "6488A54C3BD460AF"
+			rewards: [
+				{
+					id: "422996E76EFD6206"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "28D3D56472677037"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "259C498BA3756A48"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellstained_arcane_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 40.925765683154495d
+			y: -22.996666011911604d
+		}
+		{
+			dependencies: ["6488A54C3BD460AF"]
+			icon: {
+				id: "apprenticecodex:comfort_berries"
+			}
+			id: "7F438A563BEE0CE1"
+			rewards: [
+				{
+					id: "18B52CA2C13BB29E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6016E434D70C1414"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "710F033A7EA30AE8"
+					item: {
+						count: 1
+						id: "apprenticecodex:comfort_berries"
+					}
+					type: "item"
+				}
+			]
+			x: 41.06776793589193d
+			y: -21.27242565187039d
+		}
+		{
+			dependencies: ["7F438A563BEE0CE1"]
+			icon: {
+				id: "apprenticecodex:crystalline_arcane_shard"
+			}
+			id: "196F433ED099A5BA"
+			rewards: [
+				{
+					id: "2746B894CCA3D93D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7826460910C25179"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4ED5286647BDA7C3"
+					item: {
+						count: 1
+						id: "apprenticecodex:crystalline_arcane_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 40.32862531413656d
+			y: -19.70818857147555d
+		}
+		{
+			dependencies: ["196F433ED099A5BA"]
+			icon: {
+				id: "apprenticecodex:explorers_cane"
+			}
+			id: "4AEF2C6E920B717D"
+			rewards: [
+				{
+					id: "1CB662B130D9AB8E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "64C559234AF520EA"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "340A834CD51400E7"
+					item: {
+						count: 1
+						id: "apprenticecodex:explorers_cane"
+					}
+					type: "item"
+				}
+			]
+			x: 38.906390486479154d
+			y: -18.723090833189705d
+		}
+		{
+			dependencies: ["4AEF2C6E920B717D"]
+			icon: {
+				id: "apprenticecodex:floatmount_broom"
+			}
+			id: "59608C701BC863D5"
+			rewards: [
+				{
+					id: "7184ADA6F4CE26EA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2BAC3958C8396DBC"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E870EB1D48B9627"
+					item: {
+						count: 1
+						id: "apprenticecodex:floatmount_broom"
+					}
+					type: "item"
+				}
+			]
+			x: 37.18215012643794d
+			y: -18.58108858045227d
+		}
+		{
+			dependencies: ["59608C701BC863D5"]
+			icon: {
+				id: "apprenticecodex:grimoire_manifest"
+			}
+			id: "1F20CF82860F23E9"
+			rewards: [
+				{
+					id: "1EB78E2D813EA3C3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E46643983406EAA"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5FF515F42A02903D"
+					item: {
+						count: 1
+						id: "apprenticecodex:grimoire_manifest"
+					}
+					type: "item"
+				}
+			]
+			x: 35.6179130460431d
+			y: -19.32023120220764d
+		}
+		{
+			dependencies: ["1F20CF82860F23E9"]
+			icon: {
+				id: "apprenticecodex:hoverride_broom"
+			}
+			id: "7A8710772C6D7315"
+			rewards: [
+				{
+					id: "1A09DFE5C9BCD97D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4CA4A9A85F064C17"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1997E71CF13430AD"
+					item: {
+						count: 1
+						id: "apprenticecodex:hoverride_broom"
+					}
+					type: "item"
+				}
+			]
+			x: 34.632815307757255d
+			y: -20.742466029865042d
+		}
+		{
+			dependencies: ["7A8710772C6D7315"]
+			icon: {
+				id: "apprenticecodex:instant_search_brazier"
+			}
+			id: "55A70D3C2142137C"
+			rewards: [
+				{
+					id: "1344C67FA0BC2E82"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "794029109C1E8701"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3ECF457CD64021E2"
+					item: {
+						count: 1
+						id: "apprenticecodex:instant_search_brazier"
+					}
+					type: "item"
+				}
+			]
+			x: 34.49081305501982d
+			y: -22.46670638990626d
+		}
+		{
+			dependencies: ["55A70D3C2142137C"]
+			icon: {
+				id: "apprenticecodex:luminous_device"
+			}
+			id: "3B4249771E858541"
+			rewards: [
+				{
+					id: "4BC1307BF32F1370"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3BBCDB232831B111"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6EDE559AC9A9C46F"
+					item: {
+						count: 1
+						id: "apprenticecodex:luminous_device"
+					}
+					type: "item"
+				}
+			]
+			x: 35.22995567677519d
+			y: -24.0309434703011d
+		}
+		{
+			dependencies: ["3B4249771E858541"]
+			icon: {
+				id: "apprenticecodex:photon_siphon"
+			}
+			id: "57AA625FDDEE8767"
+			rewards: [
+				{
+					id: "51533063E9A9AF18"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "754A7EC3C1CEC55F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2624122FE8066CAC"
+					item: {
+						count: 1
+						id: "apprenticecodex:photon_siphon"
+					}
+					type: "item"
+				}
+			]
+			x: 36.652190504432596d
+			y: -25.016041208586945d
+		}
+		{
+			dependencies: ["57AA625FDDEE8767"]
+			icon: {
+				id: "apprenticecodex:iron_spell_amplifier"
+			}
+			id: "6EDE56D9E0BE9D73"
+			rewards: [
+				{
+					id: "567D603D42C9A028"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "37E4C40035B2CA88"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "1F24365AB25AD3BB"
+					item: {
+						count: 1
+						id: "apprenticecodex:iron_spell_amplifier"
+					}
+					type: "item"
+				}
+			]
+			x: 37.05317140822168d
+			y: -15.011076997628868d
+		}
+		{
+			dependencies: ["6EDE56D9E0BE9D73"]
+			icon: {
+				id: "apprenticecodex:spell_extract_shard"
+			}
+			id: "4086BD9F47B993CF"
+			rewards: [
+				{
+					id: "3BDAD47C850E75F1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A03F5E199A5600A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "770144C082F47C10"
+					item: {
+						count: 1
+						id: "apprenticecodex:spell_extract_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 38.34873109597401d
+			y: -12.96131479301315d
+		}
+		{
+			dependencies: ["4086BD9F47B993CF"]
+			icon: {
+				id: "apprenticecodex:storage_stabilizer"
+			}
+			id: "5E2EF76535589ADE"
+			rewards: [
+				{
+					id: "399A569E65A4D989"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14EB70A24C483545"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "52A8511E78AF90F5"
+					item: {
+						count: 1
+						id: "apprenticecodex:storage_stabilizer"
+					}
+					type: "item"
+				}
+			]
+			x: 35.925805111183436d
+			y: -12.864208293608456d
+		}
+		{
+			dependencies: ["5E2EF76535589ADE"]
+			icon: {
+				id: "apprenticecodex:chargecast_catalystbook"
+			}
+			id: "6B2405C55D1F04F2"
+			rewards: [
+				{
+					id: "3219C4305042E6FF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "49381D9B95AD29B9"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "19D64B16A5384288"
+					item: {
+						count: 1
+						id: "apprenticecodex:chargecast_catalystbook"
+					}
+					type: "item"
+				}
+			]
+			x: 36.2112211524298d
+			y: -8.68930471161336d
+		}
+		{
+			dependencies: ["6B2405C55D1F04F2"]
+			icon: {
+				id: "apprenticecodex:charged_twin_blade_staff"
+			}
+			id: "4860EC590E95D4BB"
+			rewards: [
+				{
+					id: "24C2F4A1ED025E80"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4F465A5F18D70EB4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2716947EDCC548CF"
+					item: {
+						count: 1
+						id: "apprenticecodex:charged_twin_blade_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 37.90899735237187d
+			y: -8.356550397008988d
+		}
+		{
+			dependencies: ["4860EC590E95D4BB"]
+			icon: {
+				id: "apprenticecodex:circuit_heat_staff"
+			}
+			id: "1F44C4834A74F2F5"
+			rewards: [
+				{
+					id: "370CF766E360B13B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "20117A37021AC5E3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "110B579B8D6744D6"
+					item: {
+						count: 1
+						id: "apprenticecodex:circuit_heat_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 39.21293751416013d
+			y: -7.2194886073716855d
+		}
+		{
+			dependencies: ["1F44C4834A74F2F5"]
+			icon: {
+				id: "apprenticecodex:crystal_bladed_staff"
+			}
+			id: "5A12CBC7D006FF22"
+			rewards: [
+				{
+					id: "541EFA1CBA497A1B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D6A8AD411068C53"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4CD027C10BE3F674"
+					item: {
+						count: 1
+						id: "apprenticecodex:crystal_bladed_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 39.7736519244649d
+			y: -5.582794130979056d
+		}
+		{
+			dependencies: ["5A12CBC7D006FF22"]
+			icon: {
+				id: "apprenticecodex:focus_staffbow"
+			}
+			id: "6F564A0BC53AC916"
+			rewards: [
+				{
+					id: "19B6C0794F3824A1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17030CCD5894E480"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6976B0EF514F17EE"
+					item: {
+						count: 1
+						id: "apprenticecodex:focus_staffbow"
+					}
+					type: "item"
+				}
+			]
+			x: 39.44089760986053d
+			y: -3.885017931036984d
+		}
+		{
+			dependencies: ["6F564A0BC53AC916"]
+			icon: {
+				id: "apprenticecodex:fullauto_rapidcast_spellrifle"
+			}
+			id: "567CACFC6F6D3EEF"
+			rewards: [
+				{
+					id: "4F68B1DCBE99D1F4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F4B90368EE4A927"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "174F291B1E5A6006"
+					item: {
+						count: 1
+						id: "apprenticecodex:fullauto_rapidcast_spellrifle"
+					}
+					type: "item"
+				}
+			]
+			x: 38.30383582022322d
+			y: -2.581077769248726d
+		}
+		{
+			dependencies: ["567CACFC6F6D3EEF"]
+			icon: {
+				id: "apprenticecodex:mithril_freecast_staff"
+			}
+			id: "1A1C16C0887FEA5F"
+			rewards: [
+				{
+					id: "1CED6BCBB478170B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "78810876BCAC6652"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "35A54F56A96236BA"
+					item: {
+						count: 1
+						id: "apprenticecodex:mithril_freecast_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 36.66714134383059d
+			y: -2.0203633589439565d
+		}
+		{
+			dependencies: ["1A1C16C0887FEA5F"]
+			icon: {
+				id: "apprenticecodex:multicast_echo_staff"
+			}
+			id: "15D9C0401F6C0523"
+			rewards: [
+				{
+					id: "4499D0D529587D38"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "31B98D56AC44B121"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "72E486D865F1662D"
+					item: {
+						count: 1
+						id: "apprenticecodex:multicast_echo_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 34.969365143888524d
+			y: -2.3531176735483292d
+		}
+		{
+			dependencies: ["15D9C0401F6C0523"]
+			icon: {
+				id: "apprenticecodex:multipurpose_staffrifle"
+			}
+			id: "11D887CB8E9BF7D6"
+			rewards: [
+				{
+					id: "44CC194A8BCEA48C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "44D380A5C17DD1BD"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "33C01CD599B1C397"
+					item: {
+						count: 1
+						id: "apprenticecodex:multipurpose_staffrifle"
+					}
+					type: "item"
+				}
+			]
+			x: 33.66542498210027d
+			y: -3.4901794631856298d
+		}
+		{
+			dependencies: ["11D887CB8E9BF7D6"]
+			icon: {
+				id: "apprenticecodex:pastel_staff"
+			}
+			id: "6747C23E1228368E"
+			rewards: [
+				{
+					id: "2A0242929BE1E643"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7429CD074FFE3FA6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "58AB5387D6D0F75D"
+					item: {
+						count: 1
+						id: "apprenticecodex:pastel_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 33.10471057179549d
+			y: -5.12687393957826d
+		}
+		{
+			dependencies: ["6747C23E1228368E"]
+			icon: {
+				id: "apprenticecodex:revolvercast_staff"
+			}
+			id: "245599F915CA3895"
+			rewards: [
+				{
+					id: "76E3B67F0B3F777E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18F02BF46546AD9A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "39E66B79B3D845BA"
+					item: {
+						count: 1
+						id: "apprenticecodex:revolvercast_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 33.437464886399866d
+			y: -6.824650139520333d
+		}
+		{
+			dependencies: ["245599F915CA3895"]
+			icon: {
+				id: "apprenticecodex:scrollcaster_gauntlet"
+			}
+			id: "253E34A13AF81D30"
+			rewards: [
+				{
+					id: "7A307560E8618077"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4829CAEF73E77556"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1E13ACE70BBE3000"
+					item: {
+						count: 1
+						id: "apprenticecodex:scrollcaster_gauntlet"
+					}
+					type: "item"
+				}
+			]
+			x: 34.574526676037166d
+			y: -8.12859030130859d
+		}
+		{
+			dependencies: ["253E34A13AF81D30"]
+			icon: {
+				id: "apprenticecodex:smashcast_scepter"
+			}
+			id: "24BC983D14E1335F"
+			rewards: [
+				{
+					id: "14F0AEE272812BF2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "12B452CBE91B1BBC"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "1BC7AB77E9831338"
+					item: {
+						count: 1
+						id: "apprenticecodex:smashcast_scepter"
+					}
+					type: "item"
+				}
+			]
+			x: 35.52923273668244d
+			y: 0.6873143788043943d
+		}
+		{
+			dependencies: ["24BC983D14E1335F"]
+			icon: {
+				id: "apprenticecodex:soulstained_steel_swingcast_staff"
+			}
+			id: "1F096DBF6D7447FE"
+			rewards: [
+				{
+					id: "21EC810A848BEEDD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "765DBE960450A5A4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4984DB8028A03585"
+					item: {
+						count: 1
+						id: "apprenticecodex:soulstained_steel_swingcast_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 37.165891401367254d
+			y: 1.1665059909904332d
+		}
+		{
+			dependencies: ["1F096DBF6D7447FE"]
+			icon: {
+				id: "apprenticecodex:fullauto_spell_casting_round"
+			}
+			id: "79A0DF6948456443"
+			rewards: [
+				{
+					id: "10F8D65C9BF0BBC5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "60F216BFC8A387D0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4BD17B14EF43404F"
+					item: {
+						count: 1
+						id: "apprenticecodex:fullauto_spell_casting_round"
+					}
+					type: "item"
+				}
+			]
+			x: 37.98434420318914d
+			y: 2.662638069741248d
+		}
+		{
+			dependencies: ["79A0DF6948456443"]
+			icon: {
+				id: "apprenticecodex:iron_spellcaster_gun"
+			}
+			id: "7DACE20732680D7F"
+			rewards: [
+				{
+					id: "1F1B04EE03762547"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "40D2B7D491F3A342"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7621AAF0CA67F2FF"
+					item: {
+						count: 1
+						id: "apprenticecodex:iron_spellcaster_gun"
+					}
+					type: "item"
+				}
+			]
+			x: 37.5051525910031d
+			y: 4.299296734426064d
+		}
+		{
+			dependencies: ["7DACE20732680D7F"]
+			icon: {
+				id: "apprenticecodex:iron_swingcast_staff"
+			}
+			id: "5577439CF41E3DB9"
+			rewards: [
+				{
+					id: "63B55C00132DF57E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5250C75E17DEAD7E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1E282259853035CA"
+					item: {
+						count: 1
+						id: "apprenticecodex:iron_swingcast_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 36.009020512252285d
+			y: 5.117749536247954d
+		}
+		{
+			dependencies: ["5577439CF41E3DB9"]
+			icon: {
+				id: "apprenticecodex:spell_invoke_card"
+			}
+			id: "626B57D226AAC654"
+			rewards: [
+				{
+					id: "45963B6C109C743E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3B03AFF5F804C03F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5CFA3B958AA34675"
+					item: {
+						count: 1
+						id: "apprenticecodex:spell_invoke_card"
+					}
+					type: "item"
+				}
+			]
+			x: 34.37236184756747d
+			y: 4.6385579240619155d
+		}
+		{
+			dependencies: ["626B57D226AAC654"]
+			icon: {
+				id: "apprenticecodex:wooden_wand"
+			}
+			id: "43E7A346B99DF97D"
+			rewards: [
+				{
+					id: "4DEAC2B1837E8C26"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "617459D2E1DC0D7C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1A21068CB3C74D38"
+					item: {
+						count: 1
+						id: "apprenticecodex:wooden_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 33.553909045745584d
+			y: 3.1424258453111d
+		}
+		{
+			dependencies: ["43E7A346B99DF97D"]
+			icon: {
+				id: "apprenticecodex:zenith_staff"
+			}
+			id: "66CD453465D17C05"
+			rewards: [
+				{
+					id: "16291B042503B539"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14247B88B80319A0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "17DC612BB44AB738"
+					item: {
+						count: 1
+						id: "apprenticecodex:zenith_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 34.03310065793162d
+			y: 1.505767180626285d
+		}
+		{
+			dependencies: ["66CD453465D17C05"]
+			icon: {
+				id: "apprenticecodex:anti_mana_arrow"
+			}
+			id: "27C7421DE3D7D39A"
+			rewards: [
+				{
+					id: "2B97A8F231293E83"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17AD189AA8BF6B2B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "45ADF2470310BCA9"
+					item: {
+						count: 1
+						id: "apprenticecodex:anti_mana_arrow"
+					}
+					type: "item"
+				}
+			]
+			x: 34.76283010226168d
+			y: 8.114672315992845d
+		}
+		{
+			dependencies: ["27C7421DE3D7D39A"]
+			icon: {
+				id: "apprenticecodex:bulwark_greatshield"
+			}
+			id: "6351CDD6BECC88F5"
+			rewards: [
+				{
+					id: "226C84A3F2D1AFEF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18CDB2E24DA51C37"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7C181CD519459F9C"
+					item: {
+						count: 1
+						id: "apprenticecodex:bulwark_greatshield"
+					}
+					type: "item"
+				}
+			]
+			x: 36.46258059205481d
+			y: 8.416305032284926d
+		}
+		{
+			dependencies: ["6351CDD6BECC88F5"]
+			icon: {
+				id: "apprenticecodex:elemental_bow"
+			}
+			id: "298DB50A7404F6E1"
+			rewards: [
+				{
+					id: "2396F5F4C163B26C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "26AE187527EE7B69"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "536AF38866798522"
+					item: {
+						count: 1
+						id: "apprenticecodex:elemental_bow"
+					}
+					type: "item"
+				}
+			]
+			x: 37.72942673821732d
+			y: 9.589009114755418d
+		}
+		{
+			dependencies: ["298DB50A7404F6E1"]
+			icon: {
+				id: "apprenticecodex:mana_force_blade"
+			}
+			id: "1411620F0D85A99C"
+			rewards: [
+				{
+					id: "3E06D352ABF02703"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7EA93CBFE867EFB5"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "193D366CA39B3804"
+					item: {
+						count: 1
+						id: "apprenticecodex:mana_force_blade"
+					}
+					type: "item"
+				}
+			]
+			x: 38.16115384044973d
+			y: 11.260459303151038d
+		}
+		{
+			dependencies: ["1411620F0D85A99C"]
+			icon: {
+				id: "apprenticecodex:novice_mana_force_release_device"
+			}
+			id: "4349E879F71F9DD4"
+			rewards: [
+				{
+					id: "78ED83421867E05B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4AD4AC489FBE7447"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "79D8183E3A384F71"
+					item: {
+						count: 1
+						id: "apprenticecodex:novice_mana_force_release_device"
+					}
+					type: "item"
+				}
+			]
+			x: 37.62069159423119d
+			y: 12.899981972558864d
+		}
+		{
+			dependencies: ["4349E879F71F9DD4"]
+			icon: {
+				id: "apprenticecodex:parrycast_buckler"
+			}
+			id: "6BDA15128DD4C870"
+			rewards: [
+				{
+					id: "5DA5710CA5DC1AC4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F813436CB93D4EE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2D5C45CA6374743B"
+					item: {
+						count: 1
+						id: "apprenticecodex:parrycast_buckler"
+					}
+					type: "item"
+				}
+			]
+			x: 36.27963294401234d
+			y: 13.987040259755528d
+		}
+		{
+			dependencies: ["6BDA15128DD4C870"]
+			icon: {
+				id: "apprenticecodex:psychic_drive_gauntlets"
+			}
+			id: "45B4C3A829642EEE"
+			rewards: [
+				{
+					id: "51F964CCC1FE03AD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5DAFAA84B3AC7B70"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4BDF115C7AE9B8BC"
+					item: {
+						count: 1
+						id: "apprenticecodex:psychic_drive_gauntlets"
+					}
+					type: "item"
+				}
+			]
+			x: 34.56375453577003d
+			y: 14.176500839342914d
+		}
+		{
+			dependencies: ["45B4C3A829642EEE"]
+			icon: {
+				id: "apprenticecodex:reflectcast_shield"
+			}
+			id: "101682CA2D354FA3"
+			rewards: [
+				{
+					id: "35CBA964578C95F8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2DF22AB0671DCA24"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "53EC4EB6ECCDCBA8"
+					item: {
+						count: 1
+						id: "apprenticecodex:reflectcast_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 33.01783564030371d
+			y: 13.408211315966515d
+		}
+		{
+			dependencies: ["101682CA2D354FA3"]
+			icon: {
+				id: "apprenticecodex:spell_reaper_scythe"
+			}
+			id: "27A5CA37C44F95FB"
+			rewards: [
+				{
+					id: "1EE9E94F16D8F7D5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "20F6739558F8727C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "171EBC1AA4313743"
+					item: {
+						count: 1
+						id: "apprenticecodex:spell_reaper_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: 32.13269458398298d
+			y: 11.926098184823969d
+		}
+		{
+			dependencies: ["27A5CA37C44F95FB"]
+			icon: {
+				id: "apprenticecodex:spell_side_edge"
+			}
+			id: "63D418CED2D04275"
+			rewards: [
+				{
+					id: "7B0F3FACC93A56C6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "414D4F79986B152D"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3CFFE0432C1CC886"
+					item: {
+						count: 1
+						id: "apprenticecodex:spell_side_edge"
+					}
+					type: "item"
+				}
+			]
+			x: 32.18935739808182d
+			y: 10.200721892942067d
+		}
+		{
+			dependencies: ["63D418CED2D04275"]
+			icon: {
+				id: "apprenticecodex:spellcharged_greatsword"
+			}
+			id: "10285F60F321785D"
+			rewards: [
+				{
+					id: "3EEA78CE5CB1F543"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "676389268F6FAE0E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6D0ACB0586E00258"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellcharged_greatsword"
+					}
+					type: "item"
+				}
+			]
+			x: 33.169834039484165d
+			y: 8.779877222066983d
+		}
+		{
+			dependencies: ["10285F60F321785D"]
+			icon: {
+				id: "apprenticecodex:absorption_amplify_amulet"
+			}
+			id: "1D92E41ABD9F37F1"
+			rewards: [
+				{
+					id: "580B3F5C6EDBB10C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7DA0551AF8DB887A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "4883497770E73BD6"
+					item: {
+						count: 1
+						id: "apprenticecodex:absorption_amplify_amulet"
+					}
+					type: "item"
+				}
+			]
+			x: 34.036126590755494d
+			y: 16.098183147713623d
+		}
+		{
+			dependencies: ["1D92E41ABD9F37F1"]
+			icon: {
+				id: "apprenticecodex:apprentice_mage_scarf"
+			}
+			id: "143C83C651B9CFA7"
+			rewards: [
+				{
+					id: "11AFA55A540D67BD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C70E7CE1D1DABC8"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5BDF46CF94269744"
+					item: {
+						count: 1
+						id: "apprenticecodex:apprentice_mage_scarf"
+					}
+					type: "item"
+				}
+			]
+			x: 35.74830437292951d
+			y: 16.346410263894043d
+		}
+		{
+			dependencies: ["143C83C651B9CFA7"]
+			icon: {
+				id: "apprenticecodex:archivists_grimoire"
+			}
+			id: "4F90A34426E1F300"
+			rewards: [
+				{
+					id: "363B33F2F917A2E4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10FE9C52E46D6A4E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1A2B3FC679DF4B2B"
+					item: {
+						count: 1
+						id: "apprenticecodex:archivists_grimoire"
+					}
+					type: "item"
+				}
+			]
+			x: 37.106980269997294d
+			y: 17.417470143501447d
+		}
+		{
+			dependencies: ["4F90A34426E1F300"]
+			icon: {
+				id: "apprenticecodex:ashen_circlet"
+			}
+			id: "4BAF229B90DF4809"
+			rewards: [
+				{
+					id: "344AF863A447F559"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "526EFB2B5A07EA0C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4E83F610F71F3D81"
+					item: {
+						count: 1
+						id: "apprenticecodex:ashen_circlet"
+					}
+					type: "item"
+				}
+			]
+			x: 37.7480981725639d
+			y: 19.024373156749654d
+		}
+		{
+			dependencies: ["4BAF229B90DF4809"]
+			icon: {
+				id: "apprenticecodex:attackcast_ring"
+			}
+			id: "18DB02831EDA9BEF"
+			rewards: [
+				{
+					id: "2185599AEA1C7CCE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "66DB702C06441EDE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "25A0027AC7B7D946"
+					item: {
+						count: 1
+						id: "apprenticecodex:attackcast_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 37.499871056383476d
+			y: 20.736550938923664d
+		}
+		{
+			dependencies: ["18DB02831EDA9BEF"]
+			icon: {
+				id: "apprenticecodex:autocast_amulet"
+			}
+			id: "4E316E9512EBD7D4"
+			rewards: [
+				{
+					id: "230A44029A8116DE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D35F36AF87F7DFF"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "57321AD3B8AF34CE"
+					item: {
+						count: 1
+						id: "apprenticecodex:autocast_amulet"
+					}
+					type: "item"
+				}
+			]
+			x: 36.42881117677607d
+			y: 22.095226835991447d
+		}
+		{
+			dependencies: ["4E316E9512EBD7D4"]
+			icon: {
+				id: "apprenticecodex:chromatic_magia_dress_hat"
+			}
+			id: "7E00889E3E4C97A4"
+			rewards: [
+				{
+					id: "1844E42F324C3E06"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5E6A870F47EFD9A4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4AA817031CD99A86"
+					item: {
+						count: 1
+						id: "apprenticecodex:chromatic_magia_dress_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 34.82190816352787d
+			y: 22.736344738558056d
+		}
+		{
+			dependencies: ["7E00889E3E4C97A4"]
+			icon: {
+				id: "apprenticecodex:craftsmans_delight"
+			}
+			id: "2A6B0E26CC22B62E"
+			rewards: [
+				{
+					id: "7405B69904E3C675"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "421EB8DDB8385A30"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "668AEE26CF55B3D7"
+					item: {
+						count: 1
+						id: "apprenticecodex:craftsmans_delight"
+					}
+					type: "item"
+				}
+			]
+			x: 33.109730381353856d
+			y: 22.488117622377636d
+		}
+		{
+			dependencies: ["2A6B0E26CC22B62E"]
+			icon: {
+				id: "apprenticecodex:element_maiden_robe_ribbon"
+			}
+			id: "19C7891EF86331C2"
+			rewards: [
+				{
+					id: "204896FE9A785916"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6C534BB9408484A0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "16CA46F8199DBBDA"
+					item: {
+						count: 1
+						id: "apprenticecodex:element_maiden_robe_ribbon"
+					}
+					type: "item"
+				}
+			]
+			x: 31.751054484286076d
+			y: 21.417057742770233d
+		}
+		{
+			dependencies: ["19C7891EF86331C2"]
+			icon: {
+				id: "apprenticecodex:enchanted_circlet"
+			}
+			id: "12F3D8D8F91A136D"
+			rewards: [
+				{
+					id: "198B83E6898A8C76"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "11332BE8DFA4DF92"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B3FB2AAAF9BA85B"
+					item: {
+						count: 1
+						id: "apprenticecodex:enchanted_circlet"
+					}
+					type: "item"
+				}
+			]
+			x: 31.109936581719467d
+			y: 19.810154729522026d
+		}
+		{
+			dependencies: ["12F3D8D8F91A136D"]
+			icon: {
+				id: "apprenticecodex:enchantress_hat"
+			}
+			id: "68E46886C1CADFDA"
+			rewards: [
+				{
+					id: "5049B7FBD4968BEA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "37F6430A36E15982"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "194E99E08D918C95"
+					item: {
+						count: 1
+						id: "apprenticecodex:enchantress_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 31.358163697899887d
+			y: 18.097976947348013d
+		}
+		{
+			dependencies: ["68E46886C1CADFDA"]
+			icon: {
+				id: "apprenticecodex:shock_absorption_plate"
+			}
+			id: "175273D9D8D7E807"
+			rewards: [
+				{
+					id: "79B1D3E2C53420D3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F445A59EF8705AB"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D59FB11272568CE"
+					item: {
+						count: 1
+						id: "apprenticecodex:shock_absorption_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 32.429223577507294d
+			y: 16.739301050280233d
+		}
+		{
+			dependencies: ["175273D9D8D7E807"]
+			icon: {
+				id: "apprenticecodex:ender_grimoire"
+			}
+			id: "4DEDD53CE4B62596"
+			rewards: [
+				{
+					id: "7C8CF885AB8B8C42"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2D153EE9AA5C959D"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "55AEED922FB66ED3"
+					item: {
+						count: 1
+						id: "apprenticecodex:ender_grimoire"
+					}
+					type: "item"
+				}
+			]
+			x: 33.35551558431739d
+			y: 24.356815764190944d
+		}
+		{
+			dependencies: ["4DEDD53CE4B62596"]
+			icon: {
+				id: "apprenticecodex:explorers_codex"
+			}
+			id: "178FEC3E7AA1F921"
+			rewards: [
+				{
+					id: "4A72220D03E1FA26"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "563837A70CAD302A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4CB85F6E285CCF9C"
+					item: {
+						count: 1
+						id: "apprenticecodex:explorers_codex"
+					}
+					type: "item"
+				}
+			]
+			x: 35.06847434177497d
+			y: 24.599594993588653d
+		}
+		{
+			dependencies: ["178FEC3E7AA1F921"]
+			icon: {
+				id: "apprenticecodex:isekai_travel_guidebook"
+			}
+			id: "1C45738C4E893769"
+			rewards: [
+				{
+					id: "39C4EE43E5CC791B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "311D690F285ABE90"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "58E7E3F22194E879"
+					item: {
+						count: 1
+						id: "apprenticecodex:isekai_travel_guidebook"
+					}
+					type: "item"
+				}
+			]
+			x: 36.430550526669414d
+			y: 25.66632735248707d
+		}
+		{
+			dependencies: ["1C45738C4E893769"]
+			icon: {
+				id: "apprenticecodex:jumpcast_charm"
+			}
+			id: "33327D7D18374F78"
+			rewards: [
+				{
+					id: "6E84704DF306AEA1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "75BD4B8FCD6CFB96"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7B667DAD100F679D"
+					item: {
+						count: 1
+						id: "apprenticecodex:jumpcast_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 37.07677692522858d
+			y: 27.271182766779216d
+		}
+		{
+			dependencies: ["33327D7D18374F78"]
+			icon: {
+				id: "apprenticecodex:magi_agent_suit_hood"
+			}
+			id: "340079DCF7558E72"
+			rewards: [
+				{
+					id: "7C45A34C501D0039"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3E965823FFEEEDD0"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1E12474D803232DF"
+					item: {
+						count: 1
+						id: "apprenticecodex:magi_agent_suit_hood"
+					}
+					type: "item"
+				}
+			]
+			x: 36.83399769583087d
+			y: 28.984141524236797d
+		}
+		{
+			dependencies: ["340079DCF7558E72"]
+			icon: {
+				id: "apprenticecodex:magi_compressor_gadget"
+			}
+			id: "673D79F7ACB9702B"
+			rewards: [
+				{
+					id: "41A3DEA5A5870844"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EC295EA1C9BE432"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2F0AA66D969607FE"
+					item: {
+						count: 1
+						id: "apprenticecodex:magi_compressor_gadget"
+					}
+					type: "item"
+				}
+			]
+			x: 35.767265336932454d
+			y: 30.34621770913124d
+		}
+		{
+			dependencies: ["673D79F7ACB9702B"]
+			icon: {
+				id: "apprenticecodex:mana_maneuver_gear"
+			}
+			id: "66F5753F55BF0CB9"
+			rewards: [
+				{
+					id: "70CD35EFE9F1EAB7"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "660FA2660BDBE967"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2875942B5FEF9B71"
+					item: {
+						count: 1
+						id: "apprenticecodex:mana_maneuver_gear"
+					}
+					type: "item"
+				}
+			]
+			x: 34.16240992264031d
+			y: 30.992444107690407d
+		}
+		{
+			dependencies: ["66F5753F55BF0CB9"]
+			icon: {
+				id: "apprenticecodex:mana_shield_charm"
+			}
+			id: "7AAE20B8A6D2C634"
+			rewards: [
+				{
+					id: "594CE9DC5BD69438"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5A17A4B95DE36B85"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "412A800CE56A9ADF"
+					item: {
+						count: 1
+						id: "apprenticecodex:mana_shield_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 32.44945116518272d
+			y: 30.7496648782927d
+		}
+		{
+			dependencies: ["7AAE20B8A6D2C634"]
+			icon: {
+				id: "apprenticecodex:mana_soul_transducer"
+			}
+			id: "6DEB0699944F0BBC"
+			rewards: [
+				{
+					id: "1A49FD1703CF2B2E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6705F0BCF7C05D74"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7C4A26D2DC6360F7"
+					item: {
+						count: 1
+						id: "apprenticecodex:mana_soul_transducer"
+					}
+					type: "item"
+				}
+			]
+			x: 31.087374980288285d
+			y: 29.68293251939428d
+		}
+		{
+			dependencies: ["6DEB0699944F0BBC"]
+			icon: {
+				id: "apprenticecodex:mana_thruster"
+			}
+			id: "7AAC9FD4817E34DD"
+			rewards: [
+				{
+					id: "47D46087ACA2E56D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "52388FCB4EE9DCEB"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5BC93DFE5D7D56E1"
+					item: {
+						count: 1
+						id: "apprenticecodex:mana_thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 30.441148581729117d
+			y: 28.078077105102135d
+		}
+		{
+			dependencies: ["7AAC9FD4817E34DD"]
+			icon: {
+				id: "apprenticecodex:monarch_bond_charm"
+			}
+			id: "37A4E2ED917402C5"
+			rewards: [
+				{
+					id: "359B129D4A21B424"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19CB7F6ACB97EFDF"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3DEE3186D036826E"
+					item: {
+						count: 1
+						id: "apprenticecodex:monarch_bond_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 30.683927811126825d
+			y: 26.36511834764455d
+		}
+		{
+			dependencies: ["37A4E2ED917402C5"]
+			icon: {
+				id: "apprenticecodex:protection_spell_supporter"
+			}
+			id: "26F91BBFE39E1225"
+			rewards: [
+				{
+					id: "71FBF645B441F875"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D271B003D85F241"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4221830F6E529530"
+					item: {
+						count: 1
+						id: "apprenticecodex:protection_spell_supporter"
+					}
+					type: "item"
+				}
+			]
+			x: 31.750660170025238d
+			y: 25.003042162750113d
+		}
+		{
+			dependencies: ["26F91BBFE39E1225"]
+			icon: {
+				id: "apprenticecodex:quickcast_scroll_cartridge"
+			}
+			id: "3BA6B659D9E699B7"
+			rewards: [
+				{
+					id: "578E20C1A17F0A76"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C51ADC251FAF6BA"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "447C6C231159FA79"
+					item: {
+						count: 1
+						id: "apprenticecodex:quickcast_scroll_cartridge"
+					}
+					type: "item"
+				}
+			]
+			x: 32.682684014784314d
+			y: 32.614520613850985d
+		}
+		{
+			dependencies: ["3BA6B659D9E699B7"]
+			icon: {
+				id: "apprenticecodex:rings_on_ring"
+			}
+			id: "6890335DAE9976E0"
+			rewards: [
+				{
+					id: "25EE8CB19C8BE99F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65C7E46ED8468684"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "20119EBE55CCA4F7"
+					item: {
+						count: 1
+						id: "apprenticecodex:rings_on_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 34.39584538401596d
+			y: 32.855865972103224d
+		}
+		{
+			dependencies: ["6890335DAE9976E0"]
+			icon: {
+				id: "apprenticecodex:satellite_followcast_amulet"
+			}
+			id: "250A439058B3AF1A"
+			rewards: [
+				{
+					id: "7CE8840A4A0FAEEE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "125A53D1D2134AC6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48031538FFAC6659"
+					item: {
+						count: 1
+						id: "apprenticecodex:satellite_followcast_amulet"
+					}
+					type: "item"
+				}
+			]
+			x: 35.75881397142659d
+			y: 33.921457868050936d
+		}
+		{
+			dependencies: ["250A439058B3AF1A"]
+			icon: {
+				id: "apprenticecodex:scarlet_thirst"
+			}
+			id: "647589A463FFCED6"
+			rewards: [
+				{
+					id: "432ACABEE2FB28CB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6A85C858ECEA11BE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "14D5E357CCD5EB21"
+					item: {
+						count: 1
+						id: "apprenticecodex:scarlet_thirst"
+					}
+					type: "item"
+				}
+			]
+			x: 36.40638344471053d
+			y: 35.5257718137138d
+		}
+		{
+			dependencies: ["647589A463FFCED6"]
+			icon: {
+				id: "apprenticecodex:shooting_star_mantle"
+			}
+			id: "49F14974430D05B9"
+			rewards: [
+				{
+					id: "4D06A0E2CC112A1B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6BC38A04609F027A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4741793C9223AB4D"
+					item: {
+						count: 1
+						id: "apprenticecodex:shooting_star_mantle"
+					}
+					type: "item"
+				}
+			]
+			x: 36.16503808645829d
+			y: 37.23893318294545d
+		}
+		{
+			dependencies: ["49F14974430D05B9"]
+			icon: {
+				id: "apprenticecodex:soulcollector_hat"
+			}
+			id: "6C577B66DABFF20F"
+			rewards: [
+				{
+					id: "259987CB4CCB1415"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3F44A723C75CEE36"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1FC4A3CD7FAE1C45"
+					item: {
+						count: 1
+						id: "apprenticecodex:soulcollector_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 35.09944619051057d
+			y: 38.60190177035608d
+		}
+		{
+			dependencies: ["6C577B66DABFF20F"]
+			icon: {
+				id: "apprenticecodex:spell_cast_parrying_ring"
+			}
+			id: "5E3BE4DC0476339C"
+			rewards: [
+				{
+					id: "350716F82EE1B300"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "43F095BEF9CAAAFE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B3708F3FB6016E8"
+					item: {
+						count: 1
+						id: "apprenticecodex:spell_cast_parrying_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 33.49513224484771d
+			y: 39.249471243640016d
+		}
+		{
+			dependencies: ["5E3BE4DC0476339C"]
+			icon: {
+				id: "apprenticecodex:spellcaster_accessory_case"
+			}
+			id: "41C0C976568AE353"
+			rewards: [
+				{
+					id: "143ED8301D65E52F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "134031C21AA593D2"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "107538F2E2168D70"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellcaster_accessory_case"
+					}
+					type: "item"
+				}
+			]
+			x: 31.78197087561606d
+			y: 39.00812588538778d
+		}
+		{
+			dependencies: ["41C0C976568AE353"]
+			icon: {
+				id: "apprenticecodex:spellcaster_ammo_pouch"
+			}
+			id: "7A4FA61E46665787"
+			rewards: [
+				{
+					id: "459E871BD60CEAD5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "43FEE86759E1DC58"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A43EBBCD5AF11EB"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellcaster_ammo_pouch"
+					}
+					type: "item"
+				}
+			]
+			x: 30.419002288205434d
+			y: 37.942533989440065d
+		}
+		{
+			dependencies: ["7A4FA61E46665787"]
+			icon: {
+				id: "apprenticecodex:spellcaster_quiver"
+			}
+			id: "3283A67C8BBCB8AF"
+			rewards: [
+				{
+					id: "3F28494065DF5806"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6704F5A69C55ACA5"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1D1E89FF25FC9D80"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellcaster_quiver"
+					}
+					type: "item"
+				}
+			]
+			x: 29.771432814921496d
+			y: 36.3382200437772d
+		}
+		{
+			dependencies: ["3283A67C8BBCB8AF"]
+			icon: {
+				id: "apprenticecodex:spellstained_runic_tablet"
+			}
+			id: "592CFE226A522712"
+			rewards: [
+				{
+					id: "5B38DD7831E6BB8B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "15A0F701D2EA3B6F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1A2E02A228CB87A0"
+					item: {
+						count: 1
+						id: "apprenticecodex:spellstained_runic_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: 30.012778173173736d
+			y: 34.62505867454555d
+		}
+		{
+			dependencies: ["592CFE226A522712"]
+			icon: {
+				id: "apprenticecodex:stealth_rune_armor_body"
+			}
+			id: "3E5FF1C3FB38C988"
+			rewards: [
+				{
+					id: "2BC202376351E06A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1DAF24C5ED61E728"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "356950E3C8619452"
+					item: {
+						count: 1
+						id: "apprenticecodex:stealth_rune_armor_body"
+					}
+					type: "item"
+				}
+			]
+			x: 31.07837006912145d
+			y: 33.26209008713492d
+		}
+		{
+			dependencies: ["3E5FF1C3FB38C988"]
+			icon: {
+				id: "apprenticecodex:undying_emblem"
+			}
+			id: "7516CBFA58D46405"
+			rewards: [
+				{
+					id: "2A12447C05711210"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "66223982C81DC68B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "3C97C078F465F947"
+					item: {
+						count: 1
+						id: "apprenticecodex:undying_emblem"
+					}
+					type: "item"
+				}
+			]
+			x: 39.783621276260476d
+			y: 43.780867328516415d
+		}
+	]
+}

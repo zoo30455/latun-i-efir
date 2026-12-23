@@ -2,6 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "tab_home"
+	group: "334F313D1F70DFF4"
 	icon: {
 		id: "handcrafted:oak_chair"
 	}
@@ -35,12 +36,11 @@
 			y: 14.7d
 		}
 	]
-	order_index: 9
+	order_index: 32
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["1EABF1D3332E42B9"]
 			icon: {
 				id: "handcrafted:oak_chair"
 			}
@@ -48,14 +48,14 @@
 			rewards: [
 				{
 					auto: "enabled"
-					command: "/puffish_skills experience add {p} latun:drevo 300"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
 						id: "kubejs:drevo_xp"
 					}
 					id: "1C52C9B82A9FDF83"
 					silent: true
-					title: "+300 к Древу"
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -71,7 +71,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["13100020C2D05CA8", "19B7476C05882565"]
+			dependencies: ["13100020C2D05CA8"]
 			icon: {
 				id: "handcrafted:oak_chair"
 			}

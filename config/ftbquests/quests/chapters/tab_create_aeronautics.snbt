@@ -1,0 +1,762 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_create_aeronautics"
+	group: "2EAA9718BAF5A32A"
+	icon: {
+		id: "aeronautics:propeller_bearing"
+	}
+	id: "5ADED87BED203554"
+	images: [
+		{
+			height: 0.7d
+			id: "4D93F614FD12F9DC"
+			image: "modpack:textures/quests/labels/create_aeronautics.png"
+			rotation: -90.0d
+			width: 8.575d
+			x: 1.6280148386165126e-15d
+			y: -26.5875d
+		}
+		{
+			height: 0.5d
+			id: "192B09A771496972"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -5.500000000000001d
+			y: -22.299999999999997d
+		}
+		{
+			height: 0.5d
+			id: "67533716DF9A31BF"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 5.500000000000001d
+			y: 22.299999999999997d
+		}
+	]
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "aeronautics:aviators_goggles"
+			}
+			id: "1B397EEE8C1458B9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "53BC58B886441876"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "4DD9FBC84C9EBAEE"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B397EEE8C1458B9"]
+			icon: {
+				id: "simulated:physics_assembler"
+			}
+			id: "142BA0FE211DC017"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C8E28FF3D15BCD1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5FA2B72AE0E07C62"
+					item: {
+						count: 1
+						id: "simulated:physics_assembler"
+					}
+					type: "item"
+				}
+				{
+					id: "5CB6032FC44DB4FB"
+					item: {
+						count: 1
+						id: "simulated:honey_glue"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["142BA0FE211DC017"]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "41A095E4F8D60D24"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5CAF5CD4D818354A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "114687A1C9F3C43F"
+					type: "checkmark"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["41A095E4F8D60D24"]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "47AA95B95C480765"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7475385BD8E72518"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 32L
+					id: "586B56682899820D"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					id: "2D122F7F9CBBAF6D"
+					item: {
+						count: 1
+						id: "aeronautics:adjustable_burner"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["47AA95B95C480765"]
+			icon: {
+				id: "simulated:altitude_sensor"
+			}
+			id: "162AA4ABDE07451C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "133F53F22DEE2CEC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2DA53A7F9D6DBAAD"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["47AA95B95C480765"]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "1E01BA0C97F28871"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C2BEB3B047A56D7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "146F9ACF82A58DAB"
+					item: {
+						count: 1
+						id: "aeronautics:propeller_bearing"
+					}
+					type: "item"
+				}
+				{
+					id: "715647D32744F981"
+					item: {
+						count: 1
+						id: "aeronautics:wooden_propeller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["1E01BA0C97F28871"]
+			icon: {
+				id: "simulated:white_portable_engine"
+			}
+			id: "22617C909FA80FE8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1362398E572F9AB2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "62AF0CBFDAE2DAC0"
+					item: {
+						count: 1
+						id: "simulated:white_portable_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["22617C909FA80FE8"]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "6D557F8E08C69F6C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4ADD399D6C1EAF0C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6E06BB671FC69AC2"
+					item: {
+						count: 1
+						id: "simulated:steering_wheel"
+					}
+					type: "item"
+				}
+				{
+					id: "37AA2584A74F46C7"
+					item: {
+						count: 1
+						id: "simulated:throttle_lever"
+					}
+					type: "item"
+				}
+				{
+					id: "4CFD946AC04C351A"
+					item: {
+						count: 1
+						id: "simulated:swivel_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["162AA4ABDE07451C"]
+			icon: {
+				id: "aeronautics:steam_vent"
+			}
+			id: "37C0B29EE1F833D4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "49CA502E301B0853"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "218A74876B5ED359"
+					item: {
+						count: 1
+						id: "aeronautics:steam_vent"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -15.6d
+		}
+		{
+			dependencies: ["6D557F8E08C69F6C"]
+			icon: {
+				id: "aeronautics:gyroscopic_propeller_bearing"
+			}
+			id: "7A75C24757AEAB41"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7241855130D0A2E5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1AFC966F10A5CB05"
+					item: {
+						count: 1
+						id: "aeronautics:gyroscopic_propeller_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.500000000000001d
+			y: -19.4d
+		}
+		{
+			dependencies: ["162AA4ABDE07451C"]
+			icon: {
+				id: "aeronautics:levitite"
+			}
+			id: "1B6AD25A833931DB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "62A39FD76CD071D7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					count: 8L
+					id: "3A9323CA71C11481"
+					item: {
+						count: 1
+						id: "aeronautics:levitite"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -15.6d
+		}
+		{
+			dependencies: ["6D557F8E08C69F6C"]
+			icon: {
+				id: "offroad:wheel_mount"
+			}
+			id: "72C4A875C2BCF88B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6E4B62BB1EB69CBB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "1B5E473A03EAF637"
+					item: {
+						count: 1
+						id: "offroad:wheel_mount"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5524FB5C10379866"
+					item: {
+						count: 1
+						id: "offroad:tire"
+					}
+					type: "item"
+				}
+			]
+			x: 1.1879073951729326e-15d
+			y: -19.4d
+		}
+		{
+			dependencies: ["72C4A875C2BCF88B"]
+			icon: {
+				id: "offroad:borehead_bearing"
+			}
+			id: "5880C75FF57CE251"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6A87EF87D2EBA3B3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "477F240532D07D53"
+					item: {
+						count: 1
+						id: "offroad:borehead_bearing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3B244C6D3B23B5C3"
+					item: {
+						count: 1
+						id: "offroad:rockcutting_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.304248841091931e-15d
+			y: -21.299999999999997d
+		}
+		{
+			dependencies: ["142BA0FE211DC017"]
+			icon: {
+				id: "simulated:rope_winch"
+			}
+			id: "66252B9F7DC36788"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6EC0584E6A753729"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2BD11834CCC16F64"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+					type: "item"
+				}
+				{
+					id: "38DB14532795B15B"
+					item: {
+						count: 1
+						id: "simulated:rope_connector"
+					}
+					type: "item"
+				}
+				{
+					id: "3054503949E671BE"
+					item: {
+						count: 1
+						id: "simulated:rope_coupling"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["6D557F8E08C69F6C"]
+			icon: {
+				id: "simulated:docking_connector"
+			}
+			id: "4C804D541D64EAB2"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C7DA18B8C678D6F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "403A7BBBCC231399"
+					item: {
+						count: 1
+						id: "simulated:docking_connector"
+					}
+					type: "item"
+				}
+			]
+			x: -1.499999999999999d
+			y: -19.4d
+		}
+		{
+			dependencies: ["6D557F8E08C69F6C"]
+			icon: {
+				id: "simulated:navigation_table"
+			}
+			id: "13EE621CE8BD6289"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EEF76E7E33C8A5B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "141E2BFD13F2DABD"
+					item: {
+						count: 1
+						id: "simulated:navigation_table"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0000000000000013d
+			y: -19.4d
+		}
+		{
+			dependencies: ["1E01BA0C97F28871"]
+			icon: {
+				id: "aeronautics:mounted_potato_cannon"
+			}
+			id: "3BFE7BD6EFCC7F9C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "12BF8971889FCA89"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4C4A63883219B051"
+					item: {
+						count: 1
+						id: "aeronautics:mounted_potato_cannon"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -15.6d
+		}
+		{
+			dep_line_visibility: {
+				1B6AD25A833931DB: 0b
+			}
+			dependencies: ["6D557F8E08C69F6C", "1B6AD25A833931DB"]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "2D9909A3AA8236C2"
+			rewards: [
+				{
+					id: "7BBF8D3CD65E0A48"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3703D0B36C3909F9"
+					item: {
+						count: 1
+						id: "aeronautics:aviators_goggles"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4FF7F1EA2BFD62DE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7CE259A176F5C2C5"
+					type: "checkmark"
+				}
+			]
+			x: -2.9999999999999987d
+			y: -19.4d
+		}
+	]
+}

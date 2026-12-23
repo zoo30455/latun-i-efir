@@ -1,0 +1,512 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_apocalypse"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "panascraftrpgmod:void_gem"
+	}
+	id: "6C9A87FDA207D9D8"
+	images: [
+		{
+			height: 0.7d
+			id: "1D24B9AB0D07E035"
+			image: "modpack:textures/quests/labels/apocalypse.png"
+			rotation: -90.0d
+			width: 8.322222222222221d
+			x: 1.0385685216102415e-15d
+			y: -16.961111111111112d
+		}
+		{
+			height: 0.5d
+			id: "1AB1410831690EC1"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -8.5d
+			y: -12.8d
+		}
+		{
+			height: 0.5d
+			id: "4DA0DD33BA6F1661"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.5d
+			y: 12.8d
+		}
+	]
+	order_index: 26
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "panascraftrpgmod:void_gem"
+			}
+			id: "26AB0737A5484B0A"
+			rewards: [
+				{
+					id: "4F0002EB99522CE5"
+					type: "xp"
+					xp: 200
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "62B70C5987F5209A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "141B1156B3887925"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26AB0737A5484B0A"]
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "76F61811C2132FB4"
+			rewards: [
+				{
+					id: "78E890B811C3414A"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C47C62CD0F6AEA6"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:ice_bear"
+					id: "5D59053DA542A0B8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["76F61811C2132FB4"]
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "2AB5354E3C385A2D"
+			rewards: [
+				{
+					id: "39DFE7AEA82DCBE0"
+					type: "xp"
+					xp: 800
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5FB3476D65F59843"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:ice_lord"
+					id: "18D97644A829FAA8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["26AB0737A5484B0A"]
+			icon: {
+				id: "minecraft:wind_charge"
+			}
+			id: "4CAD78F258FA9D9F"
+			rewards: [
+				{
+					id: "779BCE1B67C2899D"
+					type: "xp"
+					xp: 800
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "281482BCE0F553D4"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:furacas"
+					id: "4F0FA11817981CDF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.500000000000001d
+			y: -8.0d
+		}
+		{
+			dependencies: ["26AB0737A5484B0A"]
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
+			id: "2FC148AEF4E107CA"
+			rewards: [
+				{
+					id: "5412BC7CFC73C5AD"
+					type: "xp"
+					xp: 900
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6239DB2EEBFF6F04"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:the_silence_death"
+					id: "23A6A67D035D43C2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.000000000000001d
+			y: -8.0d
+		}
+		{
+			dependencies: ["26AB0737A5484B0A"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "386662BBB7E26EDD"
+			optional: true
+			rewards: [
+				{
+					id: "45ADB6C44426FC63"
+					type: "xp"
+					xp: 600
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "594AFD9C14C49558"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:golem_king"
+					id: "45933F5DEED38601"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 7.500000000000001d
+			y: -7.999999999999999d
+		}
+		{
+			dependencies: ["26AB0737A5484B0A"]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "72B658C9E7D3A20C"
+			rewards: [
+				{
+					id: "1206FE4264F5DE60"
+					type: "xp"
+					xp: 900
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "53462E639FC78E5C"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:lava_lord"
+					id: "3F4239743A810C82"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["72B658C9E7D3A20C"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "478FEE7CE0E1706D"
+			rewards: [
+				{
+					id: "5A193BD67986B0A4"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "189AB097585FDF27"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:skeleton_god"
+					id: "1AF94CF8364B9828"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["26AB0737A5484B0A"]
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "7D4DC53EADFC34DD"
+			rewards: [
+				{
+					id: "5F745CB02EF9F63A"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4FE0A98CA915E6CA"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:abomination"
+					id: "35FECA905F2A6F35"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7D4DC53EADFC34DD"]
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "101945046E9E9144"
+			rewards: [
+				{
+					id: "503A9F011E554750"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7570839D469D70BB"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:the_queen_of_the_abyss"
+					id: "6BC2EE8A1AC6C0C6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0000000000000004d
+			y: -9.9d
+		}
+		{
+			dependencies: ["7D4DC53EADFC34DD"]
+			icon: {
+				id: "panascraftrpgmod:void_gem"
+			}
+			id: "5ED6D0BBFEC8EBB9"
+			optional: true
+			rewards: [
+				{
+					id: "7253F14C8DB28D78"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "293E57B60A98724F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "478AF6E2C3B98A51"
+					item: {
+						count: 1
+						id: "panascraftrpgmod:void_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -9.9d
+		}
+		{
+			dep_line_visibility: {
+				101945046E9E9144: 0b
+			}
+			dependencies: ["478FEE7CE0E1706D", "101945046E9E9144"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "4DBA13B4B29EF6F7"
+			rewards: [
+				{
+					id: "1423353E4E429478"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					id: "455175673504C336"
+					item: {
+						count: 2
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6DB3D5C5536A8BE1"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "panascraftrpgmod:the_chaos"
+					id: "3EFB0AE12CA94D6C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+	]
+}

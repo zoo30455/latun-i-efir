@@ -1,0 +1,2713 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_mystical"
+	group: "13203A1312E25E36"
+	icon: {
+		id: "mysticalagriculture:inferium_essence"
+	}
+	id: "11105BBFF9A7E76A"
+	images: [
+		{
+			height: 0.7d
+			id: "1DB2DC0F58F1E6CA"
+			image: "modpack:textures/quests/labels/mystical_agriculture.png"
+			rotation: -90.0d
+			width: 7.777777777777778d
+			x: 1.4872655016311745e-15d
+			y: -24.288888888888888d
+		}
+		{
+			height: 0.5d
+			id: "1FC6B59D75E8105C"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -12.523619428989845d
+			y: -53.72815862155703d
+		}
+		{
+			height: 0.5d
+			id: "3230B568CF0D66F5"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 12.523619428989845d
+			y: 53.72815862155703d
+		}
+	]
+	order_index: 17
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mysticalagriculture:inferium_essence"
+			}
+			id: "11BF134CA78C4538"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5BE6E7D253CADA4C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					count: 16L
+					id: "764257C82977F1BA"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11BF134CA78C4538"]
+			icon: {
+				id: "mysticalagriculture:inferium_ore"
+			}
+			id: "3FEE6A2E795AEFF9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2AFF0D0FED5D2E11"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "533D270E523420E6"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_ore"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "393686F21655AD15"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3FEE6A2E795AEFF9"]
+			icon: {
+				id: "mysticalagriculture:infusion_crystal"
+			}
+			id: "3A8C9CD2A58E416D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "193ADE609262F311"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "621267B6D444046E"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["3FEE6A2E795AEFF9"]
+			icon: {
+				id: "mysticalagriculture:inferium_seeds"
+			}
+			id: "2CF613F8A8E72CC7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "363F0FD8DA06500E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "77F5AF325EB01284"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2B89642EE4138852"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_farmland"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dep_line_visibility: {
+				3A8C9CD2A58E416D: 0b
+			}
+			dependencies: ["2CF613F8A8E72CC7", "3A8C9CD2A58E416D"]
+			icon: {
+				id: "mysticalagriculture:infusion_altar"
+			}
+			id: "543C38798792643B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5CE319FDCE31414D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "104B9A4C93183286"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_altar"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "776C21629A00C461"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["543C38798792643B"]
+			icon: {
+				id: "mysticalagriculture:iron_seeds"
+			}
+			id: "7B7B975F9176A4E7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3047441642093ADC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B6F8E9C7D70D971"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["543C38798792643B"]
+			icon: {
+				id: "mysticalagriculture:soulium_dagger"
+			}
+			id: "41FA909B0D1CB74F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7D224FFF03BE4463"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "37FFC687AA4F264F"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulium_dagger"
+					}
+					type: "item"
+				}
+				{
+					id: "7C402824AD4B8AC7"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soul_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["7B7B975F9176A4E7"]
+			icon: {
+				id: "mysticalagriculture:inferium_growth_accelerator"
+			}
+			id: "40F503D13A5599E0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7EDD461B44389525"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "2AB622CD157795BB"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_growth_accelerator"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "15C79796CC9063E4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -15.6d
+		}
+		{
+			dependencies: ["7B7B975F9176A4E7"]
+			icon: {
+				id: "mysticalagriculture:prudentium_essence"
+			}
+			id: "4871026FF9A723B5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "11D19F43A3FE7DB7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "16ECAD54A507CA62"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5199B0C3A1A53467"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tertium_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "256DD69B826EB86C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:imperium_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "6B2B83E77A90B109"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["4871026FF9A723B5"]
+			icon: {
+				id: "mysticalagriculture:awakening_altar"
+			}
+			id: "2BE38EFE0A8D6D15"
+			rewards: [
+				{
+					id: "5AEA08001C2DEF14"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D54B67120745C7B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "21C2C774E7664D61"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakening_altar"
+					}
+					type: "item"
+				}
+				{
+					id: "410EEA5097F09115"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakened_supremium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["40F503D13A5599E0"]
+			icon: {
+				id: "mysticalagriculture:harvester"
+			}
+			id: "501B56D051E1B355"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7AE96C851AE3F2C9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "326226C6DF425925"
+					item: {
+						count: 1
+						id: "mysticalagriculture:harvester"
+					}
+					type: "item"
+				}
+			]
+			x: 1.500000000000001d
+			y: -17.5d
+		}
+		{
+			dependencies: ["4871026FF9A723B5"]
+			icon: {
+				id: "mysticalagriculture:tinkering_table"
+			}
+			id: "7232DC302A567DCE"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16097FABA1CF2802"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A683F3A95FC65A9"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tinkering_table"
+					}
+					type: "item"
+				}
+			]
+			x: 3.000000000000001d
+			y: -17.5d
+		}
+		{
+			dep_line_visibility: {
+				41FA909B0D1CB74F: 0b
+			}
+			dependencies: ["2BE38EFE0A8D6D15", "41FA909B0D1CB74F"]
+			icon: {
+				id: "mysticalagriculture:awakening_altar"
+			}
+			id: "4166735F050ECA72"
+			rewards: [
+				{
+					id: "4EA37614C82AB6D5"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1D3CC9440524525E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "363B8431DAB92F19"
+					type: "checkmark"
+				}
+			]
+			x: 1.1879073951729326e-15d
+			y: -19.4d
+		}
+		{
+			dependencies: ["4166735F050ECA72"]
+			icon: {
+				id: "mysticalagriculture:fertilized_essence"
+			}
+			id: "26A54C47B50B7018"
+			rewards: [
+				{
+					id: "7989840B9C275590"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "60788E821C6C4077"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "47ED40F46A4A6AC9"
+					item: {
+						count: 1
+						id: "mysticalagriculture:fertilized_essence"
+					}
+					type: "item"
+				}
+			]
+			x: -4.1422538049298d
+			y: -30.41334122901023d
+		}
+		{
+			dependencies: ["26A54C47B50B7018"]
+			icon: {
+				id: "mysticalagriculture:prosperity_ore"
+			}
+			id: "107C83E9AEE21419"
+			rewards: [
+				{
+					id: "1C4A99FC39DDB275"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3B87B9A4E67B5945"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48B6D10C640B543E"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_ore"
+					}
+					type: "item"
+				}
+			]
+			x: -5.753523305607227d
+			y: -30.999795366637777d
+		}
+		{
+			dependencies: ["107C83E9AEE21419"]
+			icon: {
+				id: "mysticalagriculture:prosperity_seed_base"
+			}
+			id: "15ABD95A3F504C6C"
+			rewards: [
+				{
+					id: "4AE0D81017A99103"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F82EC23478D807F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "47130B258213C1CF"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_seed_base"
+					}
+					type: "item"
+				}
+			]
+			x: -6.610861899651866d
+			y: -32.484749370812764d
+		}
+		{
+			dependencies: ["15ABD95A3F504C6C"]
+			icon: {
+				id: "mysticalagriculture:watering_can"
+			}
+			id: "100810D5B2D2CECB"
+			rewards: [
+				{
+					id: "3E5AA7A0E73F5AE3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1720682E899305AF"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4E85790735475398"
+					item: {
+						count: 1
+						id: "mysticalagriculture:watering_can"
+					}
+					type: "item"
+				}
+			]
+			x: -6.313111330653106d
+			y: -34.173376759556255d
+		}
+		{
+			dependencies: ["100810D5B2D2CECB"]
+			icon: {
+				id: "mysticalagriculture:furnace"
+			}
+			id: "4437004701733A5E"
+			rewards: [
+				{
+					id: "2F22C8D99A0379F0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "31348237CCF9D720"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2382323E84420EA7"
+					item: {
+						count: 1
+						id: "mysticalagriculture:furnace"
+					}
+					type: "item"
+				}
+			]
+			x: -4.999592398974439d
+			y: -35.2755500106722d
+		}
+		{
+			dependencies: ["4437004701733A5E"]
+			icon: {
+				id: "mysticalagriculture:upgrade_base"
+			}
+			id: "6CE6AE71CC91239E"
+			rewards: [
+				{
+					id: "320BE42FCC0662DB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "311215A0127C7B25"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64AD913502A090AB"
+					item: {
+						count: 1
+						id: "mysticalagriculture:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: -3.2849152108851603d
+			y: -35.2755500106722d
+		}
+		{
+			dependencies: ["6CE6AE71CC91239E"]
+			icon: {
+				id: "mysticalagriculture:seed_reprocessor"
+			}
+			id: "4716568E67BB452C"
+			rewards: [
+				{
+					id: "56181B97620E26CA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "27E3E90669F22640"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "608DE6C6352041BF"
+					item: {
+						count: 1
+						id: "mysticalagriculture:seed_reprocessor"
+					}
+					type: "item"
+				}
+			]
+			x: -1.9713962792064947d
+			y: -34.173376759556255d
+		}
+		{
+			dependencies: ["4716568E67BB452C"]
+			icon: {
+				id: "mysticalagriculture:soul_extractor"
+			}
+			id: "535FDD5D593F819A"
+			rewards: [
+				{
+					id: "126187AB02077E9A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16F1F4B37E519560"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "334EB13CB58AA540"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soul_extractor"
+					}
+					type: "item"
+				}
+			]
+			x: -1.673645710207734d
+			y: -32.484749370812764d
+		}
+		{
+			dependencies: ["535FDD5D593F819A"]
+			icon: {
+				id: "mysticalagriculture:soulium_spawner"
+			}
+			id: "41C5774F653CCD61"
+			rewards: [
+				{
+					id: "45F65214E8AC5813"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "510E15462CAF14D4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3B20EBD8836A20B8"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulium_spawner"
+					}
+					type: "item"
+				}
+			]
+			x: -2.530984304252373d
+			y: -30.999795366637777d
+		}
+		{
+			dependencies: ["41C5774F653CCD61"]
+			icon: {
+				id: "mysticalagriculture:enchanter"
+			}
+			id: "3EDD2BB2B3EA0385"
+			rewards: [
+				{
+					id: "2C5597470616D23D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19F2AD22118ECD05"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "47C708C60E5932D8"
+					item: {
+						count: 1
+						id: "mysticalagriculture:enchanter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.1979913376026436d
+			y: -32.07281478527346d
+		}
+		{
+			dependencies: ["3EDD2BB2B3EA0385"]
+			icon: {
+				id: "mysticalagriculture:experience_capsule"
+			}
+			id: "74B047AAA893443A"
+			rewards: [
+				{
+					id: "1795FA4F02438631"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3F3E41C392122A7C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1334D5F0EB5FB55B"
+					item: {
+						count: 1
+						id: "mysticalagriculture:experience_capsule"
+					}
+					type: "item"
+				}
+			]
+			x: 1.2073426207816835d
+			y: -33.799095925931795d
+		}
+		{
+			dependencies: ["74B047AAA893443A"]
+			icon: {
+				id: "mysticalagriculture:passive_soulium_dagger"
+			}
+			id: "63875B0D99CA0C34"
+			rewards: [
+				{
+					id: "2F6B8BACBE4C6C6F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "723FE0449D0DA31D"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "43B47F3FCD802558"
+					item: {
+						count: 1
+						id: "mysticalagriculture:passive_soulium_dagger"
+					}
+					type: "item"
+				}
+			]
+			x: 2.1485074678362617d
+			y: -35.24628034878829d
+		}
+		{
+			dependencies: ["63875B0D99CA0C34"]
+			icon: {
+				id: "mysticalagriculture:soulium_ore"
+			}
+			id: "324B1176016F66E5"
+			rewards: [
+				{
+					id: "27665121B1DB07D9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2163596441C24FD6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "16E60EC30212424D"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulium_ore"
+					}
+					type: "item"
+				}
+			]
+			x: 3.7226726897795843d
+			y: -35.95489722490251d
+		}
+		{
+			dependencies: ["324B1176016F66E5"]
+			icon: {
+				id: "mysticalagriculture:soulstone"
+			}
+			id: "6BFBF273AC8F7335"
+			rewards: [
+				{
+					id: "68D5A77397636396"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4F1B94CB39B9E394"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4DA76F3AAC34C057"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulstone"
+					}
+					type: "item"
+				}
+			]
+			x: 5.430051951164608d
+			y: -35.69996570295578d
+		}
+		{
+			dependencies: ["6BFBF273AC8F7335"]
+			icon: {
+				id: "mysticalagriculture:witherproof_block"
+			}
+			id: "1CDD2DF3075EE038"
+			rewards: [
+				{
+					id: "4784C9CC81496D63"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "69A59421EEC0FCDB"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5F14F1DCB8FFAA64"
+					item: {
+						count: 1
+						id: "mysticalagriculture:witherproof_block"
+					}
+					type: "item"
+				}
+			]
+			x: 6.7285644002669756d
+			y: -34.562424739906135d
+		}
+		{
+			dependencies: ["1CDD2DF3075EE038"]
+			icon: {
+				id: "mysticalagriculture:awakened_supremium_essence"
+			}
+			id: "34B2B5A972065EAD"
+			rewards: [
+				{
+					id: "178EECC2F67C3557"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "553D19E2CA527E98"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2BACC1AB367F2E96"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakened_supremium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2059415093472206d
+			y: -32.90343555404146d
+		}
+		{
+			dependencies: ["34B2B5A972065EAD"]
+			icon: {
+				id: "mysticalagriculture:awakening_pedestal"
+			}
+			id: "28E6FFD394710F98"
+			rewards: [
+				{
+					id: "1DD5D3698877D862"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4ACD880AAAB3C746"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "753D37B1F8276E09"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakening_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 6.710619419257839d
+			y: -31.249715490016342d
+		}
+		{
+			dependencies: ["28E6FFD394710F98"]
+			icon: {
+				id: "mysticalagriculture:cognizant_dust"
+			}
+			id: "12A5A2E8DFA1A517"
+			rewards: [
+				{
+					id: "4D44048AA67DF167"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16A699C2508C5EBD"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6307B1C0CF476C32"
+					item: {
+						count: 1
+						id: "mysticalagriculture:cognizant_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 5.39985939382356d
+			y: -30.126308983531146d
+		}
+		{
+			dependencies: ["12A5A2E8DFA1A517"]
+			icon: {
+				id: "mysticalagriculture:air_essence"
+			}
+			id: "2538E53BB0281EB7"
+			rewards: [
+				{
+					id: "1F3D6E35704B3332"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D1ACAF80B388633"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "24BACB784242D4B6"
+					item: {
+						count: 1
+						id: "mysticalagriculture:air_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 3.689818479731991d
+			y: -29.889889662783844d
+		}
+		{
+			dependencies: ["2538E53BB0281EB7"]
+			icon: {
+				id: "mysticalagriculture:essence_vessel"
+			}
+			id: "36FCF838FFF1876C"
+			rewards: [
+				{
+					id: "79CA715C4826BB2B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2A793E74162903E3"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4087A38D982B44A2"
+					item: {
+						count: 1
+						id: "mysticalagriculture:essence_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.123422584635474d
+			y: -30.615518991652618d
+		}
+		{
+			dependencies: ["36FCF838FFF1876C"]
+			icon: {
+				id: "mysticalagriculture:inferium_watering_can"
+			}
+			id: "1E879DC6182D29BD"
+			rewards: [
+				{
+					id: "1D4662FA8E79D8B7"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1A32CAFE6DFF1670"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "73351265700EB986"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_watering_can"
+					}
+					type: "item"
+				}
+			]
+			x: 3.777123811314978d
+			y: -39.28938707906682d
+		}
+		{
+			dependencies: ["1E879DC6182D29BD"]
+			icon: {
+				id: "mysticalagriculture:master_infusion_crystal"
+			}
+			id: "153792517A456D33"
+			rewards: [
+				{
+					id: "5715CCD42A543117"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2099758747B9BAAF"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3E683FCEF083826D"
+					item: {
+						count: 1
+						id: "mysticalagriculture:master_infusion_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4172727615084453d
+			y: -40.29593150499293d
+		}
+		{
+			dependencies: ["153792517A456D33"]
+			icon: {
+				id: "mysticalagriculture:inferium_scythe"
+			}
+			id: "58AA34E82B08EBF2"
+			rewards: [
+				{
+					id: "142819074F3AAA72"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "335145A34806E0C6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6269F86B584EB4DF"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: 2.3563676205989217d
+			y: -41.98667605188156d
+		}
+		{
+			dependencies: ["58AA34E82B08EBF2"]
+			icon: {
+				id: "mysticalagriculture:inferium_sickle"
+			}
+			id: "74F33080569F162C"
+			rewards: [
+				{
+					id: "583F5CEE54ECB2A8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D2948E2DBCB418C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "51AFCC2A7C915B40"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_sickle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6402712019297403d
+			y: -43.088455591022104d
+		}
+		{
+			dependencies: ["74F33080569F162C"]
+			icon: {
+				id: "mysticalagriculture:unattuned_augment"
+			}
+			id: "3E77925344F398C1"
+			rewards: [
+				{
+					id: "5E225CEA57AA0A28"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3A8E86F529C0B048"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "15C9BBBECEF64FFF"
+					item: {
+						count: 1
+						id: "mysticalagriculture:unattuned_augment"
+					}
+					type: "item"
+				}
+			]
+			x: 5.302177921898605d
+			y: -42.77160765723496d
+		}
+		{
+			dependencies: ["3E77925344F398C1"]
+			icon: {
+				id: "mysticalagriculture:inferium_chestplate"
+			}
+			id: "4F917C06044F14A0"
+			rewards: [
+				{
+					id: "13238EDE9CBB5D72"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "103CCBD722AE47DA"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1C2737DE84D8EB31"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 6.090638123649956d
+			y: -41.27472520718183d
+		}
+		{
+			dependencies: ["4F917C06044F14A0"]
+			icon: {
+				id: "mysticalagriculture:inferium_pickaxe"
+			}
+			id: "33E89E9D63A18D86"
+			rewards: [
+				{
+					id: "36738696242335C6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "39B31ED3E5B1BBD6"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "609853D6BA5DA1B2"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 5.411925193607987d
+			y: -39.72499125659008d
+		}
+		{
+			dependencies: ["33E89E9D63A18D86"]
+			icon: {
+				id: "mysticalagriculture:absorption_v_augment"
+			}
+			id: "712B85C4D76133B9"
+			rewards: [
+				{
+					id: "22D23C624DB448F8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "779A35ACA09004C4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "7C2DA18D43CBB716"
+					item: {
+						count: 1
+						id: "mysticalagriculture:absorption_v_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -0.8393689786279404d
+			y: -40.693058674118355d
+		}
+		{
+			dependencies: ["712B85C4D76133B9"]
+			icon: {
+				id: "mysticalagriculture:attack_aoe_iii_augment"
+			}
+			id: "1A0794A8C79598D5"
+			rewards: [
+				{
+					id: "1ADEFD5457550F9C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "26D2F57B8EA78AE4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3B4AB5988FAD9D71"
+					item: {
+						count: 1
+						id: "mysticalagriculture:attack_aoe_iii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5376118988026501d
+			y: -39.11014165689873d
+		}
+		{
+			dependencies: ["1A0794A8C79598D5"]
+			icon: {
+				id: "mysticalagriculture:blindness_resistance_augment"
+			}
+			id: "53C25DC6DD53D567"
+			rewards: [
+				{
+					id: "68E45562A684D982"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "75AC4A77F3358454"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "25C68B5DE1AC5341"
+					item: {
+						count: 1
+						id: "mysticalagriculture:blindness_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -2.93376651429639d
+			y: -38.088416767991205d
+		}
+		{
+			dependencies: ["53C25DC6DD53D567"]
+			icon: {
+				id: "mysticalagriculture:fire_resistance_augment"
+			}
+			id: "3339C57E7D05B5DF"
+			rewards: [
+				{
+					id: "1446D16AEC432E06"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "27ED6B1ECC1A9C7A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "59FBE4D49CA34F5D"
+					item: {
+						count: 1
+						id: "mysticalagriculture:fire_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -4.653734323378627d
+			y: -37.901654366265326d
+		}
+		{
+			dependencies: ["3339C57E7D05B5DF"]
+			icon: {
+				id: "mysticalagriculture:flight_augment"
+			}
+			id: "7F8BD889BFA3D61F"
+			rewards: [
+				{
+					id: "4F0D46A69BC1A685"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "573DD3025CA195DF"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "36B5B75D9E64F6B2"
+					item: {
+						count: 1
+						id: "mysticalagriculture:flight_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -6.236651340598248d
+			y: -38.59989728644003d
+		}
+		{
+			dependencies: ["7F8BD889BFA3D61F"]
+			icon: {
+				id: "mysticalagriculture:haste_iii_augment"
+			}
+			id: "2F75058A8E17FE8D"
+			rewards: [
+				{
+					id: "34B77E9F08FC7883"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1FFA23F35982966E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "284FAC30214C1CCD"
+					item: {
+						count: 1
+						id: "mysticalagriculture:haste_iii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -7.258376229505776d
+			y: -39.996051901933775d
+		}
+		{
+			dependencies: ["2F75058A8E17FE8D"]
+			icon: {
+				id: "mysticalagriculture:health_boost_v_augment"
+			}
+			id: "250EDC275FCDA5A6"
+			rewards: [
+				{
+					id: "1E018087EEA5C8C0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "26EA2D7F4CB77375"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54E41A7448E1D657"
+					item: {
+						count: 1
+						id: "mysticalagriculture:health_boost_v_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -7.445138631231659d
+			y: -41.71601971101601d
+		}
+		{
+			dependencies: ["250EDC275FCDA5A6"]
+			icon: {
+				id: "mysticalagriculture:hunger_resistance_augment"
+			}
+			id: "162C2F83EA70662D"
+			rewards: [
+				{
+					id: "28923F14E238B63D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1FFDF55BCEFDBF7A"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "128DC883F5570CCA"
+					item: {
+						count: 1
+						id: "mysticalagriculture:hunger_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -6.746895711056949d
+			y: -43.29893672823563d
+		}
+		{
+			dependencies: ["162C2F83EA70662D"]
+			icon: {
+				id: "mysticalagriculture:jump_boost_iii_augment"
+			}
+			id: "3F0BCBB1A33F2553"
+			rewards: [
+				{
+					id: "171AF8C74EA48CDE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5F459FCBE1906B5C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "45076EADF913BDEC"
+					item: {
+						count: 1
+						id: "mysticalagriculture:jump_boost_iii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -5.350741095563212d
+			y: -44.32066161714316d
+		}
+		{
+			dependencies: ["3F0BCBB1A33F2553"]
+			icon: {
+				id: "mysticalagriculture:luck_iii_augment"
+			}
+			id: "5693C2342488F26F"
+			rewards: [
+				{
+					id: "6F1AEE611EDEDF12"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "102F380ACA4A8BFE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4DF56B5DEF34F194"
+					item: {
+						count: 1
+						id: "mysticalagriculture:luck_iii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6307732864809736d
+			y: -44.50742401886904d
+		}
+		{
+			dependencies: ["5693C2342488F26F"]
+			icon: {
+				id: "mysticalagriculture:mining_aoe_iv_augment"
+			}
+			id: "1320258A297F30A7"
+			rewards: [
+				{
+					id: "37118013FA75911F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C97774B48565BDD"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1293F8AEB2D4FE95"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mining_aoe_iv_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -2.047856269261351d
+			y: -43.80918109869433d
+		}
+		{
+			dependencies: ["1320258A297F30A7"]
+			icon: {
+				id: "mysticalagriculture:mining_fatigue_resistance_augment"
+			}
+			id: "1278BEA78AA2D43E"
+			rewards: [
+				{
+					id: "182ED71953AF129B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "42A556FFDEDB423B"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3CDCD0D368D6F618"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mining_fatigue_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -1.026131380353824d
+			y: -42.413026483200596d
+		}
+		{
+			dependencies: ["1278BEA78AA2D43E"]
+			icon: {
+				id: "mysticalagriculture:nausea_resistance_augment"
+			}
+			id: "691D55680CBDCD5F"
+			rewards: [
+				{
+					id: "49D4728E915300EF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "221117FA4EA0BF31"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "69EB4B3C1B9D8D18"
+					item: {
+						count: 1
+						id: "mysticalagriculture:nausea_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -5.891305675143721d
+			y: -47.155970507866336d
+		}
+		{
+			dependencies: ["691D55680CBDCD5F"]
+			icon: {
+				id: "mysticalagriculture:night_vision_augment"
+			}
+			id: "6A902D00580D93B7"
+			rewards: [
+				{
+					id: "255A32C5E458A70B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19C7B1E146D9358F"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "79520856CE48BF4D"
+					item: {
+						count: 1
+						id: "mysticalagriculture:night_vision_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -7.378472085289806d
+			y: -46.27194249501223d
+		}
+		{
+			dependencies: ["6A902D00580D93B7"]
+			icon: {
+				id: "mysticalagriculture:no_fall_damage_augment"
+			}
+			id: "198E628513528A91"
+			rewards: [
+				{
+					id: "2828BCE7FA9BF991"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5EEE27E81B9C48AB"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "55DDBE8A02901BE2"
+					item: {
+						count: 1
+						id: "mysticalagriculture:no_fall_damage_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -9.108409982558276d
+			y: -46.24993498329654d
+		}
+		{
+			dependencies: ["198E628513528A91"]
+			icon: {
+				id: "mysticalagriculture:pathing_aoe_iv_augment"
+			}
+			id: "301F660347A1EDA4"
+			rewards: [
+				{
+					id: "6DADEB23B53CD861"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "11E996BA00703494"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "68592943BC7A4CCC"
+					item: {
+						count: 1
+						id: "mysticalagriculture:pathing_aoe_iv_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -10.61758390442005d
+			y: -47.09584486771091d
+		}
+		{
+			dependencies: ["301F660347A1EDA4"]
+			icon: {
+				id: "mysticalagriculture:poison_resistance_augment"
+			}
+			id: "29149D0DE397C446"
+			rewards: [
+				{
+					id: "541B96B4D47FD402"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5F8219EECF8F13DE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "20CEA170FF898E0F"
+					item: {
+						count: 1
+						id: "mysticalagriculture:poison_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -11.501611917274154d
+			y: -48.58301127785699d
+		}
+		{
+			dependencies: ["29149D0DE397C446"]
+			icon: {
+				id: "mysticalagriculture:slow_falling_augment"
+			}
+			id: "28C0DCDA92B4F27F"
+			rewards: [
+				{
+					id: "689BA5C4CEF17B37"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "15C4988B52511DC9"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1C03325DBC0F2917"
+					item: {
+						count: 1
+						id: "mysticalagriculture:slow_falling_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -11.523619428989845d
+			y: -50.31294917512546d
+		}
+		{
+			dependencies: ["28C0DCDA92B4F27F"]
+			icon: {
+				id: "mysticalagriculture:slowness_resistance_augment"
+			}
+			id: "29C7162426865573"
+			rewards: [
+				{
+					id: "1873FCEEF0A11E55"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C4B61CCCA71D57D"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "299475BFA07FAF8A"
+					item: {
+						count: 1
+						id: "mysticalagriculture:slowness_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -10.67770954457548d
+			y: -51.822123096987234d
+		}
+		{
+			dependencies: ["29C7162426865573"]
+			icon: {
+				id: "mysticalagriculture:speed_iii_augment"
+			}
+			id: "7BC99E69A89F897B"
+			rewards: [
+				{
+					id: "218D9FCD4AC750D4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "40EC8D78AAF5706E"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5693494916FD62CE"
+					item: {
+						count: 1
+						id: "mysticalagriculture:speed_iii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -9.190543134429397d
+			y: -52.706151109841336d
+		}
+		{
+			dependencies: ["7BC99E69A89F897B"]
+			icon: {
+				id: "mysticalagriculture:step_assist_augment"
+			}
+			id: "19B0E0EAF5E87229"
+			rewards: [
+				{
+					id: "2556379B6A835A14"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7CFAFDFD85B329B4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D038311ADAACDAF"
+					item: {
+						count: 1
+						id: "mysticalagriculture:step_assist_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -7.460605237160927d
+			y: -52.72815862155703d
+		}
+		{
+			dependencies: ["19B0E0EAF5E87229"]
+			icon: {
+				id: "mysticalagriculture:strength_iii_augment"
+			}
+			id: "5B2F58A6A4BE4E46"
+			rewards: [
+				{
+					id: "711403286AC399F5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6534B1C2BE09AA1D"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2B3F37C640866CB5"
+					item: {
+						count: 1
+						id: "mysticalagriculture:strength_iii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -5.951431315299152d
+			y: -51.88224873714266d
+		}
+		{
+			dependencies: ["5B2F58A6A4BE4E46"]
+			icon: {
+				id: "mysticalagriculture:tilling_aoe_iv_augment"
+			}
+			id: "120977AE9C1FB6C1"
+			rewards: [
+				{
+					id: "3C067E0375BB4D81"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "697AE345486D3D28"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "68409396650A71DA"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tilling_aoe_iv_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -5.067403302445046d
+			y: -50.39508232699658d
+		}
+		{
+			dependencies: ["120977AE9C1FB6C1"]
+			icon: {
+				id: "mysticalagriculture:water_breathing_augment"
+			}
+			id: "6090C1D7C4F428C4"
+			rewards: [
+				{
+					id: "3810068F73FDB5DB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "36812809F163C80D"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54FCBC95C6B0744E"
+					item: {
+						count: 1
+						id: "mysticalagriculture:water_breathing_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -5.045395790729357d
+			y: -48.66514442972811d
+		}
+		{
+			dependencies: ["6090C1D7C4F428C4"]
+			icon: {
+				id: "mysticalagriculture:weakness_resistance_augment"
+			}
+			id: "40023927969AE715"
+			rewards: [
+				{
+					id: "69E1A633BDA9C31D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F83A4DD5B13450C"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "3DCADB1C38333339"
+					item: {
+						count: 1
+						id: "mysticalagriculture:weakness_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: -1.3816988778187314d
+			y: -49.26341832232188d
+		}
+		{
+			dependencies: ["40023927969AE715"]
+			icon: {
+				id: "mysticalagriculture:wither_resistance_augment"
+			}
+			id: "176D1C80B0B612AF"
+			rewards: [
+				{
+					id: "15AC7ED8CCF70822"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EC8EDD081A22F66"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "786F8174D57AB3F3"
+					item: {
+						count: 1
+						id: "mysticalagriculture:wither_resistance_augment"
+					}
+					type: "item"
+				}
+			]
+			x: 1.3816988778187373d
+			y: -49.714675282531694d
+		}
+	]
+}

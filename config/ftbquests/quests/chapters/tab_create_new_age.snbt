@@ -1,0 +1,595 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_create_new_age"
+	group: "2EAA9718BAF5A32A"
+	icon: {
+		id: "create_new_age:generator_coil"
+	}
+	id: "698BFE64DE1FFBA9"
+	images: [
+		{
+			height: 0.7d
+			id: "600BC741978CE4AA"
+			image: "modpack:textures/quests/labels/create_new_age.png"
+			rotation: -90.0d
+			width: 6.222222222222222d
+			x: 1.4396403483309995e-15d
+			y: -23.51111111111111d
+		}
+		{
+			height: 0.5d
+			id: "365B1AACA5897587"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -7.599999999999999d
+			y: -29.022222222222222d
+		}
+		{
+			height: 0.5d
+			id: "1DD4B450729A2A00"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 7.599999999999999d
+			y: 29.022222222222222d
+		}
+	]
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create_new_age:basic_motor"
+			}
+			id: "57384BD231157B71"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2D5938C08EB68627"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "113B37DBDA9112C6"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57384BD231157B71"]
+			icon: {
+				id: "create_new_age:redstone_magnet"
+			}
+			id: "441C6E7D671EFC82"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F668D8CF5324811"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 8L
+					id: "1E6623DD18641135"
+					item: {
+						count: 1
+						id: "create_new_age:redstone_magnet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["441C6E7D671EFC82"]
+			icon: {
+				id: "create_new_age:generator_coil"
+			}
+			id: "4B3932A4908AB714"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17FA4B57AC889FED"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "16DC3F2C281BA705"
+					item: {
+						count: 1
+						id: "create_new_age:generator_coil"
+					}
+					type: "item"
+				}
+				{
+					id: "28A8ADD237FCC3C0"
+					item: {
+						count: 1
+						id: "create_new_age:carbon_brushes"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["4B3932A4908AB714"]
+			icon: {
+				id: "create_new_age:electrical_connector"
+			}
+			id: "73D755A0E3F08354"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5A2840A29FA3EDD9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "421D68BF7F3C4046"
+					item: {
+						count: 1
+						id: "create_new_age:electrical_connector"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1BD91AC9C8FE3448"
+					item: {
+						count: 1
+						id: "create_new_age:copper_wire"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["73D755A0E3F08354"]
+			icon: {
+				id: "create_new_age:basic_energiser"
+			}
+			id: "1DD9614599981934"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "609AC003924B2B77"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1663A431FCE81C95"
+					item: {
+						count: 1
+						id: "create_new_age:basic_energiser"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "181A33D2AC5B9BC1"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["73D755A0E3F08354"]
+			icon: {
+				id: "create_new_age:basic_motor"
+			}
+			id: "5103EF09119F7A01"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "140F6B3F955A00A0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "29BF6F45158C3B91"
+					item: {
+						count: 1
+						id: "create_new_age:basic_motor"
+					}
+					type: "item"
+				}
+				{
+					id: "7C768436C11884B8"
+					item: {
+						count: 1
+						id: "create_new_age:basic_motor_extension"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["1DD9614599981934"]
+			icon: {
+				id: "create_new_age:copper_circuit"
+			}
+			id: "5E7F13033E39AE3F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "47D322288D743E9C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "263CEA51946CD950"
+					item: {
+						count: 1
+						id: "create_new_age:copper_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["57384BD231157B71"]
+			icon: {
+				id: "create_new_age:basic_solar_heating_plate"
+			}
+			id: "21050DBB98FDC0C3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3E4901AF576233B9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "10C90BE3189EE4DF"
+					item: {
+						count: 1
+						id: "create_new_age:basic_solar_heating_plate"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2C436724E16EAECB"
+					item: {
+						count: 1
+						id: "create_new_age:heat_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "4017A7D9A7F92CE8"
+					item: {
+						count: 1
+						id: "create_new_age:stirling_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["21050DBB98FDC0C3"]
+			icon: {
+				id: "create_new_age:thorium"
+			}
+			id: "6EF82F787724747F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "331E3C21D77AB58A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "61D9BA4279360F25"
+					item: {
+						count: 1
+						id: "create_new_age:thorium"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dep_line_visibility: {
+				6EF82F787724747F: 0b
+			}
+			dependencies: ["6EF82F787724747F", "5E7F13033E39AE3F"]
+			icon: {
+				id: "create_new_age:reactor_rod"
+			}
+			id: "2BEE5E3755601526"
+			rewards: [
+				{
+					id: "6B0BFB7569A948F4"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "49D036A1C157A7DD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "50DD2082046AC920"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "5D78BA0AFB890BAD"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_fuel_acceptor"
+					}
+					type: "item"
+				}
+				{
+					id: "7515AC437B5E2B30"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_heat_vent"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1C9BB454BCF6D020"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["73D755A0E3F08354"]
+			icon: {
+				id: "create_new_age:street_light"
+			}
+			id: "6E218DCAEF278002"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "44BE4D750ED0A177"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "36DACC28C86AE24E"
+					item: {
+						count: 1
+						id: "create_new_age:street_light"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999991d
+			y: -13.7d
+		}
+		{
+			dep_line_visibility: {
+				5103EF09119F7A01: 0b
+			}
+			dependencies: ["2BEE5E3755601526", "5103EF09119F7A01"]
+			icon: {
+				id: "create_new_age:reactor_rod"
+			}
+			id: "6459CC2EFD0553C8"
+			rewards: [
+				{
+					id: "1E3B8689BAD9178C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "66FD0E39A59884C7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "18BA3589EC13AB45"
+					type: "checkmark"
+				}
+			]
+			x: 1.1879073951729326e-15d
+			y: -19.4d
+		}
+		{
+			dependencies: ["6459CC2EFD0553C8"]
+			icon: {
+				id: "create_new_age:heater"
+			}
+			id: "56F97470C7E47A57"
+			rewards: [
+				{
+					id: "11417694B705E242"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3CB6C3919F49A0CF"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "1E5BA78F46209C5A"
+					item: {
+						count: 1
+						id: "create_new_age:heater"
+					}
+					type: "item"
+				}
+			]
+			x: -6.599999999999999d
+			y: -28.022222222222222d
+		}
+	]
+}

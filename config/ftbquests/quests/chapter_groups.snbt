@@ -1,3 +1,22 @@
 {
-	chapter_groups: [ ]
+	chapter_groups: [
+		{
+			id: "15BCDC1996ED9A45"
+		}
+		{
+			id: "2EAA9718BAF5A32A"
+		}
+		{
+			id: "13203A1312E25E36"
+		}
+		{
+			id: "1FDD8814C1794474"
+		}
+		{
+			id: "334F313D1F70DFF4"
+		}
+		{
+			id: "484C028E38528A76"
+		}
+	]
 }

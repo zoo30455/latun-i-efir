@@ -2,6 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "tab_wild"
+	group: "334F313D1F70DFF4"
 	icon: {
 		id: "alexsmobs:animal_dictionary"
 	}
@@ -35,12 +36,11 @@
 			y: 52.0909353370564d
 		}
 	]
-	order_index: 11
+	order_index: 33
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["1EABF1D3332E42B9"]
 			icon: {
 				id: "alexsmobs:animal_dictionary"
 			}
@@ -48,14 +48,14 @@
 			rewards: [
 				{
 					auto: "enabled"
-					command: "/puffish_skills experience add {p} latun:drevo 300"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
 					elevate_perms: true
 					icon: {
 						id: "kubejs:drevo_xp"
 					}
 					id: "30BF245715A8D6B0"
 					silent: true
-					title: "+300 к Древу"
+					title: "+60 к Древу"
 					type: "command"
 				}
 			]
@@ -212,7 +212,7 @@
 			y: -11.8d
 		}
 		{
-			dependencies: ["13A654CA9272BC01", "337C21C2523D4AC3"]
+			dependencies: ["13A654CA9272BC01"]
 			icon: {
 				id: "amcdelight:moose_roast"
 			}

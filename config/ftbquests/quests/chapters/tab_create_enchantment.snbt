@@ -1,0 +1,594 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_create_enchantment"
+	group: "2EAA9718BAF5A32A"
+	icon: {
+		id: "create_enchantment_industry:blaze_enchanter"
+	}
+	id: "116EEF0534883B78"
+	images: [
+		{
+			height: 0.7d
+			id: "5847CADE8A79284F"
+			image: "modpack:textures/quests/labels/create_enchantment.png"
+			rotation: -90.0d
+			width: 11.511111111111111d
+			x: 1.4852244236325957e-15d
+			y: -24.255555555555556d
+		}
+		{
+			height: 0.5d
+			id: "33023F04F969ACCA"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -14.2d
+			y: -35.211111111111116d
+		}
+		{
+			height: 0.5d
+			id: "4E9E5EFE0D1DDA96"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 14.2d
+			y: 35.211111111111116d
+		}
+	]
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create_enchantment_industry:blazes_enchanting_handbook"
+			}
+			id: "4FD70DC23ECE8118"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1256C9D2651AB22F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "760D7EA4BEEF7B92"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blazes_enchanting_handbook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FD70DC23ECE8118"]
+			icon: {
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			id: "57BC797657676289"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "39C50582008EE6F2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5A2388051FD55AE8"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_hatch"
+					}
+					type: "item"
+				}
+				{
+					id: "47C6599A6C0BE400"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["57BC797657676289"]
+			icon: {
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			id: "183EDD44E77AF845"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18FE59D73CFBE4C6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5E025FCEB9305FCD"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["4FD70DC23ECE8118"]
+			icon: {
+				id: "create_dragons_plus:blaze_upgrade_smithing_template"
+			}
+			id: "55E2C5B426DE260F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3C18E2CCC97C89EE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "35B740711F6C01F5"
+					item: {
+						count: 1
+						id: "create_dragons_plus:blaze_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dep_line_visibility: {
+				55E2C5B426DE260F: 0b
+			}
+			dependencies: ["55E2C5B426DE260F", "183EDD44E77AF845"]
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "15F3045D3DF923C9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F1612969F0361DE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "405B03B82A7A51B8"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "49150E97B8830582"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:enchanting_template"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["15F3045D3DF923C9"]
+			icon: {
+				id: "create_enchantment_industry:blaze_forger"
+			}
+			id: "7E3E11DB0B028338"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "15E643E5CB9B6D76"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5AD741100935E789"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["7E3E11DB0B028338"]
+			icon: {
+				id: "create_enchantment_industry:classic_blaze_enchanter"
+			}
+			id: "14A6140989DB5D85"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "77AD75AAAE4DC6BE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2A507736E12C7CDF"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:classic_blaze_enchanter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -15.6d
+		}
+		{
+			dependencies: ["15F3045D3DF923C9"]
+			icon: {
+				id: "create_enchantment_industry:printer"
+			}
+			id: "49E7925E9F8E8AD3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "34E84128E75A3BD5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7F0184F5863FFAB3"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["7E3E11DB0B028338"]
+			icon: {
+				id: "create_enchantment_industry:experience_cake"
+			}
+			id: "5AFCE5658ABA14DF"
+			rewards: [
+				{
+					id: "2A5634B9BB307468"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "659E0BBBC85CC894"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7DE65CDCF655B13B"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "189EC676A984BB81"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_block"
+					}
+					type: "item"
+				}
+				{
+					id: "7C42989D7DA5625F"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_enchanting_template"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["15F3045D3DF923C9"]
+			icon: {
+				id: "create_enchantment_industry:brass_bookshelf"
+			}
+			id: "109D5D7178995BD4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "69D5CE30AFAE51E4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "128E944C8943706C"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:brass_bookshelf"
+					}
+					type: "item"
+				}
+				{
+					id: "4204352E8B27F2F9"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:infuser"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999991d
+			y: -13.7d
+		}
+		{
+			dependencies: ["4FD70DC23ECE8118"]
+			icon: {
+				id: "create_enchantment_industry:ender_woven_bag"
+			}
+			id: "79ACA9CB862DDF4A"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5AD7118B6856A8A7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "66EA6D3BD11B3A65"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:ender_woven_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0000000000000004d
+			y: -8.0d
+		}
+		{
+			dep_line_visibility: {
+				14A6140989DB5D85: 0b
+			}
+			dependencies: ["5AFCE5658ABA14DF", "14A6140989DB5D85"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "5A75A1596206CEB8"
+			rewards: [
+				{
+					id: "34F26A08274D5327"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "646D9D4B0B057240"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5D4933B0FEB4EFDF"
+					type: "checkmark"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["5A75A1596206CEB8"]
+			icon: {
+				id: "create_enchantment_industry:creative_bookshelf"
+			}
+			id: "6CF256D66B4ED38A"
+			rewards: [
+				{
+					id: "762B90878BA45582"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "667E791CF9E82AC4"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.2d
+			tasks: [
+				{
+					id: "1E86332CAE84E52E"
+					type: "checkmark"
+				}
+			]
+			x: -13.2d
+			y: -31.41111111111112d
+		}
+		{
+			dependencies: ["6CF256D66B4ED38A"]
+			icon: {
+				id: "create_enchantment_industry:gem_cutter"
+			}
+			id: "74D630DBF1170793"
+			rewards: [
+				{
+					id: "41B6087464FE5ECF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 15"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4C1A8A229A0A59AE"
+					silent: true
+					title: "+15 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "50FB8AA286C56151"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:gem_cutter"
+					}
+					type: "item"
+				}
+			]
+			x: -13.2d
+			y: -34.211111111111116d
+		}
+	]
+}

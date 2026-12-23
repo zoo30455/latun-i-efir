@@ -1,0 +1,570 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_rifts"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "kubejs:rift_tear"
+	}
+	id: "1558874F6BB2164A"
+	images: [
+		{
+			height: 0.7d
+			id: "5C6595BBEAD1A95B"
+			image: "modpack:textures/quests/labels/rifts.png"
+			rotation: -90.0d
+			width: 3.7624999999999997d
+			x: 1.2479916287560998e-15d
+			y: -20.38125d
+		}
+		{
+			height: 0.5d
+			id: "2997AF51962B0E48"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -5.500000000000001d
+			y: -18.5d
+		}
+		{
+			height: 0.5d
+			id: "3A6F102E606F06BF"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 5.500000000000001d
+			y: 18.5d
+		}
+	]
+	order_index: 27
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:rift_tear"
+			}
+			id: "6895C1D58D55ECF1"
+			rewards: [
+				{
+					id: "50BC2AA784D14FEB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3B324D3CABFCA981"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "20406C1AFC354FB6"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6895C1D58D55ECF1"]
+			icon: {
+				id: "kubejs:rift_shard"
+			}
+			id: "23E9CFAB277AA46A"
+			rewards: [
+				{
+					id: "1C9D763F519C1B73"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "38D4D2F073DF371D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1BFEEFD7D0D67763"
+					type: "checkmark"
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6895C1D58D55ECF1"]
+			icon: {
+				id: "kubejs:rift_tear"
+			}
+			id: "1D40552817AB7BCA"
+			rewards: [
+				{
+					id: "20BFEEBE719B01E8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "46394EB4F121909E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "11592F9880203F59"
+					type: "checkmark"
+				}
+			]
+			x: 3.0000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6895C1D58D55ECF1"]
+			icon: {
+				id: "kubejs:rift_compass"
+			}
+			id: "421C3B45C2AA6DB9"
+			rewards: [
+				{
+					id: "5D9B8625D8C5E20B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1214508EA64CE1EA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "13611F38448CF4D9"
+					item: {
+						count: 1
+						id: "kubejs:rift_compass"
+					}
+					type: "item"
+				}
+			]
+			x: 4.500000000000001d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6895C1D58D55ECF1"]
+			icon: {
+				id: "kubejs:rift_seal_1"
+			}
+			id: "198B8C2C90D68524"
+			rewards: [
+				{
+					id: "7E11DC5904BFE875"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1A0E5C3CD47277D9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "446E5365169F013E"
+					item: {
+						count: 1
+						id: "kubejs:rift_seal_1"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["198B8C2C90D68524"]
+			icon: {
+				id: "kubejs:rift_shard"
+			}
+			id: "269E25E69F1A4310"
+			rewards: [
+				{
+					id: "2557473D5F70CB0B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7E3B3D8F31841DBC"
+					item: {
+						count: 2
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18DB08F0D9DF647C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6B77087FF9FB53D8"
+					item: {
+						count: 1
+						id: "kubejs:rift_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["269E25E69F1A4310"]
+			icon: {
+				id: "kubejs:rift_seal_2"
+			}
+			id: "5B04D6A3C11DC565"
+			rewards: [
+				{
+					id: "54D3E04E14AD92D7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "12306A6E1ECFD53E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "35727C7ED485EF9B"
+					item: {
+						count: 1
+						id: "kubejs:rift_seal_2"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["5B04D6A3C11DC565"]
+			icon: {
+				id: "kubejs:rift_seal_3"
+			}
+			id: "1FE6D4D0C03CCB27"
+			rewards: [
+				{
+					id: "72C597D0CBED8D08"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "73D4F29F1D641AA2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "78768B342EB53126"
+					item: {
+						count: 1
+						id: "kubejs:rift_seal_3"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["1FE6D4D0C03CCB27"]
+			icon: {
+				id: "kubejs:rift_seal_4"
+			}
+			id: "17BD3400B02A285F"
+			rewards: [
+				{
+					id: "42AA71AF1FAA1067"
+					type: "xp"
+					xp: 800
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2533CEE959DE9C8B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "52E722773D57FEE4"
+					item: {
+						count: 1
+						id: "kubejs:rift_seal_4"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["17BD3400B02A285F"]
+			icon: {
+				id: "kubejs:rift_seal_5"
+			}
+			id: "77E45114982793C7"
+			rewards: [
+				{
+					id: "274EC3DC431F69E8"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C261CAB2C1B9612"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5355C047EC35082E"
+					item: {
+						count: 1
+						id: "kubejs:rift_seal_5"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["269E25E69F1A4310"]
+			icon: {
+				id: "pult:operating_table"
+			}
+			id: "421A4506599E59FE"
+			rewards: [
+				{
+					id: "6B3FF2C5739214C4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2B1F0C624FDD43BA"
+					item: {
+						count: 6
+						id: "pult:bandage"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6E11548A60FD8AC5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "36FE86160AE0D52B"
+					item: {
+						count: 1
+						id: "pult:operating_table"
+					}
+					type: "item"
+				}
+				{
+					id: "13E0189C9DB5FF4D"
+					item: {
+						count: 1
+						id: "pult:scalpel"
+					}
+					type: "item"
+				}
+				{
+					id: "638EA3E59E998BED"
+					item: {
+						count: 1
+						id: "pult:needle"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "60BF1B1EFABD5A2F"
+					item: {
+						count: 1
+						id: "pult:thread"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "52290BFD34EC02FD"
+					item: {
+						count: 1
+						id: "pult:bandage"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["269E25E69F1A4310"]
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "15607DFB04D3C5DD"
+			rewards: [
+				{
+					id: "7A8C409D2B2610BC"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "58F393AE5BCE5D79"
+					item: {
+						count: 4
+						id: "kubejs:rift_seal_1"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "100882F1E61888E7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 32L
+					id: "1AD725281FB5B9E8"
+					item: {
+						count: 1
+						id: "kubejs:rift_shard"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999993d
+			y: -11.8d
+		}
+	]
+}

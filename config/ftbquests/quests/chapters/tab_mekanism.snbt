@@ -1,0 +1,6526 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_mekanism"
+	group: "2EAA9718BAF5A32A"
+	icon: {
+		id: "mekanism:metallurgic_infuser"
+	}
+	id: "6B949D4DAA6C221F"
+	images: [
+		{
+			height: 0.7d
+			id: "29411D162A91ADFB"
+			image: "modpack:textures/quests/labels/mekanism_basics.png"
+			rotation: -80.7478223781323d
+			width: 7.5249999999999995d
+			x: -5.523107521338452d
+			y: 33.90502964991884d
+		}
+		{
+			height: 0.7d
+			id: "5535C967CA881212"
+			image: "modpack:textures/quests/labels/mekanism_ores.png"
+			rotation: -65.53184526416896d
+			width: 11.2d
+			x: -11.841386153988614d
+			y: 26.02186828239753d
+		}
+		{
+			height: 0.7d
+			id: "715120A878AC1E42"
+			image: "modpack:textures/quests/labels/mekanism_generators.png"
+			rotation: -50.31586815020566d
+			width: 11.822222222222221d
+			x: -18.454582663526267d
+			y: 22.241182711683447d
+		}
+		{
+			height: 0.7d
+			id: "641E288C2CFADA33"
+			image: "modpack:textures/quests/labels/mekanism_late.png"
+			rotation: -28.09890902378237d
+			width: 9.255555555555555d
+			x: -24.362137070828737d
+			y: 13.007573617060489d
+		}
+		{
+			height: 0.7d
+			id: "566DD5515540C544"
+			image: "modpack:textures/quests/labels/mekanism_extras.png"
+			rotation: 5.683272129975592d
+			width: 11.549999999999999d
+			x: -22.95106688492289d
+			y: -2.284053752492399d
+		}
+		{
+			height: 0.7d
+			id: "5870A406C7CC25F5"
+			image: "modpack:textures/quests/labels/mek_logic.png"
+			rotation: 39.46545328373358d
+			width: 11.433333333333332d
+			x: -23.628157914316624d
+			y: -19.453634431021634d
+		}
+		{
+			height: 0.7d
+			id: "42DB99E7427AD63D"
+			image: "modpack:textures/quests/labels/mek_store.png"
+			rotation: 67.46502342382422d
+			width: 7.544444444444443d
+			x: -8.799996015576415d
+			y: -21.208441300775377d
+		}
+		{
+			height: 0.7d
+			id: "1AA602B588B044C6"
+			image: "modpack:textures/quests/labels/mek_works.png"
+			rotation: -76.68278829143837d
+			width: 9.45d
+			x: 6.821451333138672d
+			y: -28.81809904874767d
+		}
+		{
+			height: 0.7d
+			id: "4FFE5A62A739A550"
+			image: "modpack:textures/quests/labels/mek_factory.png"
+			rotation: -44.46959343441001d
+			width: 12.288888888888888d
+			x: 20.790589829041796d
+			y: -20.409178630111743d
+		}
+		{
+			height: 0.7d
+			id: "690225723939B787"
+			image: "modpack:textures/quests/labels/mek_field.png"
+			rotation: -21.67800301875819d
+			width: 8.477777777777778d
+			x: 21.7713471873068d
+			y: -8.654190664064435d
+		}
+		{
+			height: 0.7d
+			id: "7D3D2CA28662FFF1"
+			image: "modpack:textures/quests/labels/mek_nuke.png"
+			rotation: -1.03003018906454d
+			width: 9.488888888888887d
+			x: 37.22786741281758d
+			y: -0.669333049215069d
+		}
+		{
+			height: 0.7d
+			id: "18E39E4F6CBA2B83"
+			image: "modpack:textures/quests/labels/mek_modules.png"
+			rotation: 36.146292211845996d
+			width: 10.188888888888888d
+			x: 21.143841870453414d
+			y: 15.444537321151873d
+		}
+		{
+			height: 0.7d
+			id: "4CD3D8FD75D218B1"
+			image: "modpack:textures/quests/labels/mek_qio.png"
+			rotation: 77.03521849544443d
+			width: 9.975d
+			x: 5.4241468585467825d
+			y: 23.560624733901296d
+		}
+		{
+			height: 0.5d
+			id: "6352537528FCA231"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -32.48435120987898d
+			y: -30.20448855306378d
+		}
+		{
+			height: 0.5d
+			id: "458BB3DF2429ED2E"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 32.48435120987898d
+			y: 30.20448855306378d
+		}
+	]
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mekanism:ingot_osmium"
+			}
+			id: "601F534A2F04AFDE"
+			rewards: [
+				{
+					id: "361857BF9C1761E5"
+					item: {
+						count: 8
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19F0E7DC8D37D874"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					count: 16L
+					id: "173C4CCE61AB8428"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "2C12D3790E7ABF6A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2B453684218DFFE0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1F2E1664BE44623E"
+					item: {
+						count: 1
+						id: "mekanism:metallurgic_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: -2.00805306749869d
+			y: 12.326955165930668d
+		}
+		{
+			dependencies: ["2C12D3790E7ABF6A"]
+			icon: {
+				id: "mekanism:basic_control_circuit"
+			}
+			id: "38AD15C6056C2C06"
+			rewards: [
+				{
+					id: "669F8ECD9B8308A1"
+					item: {
+						count: 32
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5904987A110F1B62"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "356A3B332D359527"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: -3.794020600410196d
+			y: 13.961066536488376d
+		}
+		{
+			dependencies: ["2C12D3790E7ABF6A"]
+			icon: {
+				id: "mekanism:ingot_steel"
+			}
+			id: "684D6A34384F07B6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EF75641EC2D7062"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "4E78F8DC3C2A1E5F"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "183308594EB84AEF"
+					item: {
+						count: 1
+						id: "mekanism:steel_casing"
+					}
+					type: "item"
+				}
+			]
+			x: -2.313535215573958d
+			y: 14.202236653389903d
+		}
+		{
+			dependencies: ["684D6A34384F07B6"]
+			icon: {
+				id: "mekanism:basic_universal_cable"
+			}
+			id: "1ABFEFC7D345561A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E11760D953828AB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "57729506DDB4F3B2"
+					item: {
+						count: 1
+						id: "mekanism:basic_universal_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "774E14396910F0DC"
+					item: {
+						count: 1
+						id: "mekanism:basic_energy_cube"
+					}
+					type: "item"
+				}
+			]
+			x: -2.6190173636492258d
+			y: 16.077518140849136d
+		}
+		{
+			dep_line_visibility: {
+				38AD15C6056C2C06: 0b
+			}
+			dependencies: ["1ABFEFC7D345561A", "38AD15C6056C2C06"]
+			icon: {
+				id: "mekanism:enrichment_chamber"
+			}
+			id: "26B1E7F77E6DBC84"
+			rewards: [
+				{
+					id: "4347F9AA9D094556"
+					item: {
+						count: 16
+						id: "minecraft:raw_iron"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F39DD2749769009"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E09FC17949977F6"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "187E7B1D321A7C97"
+					item: {
+						count: 1
+						id: "mekanism:dust_iron"
+					}
+					type: "item"
+				}
+			]
+			x: -2.9244995117244943d
+			y: 17.952799628308373d
+		}
+		{
+			dependencies: ["26B1E7F77E6DBC84"]
+			icon: {
+				id: "mekanism:crusher"
+			}
+			id: "13E8E170B21435DB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "767B034C216AEB3B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5E3F5789F82E556B"
+					item: {
+						count: 1
+						id: "mekanism:crusher"
+					}
+					type: "item"
+				}
+				{
+					id: "4B172E155C2FBA8C"
+					item: {
+						count: 1
+						id: "mekanism:energized_smelter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.229981659799762d
+			y: 19.828081115767606d
+		}
+		{
+			dependencies: ["13E8E170B21435DB"]
+			icon: {
+				id: "mekanism:configurator"
+			}
+			id: "189AA4B3BBA0C271"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "45B1F2F48547B518"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "56095E899734012E"
+					item: {
+						count: 1
+						id: "mekanism:configurator"
+					}
+					type: "item"
+				}
+			]
+			x: -3.53546380787503d
+			y: 21.70336260322684d
+		}
+		{
+			dependencies: ["189AA4B3BBA0C271"]
+			icon: {
+				id: "mekanism:upgrade_speed"
+			}
+			id: "375A2E31B58CBA48"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4571B5D0A94941A8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "1FC31CF409BE4E77"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6BF7DBC318B7292D"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_energy"
+					}
+					type: "item"
+				}
+			]
+			x: -3.8409459559502976d
+			y: 23.578644090686073d
+		}
+		{
+			dependencies: ["375A2E31B58CBA48"]
+			icon: {
+				id: "mekanism:basic_tier_installer"
+			}
+			id: "39931635FA427A89"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "23E80C284B3A0AD1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1110EC141E67E3DD"
+					item: {
+						count: 1
+						id: "mekanism:basic_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					id: "34AAEB7D307E8CDA"
+					item: {
+						count: 1
+						id: "mekanism:basic_smelting_factory"
+					}
+					type: "item"
+				}
+			]
+			x: -4.146428104025566d
+			y: 25.45392557814531d
+		}
+		{
+			dependencies: ["189AA4B3BBA0C271"]
+			icon: {
+				id: "mekanism:basic_logistical_transporter"
+			}
+			id: "3099A1C7D7031A12"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "51FD057A14DA9218"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "754A806F94FEE52E"
+					item: {
+						count: 1
+						id: "mekanism:basic_logistical_transporter"
+					}
+					type: "item"
+				}
+				{
+					id: "489992DE66101E40"
+					item: {
+						count: 1
+						id: "mekanism:logistical_sorter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.3214313407865355d
+			y: 23.337473973784544d
+		}
+		{
+			dependencies: ["3099A1C7D7031A12"]
+			icon: {
+				id: "mekanism:basic_fluid_tank"
+			}
+			id: "1C2060C9CA42E894"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5E5A5DEEDC9373D4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "58EA90FB4909CE6B"
+					item: {
+						count: 1
+						id: "mekanism:basic_fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "19CD250B63E77632"
+					item: {
+						count: 1
+						id: "mekanism:basic_chemical_tank"
+					}
+					type: "item"
+				}
+			]
+			x: -5.626913488861804d
+			y: 25.21275546124378d
+		}
+		{
+			dependencies: ["1C2060C9CA42E894"]
+			icon: {
+				id: "mekanism:electrolytic_separator"
+			}
+			id: "7BD1788D2D73EB54"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "471C17D464CFB49B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1F7A4A6AF3AADBB8"
+					item: {
+						count: 1
+						id: "mekanism:electrolytic_separator"
+					}
+					type: "item"
+				}
+			]
+			x: -5.932395636937072d
+			y: 27.088036948703017d
+		}
+		{
+			dependencies: ["7BD1788D2D73EB54"]
+			icon: {
+				id: "mekanism:jetpack"
+			}
+			id: "3F2A6171D0249FBD"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1933C1854215D185"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "191C225049E1B8F9"
+					item: {
+						count: 1
+						id: "mekanism:jetpack"
+					}
+					type: "item"
+				}
+			]
+			x: -6.237877785012341d
+			y: 28.96331843616225d
+		}
+		{
+			dependencies: ["39931635FA427A89"]
+			icon: {
+				id: "mekanism:digital_miner"
+			}
+			id: "68B8273ED3C7B28C"
+			rewards: [
+				{
+					id: "10ED5162DD3A9472"
+					item: {
+						count: 2
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "77461E7C522AF7A3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3523EC4A6F9E462A"
+					item: {
+						count: 1
+						id: "mekanism:digital_miner"
+					}
+					type: "item"
+				}
+			]
+			x: -4.451910252100834d
+			y: 27.329207065604546d
+		}
+		{
+			dependencies: ["38AD15C6056C2C06"]
+			icon: {
+				id: "mekanism:atomic_disassembler"
+			}
+			id: "12F5E4616B56CB78"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6839EBAA6229EE5E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1BDC09CDAE3B7544"
+					item: {
+						count: 1
+						id: "mekanism:atomic_disassembler"
+					}
+					type: "item"
+				}
+			]
+			x: -4.099502748485463d
+			y: 15.83634802394761d
+		}
+		{
+			dependencies: ["39931635FA427A89"]
+			icon: {
+				id: "mekanism:robit"
+			}
+			id: "517CD1E17A881BA0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13843FF84B2672F1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7433DC92C8161ED7"
+					item: {
+						count: 1
+						id: "mekanism:robit"
+					}
+					type: "item"
+				}
+			]
+			x: -7.41288102177331d
+			y: 26.846866831801492d
+		}
+		{
+			dependencies: ["68B8273ED3C7B28C"]
+			icon: {
+				id: "mekanism:teleporter"
+			}
+			id: "13D92ABCA726BA0D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "542C84F61F32B770"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "688CAA03D81826C0"
+					item: {
+						count: 1
+						id: "mekanism:teleporter"
+					}
+					type: "item"
+				}
+				{
+					id: "5DDE4EAE5C44A269"
+					item: {
+						count: 1
+						id: "mekanism:teleportation_core"
+					}
+					type: "item"
+				}
+			]
+			x: -4.757392400176102d
+			y: 29.20448855306378d
+		}
+		{
+			dep_line_visibility: {
+				7BD1788D2D73EB54: 0b
+			}
+			dependencies: ["68B8273ED3C7B28C", "7BD1788D2D73EB54"]
+			icon: {
+				id: "mekanism:digital_miner"
+			}
+			id: "19CE14BB01C2C61C"
+			rewards: [
+				{
+					id: "11CCE2329C845D1B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2FF482338704EDF3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "14E9E179FDFB861E"
+					type: "checkmark"
+				}
+			]
+			x: -7.718363169848578d
+			y: 28.722148319260725d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:dust_iron"
+			}
+			id: "35A7C83E21115110"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "52699061EC5483FB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "5B95FE816B877185"
+					type: "checkmark"
+				}
+			]
+			x: -5.172968726315568d
+			y: 11.36778322019367d
+		}
+		{
+			dependencies: ["35A7C83E21115110"]
+			icon: {
+				id: "mekanism:purification_chamber"
+			}
+			id: "6AFF3CD8EFEC0493"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "307FEADED2C202AC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "36B5EBD0EF17C6DE"
+					item: {
+						count: 1
+						id: "mekanism:purification_chamber"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1DA357E701FFE069"
+					item: {
+						count: 1
+						id: "mekanism:clump_iron"
+					}
+					type: "item"
+				}
+			]
+			x: -5.959924820264561d
+			y: 13.09714729585748d
+		}
+		{
+			dependencies: ["6AFF3CD8EFEC0493"]
+			icon: {
+				id: "mekanism:salt"
+			}
+			id: "6376C8CE2AF1B664"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3CA2FD82188F94CB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "125953DC28F47A0C"
+					item: {
+						count: 1
+						id: "mekanism:salt"
+					}
+					type: "item"
+				}
+			]
+			x: -6.746880914213553d
+			y: 14.826511371521288d
+		}
+		{
+			dependencies: ["6376C8CE2AF1B664"]
+			icon: {
+				id: "mekanism:chemical_injection_chamber"
+			}
+			id: "64487C63CCF0920E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4478C04DD1CD1BA5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "45BF5526B16F5C6E"
+					item: {
+						count: 1
+						id: "mekanism:chemical_injection_chamber"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4E7DB3B18D1D115C"
+					item: {
+						count: 1
+						id: "mekanism:shard_iron"
+					}
+					type: "item"
+				}
+			]
+			x: -7.533837008162547d
+			y: 16.5558754471851d
+		}
+		{
+			dependencies: ["64487C63CCF0920E"]
+			icon: {
+				id: "mekanism:dust_sulfur"
+			}
+			id: "184EA2F9BC9C2D50"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4C3666A22A49549B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "3B37833635092EFF"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					type: "item"
+				}
+				{
+					id: "70BEE9ED11167E5D"
+					item: {
+						count: 1
+						id: "mekanism:chemical_oxidizer"
+					}
+					type: "item"
+				}
+			]
+			x: -8.320793102111539d
+			y: 18.285239522848908d
+		}
+		{
+			dependencies: ["184EA2F9BC9C2D50"]
+			icon: {
+				id: "mekanism:chemical_dissolution_chamber"
+			}
+			id: "51D78EE439740405"
+			rewards: [
+				{
+					id: "3094AC33F27D9E25"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "194005B7AADD1357"
+					item: {
+						count: 4
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1ACADFF992226F17"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3B3EE9FD7C06CDF9"
+					item: {
+						count: 1
+						id: "mekanism:chemical_dissolution_chamber"
+					}
+					type: "item"
+				}
+				{
+					id: "6C9FABB2C25FFDF0"
+					item: {
+						count: 1
+						id: "mekanism:chemical_washer"
+					}
+					type: "item"
+				}
+				{
+					id: "50A4DCBEE3FCF958"
+					item: {
+						count: 1
+						id: "mekanism:chemical_crystallizer"
+					}
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "1835778AE198E003"
+					item: {
+						count: 1
+						id: "mekanism:crystal_iron"
+					}
+					type: "item"
+				}
+			]
+			x: -9.107749196060531d
+			y: 20.014603598512718d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanismgenerators:heat_generator"
+			}
+			id: "401ACF128E645699"
+			rewards: [
+				{
+					id: "46FDAB9AF51D2B79"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4AC72910F014C9A5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "619DA5052BCFD6BC"
+					item: {
+						count: 1
+						id: "mekanismgenerators:heat_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -7.975190421592514d
+			y: 9.611578357590115d
+		}
+		{
+			dependencies: ["401ACF128E645699"]
+			icon: {
+				id: "mekanismgenerators:solar_generator"
+			}
+			id: "3DA7377CDA023550"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "21EE9D70ADFEB6F5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "18070B516A59EC9E"
+					item: {
+						count: 1
+						id: "mekanismgenerators:solar_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -10.342809014126889d
+			y: 10.115941520683483d
+		}
+		{
+			dependencies: ["401ACF128E645699"]
+			icon: {
+				id: "mekanismgenerators:wind_generator"
+			}
+			id: "5DF30B5E21D863EA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "51CF47C2E936C9C1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "24D6F9DD699D645F"
+					item: {
+						count: 1
+						id: "mekanismgenerators:wind_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -8.034079714461893d
+			y: 12.031605640739079d
+		}
+		{
+			dependencies: ["401ACF128E645699"]
+			icon: {
+				id: "mekanismgenerators:bio_generator"
+			}
+			id: "4AB366D28064863A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F7DEE4D7195E1ED"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "754C31F30C63E600"
+					item: {
+						count: 1
+						id: "mekanismgenerators:bio_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -9.18844436429439d
+			y: 11.073773580711281d
+		}
+		{
+			dependencies: ["4AB366D28064863A"]
+			icon: {
+				id: "mekanismgenerators:gas_burning_generator"
+			}
+			id: "172037C4F47B7E77"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "14B079334FD7DD29"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "216F067A27B303BE"
+					item: {
+						count: 1
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -10.401698306996266d
+			y: 12.535968803832443d
+		}
+		{
+			dependencies: ["3DA7377CDA023550"]
+			icon: {
+				id: "mekanismgenerators:advanced_solar_generator"
+			}
+			id: "263B616441183199"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "101E54619B58644A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "6E65DF537051062B"
+					item: {
+						count: 1
+						id: "mekanismgenerators:advanced_solar_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -11.556062956828764d
+			y: 11.578136743804645d
+		}
+		{
+			dependencies: ["172037C4F47B7E77"]
+			icon: {
+				id: "mekanismgenerators:turbine_casing"
+			}
+			id: "66FA08A13DF800AB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6C69578B1285F72C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 32L
+					id: "3F1643CD8E708647"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "23FB72B19F2D2ACD"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1536D34B5FF2CC37"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_blade"
+					}
+					type: "item"
+				}
+				{
+					id: "3F136E60F7DA5083"
+					item: {
+						count: 1
+						id: "mekanismgenerators:rotational_complex"
+					}
+					type: "item"
+				}
+			]
+			x: -11.614952249698145d
+			y: 13.99816402695361d
+		}
+		{
+			dependencies: ["66FA08A13DF800AB"]
+			icon: {
+				id: "mekanismgenerators:fission_reactor_casing"
+			}
+			id: "5D6E6FB15DC2404E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "73586A0943CCE13E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 32L
+					id: "2BFA38F4C526F312"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5B5AC0323B54AD3E"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "19BE984D4FED2448"
+					item: {
+						count: 1
+						id: "mekanismgenerators:control_rod_assembly"
+					}
+					type: "item"
+				}
+				{
+					id: "1F8533345A52829F"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_logic_adapter"
+					}
+					type: "item"
+				}
+			]
+			x: -12.828206192400021d
+			y: 15.460359250074772d
+		}
+		{
+			dependencies: ["5D6E6FB15DC2404E"]
+			icon: {
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			id: "4319CD36E04B4C3E"
+			rewards: [
+				{
+					id: "2F8E07B79389786A"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1F1D7D2E309EA04C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "601AA1BED34CD586"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "588E7CF877AF6B1D"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "51B0C14E362715D4"
+					item: {
+						count: 1
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+					type: "item"
+				}
+				{
+					id: "62184A4BC75EEBA4"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+					type: "item"
+				}
+				{
+					id: "517F5149992A5070"
+					item: {
+						count: 1
+						id: "mekanism:laser_amplifier"
+					}
+					type: "item"
+				}
+			]
+			x: -14.041460135101897d
+			y: 16.922554473195934d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			id: "3BD4220DA7CE7506"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3FE5D95A22038C86"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "12249FAE6141FEF2"
+					type: "checkmark"
+				}
+			]
+			x: -11.017382197381512d
+			y: 5.882464645161635d
+		}
+		{
+			dependencies: ["3BD4220DA7CE7506"]
+			icon: {
+				id: "mekanism:alloy_infused"
+			}
+			id: "1336A88B9977ACAE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18F0C523660CFBBE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "11A385248E4E93A6"
+					item: {
+						count: 1
+						id: "mekanism:alloy_infused"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7DED3746A3C0633F"
+					item: {
+						count: 1
+						id: "mekanism:alloy_reinforced"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7F6936664928CD91"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			x: -12.693440282845689d
+			y: 6.777355305605781d
+		}
+		{
+			dependencies: ["1336A88B9977ACAE"]
+			icon: {
+				id: "mekanism:thermal_evaporation_controller"
+			}
+			id: "27B96AE33F80A6E2"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C94D6BF67E8AC5F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2364FB97743970E4"
+					item: {
+						count: 1
+						id: "mekanism:thermal_evaporation_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "294EA59BA920CFF0"
+					item: {
+						count: 1
+						id: "mekanism:thermal_evaporation_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "14CAB277F4BAB37F"
+					item: {
+						count: 1
+						id: "mekanism:thermal_evaporation_valve"
+					}
+					type: "item"
+				}
+			]
+			x: -14.369498368309864d
+			y: 7.672245966049926d
+		}
+		{
+			dependencies: ["27B96AE33F80A6E2"]
+			icon: {
+				id: "mekanism:induction_casing"
+			}
+			id: "7F12D9208BA09A87"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1336C87356012400"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "1C77F73DCF1A6C30"
+					item: {
+						count: 1
+						id: "mekanism:induction_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "1DA87EB963237972"
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_cell"
+					}
+					type: "item"
+				}
+				{
+					id: "352C945FD8083BAF"
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_provider"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "732BABF453315A09"
+					item: {
+						count: 1
+						id: "mekanism:induction_port"
+					}
+					type: "item"
+				}
+			]
+			x: -16.045556453774044d
+			y: 8.567136626494072d
+		}
+		{
+			dependencies: ["1336A88B9977ACAE"]
+			icon: {
+				id: "mekanism:boiler_casing"
+			}
+			id: "75ACD6C629BB4581"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5B403CD5D6C49921"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 32L
+					id: "2441645C0B6D4744"
+					item: {
+						count: 1
+						id: "mekanism:boiler_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "50612902DD5B8933"
+					item: {
+						count: 1
+						id: "mekanism:superheating_element"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "50324256551ABD9A"
+					item: {
+						count: 1
+						id: "mekanism:boiler_valve"
+					}
+					type: "item"
+				}
+			]
+			x: -15.782483621642726d
+			y: 5.025838462685437d
+		}
+		{
+			dependencies: ["3BD4220DA7CE7506"]
+			icon: {
+				id: "mekanism:geiger_counter"
+			}
+			id: "40DB94323F7918C8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "64223F4B38CDEA38"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "16C0657AC2A20941"
+					item: {
+						count: 1
+						id: "mekanism:geiger_counter"
+					}
+					type: "item"
+				}
+				{
+					id: "78717A2565F8383F"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_mask"
+					}
+					type: "item"
+				}
+				{
+					id: "67FBEB21C5EFECCB"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_gown"
+					}
+					type: "item"
+				}
+			]
+			x: -13.39993290951212d
+			y: 5.454151553923536d
+		}
+		{
+			dependencies: ["40DB94323F7918C8"]
+			icon: {
+				id: "mekanism:isotopic_centrifuge"
+			}
+			id: "1531A29FC8B8B9D9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E8155D3EB3F5C51"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1C8CB467AC1B1956"
+					item: {
+						count: 1
+						id: "mekanism:isotopic_centrifuge"
+					}
+					type: "item"
+				}
+				{
+					id: "12E0051D7F0647D7"
+					item: {
+						count: 1
+						id: "mekanism:solar_neutron_activator"
+					}
+					type: "item"
+				}
+				{
+					id: "7D47FEEFA3AF0865"
+					item: {
+						count: 1
+						id: "mekanism:pellet_plutonium"
+					}
+					type: "item"
+				}
+				{
+					id: "5BDB36F7EFC88316"
+					item: {
+						count: 1
+						id: "mekanism:pellet_polonium"
+					}
+					type: "item"
+				}
+			]
+			x: -15.075990994976296d
+			y: 6.349042214367681d
+		}
+		{
+			dep_line_visibility: {
+				1531A29FC8B8B9D9: 0b
+			}
+			dependencies: ["1531A29FC8B8B9D9", "7F12D9208BA09A87"]
+			icon: {
+				id: "mekanism:sps_casing"
+			}
+			id: "70A86EC34080196B"
+			rewards: [
+				{
+					id: "6B629EE78246763E"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "70634708BBFDC985"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 32L
+					id: "1CA26B0E971311F9"
+					item: {
+						count: 1
+						id: "mekanism:sps_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "77E3B1243DE0FF1E"
+					item: {
+						count: 1
+						id: "mekanism:sps_port"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "408252CC0646A40E"
+					item: {
+						count: 1
+						id: "mekanism:supercharged_coil"
+					}
+					type: "item"
+				}
+				{
+					id: "64C491A91A5AED10"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+			]
+			x: -17.721614539238217d
+			y: 9.462027286938218d
+		}
+		{
+			dependencies: ["70A86EC34080196B"]
+			icon: {
+				id: "mekanism:antiprotonic_nucleosynthesizer"
+			}
+			id: "7C89C8B52F8494A1"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2E3DE2882FFC510B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "72B5919504B2383B"
+					item: {
+						count: 1
+						id: "mekanism:antiprotonic_nucleosynthesizer"
+					}
+					type: "item"
+				}
+			]
+			x: -19.39767262470239d
+			y: 10.356917947382362d
+		}
+		{
+			dependencies: ["1531A29FC8B8B9D9"]
+			icon: {
+				id: "mekanism:qio_drive_array"
+			}
+			id: "7CA15C11A54107BF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18267726DCBA2075"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1D480BED9ED1E6B6"
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_array"
+					}
+					type: "item"
+				}
+				{
+					id: "6C047713CCCFAEED"
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_base"
+					}
+					type: "item"
+				}
+				{
+					id: "5F4DCA8C3F722938"
+					item: {
+						count: 1
+						id: "mekanism:qio_dashboard"
+					}
+					type: "item"
+				}
+			]
+			x: -16.752049080440475d
+			y: 7.2439328748118275d
+		}
+		{
+			dependencies: ["7CA15C11A54107BF"]
+			icon: {
+				id: "mekanism:mekasuit_helmet"
+			}
+			id: "24F0DCBE69995419"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "351AC44FBCECB786"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1260D546A30E5E54"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "4DA818116BBCEFFA"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+					type: "item"
+				}
+				{
+					id: "1D8ED22CFF047BC5"
+					item: {
+						count: 1
+						id: "mekanism:modification_station"
+					}
+					type: "item"
+				}
+			]
+			x: -18.42810716590465d
+			y: 8.138823535255973d
+		}
+		{
+			dependencies: ["24F0DCBE69995419"]
+			icon: {
+				id: "mekanism:meka_tool"
+			}
+			id: "6D71AC76298B1175"
+			rewards: [
+				{
+					id: "3725B719C1C7E4D1"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "169A4D459A0289EF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "310024C130606800"
+					item: {
+						count: 1
+						id: "mekanism:meka_tool"
+					}
+					type: "item"
+				}
+			]
+			x: -20.104165251368823d
+			y: 9.033714195700117d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanismtools:osmium_pickaxe"
+			}
+			id: "42262A22EF4E84D9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6ECCF08EB20C8712"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "4660944096918939"
+					item: {
+						count: 1
+						id: "mekanismtools:osmium_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: -12.428048037386546d
+			y: -1.236819617069575d
+		}
+		{
+			dependencies: ["42262A22EF4E84D9"]
+			icon: {
+				id: "mekanismtools:osmium_paxel"
+			}
+			id: "7B8CE0A0482FDE85"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18E225D4DD705073"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2A375CB3FEC100ED"
+					item: {
+						count: 1
+						id: "mekanismtools:osmium_paxel"
+					}
+					type: "item"
+				}
+			]
+			x: -14.318708634107026d
+			y: -1.4249751591313593d
+		}
+		{
+			dependencies: ["7B8CE0A0482FDE85"]
+			icon: {
+				id: "mekanismtools:refined_obsidian_pickaxe"
+			}
+			id: "51D3D68FF8C0D132"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "35539C6DD5F314E6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2DEDCBABBF2E0365"
+					item: {
+						count: 1
+						id: "mekanismtools:refined_obsidian_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: -16.2093692308275d
+			y: -1.6131307011931433d
+		}
+		{
+			dependencies: ["42262A22EF4E84D9"]
+			icon: {
+				id: "mekanismtools:osmium_shield"
+			}
+			id: "4E0C1F653C56E550"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "16A30973206C1E7F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "52D66C0B8D9C6232"
+					item: {
+						count: 1
+						id: "mekanismtools:osmium_shield"
+					}
+					type: "item"
+				}
+			]
+			x: -14.170164785110881d
+			y: -2.9176019460159477d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanismadditions:red_balloon"
+			}
+			id: "3E28F966AB258144"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "410E5A46FC779716"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "115AF0579D182383"
+					item: {
+						count: 1
+						id: "mekanismadditions:red_balloon"
+					}
+					type: "item"
+				}
+			]
+			x: -12.130960339394255d
+			y: -4.222073190838752d
+		}
+		{
+			dependencies: ["3E28F966AB258144"]
+			icon: {
+				id: "mekanismadditions:black_plastic"
+			}
+			id: "56050EEA87CDA3F0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "24C84E7DF1E2C033"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "11F38024C4942758"
+					item: {
+						count: 1
+						id: "mekanismadditions:black_plastic"
+					}
+					type: "item"
+				}
+			]
+			x: -14.021620936114735d
+			y: -4.410228732900536d
+		}
+		{
+			dependencies: ["3E28F966AB258144"]
+			icon: {
+				id: "mekanismadditions:obsidian_tnt"
+			}
+			id: "3E8EF6518729DAE3"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4A93CFD4CCED9FAC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "55FD2BB2B3F263E1"
+					item: {
+						count: 1
+						id: "mekanismadditions:obsidian_tnt"
+					}
+					type: "item"
+				}
+			]
+			x: -13.87307708711859d
+			y: -5.902855519785125d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:basic_mechanical_pipe"
+			}
+			id: "47EF3DF99A629117"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "22C55CFB9A825AFC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 8L
+					id: "5AA474459051C24C"
+					item: {
+						count: 1
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7D8750C4EC5C8DE0"
+					item: {
+						count: 1
+						id: "mekanism:basic_pressurized_tube"
+					}
+					type: "item"
+				}
+			]
+			x: -9.641946876420926d
+			y: -7.93844828773435d
+		}
+		{
+			dependencies: ["47EF3DF99A629117"]
+			icon: {
+				id: "mekanism:configurator"
+			}
+			id: "7345796AD1381F42"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7E136C23CA02B0BF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "42A4FA4CA2A45A64"
+					item: {
+						count: 1
+						id: "mekanism:configurator"
+					}
+					type: "item"
+				}
+			]
+			x: -11.108762017469786d
+			y: -9.146112703865676d
+		}
+		{
+			dependencies: ["7345796AD1381F42"]
+			icon: {
+				id: "mekanism:configurator"
+			}
+			id: "671AEEFEF71032DE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "79E37AB200FD72FE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "60522D3AE8283310"
+					type: "checkmark"
+				}
+			]
+			x: -12.575577158518643d
+			y: -10.353777119997d
+		}
+		{
+			dependencies: ["671AEEFEF71032DE"]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			id: "36CDD63377686455"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "773E7EB8C759C046"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D576572C4A6499D"
+					type: "checkmark"
+				}
+			]
+			x: -14.042392299567505d
+			y: -11.561441536128328d
+		}
+		{
+			dependencies: ["36CDD63377686455"]
+			icon: {
+				id: "mekanism:configuration_card"
+			}
+			id: "39E102836E469F17"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "782C98042F0D44BA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1CA38F2AD9FFDB82"
+					item: {
+						count: 1
+						id: "mekanism:configuration_card"
+					}
+					type: "item"
+				}
+			]
+			x: -15.509207440616363d
+			y: -12.769105952259652d
+		}
+		{
+			dependencies: ["47EF3DF99A629117"]
+			icon: {
+				id: "mekanism:logistical_sorter"
+			}
+			id: "151982C44493E56D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4F3FA88592A9E41C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6290E75E93371F94"
+					item: {
+						count: 1
+						id: "mekanism:logistical_sorter"
+					}
+					type: "item"
+				}
+			]
+			x: -10.155342741576634d
+			y: -10.304124657325302d
+		}
+		{
+			dependencies: ["151982C44493E56D"]
+			icon: {
+				id: "mekanism:basic_logistical_transporter"
+			}
+			id: "20EDC91C0D916FDD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6F702BB718B9F5C5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "15D1F063DD3BACD6"
+					item: {
+						count: 1
+						id: "mekanism:basic_logistical_transporter"
+					}
+					type: "item"
+				}
+			]
+			x: -11.62215788262549d
+			y: -11.511789073456626d
+		}
+		{
+			dependencies: ["20EDC91C0D916FDD"]
+			icon: {
+				id: "mekanism:restrictive_transporter"
+			}
+			id: "4CFC4B194454158F"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C24B0E14159E24F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "2B4FA0AAE45D66E5"
+					item: {
+						count: 1
+						id: "mekanism:restrictive_transporter"
+					}
+					type: "item"
+				}
+				{
+					id: "2FEE7663CD5914AE"
+					item: {
+						count: 1
+						id: "mekanism:diversion_transporter"
+					}
+					type: "item"
+				}
+			]
+			x: -13.088973023674352d
+			y: -12.719453489587954d
+		}
+		{
+			dependencies: ["47EF3DF99A629117"]
+			icon: {
+				id: "mekanism:basic_thermodynamic_conductor"
+			}
+			id: "5BB032B1CF56887C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5D8223900ED41216"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "65778D085D34F876"
+					item: {
+						count: 1
+						id: "mekanism:basic_thermodynamic_conductor"
+					}
+					type: "item"
+				}
+				{
+					id: "3607D38C485B0C6F"
+					item: {
+						count: 1
+						id: "mekanism:fuelwood_heater"
+					}
+					type: "item"
+				}
+			]
+			x: -12.062181293362938d
+			y: -7.9881007504060495d
+		}
+		{
+			dependencies: ["5BB032B1CF56887C"]
+			icon: {
+				id: "mekanism:resistive_heater"
+			}
+			id: "485EB669A7C72AEC"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C0C89C413234E70"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7D02057EE9F63F84"
+					item: {
+						count: 1
+						id: "mekanism:resistive_heater"
+					}
+					type: "item"
+				}
+			]
+			x: -13.528996434411795d
+			y: -9.195765166537374d
+		}
+		{
+			dependencies: ["7345796AD1381F42"]
+			icon: {
+				id: "mekanism:network_reader"
+			}
+			id: "1D10514C5167BF26"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "512EFE6B691D4844"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5577CFF719BC89AF"
+					item: {
+						count: 1
+						id: "mekanism:network_reader"
+					}
+					type: "item"
+				}
+				{
+					id: "295D729B5A4AB995"
+					item: {
+						count: 1
+						id: "mekanism:dictionary"
+					}
+					type: "item"
+				}
+			]
+			x: -10.66873860673234d
+			y: -12.66980102691625d
+		}
+		{
+			dependencies: ["1D10514C5167BF26"]
+			icon: {
+				id: "mekanism:gauge_dropper"
+			}
+			id: "66F80A4080CB8970"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E7E8C3D4AE8A82D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3EAEB0E0398A8AF5"
+					item: {
+						count: 1
+						id: "mekanism:gauge_dropper"
+					}
+					type: "item"
+				}
+			]
+			x: -12.135553747781202d
+			y: -13.87746544304758d
+		}
+		{
+			dependencies: ["36CDD63377686455"]
+			icon: {
+				id: "mekanism:security_desk"
+			}
+			id: "6E4218EF31762DDE"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F6D52EA78A8F8C0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D67A2884DF6775F"
+					item: {
+						count: 1
+						id: "mekanism:security_desk"
+					}
+					type: "item"
+				}
+			]
+			x: -14.55578816472321d
+			y: -13.927117905719278d
+		}
+		{
+			dependencies: ["39E102836E469F17"]
+			icon: {
+				id: "mekanism:quantum_entangloporter"
+			}
+			id: "3E8644626BA9F17F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "698C6EC9D87E98E7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "22C0B4D0B9FF0DCB"
+					item: {
+						count: 1
+						id: "mekanism:quantum_entangloporter"
+					}
+					type: "item"
+				}
+			]
+			x: -16.97602258166522d
+			y: -13.976770368390977d
+		}
+		{
+			dependencies: ["3E8644626BA9F17F"]
+			icon: {
+				id: "mekanism:dimensional_stabilizer"
+			}
+			id: "28822CD6D369A492"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7AE7292FFDB07EF0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4BEE9237296C1249"
+					item: {
+						count: 1
+						id: "mekanism:dimensional_stabilizer"
+					}
+					type: "item"
+				}
+			]
+			x: -18.442837722714078d
+			y: -15.1844347845223d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:basic_bin"
+			}
+			id: "4AE853282B9AE5F9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "228866AFBD880EAE"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "54F0BFE8002B8040"
+					item: {
+						count: 1
+						id: "mekanism:basic_bin"
+					}
+					type: "item"
+				}
+			]
+			x: -4.786544608541837d
+			y: -11.53581776447577d
+		}
+		{
+			dependencies: ["4AE853282B9AE5F9"]
+			icon: {
+				id: "mekanism:advanced_bin"
+			}
+			id: "43B066B48342635D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "480F1CD504AA2495"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "60BD0B76A886C324"
+					item: {
+						count: 1
+						id: "mekanism:advanced_bin"
+					}
+					type: "item"
+				}
+			]
+			x: -2.743777325573157d
+			y: -14.440486734880617d
+		}
+		{
+			dependencies: ["4AE853282B9AE5F9"]
+			icon: {
+				id: "mekanism:personal_chest"
+			}
+			id: "15B54D6D2AA874E6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "66AFD580B6817761"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "41CD685F2DBA5DBA"
+					item: {
+						count: 1
+						id: "mekanism:personal_chest"
+					}
+					type: "item"
+				}
+			]
+			x: -6.900183195282802d
+			y: -12.715873663422787d
+		}
+		{
+			dependencies: ["15B54D6D2AA874E6"]
+			icon: {
+				id: "mekanism:personal_barrel"
+			}
+			id: "43C42472F2ACFD05"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "33223B0E2658714F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "223EB462A1F7D1ED"
+					item: {
+						count: 1
+						id: "mekanism:personal_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: -7.628353158787218d
+			y: -14.47080058618908d
+		}
+		{
+			dependencies: ["4AE853282B9AE5F9"]
+			icon: {
+				id: "mekanism:basic_fluid_tank"
+			}
+			id: "6C9F8746F60938FD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "256EEBB763B56F61"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "250A14414AD3B068"
+					item: {
+						count: 1
+						id: "mekanism:basic_fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			x: -5.514714572046254d
+			y: -13.290744687242064d
+		}
+		{
+			dependencies: ["6C9F8746F60938FD"]
+			icon: {
+				id: "mekanism:basic_chemical_tank"
+			}
+			id: "6C8BBB5BA72BCC83"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7622AAA67BA7BACF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "13446DB5C224F812"
+					item: {
+						count: 1
+						id: "mekanism:basic_chemical_tank"
+					}
+					type: "item"
+				}
+			]
+			x: -6.24288453555067d
+			y: -15.045671610008357d
+		}
+		{
+			dependencies: ["6C8BBB5BA72BCC83"]
+			icon: {
+				id: "mekanism:dynamic_tank"
+			}
+			id: "4197AC7A9E1B2A7E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17A72D3D3659C022"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 24L
+					id: "21E0DF24DC9543EC"
+					item: {
+						count: 1
+						id: "mekanism:dynamic_tank"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1DFCC4D637757991"
+					item: {
+						count: 1
+						id: "mekanism:dynamic_valve"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "165B58DAD6939A2C"
+					item: {
+						count: 1
+						id: "mekanism:structural_glass"
+					}
+					type: "item"
+				}
+			]
+			x: -6.971054499055088d
+			y: -16.800598532774654d
+		}
+		{
+			dependencies: ["4AE853282B9AE5F9"]
+			icon: {
+				id: "mekanism:energy_tablet"
+			}
+			id: "13A27A69BF736A7A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "384A5EB682B40DB2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "1538E9FF5273C935"
+					item: {
+						count: 1
+						id: "mekanism:energy_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: -4.1292459488097055d
+			y: -13.865615711061341d
+		}
+		{
+			dependencies: ["13A27A69BF736A7A"]
+			icon: {
+				id: "mekanism:advanced_energy_cube"
+			}
+			id: "1DAA1BB512CBD49E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "593C1CD358FE6A2D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "46E9DFA2C29B13F9"
+					item: {
+						count: 1
+						id: "mekanism:advanced_energy_cube"
+					}
+					type: "item"
+				}
+			]
+			x: -4.857415912314122d
+			y: -15.620542633827634d
+		}
+		{
+			dependencies: ["1DAA1BB512CBD49E"]
+			icon: {
+				id: "mekanism:chargepad"
+			}
+			id: "5CD9C3D3E060C42B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5643FEFB4174E452"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "595CE30146309EFF"
+					item: {
+						count: 1
+						id: "mekanism:chargepad"
+					}
+					type: "item"
+				}
+			]
+			x: -5.5855858758185395d
+			y: -17.37546955659393d
+		}
+		{
+			dependencies: ["4AE853282B9AE5F9"]
+			icon: {
+				id: "mekanism:cardboard_box"
+			}
+			id: "54F541CE60547B20"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7A4504A191772F0C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "2938CC8413E955CC"
+					item: {
+						count: 1
+						id: "mekanism:cardboard_box"
+					}
+					type: "item"
+				}
+			]
+			x: -8.28565181851935d
+			y: -12.141002639603512d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:precision_sawmill"
+			}
+			id: "1D5F0488888FD4F3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "31D98E566EDFAA8D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "746304908FF6DC65"
+					item: {
+						count: 1
+						id: "mekanism:precision_sawmill"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2F1F5D9552827B1C"
+					item: {
+						count: 1
+						id: "mekanism:sawdust"
+					}
+					type: "item"
+				}
+			]
+			x: 2.876843372485879d
+			y: -12.153595064627575d
+		}
+		{
+			dependencies: ["1D5F0488888FD4F3"]
+			icon: {
+				id: "mekanism:combiner"
+			}
+			id: "3A368CC459142FC7"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "20140181F965A2FA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "389ED340A577F687"
+					item: {
+						count: 1
+						id: "mekanism:combiner"
+					}
+					type: "item"
+				}
+			]
+			x: 6.233822471907812d
+			y: -13.311477323773257d
+		}
+		{
+			dependencies: ["1D5F0488888FD4F3"]
+			icon: {
+				id: "mekanism:osmium_compressor"
+			}
+			id: "291DFD7AE2B88143"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1219C1E4FFDEA66E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1760BD6DA55E4882"
+					item: {
+						count: 1
+						id: "mekanism:osmium_compressor"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5533143A3B38FAD6"
+					item: {
+						count: 1
+						id: "mekanism:ingot_refined_glowstone"
+					}
+					type: "item"
+				}
+			]
+			x: 0.39516414170515013d
+			y: -14.693529747943579d
+		}
+		{
+			dependencies: ["1D5F0488888FD4F3"]
+			icon: {
+				id: "mekanism:bio_fuel"
+			}
+			id: "4BB045060E1110DC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7A6616DBEB387F25"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "5B952A3BD5D70FC5"
+					item: {
+						count: 1
+						id: "mekanism:bio_fuel"
+					}
+					type: "item"
+				}
+			]
+			x: 3.3144933068064812d
+			y: -14.002503535858418d
+		}
+		{
+			dependencies: ["4BB045060E1110DC"]
+			icon: {
+				id: "mekanism:pressurized_reaction_chamber"
+			}
+			id: "482BFE321A91CD72"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "372284551F3B7D12"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "26E9162812A80CB4"
+					item: {
+						count: 1
+						id: "mekanism:pressurized_reaction_chamber"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6F3C772C32898654"
+					item: {
+						count: 1
+						id: "mekanism:substrate"
+					}
+					type: "item"
+				}
+			]
+			x: 3.7521432411270825d
+			y: -15.85141200708926d
+		}
+		{
+			dependencies: ["482BFE321A91CD72"]
+			icon: {
+				id: "mekanism:rotary_condensentrator"
+			}
+			id: "2C39C0F7611DD91C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "72F320D4AEE62DD9"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2770E1073144781C"
+					item: {
+						count: 1
+						id: "mekanism:rotary_condensentrator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.189793175447685d
+			y: -17.700320478320105d
+		}
+		{
+			dependencies: ["2C39C0F7611DD91C"]
+			icon: {
+				id: "mekanism:hdpe_pellet"
+			}
+			id: "35825E3A20D4D468"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "37F5E09997953059"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 9L
+					id: "7CC3E6AA7AFDBD26"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_pellet"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "50EE037E9AEAE059"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.627443109768286d
+			y: -19.549228949550947d
+		}
+		{
+			dependencies: ["482BFE321A91CD72"]
+			icon: {
+				id: "mekanism:dust_sulfur"
+			}
+			id: "619D8B85AB8E75AE"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E5E673C036E22CC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "625F0FCFE0A95E63"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					type: "item"
+				}
+			]
+			x: 5.64945775799835d
+			y: -17.354807372277524d
+		}
+		{
+			dependencies: ["35825E3A20D4D468"]
+			icon: {
+				id: "mekanism:chemical_oxidizer"
+			}
+			id: "17B07B51D4067254"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6DB56704756BDFC2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "678DB7229EC63B85"
+					item: {
+						count: 1
+						id: "mekanism:chemical_oxidizer"
+					}
+					type: "item"
+				}
+			]
+			x: 5.065093044088888d
+			y: -21.398137420781786d
+		}
+		{
+			dependencies: ["17B07B51D4067254"]
+			icon: {
+				id: "mekanism:chemical_infuser"
+			}
+			id: "7A59D3668105B074"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1364CD0544FB4412"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "15756FA1729834C9"
+					item: {
+						count: 1
+						id: "mekanism:chemical_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 5.50274297840949d
+			y: -23.24704589201263d
+		}
+		{
+			dependencies: ["1D5F0488888FD4F3"]
+			icon: {
+				id: "mekanism:formulaic_assemblicator"
+			}
+			id: "6A6155B7E5E8CF9A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18B678CB1C82B8C5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5EC2A55F69EB1ACA"
+					item: {
+						count: 1
+						id: "mekanism:formulaic_assemblicator"
+					}
+					type: "item"
+				}
+				{
+					id: "68A0D88C5DD897F6"
+					item: {
+						count: 1
+						id: "mekanism:crafting_formula"
+					}
+					type: "item"
+				}
+			]
+			x: 4.774157889357147d
+			y: -13.656990429815838d
+		}
+		{
+			dependencies: ["1D5F0488888FD4F3"]
+			icon: {
+				id: "mekanism:electric_pump"
+			}
+			id: "78C145B901627DC9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "49725EEF9176C23D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "326A3DFAA0F3AEC0"
+					item: {
+						count: 1
+						id: "mekanism:electric_pump"
+					}
+					type: "item"
+				}
+				{
+					id: "416139C3BB25C949"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.8548287242558157d
+			y: -14.348016641900998d
+		}
+		{
+			dependencies: ["78C145B901627DC9"]
+			icon: {
+				id: "mekanism:fluidic_plenisher"
+			}
+			id: "2602BBB62A6DA0B0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "13CA86425FD5D664"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1FE476D84E4BBE8D"
+					item: {
+						count: 1
+						id: "mekanism:fluidic_plenisher"
+					}
+					type: "item"
+				}
+			]
+			x: 2.292478658576417d
+			y: -16.19692511313184d
+		}
+		{
+			dependencies: ["1D5F0488888FD4F3"]
+			icon: {
+				id: "mekanism:seismic_vibrator"
+			}
+			id: "1F083E97DEC57E5E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4918EF517A7B7A78"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3C92A5B2FD507708"
+					item: {
+						count: 1
+						id: "mekanism:seismic_vibrator"
+					}
+					type: "item"
+				}
+				{
+					id: "7BFFA0F7CB8C3F76"
+					item: {
+						count: 1
+						id: "mekanism:seismic_reader"
+					}
+					type: "item"
+				}
+			]
+			x: 7.693487054458478d
+			y: -12.965964217730678d
+		}
+		{
+			dependencies: ["17B07B51D4067254"]
+			icon: {
+				id: "mekanism:pigment_extractor"
+			}
+			id: "1E308F2DE2947202"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D4758CA23E604FA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1CF26976C3E282EA"
+					item: {
+						count: 1
+						id: "mekanism:pigment_extractor"
+					}
+					type: "item"
+				}
+				{
+					id: "2FF85B2C8E16D34B"
+					item: {
+						count: 1
+						id: "mekanism:painting_machine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.9624075609601555d
+			y: -22.901532785970048d
+		}
+		{
+			dependencies: ["6A6155B7E5E8CF9A"]
+			icon: {
+				id: "mekanism:oredictionificator"
+			}
+			id: "7C42FB1A802AF9CB"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "79723A220BD3CA40"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "780266FCB8FF8C83"
+					item: {
+						count: 1
+						id: "mekanism:oredictionificator"
+					}
+					type: "item"
+				}
+			]
+			x: 5.2118078236777485d
+			y: -15.505898901046681d
+		}
+		{
+			dependencies: ["6A6155B7E5E8CF9A"]
+			icon: {
+				id: "mekanism:industrial_alarm"
+			}
+			id: "13568B93DBFDED9C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17D92E2C10B7A4C3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1D463B58AFAB922F"
+					item: {
+						count: 1
+						id: "mekanism:industrial_alarm"
+					}
+					type: "item"
+				}
+			]
+			x: 6.671472406228414d
+			y: -15.1603857950041d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:upgrade_speed"
+			}
+			id: "339C50C340D9709F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19A3772DD9C36BE0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 4L
+					id: "4214197DAF2B58B0"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+			]
+			x: 8.912742810792954d
+			y: -8.749235187912953d
+		}
+		{
+			dependencies: ["339C50C340D9709F"]
+			icon: {
+				id: "mekanism:upgrade_energy"
+			}
+			id: "118EB0AF4D644129"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "461F4E6B997FBF03"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "610CC93BB7B1857C"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_energy"
+					}
+					type: "item"
+				}
+			]
+			x: 10.268625214077701d
+			y: -10.080243417963683d
+		}
+		{
+			dependencies: ["118EB0AF4D644129"]
+			icon: {
+				id: "mekanism:upgrade_chemical"
+			}
+			id: "66C01835861AA145"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "38CCC8A1257DFF53"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "21C95136EACEC92D"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_chemical"
+					}
+					type: "item"
+				}
+			]
+			x: 10.573711646269768d
+			y: -12.481685124291845d
+		}
+		{
+			dependencies: ["339C50C340D9709F"]
+			icon: {
+				id: "mekanism:upgrade_muffling"
+			}
+			id: "64D27D26458666B6"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1ABF3BE1875B8BD7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4E57160B3F3DDA44"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_muffling"
+					}
+					type: "item"
+				}
+			]
+			x: 11.319421185170382d
+			y: -9.00980994168625d
+		}
+		{
+			dependencies: ["118EB0AF4D644129"]
+			icon: {
+				id: "mekanism:upgrade_anchor"
+			}
+			id: "50B56C7893DB61D7"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "73C062A04EDA59C7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1F5B01E083FB8036"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_anchor"
+					}
+					type: "item"
+				}
+			]
+			x: 12.67530358845513d
+			y: -10.340818171736979d
+		}
+		{
+			dependencies: ["50B56C7893DB61D7"]
+			icon: {
+				id: "mekanism:upgrade_stone_generator"
+			}
+			id: "23041422B12E8259"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1DBBF7F8AB458AD2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2072148FBF3D1C09"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_stone_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 14.031185991739878d
+			y: -11.67182640178771d
+		}
+		{
+			dependencies: ["118EB0AF4D644129"]
+			icon: {
+				id: "mekanism:basic_tier_installer"
+			}
+			id: "1CC5E7C0BD3437BF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6A808E4151245EED"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "16E2229BA63D1AA6"
+					item: {
+						count: 1
+						id: "mekanism:basic_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					id: "58B05F41DF02E424"
+					item: {
+						count: 1
+						id: "mekanism:basic_enriching_factory"
+					}
+					type: "item"
+				}
+			]
+			x: 11.624507617362449d
+			y: -11.411251648014412d
+		}
+		{
+			dependencies: ["1CC5E7C0BD3437BF"]
+			icon: {
+				id: "mekanism:advanced_tier_installer"
+			}
+			id: "2AF8EB80967B8BE9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "67FAB78B27008843"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D4E99EFF225F1A4"
+					item: {
+						count: 1
+						id: "mekanism:advanced_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					id: "4127E91A34C49E83"
+					item: {
+						count: 1
+						id: "mekanism:advanced_enriching_factory"
+					}
+					type: "item"
+				}
+			]
+			x: 12.980390020647198d
+			y: -12.742259878065143d
+		}
+		{
+			dependencies: ["2AF8EB80967B8BE9"]
+			icon: {
+				id: "mekanism:elite_tier_installer"
+			}
+			id: "7A316918D67A3EA1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "74971D9B51BFF4D3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1595A1924712F913"
+					item: {
+						count: 1
+						id: "mekanism:elite_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					id: "3DED224798DF6805"
+					item: {
+						count: 1
+						id: "mekanism:elite_enriching_factory"
+					}
+					type: "item"
+				}
+			]
+			x: 14.336272423931945d
+			y: -14.073268108115872d
+		}
+		{
+			dependencies: ["7A316918D67A3EA1"]
+			icon: {
+				id: "mekanism:ultimate_tier_installer"
+			}
+			id: "2708BAB92CD5CE80"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1A82717FC9FCA94B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "70017C428734A67A"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					id: "11ECA9893D2EE63A"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_enriching_factory"
+					}
+					type: "item"
+				}
+			]
+			x: 15.692154827216692d
+			y: -15.4042763381666d
+		}
+		{
+			dependencies: ["1CC5E7C0BD3437BF"]
+			icon: {
+				id: "mekanism:basic_infusing_factory"
+			}
+			id: "24B1646BF1649E9B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "698083DF7E8E2FCF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "363FAFE2565BAA69"
+					item: {
+						count: 1
+						id: "mekanism:basic_infusing_factory"
+					}
+					type: "item"
+				}
+			]
+			x: 15.081981962832561d
+			y: -10.601392925510279d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:free_runners"
+			}
+			id: "28F9D3631D6F9627"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "59B42D2FED92BD72"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "3899BA19C0D543BD"
+					item: {
+						count: 1
+						id: "mekanism:free_runners"
+					}
+					type: "item"
+				}
+			]
+			x: 11.606117164329998d
+			y: -4.613474303884254d
+		}
+		{
+			dependencies: ["28F9D3631D6F9627"]
+			icon: {
+				id: "mekanism:scuba_mask"
+			}
+			id: "73120F2E36AECA82"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "27EAF75666030C83"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5ABD1663B29CCFB6"
+					item: {
+						count: 1
+						id: "mekanism:scuba_mask"
+					}
+					type: "item"
+				}
+				{
+					id: "5C2FBFF94977E623"
+					item: {
+						count: 1
+						id: "mekanism:scuba_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 13.371738630992297d
+			y: -5.315315337496048d
+		}
+		{
+			dependencies: ["73120F2E36AECA82"]
+			icon: {
+				id: "mekanism:flamethrower"
+			}
+			id: "2B048F564DB527D5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D698C790145D0BA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4367618AC028362D"
+					item: {
+						count: 1
+						id: "mekanism:flamethrower"
+					}
+					type: "item"
+				}
+			]
+			x: 15.137360097654595d
+			y: -6.017156371107841d
+		}
+		{
+			dependencies: ["28F9D3631D6F9627"]
+			icon: {
+				id: "mekanism:electric_bow"
+			}
+			id: "32CE5A3A57FABAE4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7BA4E81A5CC4C396"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48ECD84E5D412027"
+					item: {
+						count: 1
+						id: "mekanism:electric_bow"
+					}
+					type: "item"
+				}
+			]
+			x: 13.925823657527925d
+			y: -3.9214036532889693d
+		}
+		{
+			dependencies: ["73120F2E36AECA82"]
+			icon: {
+				id: "mekanism:jetpack_armored"
+			}
+			id: "4314F63CB7495334"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1BFB6A7F62CF1354"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "57DF1EDDF6A991F3"
+					item: {
+						count: 1
+						id: "mekanism:jetpack_armored"
+					}
+					type: "item"
+				}
+			]
+			x: 15.69144512419022d
+			y: -4.623244686900763d
+		}
+		{
+			dependencies: ["4314F63CB7495334"]
+			icon: {
+				id: "mekanism:hdpe_elytra"
+			}
+			id: "5F774540C16C5EAC"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "24536184684DD58A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4BFCD2405FCD4E1E"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_elytra"
+					}
+					type: "item"
+				}
+			]
+			x: 17.457066590852524d
+			y: -5.325085720512557d
+		}
+		{
+			dependencies: ["28F9D3631D6F9627"]
+			icon: {
+				id: "mekanism:nutritional_liquifier"
+			}
+			id: "15F9498BE4242F44"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17F82F9245E1CB6A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "30EF77D26DB3A534"
+					item: {
+						count: 1
+						id: "mekanism:nutritional_liquifier"
+					}
+					type: "item"
+				}
+				{
+					id: "3CB22393A2836B79"
+					item: {
+						count: 1
+						id: "mekanism:canteen"
+					}
+					type: "item"
+				}
+			]
+			x: 12.81765360445667d
+			y: -6.709227021703127d
+		}
+		{
+			dependencies: ["2B048F564DB527D5"]
+			icon: {
+				id: "mekanism:laser"
+			}
+			id: "122B936AC7F8FC3C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "182560EFB9240221"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7E82947AA6AE8EA3"
+					item: {
+						count: 1
+						id: "mekanism:laser"
+					}
+					type: "item"
+				}
+				{
+					id: "3B57167AA9FE6B15"
+					item: {
+						count: 1
+						id: "mekanism:laser_amplifier"
+					}
+					type: "item"
+				}
+				{
+					id: "70BBBB98DBF1F018"
+					item: {
+						count: 1
+						id: "mekanism:laser_tractor_beam"
+					}
+					type: "item"
+				}
+			]
+			x: 16.902981564316896d
+			y: -6.7189974047196355d
+		}
+		{
+			dependencies: ["4314F63CB7495334"]
+			icon: {
+				id: "mekanism:portable_teleporter"
+			}
+			id: "383F101F9309E78E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5769933E1791C26C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "40F55EE6F8BF7F47"
+					item: {
+						count: 1
+						id: "mekanism:portable_teleporter"
+					}
+					type: "item"
+				}
+			]
+			x: 18.01115161738815d
+			y: -3.9311740363054786d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:ingot_uranium"
+			}
+			id: "47C2D006F095F608"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5FBA3FD5C001EF34"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 16L
+					id: "6F085BBF5C686FD9"
+					item: {
+						count: 1
+						id: "mekanism:ingot_uranium"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2149E2ACD789F3A5"
+					item: {
+						count: 1
+						id: "mekanism:fluorite_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 12.487421409056928d
+			y: -0.22451578426111665d
+		}
+		{
+			dependencies: ["47C2D006F095F608"]
+			icon: {
+				id: "mekanism:yellow_cake_uranium"
+			}
+			id: "330BAD8FED003DC9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D1715CBC96D0AD0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "3A39984A8F765142"
+					item: {
+						count: 1
+						id: "mekanism:yellow_cake_uranium"
+					}
+					type: "item"
+				}
+			]
+			x: 14.387114389139134d
+			y: -0.2586710390016312d
+		}
+		{
+			dependencies: ["330BAD8FED003DC9"]
+			icon: {
+				id: "mekanism:chemical_dissolution_chamber"
+			}
+			id: "310E2F90D99121F0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "455394E403161F4C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "247F7A800DE1B34E"
+					item: {
+						count: 1
+						id: "mekanism:chemical_dissolution_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 16.286807369221336d
+			y: -0.2928262937421457d
+		}
+		{
+			dependencies: ["310E2F90D99121F0"]
+			icon: {
+				id: "mekanism:isotopic_centrifuge"
+			}
+			id: "74E6820DBDB9BB72"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "182766A259A18F45"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "68B384474846494F"
+					item: {
+						count: 1
+						id: "mekanism:isotopic_centrifuge"
+					}
+					type: "item"
+				}
+			]
+			x: 18.186500349303543d
+			y: -0.32698154848266026d
+		}
+		{
+			dependencies: ["74E6820DBDB9BB72"]
+			icon: {
+				id: "mekanismgenerators:fission_reactor_casing"
+			}
+			id: "4648840D7E6D6C3E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "254AC7FA9613CE3D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 24L
+					id: "4DC4B51395642CC6"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "790FCC8E794AC64F"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_port"
+					}
+					type: "item"
+				}
+				{
+					id: "36D9991EDE5D555B"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					type: "item"
+				}
+				{
+					id: "7A42093C6802964C"
+					item: {
+						count: 1
+						id: "mekanismgenerators:control_rod_assembly"
+					}
+					type: "item"
+				}
+			]
+			x: 20.086193329385747d
+			y: -0.36113680322317476d
+		}
+		{
+			dependencies: ["4648840D7E6D6C3E"]
+			icon: {
+				id: "mekanism:radioactive_waste_barrel"
+			}
+			id: "550834BEC227C8A6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "18C7A2DE4ED8A552"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "308DB9635E1FD7B1"
+					item: {
+						count: 1
+						id: "mekanism:radioactive_waste_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 21.985886309467954d
+			y: -0.39529205796368927d
+		}
+		{
+			dependencies: ["550834BEC227C8A6"]
+			icon: {
+				id: "mekanismgenerators:fission_reactor_logic_adapter"
+			}
+			id: "6684C07AF45F2B50"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4E51E33F19CEC34F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "71CA0CAF1934B887"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_logic_adapter"
+					}
+					type: "item"
+				}
+			]
+			x: 23.885579289550158d
+			y: -0.4294473127042038d
+		}
+		{
+			dependencies: ["6684C07AF45F2B50"]
+			icon: {
+				id: "mekanismgenerators:fission_reactor_casing"
+			}
+			id: "681B37BF2E1409E8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2B0C4823CA0BB12E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "193CB6357AF17986"
+					type: "checkmark"
+				}
+			]
+			x: 25.785272269632365d
+			y: -0.46360256744471834d
+		}
+		{
+			dependencies: ["681B37BF2E1409E8"]
+			icon: {
+				id: "mekanism:boiler_casing"
+			}
+			id: "5F94B4FB6F8854B5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "637DF5A3C1C24B01"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "6E7D12C0CF09B8D7"
+					item: {
+						count: 1
+						id: "mekanism:boiler_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 27.684965249714573d
+			y: -0.4977578221852329d
+		}
+		{
+			dependencies: ["47C2D006F095F608"]
+			icon: {
+				id: "mekanism:geiger_counter"
+			}
+			id: "46096643E996DA50"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1EDBB77D4DE0B960"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6C07A1B81D6CB6C9"
+					item: {
+						count: 1
+						id: "mekanism:geiger_counter"
+					}
+					type: "item"
+				}
+				{
+					id: "53B01E4C4EE51556"
+					item: {
+						count: 1
+						id: "mekanism:dosimeter"
+					}
+					type: "item"
+				}
+			]
+			x: 14.414079063934278d
+			y: 1.2410865768527415d
+		}
+		{
+			dependencies: ["46096643E996DA50"]
+			icon: {
+				id: "mekanism:hazmat_mask"
+			}
+			id: "1288E14EB37F8877"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "40517520C6BD84B6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4FF7432C85DE7EA2"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_mask"
+					}
+					type: "item"
+				}
+				{
+					id: "175A0E13FAA16DD4"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_gown"
+					}
+					type: "item"
+				}
+				{
+					id: "1E93D71AFC2637B2"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_pants"
+					}
+					type: "item"
+				}
+				{
+					id: "2D677D499C80D660"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 16.313772044016478d
+			y: 1.2069313221122269d
+		}
+		{
+			dependencies: ["5F94B4FB6F8854B5"]
+			icon: {
+				id: "mekanism:reprocessed_fissile_fragment"
+			}
+			id: "1E2CDB704A1C37E7"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "55AFF1951DD288AF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "58CD5BB671D63B81"
+					item: {
+						count: 1
+						id: "mekanism:reprocessed_fissile_fragment"
+					}
+					type: "item"
+				}
+			]
+			x: 29.61162290459192d
+			y: 0.9678445389286252d
+		}
+		{
+			dependencies: ["5F94B4FB6F8854B5"]
+			icon: {
+				id: "mekanism:solar_neutron_activator"
+			}
+			id: "1C2D2945921821FB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "74CC81B4CFE35241"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "75124B96691FA04D"
+					item: {
+						count: 1
+						id: "mekanism:solar_neutron_activator"
+					}
+					type: "item"
+				}
+			]
+			x: 29.584658229796776d
+			y: -0.5319130769257474d
+		}
+		{
+			dependencies: ["1C2D2945921821FB"]
+			icon: {
+				id: "mekanismgenerators:hohlraum"
+			}
+			id: "36978C1784567A8C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4459584F182087C8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6DEBFF8CE3B9F6A9"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+					type: "item"
+				}
+				{
+					id: "25551D02B18C4D87"
+					item: {
+						count: 1
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "19C32A1DCB21AB20"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_port"
+					}
+					type: "item"
+				}
+			]
+			x: 31.48435120987898d
+			y: -0.5660683316662619d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:module_base"
+			}
+			id: "58BB4CC92CAF2A88"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1E35CA3434969A57"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					count: 4L
+					id: "4DCB10E4F61673A9"
+					item: {
+						count: 1
+						id: "mekanism:module_base"
+					}
+					type: "item"
+				}
+				{
+					id: "1E2B14EF8B716BD0"
+					item: {
+						count: 1
+						id: "mekanism:modification_station"
+					}
+					type: "item"
+				}
+			]
+			x: 10.085392036503485d
+			y: 7.366883211697314d
+		}
+		{
+			dependencies: ["58BB4CC92CAF2A88"]
+			icon: {
+				id: "mekanism:module_energy_unit"
+			}
+			id: "40C33AE566B85031"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7CF0563CCC17A3C3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "3E26D869877E1FA8"
+					item: {
+						count: 1
+						id: "mekanism:module_energy_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "614C03A88DD1721F"
+					item: {
+						count: 1
+						id: "mekanism:module_charge_distribution_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 11.619667834966316d
+			y: 8.487596276781883d
+		}
+		{
+			dependencies: ["40C33AE566B85031"]
+			icon: {
+				id: "mekanism:module_radiation_shielding_unit"
+			}
+			id: "65FF5D242518E5C1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1B910EF8C58491F0"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "25EE6B3800912344"
+					item: {
+						count: 1
+						id: "mekanism:module_radiation_shielding_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 13.153943633429144d
+			y: 9.60830934186645d
+		}
+		{
+			dependencies: ["65FF5D242518E5C1"]
+			icon: {
+				id: "mekanism:module_laser_dissipation_unit"
+			}
+			id: "390A03CE3F038674"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "774A6A3F21623133"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "415B163E3A3CF3D6"
+					item: {
+						count: 1
+						id: "mekanism:module_laser_dissipation_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 12.918672487021604d
+			y: 13.151563141366013d
+		}
+		{
+			dependencies: ["40C33AE566B85031"]
+			icon: {
+				id: "mekanism:module_electrolytic_breathing_unit"
+			}
+			id: "371A4343B60E4725"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19F3FEEF7B4D1A0A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1D27A9D024EEA46D"
+					item: {
+						count: 1
+						id: "mekanism:module_electrolytic_breathing_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "6A5A4C0CABB78FB5"
+					item: {
+						count: 1
+						id: "mekanism:module_vision_enhancement_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "657B4444B3C02F94"
+					item: {
+						count: 1
+						id: "mekanism:module_inhalation_purification_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 10.499623216123588d
+			y: 13.242120443488941d
+		}
+		{
+			dependencies: ["371A4343B60E4725"]
+			icon: {
+				id: "mekanism:module_nutritional_injection_unit"
+			}
+			id: "3CDE048F406FF38C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7BE512D95A960C38"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "72FED9EB068C0603"
+					item: {
+						count: 1
+						id: "mekanism:module_nutritional_injection_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 12.03389901458642d
+			y: 14.36283350857351d
+		}
+		{
+			dependencies: ["371A4343B60E4725"]
+			icon: {
+				id: "mekanismgenerators:module_solar_recharging_unit"
+			}
+			id: "63EA9ACF9CBA71CF"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2DB01A6FAA06AB74"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "19E9F4EE0E708862"
+					item: {
+						count: 1
+						id: "mekanismgenerators:module_solar_recharging_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "69B9CE28C761C490"
+					item: {
+						count: 1
+						id: "mekanismgenerators:module_geothermal_generator_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 11.149125542151236d
+			y: 15.574103875781008d
+		}
+		{
+			dependencies: ["40C33AE566B85031"]
+			icon: {
+				id: "mekanism:module_jetpack_unit"
+			}
+			id: "45AB7EF8D8915022"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "149ACC11DFEFF8A6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7B2D5A12382353C6"
+					item: {
+						count: 1
+						id: "mekanism:module_jetpack_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "433F5BCCDD0D2588"
+					item: {
+						count: 1
+						id: "mekanism:module_elytra_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 14.038717105864329d
+			y: 8.397038974658953d
+		}
+		{
+			dependencies: ["45AB7EF8D8915022"]
+			icon: {
+				id: "mekanism:module_gravitational_modulating_unit"
+			}
+			id: "7628C3EF3F476306"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1B5466A5D1E87B75"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "183D91AE0FBE040E"
+					item: {
+						count: 1
+						id: "mekanism:module_gravitational_modulating_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 15.57299290432716d
+			y: 9.517752039743522d
+		}
+		{
+			dependencies: ["65FF5D242518E5C1"]
+			icon: {
+				id: "mekanism:module_dosimeter_unit"
+			}
+			id: "66A65F4FC6B9D677"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "583AE79CABD6924D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "32AEAFDCC33DDCA4"
+					item: {
+						count: 1
+						id: "mekanism:module_dosimeter_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "6AE773FE49085CDE"
+					item: {
+						count: 1
+						id: "mekanism:module_geiger_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 14.688219431891975d
+			y: 10.72902240695102d
+		}
+		{
+			dependencies: ["40C33AE566B85031"]
+			icon: {
+				id: "mekanism:module_locomotive_boosting_unit"
+			}
+			id: "2087C91C251CF5FA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "772EFDF7DB324C95"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5EEE0FF1D47A45FD"
+					item: {
+						count: 1
+						id: "mekanism:module_locomotive_boosting_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "212CACCEEC15E715"
+					item: {
+						count: 1
+						id: "mekanism:module_motorized_servo_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "1586664D78175A69"
+					item: {
+						count: 1
+						id: "mekanism:module_gyroscopic_stabilization_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "529B3F06F061EFE6"
+					item: {
+						count: 1
+						id: "mekanism:module_hydrostatic_repulsor_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 8.730076271253218d
+			y: 15.664661177903934d
+		}
+		{
+			dependencies: ["2087C91C251CF5FA"]
+			icon: {
+				id: "mekanism:module_hydraulic_propulsion_unit"
+			}
+			id: "3EF9FB3680FDA014"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "43BE0609202C1C98"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64A9D39FF7162324"
+					item: {
+						count: 1
+						id: "mekanism:module_hydraulic_propulsion_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "5C7B8EF508EF728D"
+					item: {
+						count: 1
+						id: "mekanism:module_magnetic_attraction_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "40F6543E9A58ABC0"
+					item: {
+						count: 1
+						id: "mekanism:module_frost_walker_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "724057563B441D05"
+					item: {
+						count: 1
+						id: "mekanism:module_soul_surfer_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 10.26435206971605d
+			y: 16.785374242988503d
+		}
+		{
+			dependencies: ["58BB4CC92CAF2A88"]
+			icon: {
+				id: "mekanism:module_excavation_escalation_unit"
+			}
+			id: "18901B5E82B620D1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "42E1BD2D78BC0F87"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "235727B376C4387F"
+					item: {
+						count: 1
+						id: "mekanism:module_excavation_escalation_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "33A891D729D1FCE3"
+					item: {
+						count: 1
+						id: "mekanism:module_fortune_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "202DFE1495949ACD"
+					item: {
+						count: 1
+						id: "mekanism:module_silk_touch_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 10.734894362531131d
+			y: 9.69886664398938d
+		}
+		{
+			dependencies: ["18901B5E82B620D1"]
+			icon: {
+				id: "mekanism:module_vein_mining_unit"
+			}
+			id: "1DA75F2B1D7F18D9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "519DBBDEEE5A50DB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1FB021C0B2DBF20C"
+					item: {
+						count: 1
+						id: "mekanism:module_vein_mining_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "5E1B29894766A26F"
+					item: {
+						count: 1
+						id: "mekanism:module_blasting_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 12.269170160993959d
+			y: 10.819579709073947d
+		}
+		{
+			dependencies: ["1DA75F2B1D7F18D9"]
+			icon: {
+				id: "mekanism:module_teleportation_unit"
+			}
+			id: "1819BF07747D375D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "125A9894B6EC99A3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "63A7C019FE4CA2F0"
+					item: {
+						count: 1
+						id: "mekanism:module_teleportation_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 13.80344595945679d
+			y: 11.940292774158516d
+		}
+		{
+			dependencies: ["18901B5E82B620D1"]
+			icon: {
+				id: "mekanism:module_attack_amplification_unit"
+			}
+			id: "591DC97073E42A64"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2F35AD24C772916E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D4786E6A3091F31"
+					item: {
+						count: 1
+						id: "mekanism:module_attack_amplification_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "79215DE365C27EF3"
+					item: {
+						count: 1
+						id: "mekanism:module_farming_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "2C8544A9BB455867"
+					item: {
+						count: 1
+						id: "mekanism:module_shearing_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 11.384396688558773d
+			y: 12.030850076281444d
+		}
+		{
+			dependencies: ["66A65F4FC6B9D677"]
+			icon: {
+				id: "mekanism:module_color_modulation_unit"
+			}
+			id: "154500D945562F84"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C7EEE1A752A6CCC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "29D58FB2CF3F1612"
+					item: {
+						count: 1
+						id: "mekanism:module_color_modulation_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 16.222495230354802d
+			y: 11.849735472035585d
+		}
+		{
+			dependencies: ["601F534A2F04AFDE"]
+			icon: {
+				id: "mekanism:qio_drive_array"
+			}
+			id: "3AE4CE929CD3564C"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "405E57D81B9659E6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "3246E8515F13B4BB"
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_array"
+					}
+					type: "item"
+				}
+				{
+					id: "2976B78639952A1A"
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_base"
+					}
+					type: "item"
+				}
+			]
+			x: 2.80203183755953d
+			y: 12.171060691905963d
+		}
+		{
+			dependencies: ["3AE4CE929CD3564C"]
+			icon: {
+				id: "mekanism:qio_dashboard"
+			}
+			id: "6225F6A87C871903"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "39F74C089C4426CF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6CC722A1621815C9"
+					item: {
+						count: 1
+						id: "mekanism:qio_dashboard"
+					}
+					type: "item"
+				}
+			]
+			x: 3.228300803538206d
+			y: 14.022626183224991d
+		}
+		{
+			dependencies: ["6225F6A87C871903"]
+			icon: {
+				id: "mekanism:portable_qio_dashboard"
+			}
+			id: "3AEC5CBFB833E211"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3D8769CC2D441434"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "600D2C5A6F54C638"
+					item: {
+						count: 1
+						id: "mekanism:portable_qio_dashboard"
+					}
+					type: "item"
+				}
+			]
+			x: 0.7310453095394709d
+			y: 16.547247936615612d
+		}
+		{
+			dependencies: ["6225F6A87C871903"]
+			icon: {
+				id: "mekanism:qio_importer"
+			}
+			id: "72EF47C0ECF5A4F0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5EF79DC89805917B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3D747273E8F1B832"
+					item: {
+						count: 1
+						id: "mekanism:qio_importer"
+					}
+					type: "item"
+				}
+				{
+					id: "67EFB03CC6E717EF"
+					item: {
+						count: 1
+						id: "mekanism:qio_exporter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.654569769516882d
+			y: 15.874191674544017d
+		}
+		{
+			dependencies: ["72EF47C0ECF5A4F0"]
+			icon: {
+				id: "mekanism:qio_redstone_adapter"
+			}
+			id: "1A407B7431074CF1"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "73CEAEFD490F20FF"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "77D88E25EE629F61"
+					item: {
+						count: 1
+						id: "mekanism:qio_redstone_adapter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0808387354955595d
+			y: 17.725757165863044d
+		}
+		{
+			dependencies: ["3AE4CE929CD3564C"]
+			icon: {
+				id: "mekanism:qio_drive_hyper_dense"
+			}
+			id: "2C44B2D8999D897A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "10F9123A37B60095"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "213236AED40E9DDB"
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_hyper_dense"
+					}
+					type: "item"
+				}
+			]
+			x: 1.7665385735495005d
+			y: 14.359154314260788d
+		}
+		{
+			dependencies: ["2C44B2D8999D897A"]
+			icon: {
+				id: "mekanism:qio_drive_time_dilating"
+			}
+			id: "606506C38EAF4FFD"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "61A76BE55ACB8607"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "60E36444A265DE6E"
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_time_dilating"
+					}
+					type: "item"
+				}
+			]
+			x: 2.1928075395281765d
+			y: 16.210719805579814d
+		}
+		{
+			dependencies: ["606506C38EAF4FFD"]
+			icon: {
+				id: "mekanism:qio_drive_supermassive"
+			}
+			id: "506DBA3EF965E156"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3148492AB79BFA99"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1FA90FAE57FF5D7A"
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_supermassive"
+					}
+					type: "item"
+				}
+			]
+			x: 2.619076505506854d
+			y: 18.062285296898843d
+		}
+	]
+}

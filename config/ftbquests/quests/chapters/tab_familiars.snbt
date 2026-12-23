@@ -1,0 +1,422 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_familiars"
+	group: "13203A1312E25E36"
+	icon: {
+		id: "alshanex_familiars:familiar_idol"
+	}
+	id: "3E384A3D3007E4DB"
+	images: [
+		{
+			height: 0.7d
+			id: "40545161E99957A0"
+			image: "modpack:textures/quests/labels/familiars.png"
+			rotation: -90.0d
+			width: 8.244444444444444d
+			x: 1.3852116017022283e-15d
+			y: -22.62222222222222d
+		}
+		{
+			height: 0.5d
+			id: "1960DC34259BE2CD"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -2.500000000000001d
+			y: -18.5d
+		}
+		{
+			height: 0.5d
+			id: "33254CB13095F855"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 2.500000000000001d
+			y: 18.5d
+		}
+	]
+	order_index: 20
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "alshanex_familiars:familiar_tome"
+			}
+			id: "3BD9E9D92C1CE146"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "15C8FD67C9207787"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "10C1328CE6A973F6"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BD9E9D92C1CE146"]
+			icon: {
+				id: "alshanex_familiars:familiar_tome"
+			}
+			id: "687F4BC451E3B69F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "26CD2356E22BB3A3"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1F138E48C0F55D14"
+					type: "checkmark"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["687F4BC451E3B69F"]
+			icon: {
+				id: "alshanex_familiars:archmage_trinket"
+			}
+			id: "6531FDCA3FC39B84"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3B150822005E0E03"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D78984BB167A386"
+					item: {
+						count: 1
+						id: "alshanex_familiars:archmage_trinket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["687F4BC451E3B69F"]
+			icon: {
+				id: "alshanex_familiars:life_fruit_tier_1"
+			}
+			id: "60524EE409823E22"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3CED3AA56ECC9124"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3DF7C875476223F8"
+					item: {
+						count: 1
+						id: "alshanex_familiars:life_fruit_tier_1"
+					}
+					type: "item"
+				}
+				{
+					id: "79B8DB9D806246DE"
+					item: {
+						count: 1
+						id: "alshanex_familiars:monocle"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["60524EE409823E22"]
+			icon: {
+				id: "alshanex_familiars:shrinking_station"
+			}
+			id: "1557949625440F24"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "744E7A57D11C502E"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6327B1E4FEF8EA76"
+					item: {
+						count: 1
+						id: "alshanex_familiars:shrinking_station"
+					}
+					type: "item"
+				}
+				{
+					id: "17BB927E368E21F2"
+					item: {
+						count: 1
+						id: "alshanex_familiars:familiar_storage"
+					}
+					type: "item"
+				}
+				{
+					id: "62DDF70A9A18EE99"
+					item: {
+						count: 1
+						id: "alshanex_familiars:pet_bed"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["60524EE409823E22"]
+			icon: {
+				id: "alshanex_familiars:familiar_spellbook"
+			}
+			id: "10F18F94BCF436C0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2371EBFFD3047D50"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2BEB2D5F4373F19F"
+					item: {
+						count: 1
+						id: "alshanex_familiars:familiar_spellbook"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["10F18F94BCF436C0"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "2900065144EACFF1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "598F806074652286"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "irons_spellbooks:dead_king"
+					id: "4673EBBD4A1883F2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["2900065144EACFF1"]
+			icon: {
+				id: "alshanex_familiars:memory_fragment"
+			}
+			id: "4B433E2E88B27838"
+			rewards: [
+				{
+					id: "5BD493D06E58B391"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2DA2479FF22B2880"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "26D7C9D2831CA9D9"
+					item: {
+						count: 1
+						id: "alshanex_familiars:memory_fragment"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0FDC297FDB5640"
+					type: "checkmark"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["687F4BC451E3B69F"]
+			icon: {
+				id: "alshanex_familiars:poison_vial"
+			}
+			id: "53050D457473BE7E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4EAC2C45B600CBB4"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2F1D99BDF18DC3CD"
+					item: {
+						count: 1
+						id: "alshanex_familiars:poison_vial"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999993d
+			y: -9.9d
+		}
+		{
+			dep_line_visibility: {
+				1557949625440F24: 0b
+			}
+			dependencies: ["4B433E2E88B27838", "1557949625440F24"]
+			icon: {
+				id: "alshanex_familiars:familiar_spellbook"
+			}
+			id: "1D9AC33DC2FB7CE6"
+			rewards: [
+				{
+					id: "1A4464A2A780B73F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "65B99460E99605A1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6A98E4DDA95F9502"
+					type: "checkmark"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+	]
+}

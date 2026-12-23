@@ -1,0 +1,700 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_create_big_cannons"
+	group: "2EAA9718BAF5A32A"
+	icon: {
+		id: "createbigcannons:cannon_mount"
+	}
+	id: "6CAC2D6FA7C46293"
+	images: [
+		{
+			height: 0.7d
+			id: "7E064D7FF4A25993"
+			image: "modpack:textures/quests/labels/create_big_cannons.png"
+			rotation: -90.0d
+			width: 7.622222222222222d
+			x: 1.715185878139154e-15d
+			y: -28.01111111111111d
+		}
+		{
+			height: 0.5d
+			id: "3DAAD0D7966E023B"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -2.500000000000001d
+			y: -24.2d
+		}
+		{
+			height: 0.5d
+			id: "18CE4C1D3D26AB18"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 2.500000000000001d
+			y: 24.2d
+		}
+	]
+	order_index: 7
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createbigcannons:he_shell"
+			}
+			id: "696AD9BC3464EB12"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "171DF7A3238522F5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "297AAE1DAF7F8260"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["696AD9BC3464EB12"]
+			icon: {
+				id: "createbigcannons:cannon_mount"
+			}
+			id: "388241CABB5C707B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3AAE3BF4A09C21F5"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "668D582A59848819"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+				{
+					id: "50F269F655C6C748"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount_extension"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["388241CABB5C707B"]
+			icon: {
+				id: "createbigcannons:wrought_iron_cannon_end"
+			}
+			id: "47A42962CF46B6CC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4D0122DEED01AFE2"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "36A1E7692D2BC372"
+					item: {
+						count: 1
+						id: "createbigcannons:wrought_iron_cannon_end"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3C3FFD6363B82E55"
+					item: {
+						count: 1
+						id: "createbigcannons:wrought_iron_cannon_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["47A42962CF46B6CC"]
+			icon: {
+				id: "createbigcannons:powder_charge"
+			}
+			id: "10D3AFB3AD66DB6A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3C8B1BCB9391F329"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "586D9F8BF6A83F7B"
+					item: {
+						count: 1
+						id: "createbigcannons:powder_charge"
+					}
+					type: "item"
+				}
+				{
+					id: "47FF8DF281377155"
+					item: {
+						count: 1
+						id: "createbigcannons:solid_shot"
+					}
+					type: "item"
+				}
+				{
+					id: "339F04A34E807467"
+					item: {
+						count: 1
+						id: "createbigcannons:impact_fuze"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["10D3AFB3AD66DB6A"]
+			icon: {
+				id: "createbigcannons:ram_rod"
+			}
+			id: "3370A76ACD872F4B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "458CB1B31C506A8F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6E54DD3933294D60"
+					item: {
+						count: 1
+						id: "createbigcannons:ram_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "7F7E862584B89A97"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_loader"
+					}
+					type: "item"
+				}
+				{
+					id: "41E751F6586AC9A3"
+					item: {
+						count: 1
+						id: "createbigcannons:ram_head"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["3370A76ACD872F4B"]
+			icon: {
+				id: "createbigcannons:basin_foundry_lid"
+			}
+			id: "63C79689D96C8EAA"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "41C32FABB1EDE549"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2DD8EFCB91D33134"
+					item: {
+						count: 1
+						id: "createbigcannons:basin_foundry_lid"
+					}
+					type: "item"
+				}
+				{
+					id: "2EC5E0998788696A"
+					item: {
+						count: 1
+						id: "createbigcannons:medium_cast_mould"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "18EDB856F5BC32CC"
+					item: {
+						count: 1
+						id: "createbigcannons:casting_sand"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["63C79689D96C8EAA"]
+			icon: {
+				id: "createbigcannons:cannon_drill"
+			}
+			id: "41837E84A8E56E67"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5988B5CCC3C1FEEB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4CD4F40D022164F3"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_drill"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5C04B449986F58CE"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_cannon_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["41837E84A8E56E67"]
+			icon: {
+				id: "createbigcannons:cast_iron_quickfiring_breech"
+			}
+			id: "1BC2853F933646C8"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4920E690AB1DEF95"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "25273CF23501C008"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_quickfiring_breech"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2434E2072C59B98E"
+					item: {
+						count: 1
+						id: "createbigcannons:big_cartridge"
+					}
+					type: "item"
+				}
+			]
+			x: 1.1879073951729326e-15d
+			y: -19.4d
+		}
+		{
+			dependencies: ["41837E84A8E56E67"]
+			icon: {
+				id: "createbigcannons:cannon_welder"
+			}
+			id: "6B5017802995A689"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "606E5A98229EB22D"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2D20F2AA336B6018"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_welder"
+					}
+					type: "item"
+				}
+			]
+			x: 1.500000000000001d
+			y: -19.4d
+		}
+		{
+			dependencies: ["1BC2853F933646C8"]
+			icon: {
+				id: "createbigcannons:cannon_builder"
+			}
+			id: "2E77CDF56E8E6599"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3EEF7FB6A3493129"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7CE612355205833F"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_builder"
+					}
+					type: "item"
+				}
+				{
+					id: "18B160977A54350F"
+					item: {
+						count: 1
+						id: "createbigcannons:small_steel_cannon_layer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.304248841091931e-15d
+			y: -21.299999999999997d
+		}
+		{
+			dependencies: ["63C79689D96C8EAA"]
+			icon: {
+				id: "createbigcannons:cast_iron_autocannon_breech"
+			}
+			id: "249403ED0EABA367"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1CF47FFC5973B79F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "16A798790AA70427"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_autocannon_breech"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "75C671E11ECDEAA0"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_autocannon_barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1CF90A1B8F1D0D2F"
+					item: {
+						count: 1
+						id: "createbigcannons:autocannon_cartridge"
+					}
+					type: "item"
+				}
+			]
+			x: 1.500000000000001d
+			y: -17.5d
+		}
+		{
+			dependencies: ["47A42962CF46B6CC"]
+			icon: {
+				id: "createbigcannons:cannon_carriage"
+			}
+			id: "556FBF5823E55CE4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "50AD27D9711B42B1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3496652DB01E071A"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_carriage"
+					}
+					type: "item"
+				}
+				{
+					id: "5B9D4392C4E3113B"
+					item: {
+						count: 1
+						id: "createbigcannons:pair_of_cannon_wheels"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["10D3AFB3AD66DB6A"]
+			icon: {
+				id: "createbigcannons:wrought_iron_drop_mortar_end"
+			}
+			id: "737EDA269DE013E4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1B24374433607F98"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2FD18EF969E10B74"
+					item: {
+						count: 1
+						id: "createbigcannons:wrought_iron_drop_mortar_end"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "765D60F63F9484B5"
+					item: {
+						count: 1
+						id: "createbigcannons:drop_mortar_shell"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["10D3AFB3AD66DB6A"]
+			icon: {
+				id: "createbigcannons:gas_mask"
+			}
+			id: "2D6BCE322CF5C8A3"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "146F76B97630576F"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A20004321016430"
+					item: {
+						count: 1
+						id: "createbigcannons:gas_mask"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4999999999999991d
+			y: -13.7d
+		}
+		{
+			dep_line_visibility: {
+				249403ED0EABA367: 0b
+			}
+			dependencies: ["2E77CDF56E8E6599", "249403ED0EABA367"]
+			icon: {
+				id: "createbigcannons:cannon_mount"
+			}
+			id: "12B52C6DEAB13E62"
+			rewards: [
+				{
+					id: "5658AAF6C9D37328"
+					type: "xp"
+					xp: 400
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "11B55B0CDD24CA1C"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7AF3CD6928DCA092"
+					type: "checkmark"
+				}
+			]
+			x: 1.4205902870109297e-15d
+			y: -23.2d
+		}
+	]
+}

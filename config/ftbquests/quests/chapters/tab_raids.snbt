@@ -1,0 +1,562 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_raids"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "kubejs:raid_seal_3"
+	}
+	id: "18ED00214F897434"
+	images: [
+		{
+			height: 0.7d
+			id: "6ACCB01BD1350A14"
+			image: "modpack:textures/quests/labels/raids.png"
+			rotation: -90.0d
+			width: 6.066666666666666d
+			x: 1.434877833000982e-15d
+			y: -23.43333333333333d
+		}
+		{
+			height: 0.5d
+			id: "16045EEF904D2D63"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -4.0d
+			y: -20.4d
+		}
+		{
+			height: 0.5d
+			id: "101AB1EB119E9E0A"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 4.0d
+			y: 20.4d
+		}
+	]
+	order_index: 28
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "61B2FD21FC388CF0"
+			rewards: [
+				{
+					id: "4C98F4E3709251D1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "5597AE9873ED7C6B"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "20275EA4A7B5A51E"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61B2FD21FC388CF0"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "7D466E03E8A2513B"
+			rewards: [
+				{
+					id: "79AFA55CCD25A353"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "1C3C8163B42DCCB6"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "48F37EBF3D922EEA"
+					type: "checkmark"
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["61B2FD21FC388CF0"]
+			icon: {
+				id: "minecraft:iron_bars"
+			}
+			id: "1AEC4EEA65B6F365"
+			rewards: [
+				{
+					id: "1965D4BFCA63A603"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "19DC6C52D417B8FA"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "160D293232E0D3E8"
+					type: "checkmark"
+				}
+			]
+			x: 3.0000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["61B2FD21FC388CF0"]
+			icon: {
+				id: "kubejs:siege_badge"
+			}
+			id: "4F2D2598E5B3A2E4"
+			rewards: [
+				{
+					id: "2FD1551DBD49E4A9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "6843AB6CCF399C41"
+					item: {
+						count: 2
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7437D0D8D6927FB1"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					id: "39782136253D4B43"
+					item: {
+						count: 1
+						id: "kubejs:siege_badge"
+					}
+					type: "item"
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4F2D2598E5B3A2E4"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "342F80F7130F430E"
+			rewards: [
+				{
+					id: "1AF1499704404A69"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6DFBBF8F26D0E885"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					count: 10L
+					id: "1006B4B1E6F226DA"
+					item: {
+						count: 1
+						id: "kubejs:siege_badge"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dependencies: ["4F2D2598E5B3A2E4"]
+			icon: {
+				id: "kubejs:raid_seal_1"
+			}
+			id: "21F54DCC995D4A26"
+			rewards: [
+				{
+					id: "62AFE339388D9A9E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2C71EF6B33F726D7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "53B27B7D211E34B8"
+					item: {
+						count: 1
+						id: "kubejs:raid_seal_1"
+					}
+					type: "item"
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["21F54DCC995D4A26"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "167F6F73994440EA"
+			rewards: [
+				{
+					id: "611D576691C680F6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4FDE8BB7CF8A81CC"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2A4544AE82CFE06E"
+					type: "checkmark"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -11.8d
+		}
+		{
+			dependencies: ["21F54DCC995D4A26"]
+			icon: {
+				id: "kubejs:raid_trophy"
+			}
+			id: "4D2A2BCDB87F64A6"
+			rewards: [
+				{
+					id: "19FD9E0700E6CF5E"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "2B5D3FF0F2698773"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "16B47E6C21572127"
+					item: {
+						count: 1
+						id: "kubejs:raid_trophy"
+					}
+					type: "item"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+		{
+			dependencies: ["4D2A2BCDB87F64A6"]
+			icon: {
+				id: "apotheosis:sigil_of_socketing"
+			}
+			id: "3E3E6B75A6D211DE"
+			rewards: [
+				{
+					id: "49B9DA759553F0FF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3C876FB38CB3D9C7"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "183D9E614F67A74A"
+					type: "checkmark"
+				}
+			]
+			x: 1.5000000000000009d
+			y: -13.7d
+		}
+		{
+			dependencies: ["4D2A2BCDB87F64A6"]
+			icon: {
+				id: "kubejs:raid_seal_2"
+			}
+			id: "209E248B4C504EFB"
+			rewards: [
+				{
+					id: "59A16E4FADC4844B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6EC644EA58D91320"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "59818754E8EDD7F8"
+					item: {
+						count: 1
+						id: "kubejs:raid_seal_2"
+					}
+					type: "item"
+				}
+			]
+			x: 8.388830574159369e-16d
+			y: -13.7d
+		}
+		{
+			dependencies: ["209E248B4C504EFB"]
+			icon: {
+				id: "kubejs:raid_trophy"
+			}
+			id: "6FCA099BF542E014"
+			rewards: [
+				{
+					id: "6691052109A5AD40"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "399AEF08A912FDF8"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 6L
+					id: "1AE27CE3F54D8CDF"
+					item: {
+						count: 1
+						id: "kubejs:raid_trophy"
+					}
+					type: "item"
+				}
+			]
+			x: 9.552245033349355e-16d
+			y: -15.6d
+		}
+		{
+			dependencies: ["6FCA099BF542E014"]
+			icon: {
+				id: "kubejs:raid_seal_3"
+			}
+			id: "5C7B5E484753F4E4"
+			rewards: [
+				{
+					id: "653BDD84FCF3E659"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "4538FFC38187E783"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1B1460A54BAE1A74"
+					item: {
+						count: 1
+						id: "kubejs:raid_seal_3"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0715659492539341e-15d
+			y: -17.5d
+		}
+		{
+			dependencies: ["5C7B5E484753F4E4"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "5DB01A98FDA765E6"
+			rewards: [
+				{
+					id: "5618392AA79F4089"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					id: "761DF7F364E6F4E5"
+					item: {
+						count: 2
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "550B17E6C0E88BBB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 30L
+					id: "5467AA5DDA96419D"
+					item: {
+						count: 1
+						id: "kubejs:raid_trophy"
+					}
+					type: "item"
+				}
+			]
+			x: 1.1879073951729326e-15d
+			y: -19.4d
+		}
+	]
+}

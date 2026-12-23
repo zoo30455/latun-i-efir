@@ -1,0 +1,436 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tab_rulers"
+	group: "1FDD8814C1794474"
+	icon: {
+		id: "block_factorys_bosses:knight_sword"
+	}
+	id: "3E47CC88C8E5A7D5"
+	images: [
+		{
+			height: 0.7d
+			id: "50BBCAF1287F3B89"
+			image: "modpack:textures/quests/labels/rulers.png"
+			rotation: -90.0d
+			width: 5.055555555555555d
+			x: 9.385556996798743e-16d
+			y: -15.32777777777778d
+		}
+		{
+			height: 0.5d
+			id: "1FECB8183CAED6BF"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -8.5d
+			y: -12.8d
+		}
+		{
+			height: 0.5d
+			id: "45CAB9E90170F080"
+			image: "modpack:textures/quests/blank.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.5d
+			y: 12.8d
+		}
+	]
+	order_index: 25
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "3861F1A2D7E74530"
+			rewards: [
+				{
+					id: "392D7E72D7CF617F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3F0F12C7BD215D3A"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "1C570377FEAB9E65"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3861F1A2D7E74530"]
+			icon: {
+				id: "block_factorys_bosses:ice_gauntlet"
+			}
+			id: "640A070CCFF66D09"
+			rewards: [
+				{
+					id: "1490C6732E40E122"
+					type: "xp"
+					xp: 600
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "17D88CC1F2B92D77"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "block_factorys_bosses:yeti"
+					id: "1736B49FE8911ECD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3861F1A2D7E74530"]
+			icon: {
+				id: "block_factorys_bosses:sandworm_gauntlet"
+			}
+			id: "4DDCC8CBEBC9C9F6"
+			rewards: [
+				{
+					id: "410C8740073BA9DE"
+					type: "xp"
+					xp: 600
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "528DDB5B068F8A41"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "block_factorys_bosses:sandworm"
+					id: "429F83CDD063F55C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.500000000000001d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3861F1A2D7E74530"]
+			icon: {
+				id: "block_factorys_bosses:pirate_saber"
+			}
+			id: "505945F794A728B8"
+			rewards: [
+				{
+					id: "697772861AD2C677"
+					type: "xp"
+					xp: 400
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "59FCCF9320517AC7"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "block_factorys_bosses:pirate_captain"
+					id: "683E7805C5D296B8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.898587196589413e-16d
+			y: -8.0d
+		}
+		{
+			dependencies: ["505945F794A728B8"]
+			icon: {
+				id: "block_factorys_bosses:kraken_trident"
+			}
+			id: "279EDD86C155CE22"
+			rewards: [
+				{
+					id: "1EFF762174A38824"
+					type: "xp"
+					xp: 800
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "7C02E24FC1F35919"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					entity: "block_factorys_bosses:kraken"
+					id: "1A77E9F8FE456DBE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.062001655779399e-16d
+			y: -9.9d
+		}
+		{
+			dependencies: ["3861F1A2D7E74530"]
+			icon: {
+				id: "block_factorys_bosses:dragon_bone"
+			}
+			id: "1819394DCB85E9CF"
+			rewards: [
+				{
+					id: "6E1787D28FBE56C8"
+					type: "xp"
+					xp: 900
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3AD1C8EFE259455C"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "block_factorys_bosses:infernal_dragon"
+					id: "4A0527EC706B0948"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5000000000000004d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3861F1A2D7E74530"]
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "6BA2388BDF3BCFEC"
+			rewards: [
+				{
+					id: "16945C77E6B9C9C8"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "11504C9B7E694B15"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "block_factorys_bosses:underworld_knight"
+					id: "16BA71AE2C7679F1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.000000000000001d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3861F1A2D7E74530"]
+			icon: {
+				id: "oddities:blade_of_the_orchid"
+			}
+			id: "47BA117BF891DB95"
+			rewards: [
+				{
+					id: "7B7C715671299863"
+					type: "xp"
+					xp: 700
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 120"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "76C74F062C608FB6"
+					silent: true
+					title: "+120 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.4d
+			tasks: [
+				{
+					entity: "oddities:queen_of_orchid"
+					id: "6E71505BEFE95D9F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 7.500000000000001d
+			y: -7.999999999999999d
+		}
+		{
+			dependencies: ["1819394DCB85E9CF"]
+			icon: {
+				id: "block_factorys_bosses:dragon_bones_chestplate"
+			}
+			id: "64057989A4EC389A"
+			optional: true
+			rewards: [
+				{
+					id: "5010745EA2988A3C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "3DE497A70DEFAEFD"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "253428D018673978"
+					item: {
+						count: 1
+						id: "block_factorys_bosses:dragon_bones_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5000000000000007d
+			y: -9.9d
+		}
+		{
+			dep_line_visibility: {
+				1819394DCB85E9CF: 0b
+				4DDCC8CBEBC9C9F6: 0b
+				640A070CCFF66D09: 0b
+				6BA2388BDF3BCFEC: 0b
+			}
+			dependencies: ["640A070CCFF66D09", "4DDCC8CBEBC9C9F6", "279EDD86C155CE22", "1819394DCB85E9CF", "6BA2388BDF3BCFEC"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "2FA736469F294814"
+			rewards: [
+				{
+					id: "1FBE2CB07D771A38"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					id: "503F52AFFC95196F"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/puffish_skills experience add {p} latun:drevo 60"
+					elevate_perms: true
+					icon: {
+						id: "kubejs:drevo_xp"
+					}
+					id: "6791F81133815FFB"
+					silent: true
+					title: "+60 к Древу"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					id: "18024B6A33A702E6"
+					type: "checkmark"
+				}
+			]
+			x: 7.225416114969384e-16d
+			y: -11.8d
+		}
+	]
+}
